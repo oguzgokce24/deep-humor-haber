@@ -11371,6 +11371,47 @@
     "özgür"
    ],
    "at": "2026-11-28T23:27:01.786011+00:00"
+  },
+  {
+   "fp": [
+    "ark",
+    "emek",
+    "fatur",
+    "kârın",
+    "ocağı",
+    "rejim",
+    "sıkış"
+   ],
+   "tok": [
+    "ark",
+    "açıyo",
+    "birik",
+    "büyük",
+    "dayan",
+    "emek",
+    "emeğe",
+    "fatur",
+    "görec",
+    "güven",
+    "işçiy",
+    "kârın",
+    "mekan",
+    "ocağı",
+    "rejim",
+    "sanay",
+    "sayıl",
+    "sendi",
+    "sözle",
+    "süre",
+    "sıkış",
+    "toplu",
+    "ucuz",
+    "uzun",
+    "yolun",
+    "yoğun",
+    "yükle"
+   ],
+   "at": "2026-11-28T23:30:44.471576+00:00"
   }
  ],
  "posted": [
@@ -14101,19 +14142,10 @@
   "101bcc67cf": 1,
   "1b469c7088": 1,
   "95642d051e": 1,
-  "f4cf358d47": 2,
-  "8530ba5484": 1
+  "8530ba5484": 2,
+  "5b9be4b68c": 1
  },
  "fail_log": [
-  "2026-11-28T22:47 MasterChef'te eleme adayı kim oldu? 28 Kasım MasterChef'te d -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:47 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:47 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:47 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:47 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:47 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:47 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:50 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:50 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
   "2026-11-28T22:50 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
   "2026-11-28T22:50 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
   "2026-11-28T22:50 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
@@ -14144,7 +14176,16 @@
   "2026-11-28T23:27 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
   "2026-11-28T23:27 Sıkışan kârın faturası: Emek rejiminin ark ocağı -> ValueError: yanıt okunamadı",
   "2026-11-28T23:27 Sıkışan kârın faturası: Emek rejiminin ark ocağı -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:27 Sıkışan kârın faturası: Emek rejiminin ark ocağı -> ValueError: yanıt okunamadı"
+  "2026-11-28T23:27 Sıkışan kârın faturası: Emek rejiminin ark ocağı -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 Fon vurgunu üzerine Derince’den izlenimler: Hırsız tanıdıksa -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 Fon vurgunu üzerine Derince’den izlenimler: Hırsız tanıdıksa -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 Fon vurgunu üzerine Derince’den izlenimler: Hırsız tanıdıksa -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 Sıkışan kârın faturası: Emek rejiminin ark ocağı -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 Sıkışan kârın faturası: Emek rejiminin ark ocağı -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 Sıkışan kârın faturası: Emek rejiminin ark ocağı -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 GTA VI: Ateş etmek serbest, aldatmak yasak -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 GTA VI: Ateş etmek serbest, aldatmak yasak -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:30 GTA VI: Ateş etmek serbest, aldatmak yasak -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
