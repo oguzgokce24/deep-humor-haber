@@ -11105,6 +11105,41 @@
     "öğren"
    ],
    "at": "2026-11-28T20:51:39.228452+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "başsa",
+    "bozay",
+    "karar",
+    "soruş",
+    "öldür"
+   ],
+   "tok": [
+    "ayını",
+    "başla",
+    "başsa",
+    "boz",
+    "bozay",
+    "görev",
+    "hayva",
+    "ilişk",
+    "ilçes",
+    "kanun",
+    "korum",
+    "kulla",
+    "kötüy",
+    "kızıl",
+    "milli",
+    "muhal",
+    "nda",
+    "parkı",
+    "soğuk",
+    "suçla",
+    "vurul",
+    "öldür"
+   ],
+   "at": "2026-11-28T21:08:32.374636+00:00"
   }
  ],
  "posted": [
@@ -13982,20 +14017,11 @@
   "17d46f8620": 2,
   "d77c1695c6": 2,
   "c8f5fde84e": 1,
-  "9808dc1ff8": 2,
-  "95642d051e": 1,
-  "9556dc9447": 1
+  "95642d051e": 2,
+  "9556dc9447": 1,
+  "a54d5cba06": 1
  },
  "fail_log": [
-  "2026-11-28T19:18 İspanya sandığa gidiyor: 9 Soruda bilinmesi gerekenler -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:31 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:31 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:31 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
   "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
   "2026-11-28T19:56 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
   "2026-11-28T19:56 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
@@ -14026,7 +14052,16 @@
   "2026-11-28T21:04 Portekiz'de bir yayıncı, canlı yayında sohbeti okurken kaza  -> ValueError: yanıt okunamadı",
   "2026-11-28T21:04 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-11-28T21:04 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-11-28T21:04 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-11-28T21:04 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-11-28T21:08 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:08 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:08 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:08 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:08 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:08 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-11-28T21:08 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-11-28T21:08 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-11-28T21:08 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
