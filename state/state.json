@@ -11486,6 +11486,44 @@
     "şirke"
    ],
    "at": "2026-11-28T23:38:08.269886+00:00"
+  },
+  {
+   "fp": [
+    "ayşe",
+    "baskı",
+    "borçl",
+    "dönen",
+    "geçen",
+    "hayat",
+    "hikay",
+    "işçi",
+    "mesai",
+    "nin"
+   ],
+   "tok": [
+    "anlat",
+    "ayşe",
+    "baskı",
+    "borçl",
+    "dönen",
+    "düşük",
+    "fabri",
+    "geçen",
+    "güven",
+    "gıda",
+    "hikay",
+    "işçi",
+    "mesai",
+    "nin",
+    "saatl",
+    "uzun",
+    "yakla",
+    "yaşın",
+    "yıldı",
+    "çalış",
+    "ücret"
+   ],
+   "at": "2026-11-28T23:45:14.589820+00:00"
   }
  ],
  "posted": [
@@ -14215,16 +14253,10 @@
   "101bcc67cf": 1,
   "1b469c7088": 1,
   "95642d051e": 1,
-  "302ee93981": 2
+  "b53ea42fe5": 1,
+  "461c02327a": 1
  },
  "fail_log": [
-  "2026-11-28T23:14 Sadece parlak görünsün diye değilmiş: Market reyonlarında se -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:14 Sadece parlak görünsün diye değilmiş: Market reyonlarında se -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:14 Karadeniz'de nadir görülüyor. Balıkçılar yakalayıp denize bı -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:14 Karadeniz'de nadir görülüyor. Balıkçılar yakalayıp denize bı -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:27 Fon vurgunu üzerine Derince’den izlenimler: Hırsız tanıdıksa -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:27 Fon vurgunu üzerine Derince’den izlenimler: Hırsız tanıdıksa -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:27 Fon vurgunu üzerine Derince’den izlenimler: Hırsız tanıdıksa -> ValueError: yanıt okunamadı",
   "2026-11-28T23:27 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
   "2026-11-28T23:27 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
   "2026-11-28T23:27 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
@@ -14257,7 +14289,14 @@
   "2026-11-28T23:38 İşçi Ayşe’nin hikayesi: Borçla dönen hayat, baskıyla geçen m -> ValueError: yanıt okunamadı",
   "2026-11-28T23:38 İnsanlar yıllarca sigarayı yararlı sandı: Peki ama nasıl? -> ValueError: yanıt okunamadı",
   "2026-11-28T23:38 İnsanlar yıllarca sigarayı yararlı sandı: Peki ama nasıl? -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:38 İnsanlar yıllarca sigarayı yararlı sandı: Peki ama nasıl? -> ValueError: yanıt okunamadı"
+  "2026-11-28T23:38 İnsanlar yıllarca sigarayı yararlı sandı: Peki ama nasıl? -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:45 İşçi Ayşe’nin hikayesi: Borçla dönen hayat, baskıyla geçen m -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-11-28T23:45 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:45 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:45 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:45 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:45 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
+  "2026-11-28T23:45 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
