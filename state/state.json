@@ -2,66 +2,6 @@
  "seen": [
   {
    "fp": [
-    "173",
-    "ele",
-    "geçir",
-    "imala",
-    "istan",
-    "kilo",
-    "metam",
-    "opera",
-    "uyuşt"
-   ],
-   "tok": [
-    "adli",
-    "anado",
-    "arama",
-    "ayrıc",
-    "başla",
-    "başsa",
-    "bildi",
-    "birli",
-    "bulun",
-    "daire",
-    "düzen",
-    "ecza",
-    "esrar",
-    "genel",
-    "gram",
-    "ham",
-    "hapı",
-    "ilçes",
-    "imala",
-    "izmir",
-    "içişl",
-    "işlem",
-    "karab",
-    "kilo",
-    "kilog",
-    "komut",
-    "kubar",
-    "madde",
-    "metam",
-    "mücad",
-    "narko",
-    "otomo",
-    "prega",
-    "refah",
-    "sente",
-    "suçla",
-    "timle",
-    "uyuşt",
-    "yaptı",
-    "yunus",
-    "yürüt",
-    "çalış",
-    "üreti",
-    "üzeri"
-   ],
-   "at": "2026-11-27T09:22:52.062255+00:00"
-  },
-  {
-   "fp": [
     "bakan",
     "bursa",
     "hattı",
@@ -11177,25 +11117,60 @@
     "çıktı"
    ],
    "at": "2026-11-28T21:12:18.430662+00:00"
+  },
+  {
+   "fp": [
+    "medya",
+    "süper",
+    "trump",
+    "yapay",
+    "zeka"
+   ],
+   "tok": [
+    "abd",
+    "aynı",
+    "denil",
+    "diyen",
+    "donal",
+    "eleşt",
+    "fox",
+    "gelec",
+    "getir",
+    "göste",
+    "hale",
+    "ifade",
+    "ise",
+    "journ",
+    "kavra",
+    "kulla",
+    "kurum",
+    "kılan",
+    "medya",
+    "news",
+    "resmi",
+    "stree",
+    "süper",
+    "tan",
+    "tepki",
+    "terci",
+    "terim",
+    "the",
+    "trump",
+    "wall",
+    "wsj",
+    "yapay",
+    "yerin",
+    "zaman",
+    "zeka",
+    "zekay",
+    "zorun",
+    "üstün",
+    "ısrar"
+   ],
+   "at": "2026-11-28T21:24:51.607616+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a255f571c3",
-   "post_id": "529346797199852_1481446760761698",
-   "title": "SOL Parti'den Beşiktaş taraftarına destek mesajı: İşgale isyan, Filistin’e özgürlük",
-   "at": "2026-11-26T19:20:40.707479+00:00",
-   "yazim": "claude",
-   "metin": "SOL Parti, Beşiktaş taraftarları için:\n\n“Gürcistan’da Filistin’e özgürlük dedikleri için saldırıya uğrayan Beşiktaş taraftarının yanındayız. Kahrolsun siyonizm, kahrolsun Amerikan emperyalizmi.”\n\n— UEFA kararıyla Beşiktaş ile İsrail ekibi Hapoel Beer Sheva arasındaki maç Batum'da oynandı.\n— \"Filistin'e Özgürlük\" pankartlarının açıldığı tribünde olaylar çıktı, polis Beşiktaşlı taraftarlara biber gazı sıktı.\n— Hakem maçı 25. dakikada durdurdu, oyun 35 dakika sonra yeniden başladı.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/spor/futbol/turk-kuluplerinden-besiktas-taraftarina-destek-3498760",
-    "Habertürk: https://www.haberturk.com/spor/super-lig-ekiplerinden-besiktas-a-destek-paylasimi-gurcistan-ta-oynanan-hapoel-beer-sheva-macinda-3930429",
-    "BirGün: https://www.birgun.net/haber/sol-parti-den-besiktas-taraftarina-destek-mesaji-isgale-isyan-filistine-ozgurluk-748676",
-    "BirGün: https://www.birgun.net/haber/kuluplerden-besiktas-a-destek-mesaji-748675",
-    "Diken: https://www.diken.com.tr/besiktasa-rakiplerinden-destek-mesajlari/?utm_source=rss&utm_medium=rss&utm_campaign=besiktasa-rakiplerinden-destek-mesajlari",
-    "BPT (X): https://x.com/bpthaber/status/2126030256049901592"
-   ]
-  },
   {
    "id": "fbcd3ebf30",
    "post_id": "529346797199852_1481455020760872",
@@ -13758,6 +13733,19 @@
    "sources": [
     "Diken: https://www.diken.com.tr/besiktas-hapoel-gerginligi-dinmiyor-taraftarlar-havalimaninda-yuz-yuze-geldi/?utm_source=rss&utm_medium=rss&utm_campaign=besiktas-hapoel-gerginligi-dinmiyor-taraftarlar-havalimaninda-yuz-yuze-geldi"
    ]
+  },
+  {
+   "id": "a7d2553e45",
+   "post_id": "529346797199852_1483692247203816",
+   "title": "Kararnameyle 'süper zeka' denilmesini zorunlu kılan Trump'tan 'yapay zeka' diyen medyaya tepki",
+   "at": "2026-11-28T21:24:51.607616+00:00",
+   "yazim": "claude",
+   "metin": "ABD Başkanı Donald Trump, \"yapay zeka\" diyen Fox News ve WSJ'ye tepki gösterdi:\n\n“Süper zeka her zaman yapay zekaya üstün gelecek.”\n\n— Trump, resmi kurumlarda \"süper zeka\" (SI) teriminin kullanılmasını kararnameyle zorunlu hale getirdi.\n\n— Fox News ve The Wall Street Journal ise aynı kavram için \"yapay zeka\" (AI) ifadesini kullandı. Trump bu tercihi eleştirdi.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/abd-baskani-trump-medyanin-super-zeka-yerine-yapay-zeka-ifadesini-kullanmasini-elestirdi-/4141713",
+    "Habertürk: https://www.haberturk.com/dunya/trump-super-zeka-da-israrci-3930915",
+    "BirGün: https://www.birgun.net/haber/kararnameyle-super-zeka-denilmesini-zorunlu-kilan-trump-tan-yapay-zeka-diyen-medyaya-tepki-749009"
+   ]
   }
  ],
  "fails": {
@@ -14101,7 +14089,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126782420707930493",
+   "since_id": "2126788214362947899",
    "started": true
   },
   "ajansmuhbir1923": {
