@@ -11108,6 +11108,38 @@
     "şikay"
    ],
    "at": "2026-11-28T19:44:05.946830+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "abd",
+    "açıkl",
+    "büyük",
+    "calif",
+    "depre",
+    "nin"
+   ],
+   "tok": [
+    "abd",
+    "angel",
+    "büyük",
+    "calif",
+    "depre",
+    "duman",
+    "eyale",
+    "gelen",
+    "los",
+    "meyda",
+    "nin",
+    "paniğ",
+    "rafin",
+    "sonra",
+    "tsuna",
+    "uyarı",
+    "yakın",
+    "yapıl"
+   ],
+   "at": "2026-11-28T19:55:55.161708+00:00"
   }
  ],
  "posted": [
@@ -13982,19 +14014,11 @@
   "00cbe6f5f2": 1,
   "f092587511": 1,
   "695954a43d": 1,
-  "283f83734b": 2,
-  "723489cd12": 1
+  "723489cd12": 1,
+  "4893691701": 1,
+  "17d46f8620": 1
  },
  "fail_log": [
-  "2026-11-28T06:47 Ümre Deniz Tuna ve Cemre Topal: Kadınlar hayatı birlikte kur -> ValueError: yanıt okunamadı",
-  "2026-11-28T06:47 Ümre Deniz Tuna ve Cemre Topal: Kadınlar hayatı birlikte kur -> ValueError: yanıt okunamadı",
-  "2026-11-28T07:53 Oturup düşündüler, 10 günde ürettiler: 400 kiloluk çay barda -> ValueError: yanıt okunamadı",
-  "2026-11-28T07:53 Oturup düşündüler, 10 günde ürettiler: 400 kiloluk çay barda -> ValueError: yanıt okunamadı",
-  "2026-11-28T07:53 Oturup düşündüler, 10 günde ürettiler: 400 kiloluk çay barda -> ValueError: yanıt okunamadı",
-  "2026-11-28T08:44 Oturup düşündüler, 10 günde ürettiler: 400 kiloluk çay barda -> ValueError: yanıt okunamadı",
-  "2026-11-28T09:33 Ay yüzeyinin 100 metre altında dört dev yeraltı tüneli adayı -> ValueError: yanıt okunamadı",
-  "2026-11-28T10:28 Güney Kore'de siber saldırı: 13 bini aşkın kişinin bilgileri -> ValueError: yanıt okunamadı",
-  "2026-11-28T10:28 Güney Kore'de siber saldırı: 13 bini aşkın kişinin bilgileri -> ValueError: yanıt okunamadı",
   "2026-11-28T10:28 Güney Kore'de siber saldırı: 13 bini aşkın kişinin bilgileri -> ValueError: yanıt okunamadı",
   "2026-11-28T10:54 Güney Kore'de siber saldırı: 13 bini aşkın kişinin bilgileri -> ValueError: yanıt okunamadı",
   "2026-11-28T10:54 Güney Kore'de siber saldırı: 13 bini aşkın kişinin bilgileri -> ValueError: yanıt okunamadı",
@@ -14025,12 +14049,21 @@
   "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı",
   "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
   "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı"
+  "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 300.000 TL kazanan yarışmacı, hayat hikayesini anlatırken gö -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 300.000 TL kazanan yarışmacı, hayat hikayesini anlatırken gö -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 300.000 TL kazanan yarışmacı, hayat hikayesini anlatırken gö -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 1,2 milyon kişinin verisi çalınmıştı: Belçika'daki siber sal -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 1,2 milyon kişinin verisi çalınmıştı: Belçika'daki siber sal -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:56 1,2 milyon kişinin verisi çalınmıştı: Belçika'daki siber sal -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126763205871767932",
+   "since_id": "2126766381257638123",
    "started": true
   },
   "ajansmuhbir1923": {
