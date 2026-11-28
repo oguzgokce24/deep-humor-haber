@@ -11054,25 +11054,63 @@
     "şartl"
    ],
    "at": "2026-11-28T19:31:24.726652+00:00"
+  },
+  {
+   "fp": [
+    "atatü",
+    "büstü",
+    "hurda",
+    "orman",
+    "satam"
+   ],
+   "tok": [
+    "alana",
+    "almam",
+    "atatü",
+    "attı",
+    "attıl",
+    "bahçe",
+    "büstü",
+    "cezae",
+    "değer",
+    "edip",
+    "ereğl",
+    "fark",
+    "gönde",
+    "götür",
+    "gün",
+    "güven",
+    "hurda",
+    "ilçes",
+    "incel",
+    "isted",
+    "kamer",
+    "metal",
+    "okul",
+    "orman",
+    "ortao",
+    "pirin",
+    "sanar",
+    "satam",
+    "satma",
+    "söker",
+    "söküp",
+    "süren",
+    "tespi",
+    "yönet",
+    "zongu",
+    "çalan",
+    "çalar",
+    "çalın",
+    "çalıp",
+    "çalış",
+    "öğren",
+    "şikay"
+   ],
+   "at": "2026-11-28T19:44:05.946830+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b7b055e2a2",
-   "post_id": "529346797199852_1481352384104469",
-   "title": "Dışişleri'nden Avrupa Parlamentosu'nun Libya kararına tepki",
-   "at": "2026-11-26T17:20:26.396964+00:00",
-   "yazim": "claude",
-   "metin": "Dışişleri Bakanlığı, Avrupa Parlamentosu'nun Libya kararına tepki gösterdi:\n\n“(...) taraflı ve mesnetsiz iddialar içeren kararı reddediyoruz.”\n\n— Avrupa Parlamentosu Genel Kurulu, Türkiye ile Libya arasındaki 2019 tarihli deniz yetki alanları mutabakat muhtırası hakkında bir karar kabul etti.\n— Bakanlık, AB'nin deniz yetki alanlarını sınırlandırma konusunda bir yetkisi olmadığını hatırlattı.\n— Açıklamada, Avrupa Parlamentosu'nun uluslararası hukuku hiçe sayarak karar aldığı ve bunun boşuna bir çaba olduğu belirtildi.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-avrupa-parlamentosunun-libya-kararina-tepki-964573.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/disislerinden-avrupa-parlamentosuna-libya-tepkisi-43392345",
-    "CNN Türk: https://www.cnnturk.com/turkiye/disisleri-bakanligindan-avrupa-parlamentosunun-libya-kararina-tepki-3498739",
-    "Sabah: https://www.sabah.com.tr/gundem/2026/11/26/disislerinden-apye-sert-tepki-tarafli-ve-mesnetsiz-kararlari-reddediyoruz",
-    "NTV: https://www.ntv.com.tr/turkiye/disislerinden-avrupa-parlamentosunun-libya-kararina-tepki-1752751",
-    "Habertürk: https://www.haberturk.com/dunya/son-dakika-disisleri-nden-ap-ye-libya-tepkisi-3930410"
-   ]
-  },
   {
    "id": "cdf9a32efa",
    "post_id": "529346797199852_1481383264101381",
@@ -13642,6 +13680,18 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/secim-kaybinin-ardindan-netanyahu-dan-eisenkot-a-donusumlu-basbakanlik-cagrisi-2560289",
     "BirGün: https://www.birgun.net/haber/koltuk-hesabi-yapan-netanyahu-dan-eisenkot-a-donusumlu-basbakanlik-teklifi-749004"
    ]
+  },
+  {
+   "id": "f8709312e4",
+   "post_id": "529346797199852_1483629577210083",
+   "title": "Atatürk büstünü çalıp hurdacıya götürdüler, satamayınca ormana attılar",
+   "at": "2026-11-28T19:44:05.946830+00:00",
+   "yazim": "claude",
+   "metin": "Zonguldak'ın Ereğli ilçesinde bir ortaokulun bahçesindeki Atatürk büstünü söküp çalan 2 şüpheli, hurdacıya satamayınca büstü ormanlık alana attı.\n\n— Okul yönetimi büstün çalındığını fark edip şikayetçi oldu. Jandarma, 10 gün süren çalışmayla güvenlik kameralarını inceleyip şüphelileri tespit etti.\n— Şüphelilerin büstü pirinç ya da değerli bir metal sanarak satmak istedikleri öğrenildi.\n— Hurdacının büstü almaması üzerine şüpheliler büstü ormana attı. Yakalanan 2 şüpheli tutuklanarak cezaevine gönderildi.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ataturk-bustunu-calip-hurdaciya-goturduler-satamayinca-ormana-attilar-2560290",
+    "BPT (X): https://x.com/bpthaber/status/2126763205871767932"
+   ]
   }
  ],
  "fails": {
@@ -13932,13 +13982,10 @@
   "00cbe6f5f2": 1,
   "f092587511": 1,
   "695954a43d": 1,
-  "283f83734b": 1,
+  "283f83734b": 2,
   "723489cd12": 1
  },
  "fail_log": [
-  "2026-11-28T06:47 Zonguldak'ta akciğer sağlığı alarm veriyor: Solunum hastalık -> ValueError: yanıt okunamadı",
-  "2026-11-28T06:47 Zonguldak'ta akciğer sağlığı alarm veriyor: Solunum hastalık -> ValueError: yanıt okunamadı",
-  "2026-11-28T06:47 Ümre Deniz Tuna ve Cemre Topal: Kadınlar hayatı birlikte kur -> ValueError: yanıt okunamadı",
   "2026-11-28T06:47 Ümre Deniz Tuna ve Cemre Topal: Kadınlar hayatı birlikte kur -> ValueError: yanıt okunamadı",
   "2026-11-28T06:47 Ümre Deniz Tuna ve Cemre Topal: Kadınlar hayatı birlikte kur -> ValueError: yanıt okunamadı",
   "2026-11-28T07:53 Oturup düşündüler, 10 günde ürettiler: 400 kiloluk çay barda -> ValueError: yanıt okunamadı",
@@ -13975,12 +14022,15 @@
   "2026-11-28T19:31 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
   "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı",
   "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı",
-  "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı"
+  "2026-11-28T19:31 Kim Milyoner Olmak İster'de 1.000.000 TL değerindeki soru. -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
+  "2026-11-28T19:44 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126759757075603779",
+   "since_id": "2126763205871767932",
    "started": true
   },
   "ajansmuhbir1923": {
