@@ -11293,6 +11293,59 @@
     "takım"
    ],
    "at": "2026-11-28T22:46:51.832209+00:00"
+  },
+  {
+   "fp": [
+    "14",
+    "abd",
+    "asya",
+    "birin",
+    "büyük",
+    "daki",
+    "dekil",
+    "dünya",
+    "kazan",
+    "oyun",
+    "rocks",
+    "sektö",
+    "çalış"
+   ],
+   "tok": [
+    "abd",
+    "ancak",
+    "arkas",
+    "artır",
+    "asya",
+    "berab",
+    "birin",
+    "büyük",
+    "ciddi",
+    "daki",
+    "dekil",
+    "dünya",
+    "eşits",
+    "gelir",
+    "getir",
+    "gta",
+    "kata",
+    "kazan",
+    "mikta",
+    "milya",
+    "oyun",
+    "oyunu",
+    "rocks",
+    "sektö",
+    "sendi",
+    "var",
+    "varan",
+    "yla",
+    "çalış",
+    "öngör",
+    "özell",
+    "ücret",
+    "şirke"
+   ],
+   "at": "2026-11-28T22:50:30.903945+00:00"
   }
  ],
  "posted": [
@@ -14170,19 +14223,10 @@
   "e2c81dc9c6": 1,
   "dbd48a252f": 1,
   "101bcc67cf": 1,
-  "7db84f94f6": 2,
-  "8c531c43bb": 1
+  "8c531c43bb": 2,
+  "b6cd05c6f9": 1
  },
  "fail_log": [
-  "2026-11-28T21:08 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
-  "2026-11-28T21:08 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
-  "2026-11-28T21:08 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
-  "2026-11-28T21:08 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
-  "2026-11-28T21:08 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-11-28T21:08 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-11-28T21:08 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-11-28T21:12 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
-  "2026-11-28T21:12 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
   "2026-11-28T21:12 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
   "2026-11-28T21:12 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
   "2026-11-28T21:12 Sorel Dağıstanlı yazdı | Partinin kilit ismi açıkladı: Özgür -> ValueError: yanıt okunamadı",
@@ -14213,7 +14257,16 @@
   "2026-11-28T22:47 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
   "2026-11-28T22:47 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
   "2026-11-28T22:47 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
-  "2026-11-28T22:47 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı"
+  "2026-11-28T22:47 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 Dünya oyun sektörünün en büyüklerinden: Rockstar’ın Asya’dak -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 \"Türkiye, Ermenistan ile normalleşme için adım atmalı\" -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 Sadece parlak görünsün diye değilmiş: Market reyonlarında se -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 Sadece parlak görünsün diye değilmiş: Market reyonlarında se -> ValueError: yanıt okunamadı",
+  "2026-11-28T22:50 Sadece parlak görünsün diye değilmiş: Market reyonlarında se -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
