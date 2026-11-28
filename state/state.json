@@ -13982,18 +13982,11 @@
   "17d46f8620": 2,
   "d77c1695c6": 2,
   "c8f5fde84e": 1,
-  "9808dc1ff8": 1
+  "9808dc1ff8": 2,
+  "95642d051e": 1,
+  "9556dc9447": 1
  },
  "fail_log": [
-  "2026-11-28T17:05 Mansur Yavaş'tan adaylık açıklaması: 'Bilgim yok' -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-28T17:30 Arnavutluk'ta Başbakan Rama'ya istifa çağrısı: Polisle göste -> ValueError: yanıt okunamadı",
-  "2026-11-28T17:30 Arnavutluk'ta Başbakan Rama'ya istifa çağrısı: Polisle göste -> ValueError: yanıt okunamadı",
-  "2026-11-28T17:30 Arnavutluk'ta Başbakan Rama'ya istifa çağrısı: Polisle göste -> ValueError: yanıt okunamadı",
-  "2026-11-28T17:54 Arnavutluk'ta Başbakan Rama'ya istifa çağrısı: Polisle göste -> ValueError: yanıt okunamadı",
-  "2026-11-28T17:54 Arnavutluk'ta Başbakan Rama'ya istifa çağrısı: Polisle göste -> ValueError: yanıt okunamadı",
-  "2026-11-28T18:07 Her gün ölüm riskiyle karşı karşıyalar: Dünyanın en tehlikel -> ValueError: yanıt okunamadı",
-  "2026-11-28T18:07 Her gün ölüm riskiyle karşı karşıyalar: Dünyanın en tehlikel -> ValueError: yanıt okunamadı",
-  "2026-11-28T18:07 Her gün ölüm riskiyle karşı karşıyalar: Dünyanın en tehlikel -> ValueError: yanıt okunamadı",
   "2026-11-28T19:18 İspanya sandığa gidiyor: 9 Soruda bilinmesi gerekenler -> ValueError: yanıt okunamadı",
   "2026-11-28T19:31 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
   "2026-11-28T19:31 ABD'nin California açıklarında 5 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
@@ -14024,12 +14017,21 @@
   "2026-11-28T20:37 İnsanlar yıllarca sigarayı yararlı sandı: Peki ama nasıl? -> ValueError: yanıt okunamadı",
   "2026-11-28T20:51 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-11-28T20:51 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-11-28T20:51 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-11-28T20:51 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-11-28T21:04 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:04 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:04 Ege ve Akdeniz’in mavi yengeci Zonguldak’ta ortaya çıktı: Ka -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:04 Portekiz'de bir yayıncı, canlı yayında sohbeti okurken kaza  -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:04 Portekiz'de bir yayıncı, canlı yayında sohbeti okurken kaza  -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:04 Portekiz'de bir yayıncı, canlı yayında sohbeti okurken kaza  -> ValueError: yanıt okunamadı",
+  "2026-11-28T21:04 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-11-28T21:04 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-11-28T21:04 2 bozayı öldürülmüştü! Başsavcılıktan soruşturma kararı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126776712964812847",
+   "since_id": "2126782420707930493",
    "started": true
   },
   "ajansmuhbir1923": {
