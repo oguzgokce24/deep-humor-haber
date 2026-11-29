@@ -14612,13 +14612,11 @@
   "a3333d14d6": 1,
   "6aa6cda6f2": 1,
   "73e8e21bea": 1,
-  "ddd1a5709e": 1,
-  "cb02ac2b78": 1
+  "ddd1a5709e": 2,
+  "cb02ac2b78": 2,
+  "70a855da8c": 1
  },
  "fail_log": [
-  "2026-11-29T03:18 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-11-29T03:18 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-11-29T03:18 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -14655,7 +14653,10 @@
   "2026-11-29T09:21 Soğukta depoyu patlatıp motoru bozan hata: Ustalar kış önces -> ValueError: yanıt okunamadı",
   "2026-11-29T10:09 Kar Marmara'dan giriş yaptı: İstanbul'da araçlar sular altın -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:09 Okul önünde katledilen Filiz'in son sözleri yürek dağladı: ' -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:09 Gazeteci Murat Ağırel’in cezaevi koşullarına ilişkin yeni aç -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
+  "2026-11-29T10:09 Gazeteci Murat Ağırel’in cezaevi koşullarına ilişkin yeni aç -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:12 Okul önünde katledilen Filiz'in son sözleri yürek dağladı: ' -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:12 Gazeteci Murat Ağırel’in cezaevi koşullarına ilişkin yeni aç -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:12 Eski Bölge Müdürü’nden Bolu tepkisi: \"Çocuklara ilk ulaşan o -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
  ],
  "x": {
   "bpthaber": {
