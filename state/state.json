@@ -11624,6 +11624,40 @@
     "çocuk"
    ],
    "at": "2026-11-29T00:07:15.151838+00:00"
+  },
+  {
+   "fp": [
+    "10",
+    "beyni",
+    "gerçe",
+    "kulla",
+    "unu",
+    "yalnı",
+    "yüzde"
+   ],
+   "tok": [
+    "appea",
+    "beyni",
+    "diken",
+    "diyor",
+    "doğru",
+    "first",
+    "gerçe",
+    "hep",
+    "kulla",
+    "linka",
+    "peki",
+    "post",
+    "site",
+    "söyle",
+    "tamam",
+    "the",
+    "tıp",
+    "unu",
+    "yalnı",
+    "yüzde"
+   ],
+   "at": "2026-11-29T00:14:06.511175+00:00"
   }
  ],
  "posted": [
@@ -14353,20 +14387,10 @@
   "101bcc67cf": 1,
   "1b469c7088": 1,
   "95642d051e": 1,
-  "12b0c8d57f": 2,
-  "a3e85f97c5": 1,
-  "e3ed2b23e7": 1
+  "a3e85f97c5": 2,
+  "e3ed2b23e7": 2
  },
  "fail_log": [
-  "2026-11-28T23:52 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:52 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:52 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:52 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:52 ‘Yası değil, yaşam izin verdikçe yas tutmaya çalışan birini  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:52 ‘Yası değil, yaşam izin verdikçe yas tutmaya çalışan birini  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:52 ‘Yası değil, yaşam izin verdikçe yas tutmaya çalışan birini  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:56 ‘Yası değil, yaşam izin verdikçe yas tutmaya çalışan birini  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:56 ‘Yası değil, yaşam izin verdikçe yas tutmaya çalışan birini  -> ValueError: yanıt okunamadı",
   "2026-11-28T23:56 ‘Yası değil, yaşam izin verdikçe yas tutmaya çalışan birini  -> ValueError: yanıt okunamadı",
   "2026-11-28T23:56 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
   "2026-11-28T23:56 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
@@ -14397,7 +14421,16 @@
   "2026-11-29T00:10 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
   "2026-11-29T00:10 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
   "2026-11-29T00:10 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:10 Yıkılan stat, özgürlük alanları ve dayanışma -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
+  "2026-11-29T00:10 Yıkılan stat, özgürlük alanları ve dayanışma -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-11-29T00:14 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:14 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
