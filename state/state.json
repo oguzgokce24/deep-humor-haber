@@ -2,48 +2,6 @@
  "seen": [
   {
    "fp": [
-    "95",
-    "başta",
-    "iktid",
-    "medya",
-    "olmak",
-    "parti",
-    "tekel",
-    "trt",
-    "yüzde",
-    "çakır",
-    "ülked",
-    "üzere"
-   ],
-   "tok": [
-    "başta",
-    "belir",
-    "eskiş",
-    "gerçe",
-    "ifade",
-    "iktid",
-    "inin",
-    "isten",
-    "kanal",
-    "medya",
-    "mille",
-    "olmak",
-    "parti",
-    "sayıd",
-    "sustu",
-    "söyle",
-    "tekel",
-    "trt",
-    "utku",
-    "yüzde",
-    "çakır",
-    "ülked",
-    "üzere"
-   ],
-   "at": "2026-11-27T21:32:26.737540+00:00"
-  },
-  {
-   "fp": [
     "11",
     "13",
     "cezas",
@@ -11965,20 +11923,69 @@
     "üçüne"
    ],
    "at": "2026-11-29T09:32:07.277370+00:00"
+  },
+  {
+   "fp": [
+    "borçl",
+    "faiz",
+    "indir",
+    "taksi",
+    "vergi"
+   ],
+   "tok": [
+    "alaca",
+    "aya",
+    "borçl",
+    "cezal",
+    "dahil",
+    "dan",
+    "detay",
+    "değer",
+    "düzen",
+    "düşür",
+    "edile",
+    "esnaf",
+    "faiz",
+    "faizi",
+    "gelir",
+    "geliy",
+    "getir",
+    "harçl",
+    "hazin",
+    "ilişk",
+    "imkan",
+    "indir",
+    "kamu",
+    "katma",
+    "kredi",
+    "kurum",
+    "maliy",
+    "oranı",
+    "para",
+    "reel",
+    "sektö",
+    "taksi",
+    "tanıy",
+    "tebli",
+    "tecil",
+    "ten",
+    "trafi",
+    "uygul",
+    "vatan",
+    "verg",
+    "vergi",
+    "yapac",
+    "yapıl",
+    "yüzde",
+    "yıllı",
+    "öneml",
+    "öğren",
+    "şimşe"
+   ],
+   "at": "2026-11-29T09:44:35.911977+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1a8bc50bef",
-   "post_id": "529346797199852_1481911837381857",
-   "title": "Fon krizini haberleştirmişlerdi: Gazeteciler Şaban Sevinç ve Mustafa Balcı 48 gün sonra hakim karşısında",
-   "at": "2026-11-27T06:45:59.554617+00:00",
-   "yazim": "claude",
-   "metin": "Fon soruşturmasına ilişkin haberleri ve paylaşımları nedeniyle 9 Ekim'den beri tutuklu olan gazeteciler Şaban Sevinç ve Mustafa Balcı, bugün İstanbul'da ilk kez hakim karşısına çıkıyor.\n\n— Duruşma İstanbul 48. Asliye Ceza Mahkemesi'nde saat 10.00'da başlayacak. Savunmaların ardından hakimin tutukluluklarla ilgili ara karar vermesi bekleniyor.\n\n— Savcılık, Sevinç için 18 yıl 11 ay 15 güne, Balcı için 10 yıl 10 aya kadar hapis cezası istedi.\n\n— Soruşturma, 7 portföy yönetim şirketinin yönettiği fonlardan siyasetçi, kamu görevlisi ve yakınlarının olağanüstü kazanç elde ettiği iddialarına dayanıyor.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/fon-krizini-haberlestirmislerdi-gazeteciler-saban-sevinc-ve-mustafa-balci-48-gun-sonra-hakim-karsisinda-2559828"
-   ]
-  },
   {
    "id": "84e1609cd0",
    "post_id": "529346797199852_1481919827381058",
@@ -14541,6 +14548,21 @@
     "BirGün: https://www.birgun.net/haber/mekke-anlasmasi-toplantisinin-ardindan-pakistan-suudi-arabistan-a-asker-gonderdigini-duyurdu-749069",
     "Karar: https://www.karar.com/dunya-haberleri/pakistan-suudi-arabistana-asker-gonderdi-2086920"
    ]
+  },
+  {
+   "id": "a6098913b5",
+   "post_id": "529346797199852_1484192947153746",
+   "title": "Vergi borçları için yeni düzenlemenin detayları belli oldu: Bakan Şimşek'ten açıklama",
+   "at": "2026-11-29T09:44:35.911977+00:00",
+   "yazim": "claude",
+   "metin": "Bakan Şimşek, vergi borçlarındaki yeni düzenleme için:\n\n“Vatandaşımıza, esnafımıza ve reel sektörümüze önemli bir imkan tanıyoruz.”\n\n— Hazine ve Maliye Bakanlığı, vergi borçlarını taksitlendirmek için bir tebliğle düzenleme yapacak.\n\n— Tecil faizi yıllık yüzde 29'dan yüzde 18'e düşürülüyor.\n\n— Borçlar 72 aya kadar taksitlendirilebilecek.\n\n— Gelir vergisi, kurumlar vergisi, katma değer vergisi, harçlar, trafik para cezaları ve öğrenim kredileri de düzenlemeye dahil edilecek.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/ekonomi/maliyeden-vergi-alacaklarinin-taksitlendirilmesi-icin-faiz-indirimi/4141899",
+    "TRT Haber: https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html",
+    "Habertürk: https://www.haberturk.com/ekonomi/vergi-alacaklarinda-faiz-indirimi-3930980",
+    "BirGün: https://www.birgun.net/haber/vergi-borclari-icin-yeni-duzenlemenin-detaylari-belli-oldu-bakan-simsek-ten-aciklama-749087",
+    "BPT (X): https://x.com/bpthaber/status/2126974623673659583"
+   ]
   }
  ],
  "fails": {
@@ -14749,7 +14771,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126969712416584106",
+   "since_id": "2126974623673659583",
    "started": true
   },
   "ajansmuhbir1923": {
