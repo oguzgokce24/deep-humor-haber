@@ -2,43 +2,6 @@
  "seen": [
   {
    "fp": [
-    "cumhu",
-    "erdoğ",
-    "görüş",
-    "istan",
-    "tasul",
-    "yarın",
-    "yunan"
-   ],
-   "tok": [
-    "araya",
-    "burha",
-    "duran",
-    "duyur",
-    "erdoğ",
-    "gelec",
-    "gerçe",
-    "görü",
-    "görüş",
-    "hesab",
-    "ileti",
-    "kasım",
-    "konst",
-    "medya",
-    "mevki",
-    "recep",
-    "sayın",
-    "sosya",
-    "tarih",
-    "tasul",
-    "tayyi",
-    "yarın",
-    "yunan"
-   ],
-   "at": "2026-11-27T18:24:17.886826+00:00"
-  },
-  {
-   "fp": [
     "4",
     "binad",
     "istan",
@@ -11875,20 +11838,74 @@
     "şidde"
    ],
    "at": "2026-11-29T06:14:22.733436+00:00"
+  },
+  {
+   "fp": [
+    "301",
+    "bakan",
+    "belge",
+    "bin",
+    "den",
+    "ehliy",
+    "kimli",
+    "süre",
+    "uyarı",
+    "yenil",
+    "çağrı",
+    "çiftç"
+   ],
+   "tok": [
+    "aynı",
+    "başla",
+    "belge",
+    "belir",
+    "bin",
+    "biyom",
+    "bulun",
+    "cezal",
+    "den",
+    "dolac",
+    "durum",
+    "düşme",
+    "edilm",
+    "ehliy",
+    "etmey",
+    "geldi",
+    "gerek",
+    "geçer",
+    "henüz",
+    "isted",
+    "içişl",
+    "kartl",
+    "kartı",
+    "kimli",
+    "kontr",
+    "kulla",
+    "musta",
+    "sonu",
+    "sonun",
+    "süre",
+    "süres",
+    "sürüc",
+    "tarih",
+    "uyard",
+    "uyarı",
+    "vakit",
+    "vakti",
+    "var",
+    "varke",
+    "vatan",
+    "yenil",
+    "yıl",
+    "zaman",
+    "çağrı",
+    "çağır",
+    "çiftç"
+   ],
+   "at": "2026-11-29T06:26:59.982950+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "34799b3a89",
-   "post_id": "529346797199852_1481741060732268",
-   "title": "Eğitimde kopuş derinleşiyor: Yüz binlerce çocuk eğitim dışında",
-   "at": "2026-11-27T02:35:57.839313+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'de 580 bine yakın çocuk okul dışında kalıyor, örgün eğitimden kopuş hızlanıyor.\n\nEğitim Reformu Girişimi'nin (ERG) 2026 raporu bu tabloyu ortaya koydu.\n\n— Meslek liselerinde devamsızlık ve sınıf tekrarı son üç yıldır artıyor.\n— 9. sınıfta açıköğretime geçenlerin oranı yüzde 61'e ulaştı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/egitimde-kopus-derinlesiyor-yuz-binlerce-cocuk-egitim-disinda-748689"
-   ]
-  },
   {
    "id": "196c91edf9",
    "post_id": "529346797199852_1481758127397228",
@@ -14438,6 +14455,17 @@
     "TRT Haber: https://www.trthaber.com/haber/turkiye/istanbulda-saganak-etkili-oluyor-964771.html",
     "Karar: https://www.karar.com/sehir-haberleri/istanbulda-saganak-ve-firtina-etkili-oluyor-sicakliklar-dusmeye-devam-2086886"
    ]
+  },
+  {
+   "id": "b1739d9d91",
+   "post_id": "529346797199852_1484053543834353",
+   "title": "Bakan Çiftçi’den 301 bin belge için yenileme çağrısı: Kimlik ve ehliyetlerde süre uyarısı",
+   "at": "2026-11-29T06:26:59.982950+00:00",
+   "yazim": "claude",
+   "metin": "İçişleri Bakanı Mustafa Çiftçi, yıl sonu için uyardı:\n\n“301 bin kimliğin, aynı zamanda sürücü belgesinin yenilenme vakti geldi. Henüz vakit varken yenilesinler, cezalı duruma düşmesinler.”\n\n— Yıl sonunda süresi dolacak 301 bin kimlik ve sürücü belgesi var.\n— 2017'de kullanılmaya başlanan biyometrik kimlik kartlarının geçerlilik süresi 10 yıl.\n— Çiftçi, vatandaşları kimlik ve ehliyetlerinin son kullanma tarihlerini kontrol etmeye çağırdı.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/bakan-ciftciden-301-bin-belge-icin-yenileme-cagrisi-kimlik-ve-2086889"
+   ]
   }
  ],
  "fails": {
@@ -14638,7 +14666,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126920654943396241",
+   "since_id": "2126923380217549251",
    "started": true
   },
   "ajansmuhbir1923": {
