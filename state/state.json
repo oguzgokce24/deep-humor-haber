@@ -14913,13 +14913,11 @@
   "ed5364f2b2": 2,
   "d6c4ffaea5": 2,
   "6875288367": 2,
-  "56c6d80df0": 1,
-  "4a8b2968c6": 1
+  "56c6d80df0": 2,
+  "4a8b2968c6": 2,
+  "00b577268c": 1
  },
  "fail_log": [
-  "2026-11-29T10:33 Guterres: Filistin halkının kendi kaderini tayin hakkı olmad -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:37 Saymaz'dan Sinem Dedetaş iddiası: İpler kopabilir, Yeni Part -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:37 Feti Yıldız, 4 üyeliğin paylaşılacağını duyurdu: İzleme Komi -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:37 Türkiye'den hayvan ihracatı kayıtları: Aslan ve kaplanlar da -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:40 Feti Yıldız, 4 üyeliğin paylaşılacağını duyurdu: İzleme Komi -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:40 Türkiye'den hayvan ihracatı kayıtları: Aslan ve kaplanlar da -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
@@ -14956,7 +14954,10 @@
   "2026-11-29T11:14 Rally against poverty and exploitation: Thousands march to K -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:17 Burak Yeter'in uzay hayali gerçek oldu: 55 bin feet’te dünya -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:17 TCMB Başkanı Karahan: Enflasyondaki iyileşme öngördüğümüzden -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:17 İBB kentsel dönüşüm müjdesi: 1 milyon 300 bin TL yapım ve eş -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
+  "2026-11-29T11:17 İBB kentsel dönüşüm müjdesi: 1 milyon 300 bin TL yapım ve eş -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T11:21 Menopoz direksiyonda da etkisini sürdürüyor: Kadınların traf -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T11:21 Burak Yeter'in uzay hayali gerçek oldu: 55 bin feet’te dünya -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T11:21 TCMB Başkanı Karahan: Enflasyondaki iyileşme öngördüğümüzden -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
  ],
  "x": {
   "bpthaber": {
