@@ -11672,21 +11672,86 @@
     "özgür"
    ],
    "at": "2026-11-29T00:17:42.974820+00:00"
+  },
+  {
+   "fp": [
+    "avrup",
+    "bariy",
+    "hibri",
+    "türk"
+   ],
+   "tok": [
+    "alına",
+    "aralı",
+    "artış",
+    "avrup",
+    "aynı",
+    "bariy",
+    "belir",
+    "bin",
+    "birli",
+    "deki",
+    "den",
+    "düzen",
+    "endüs",
+    "europ",
+    "getir",
+    "geçen",
+    "geçer",
+    "girec",
+    "görün",
+    "gümrü",
+    "gün",
+    "hacmi",
+    "hibri",
+    "hyund",
+    "ihrac",
+    "ihraç",
+    "ise",
+    "ithal",
+    "japon",
+    "kalab",
+    "karşı",
+    "kemal",
+    "kez",
+    "kota",
+    "kısıt",
+    "limit",
+    "liste",
+    "made",
+    "neden",
+    "nin",
+    "nın",
+    "oib",
+    "olaca",
+    "otomo",
+    "planl",
+    "renau",
+    "riske",
+    "satış",
+    "sayıs",
+    "sekte",
+    "sokan",
+    "sınır",
+    "tanın",
+    "toyot",
+    "uğray",
+    "yakla",
+    "yatır",
+    "yazıc",
+    "yeter",
+    "yükse",
+    "yürür",
+    "yıl",
+    "çin",
+    "üreti",
+    "üyesi",
+    "şöyle"
+   ],
+   "at": "2026-11-29T00:21:17.963000+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "488de48e96",
-   "post_id": "529346797199852_1481552807417760",
-   "title": "Hacıosmanoğlu sessizliğini bozdu! 'Bebek katili bir ülkenin takımı bu topraklarda oynayamaz!'",
-   "at": "2026-11-26T21:57:04.854732+00:00",
-   "yazim": "claude",
-   "metin": "Hacıosmanoğlu, İsrail takımları için:\n\n“Bebek katili bir ülkenin takımı bu topraklarda oynayamaz!”\n\n— Beşiktaş, UEFA Avrupa Ligi'nin 5. haftasında Hapoel Beer Sheva'yı 2-1 yendi, maç olaylı geçti.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/spor/futbol/ibrahim-haciosmanoglu-bebek-katili-israil-bu-topraklarda-oynayamaz-3498779",
-    "Sözcü Spor: https://www.sozcu.com.tr/haciosmanoglu-sessizligini-bozdu-bebek-katili-bir-ulkenin-takimi-bu-topraklarda-oynayamaz-p384742"
-   ]
-  },
   {
    "id": "9b34e80039",
    "post_id": "529346797199852_1481562350750139",
@@ -14252,6 +14317,17 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/zonguldak-aciklarinda-mavi-yengec-denize-birakildi-4877514",
     "Karar: https://www.karar.com/guncel-haberler/ege-ve-akdenizin-mavi-yengeci-zonguldakta-ortaya-cikti-karadenize-2086871"
    ]
+  },
+  {
+   "id": "20696cf0f0",
+   "post_id": "529346797199852_1483797943859913",
+   "title": "Türk hibritine Avrupa bariyeri",
+   "at": "2026-11-29T00:21:17.963000+00:00",
+   "yazim": "claude",
+   "metin": "Avrupa Birliği, hibrit otomobil ithalatına Türkiye için 126 bin 320 araçlık kota getirdi.\n\n— Kota 200 gün geçerli olacak ve 1 Aralık 2026'da yürürlüğe girecek.\n— Aynı düzenlemede Çin'e 191 bin 780, Japonya'ya 170 bin 889 araçlık daha yüksek limit tanındı.\n— Türkiye geçen yıl AB'ye yaklaşık 200 bin hibrit otomobil ihraç etti. Kota bu hacmi karşılıyor gibi görünse de planlanan üretim artışı için yetersiz kalabilir.\n\nOtomotiv Endüstrisi İhracatçıları Birliği (OİB) Başkanı Kemal Yazıcı ise şöyle dedi: “Türkiye Çin ile neden aynı listede.”\n\nHyundai, Renault ve Toyota'nın Türkiye'deki yeni hibrit yatırımlarının da bu kararla sekteye uğrayacağı belirtiliyor.",
+   "sources": [
+    "Karar: https://www.karar.com/ekonomi-haberleri/turk-hibritine-avrupa-bariyeri-2086865"
+   ]
   }
  ],
  "fails": {
@@ -14401,12 +14477,9 @@
   "101bcc67cf": 1,
   "1b469c7088": 1,
   "95642d051e": 1,
-  "0f41afaf79": 1
+  "0f41afaf79": 2
  },
  "fail_log": [
-  "2026-11-28T23:59 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:03 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:03 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
   "2026-11-29T00:03 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
   "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
   "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
@@ -14443,7 +14516,10 @@
   "2026-11-29T00:17 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
   "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
   "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı"
+  "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:21 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:21 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:21 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
