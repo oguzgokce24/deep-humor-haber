@@ -11844,6 +11844,44 @@
     "şidde"
    ],
    "at": "2026-11-29T10:33:39.625853+00:00"
+  },
+  {
+   "fp": [
+    "dedet",
+    "ipler",
+    "parti",
+    "sayma",
+    "sinem"
+   ],
+   "tok": [
+    "arası",
+    "dan",
+    "dedet",
+    "düşün",
+    "gazet",
+    "geldi",
+    "geri",
+    "geçme",
+    "gönde",
+    "iddia",
+    "ihtim",
+    "ilişk",
+    "ipler",
+    "ismai",
+    "kopab",
+    "kopma",
+    "nokta",
+    "parti",
+    "rande",
+    "sayma",
+    "sinem",
+    "talep",
+    "yazdı",
+    "yönet",
+    "ziyar",
+    "çevir"
+   ],
+   "at": "2026-11-29T10:37:00.486838+00:00"
   }
  ],
  "posted": [
@@ -14586,13 +14624,11 @@
   "70a855da8c": 2,
   "301afc65f7": 1,
   "653c4daa8e": 2,
-  "8b30d18294": 2,
-  "87f4c36587": 1
+  "87f4c36587": 1,
+  "d1b6c3fa88": 1,
+  "a2291d6427": 1
  },
  "fail_log": [
-  "2026-11-29T04:54 Çocuklarla nasıl konuşulur? -> ValueError: yanıt okunamadı",
-  "2026-11-29T05:06 Cem Yiğit Üzümoğlu'nun Kazım Koyuncu'ya dönüşümü: Rolü için  -> ValueError: yanıt okunamadı",
-  "2026-11-29T05:06 Cem Yiğit Üzümoğlu'nun Kazım Koyuncu'ya dönüşümü: Rolü için  -> ValueError: yanıt okunamadı",
   "2026-11-29T05:06 Cem Yiğit Üzümoğlu'nun Kazım Koyuncu'ya dönüşümü: Rolü için  -> ValueError: yanıt okunamadı",
   "2026-11-29T05:19 Cem Yiğit Üzümoğlu'nun Kazım Koyuncu'ya dönüşümü: Rolü için  -> ValueError: yanıt okunamadı",
   "2026-11-29T05:19 Cem Yiğit Üzümoğlu'nun Kazım Koyuncu'ya dönüşümü: Rolü için  -> ValueError: yanıt okunamadı",
@@ -14629,7 +14665,10 @@
   "2026-11-29T10:30 Yeni Partili Özgür Karabat'tan faiz eleştirisi: 'Ocak ayında -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:33 Mersin açıklarında, Brezilya’dan gelen Kamerun bayraklı bir  -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:33 Saymaz'dan Sinem Dedetaş iddiası: İpler kopabilir, Yeni Part -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:33 Guterres: Filistin halkının kendi kaderini tayin hakkı olmad -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
+  "2026-11-29T10:33 Guterres: Filistin halkının kendi kaderini tayin hakkı olmad -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:37 Saymaz'dan Sinem Dedetaş iddiası: İpler kopabilir, Yeni Part -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:37 Feti Yıldız, 4 üyeliğin paylaşılacağını duyurdu: İzleme Komi -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:37 Türkiye'den hayvan ihracatı kayıtları: Aslan ve kaplanlar da -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
  ],
  "x": {
   "bpthaber": {
