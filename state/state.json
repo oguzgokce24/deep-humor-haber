@@ -11558,6 +11558,72 @@
     "şimdi"
    ],
    "at": "2026-11-29T00:03:16.331939+00:00"
+  },
+  {
+   "fp": [
+    "taciz",
+    "yakal",
+    "çocuk"
+   ],
+   "tok": [
+    "aynı",
+    "belir",
+    "bisik",
+    "edip",
+    "eseny",
+    "ettiğ",
+    "görün",
+    "kaydı",
+    "kız",
+    "medya",
+    "ortay",
+    "sosya",
+    "suçta",
+    "taciz",
+    "takip",
+    "yayıl",
+    "zanlı",
+    "çocuk",
+    "çıktı",
+    "üzeri",
+    "şahsı",
+    "şahıs"
+   ],
+   "at": "2026-11-29T00:07:02.048544+00:00"
+  },
+  {
+   "fp": [
+    "gençl",
+    "harek",
+    "savaş"
+   ],
+   "tok": [
+    "alman",
+    "avrup",
+    "baskı",
+    "boyut",
+    "dair",
+    "deki",
+    "evsiz",
+    "frans",
+    "gençl",
+    "günde",
+    "hafta",
+    "harek",
+    "hazır",
+    "ingil",
+    "lisel",
+    "nde",
+    "nın",
+    "savaş",
+    "sorun",
+    "tartı",
+    "var",
+    "vardı",
+    "yönel",
+    "çocuk"
+   ],
+   "at": "2026-11-29T00:07:15.151838+00:00"
   }
  ],
  "posted": [
@@ -14287,16 +14353,9 @@
   "101bcc67cf": 1,
   "1b469c7088": 1,
   "95642d051e": 1,
-  "dedc206d3c": 3,
-  "1da697efdc": 2
+  "12b0c8d57f": 1
  },
  "fail_log": [
-  "2026-11-28T23:45 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:45 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:45 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:45 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:49 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:49 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
   "2026-11-28T23:49 Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip  -> ValueError: yanıt okunamadı",
   "2026-11-28T23:49 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
   "2026-11-28T23:49 Dijital çağın hafıza çıkmazı: İzlediğimiz filmleri neden unu -> ValueError: yanıt okunamadı",
@@ -14330,7 +14389,13 @@
   "2026-11-29T00:03 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
   "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
   "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı"
+  "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:07 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:07 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:07 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:07 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:07 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:07 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
