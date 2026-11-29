@@ -2,78 +2,6 @@
  "seen": [
   {
    "fp": [
-    "4",
-    "akp",
-    "ibb",
-    "mecli",
-    "üyesi"
-   ],
-   "tok": [
-    "abdul",
-    "akp",
-    "ali",
-    "armut",
-    "beled",
-    "biri",
-    "bizim",
-    "büyük",
-    "can",
-    "canse",
-    "chp",
-    "danış",
-    "derdi",
-    "duyur",
-    "düzen",
-    "edild",
-    "geçen",
-    "geçti",
-    "hesab",
-    "hüsey",
-    "ibb",
-    "ilçel",
-    "ise",
-    "ittif",
-    "katıl",
-    "keleş",
-    "kıroğ",
-    "malte",
-    "mecli",
-    "medya",
-    "mehme",
-    "nde",
-    "nin",
-    "olmak",
-    "parti",
-    "payla",
-    "progr",
-    "rozet",
-    "sanda",
-    "sayıs",
-    "siliv",
-    "sosya",
-    "sulta",
-    "söyle",
-    "sıras",
-    "taktı",
-    "tan",
-    "tehdi",
-    "trans",
-    "yapac",
-    "yaptı",
-    "yardı",
-    "yiğit",
-    "çıktı",
-    "özdem",
-    "üye",
-    "üyele",
-    "üyesi",
-    "üzere",
-    "üçü"
-   ],
-   "at": "2026-11-27T19:49:03.037758+00:00"
-  },
-  {
-   "fp": [
     "73",
     "ağır",
     "bakan",
@@ -12034,20 +11962,51 @@
     "şartı"
    ],
    "at": "2026-11-29T07:39:19.135965+00:00"
+  },
+  {
+   "fp": [
+    "geliy",
+    "istan",
+    "kapıs",
+    "kar",
+    "meteo",
+    "uzman",
+    "yağış"
+   ],
+   "tok": [
+    "ancak",
+    "başla",
+    "daki",
+    "dan",
+    "etkil",
+    "geces",
+    "geliy",
+    "görme",
+    "görül",
+    "günü",
+    "günün",
+    "ifade",
+    "ihtim",
+    "ilişk",
+    "kapıs",
+    "kar",
+    "kulla",
+    "meteo",
+    "orhan",
+    "pazar",
+    "prof",
+    "sefer",
+    "traky",
+    "uzana",
+    "uzman",
+    "yağış",
+    "çatal",
+    "şen"
+   ],
+   "at": "2026-11-29T07:52:02.595396+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "678198a8f6",
-   "post_id": "529346797199852_1481805957392445",
-   "title": "Bu örgütün tepesinde kim var?",
-   "at": "2026-11-27T04:06:12.678016+00:00",
-   "yazim": "claude",
-   "metin": "Milyarlık fon soruşturmasında eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni, olaydan 9 gün sonra verildi.\n\n— Muhalefet gecikmeye ve tahliyelere tepki gösterdi. \"Bu suç örgütünün tepesi kim?\" diye sordu.\n\n— Yapılan açıklamaya göre soruşturmada 638 şüpheli var, bunların 138'i tutuklu.\n\n— 455 bin 758 yatırımcının yaklaşık yüzde 98'ine ödeme yapıldı.\n\n— Adalet Bakanı Akın Gürlek, soruşturmanın iddianame aşamasına geldiğini duyurdu.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/bu-orgutun-tepesinde-kim-var-748700"
-   ]
-  },
   {
    "id": "9231bd7c88",
    "post_id": "529346797199852_1481816977391343",
@@ -14603,6 +14562,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/babalarindan-kalan-mirasi-satarken-yakalandilar-beykozdaki-villadan-2086899"
    ]
+  },
+  {
+   "id": "1cd8151297",
+   "post_id": "529346797199852_1484111727161868",
+   "title": "Meteoroloji uzmanı açıkladı: Kar yağışı, İstanbul'un kapısına kadar geliyor",
+   "at": "2026-11-29T07:52:02.595396+00:00",
+   "yazim": "claude",
+   "metin": "Meteoroloji uzmanı Orhan Şen, İstanbul'daki kar yağışı için:\n\n“Kar yağışı, pazar gecesi ve pazartesi günü Trakya'dan başlayacak. Çatalca'ya, İstanbul'un kapısına kadar geliyor ancak bu sefer İstanbul'da görmeyeceğiz.”\n\n— Şen, yağışın Trakya'da başlayacağını ve pazar gecesiyle pazartesi gününü etkileyeceğini söyledi.\n— Kar Çatalca'ya kadar uzanacak, ancak bu seferki yağış İstanbul'da kar olarak görülmeyecek.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/meteoroloji-uzmani-acikladi-kar-yagisi-istanbul-un-kapisina-kadar-geliyor-749068"
+   ]
   }
  ],
  "fails": {
@@ -14763,7 +14733,6 @@
   "8cafc10107": 1
  },
  "fail_log": [
-  "2026-11-29T03:15 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
   "2026-11-29T03:15 Saray rejimine karşı yan yana: Birleşik mücadele çağrısı -> ValueError: yanıt okunamadı",
   "2026-11-29T03:15 Saray rejimine karşı yan yana: Birleşik mücadele çağrısı -> ValueError: yanıt okunamadı",
   "2026-11-29T03:15 Saray rejimine karşı yan yana: Birleşik mücadele çağrısı -> ValueError: yanıt okunamadı",
@@ -14802,12 +14771,13 @@
   "2026-11-29T05:19 Honduras'ta yolcu otobüsü uçuruma yuvarlandı: 9 ölü, 28 yara -> ValueError: yanıt okunamadı",
   "2026-11-29T06:01 İsrail'de koalisyon pazarlıkları: Eisenkot, Netanyahu'yu müz -> ValueError: yanıt okunamadı",
   "2026-11-29T06:40 SON DAKİKA: Rize'nin Çayeli ilçesinde İHA olduğu değerlendir -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-29T06:52 İran’ın ABD güçlerine yönelik operasyonlarda Starlink kullan -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-11-29T06:52 İran’ın ABD güçlerine yönelik operasyonlarda Starlink kullan -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-11-29T07:52 Meteoroloji uzmanı açıkladı: Kar yağışı, İstanbul'un kapısın -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126940133593317389",
+   "since_id": "2126945753335751076",
    "started": true
   },
   "ajansmuhbir1923": {
