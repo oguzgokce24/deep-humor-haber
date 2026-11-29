@@ -14465,19 +14465,11 @@
   "048dd54181": 2,
   "e6b66f9918": 2,
   "f97d8abd5e": 1,
-  "06dd03098e": 1,
-  "7870b75290": 1
+  "06dd03098e": 2,
+  "7870b75290": 2,
+  "28ed84c464": 1
  },
  "fail_log": [
-  "2026-11-29T01:10 Afet bölgesinde imar bilmecesi: 30 milyon dolarlık rant iddi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-29T01:23 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:23 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:23 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:36 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:36 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:36 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:36 Dünya'ya yakın bir süpernova, yıldız patlamasındaki sırların -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:36 Dünya'ya yakın bir süpernova, yıldız patlamasındaki sırların -> ValueError: yanıt okunamadı",
   "2026-11-29T01:36 Dünya'ya yakın bir süpernova, yıldız patlamasındaki sırların -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-11-29T01:36 El temizlerken yapılan beş hata enfeksiyon riskini artırıyor -> ValueError: yanıt okunamadı",
   "2026-11-29T01:36 El temizlerken yapılan beş hata enfeksiyon riskini artırıyor -> ValueError: yanıt okunamadı",
@@ -14508,7 +14500,16 @@
   "2026-11-29T01:47 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
   "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
   "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı"
+  "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Bilimde 'kasım' kırılması: Makine çözdü, insan anlamaya çalı -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Bilimde 'kasım' kırılması: Makine çözdü, insan anlamaya çalı -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:51 Bilimde 'kasım' kırılması: Makine çözdü, insan anlamaya çalı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
