@@ -14616,13 +14616,12 @@
   "a3333d14d6": 1,
   "6aa6cda6f2": 1,
   "73e8e21bea": 1,
-  "70a855da8c": 1,
-  "301afc65f7": 1
+  "70a855da8c": 2,
+  "301afc65f7": 1,
+  "5c3de5d6d0": 1,
+  "653c4daa8e": 1
  },
  "fail_log": [
-  "2026-11-29T03:35 Araştırma: Diller değişse de beynin anlamı işleyişi değişmiy -> ValueError: yanıt okunamadı",
-  "2026-11-29T03:48 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-11-29T03:48 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: yanıt okunamadı",
   "2026-11-29T03:48 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-11-29T04:54 Cem Yiğit Üzümoğlu'nun Kazım Koyuncu'ya dönüşümü: Rolü için  -> ValueError: yanıt okunamadı",
   "2026-11-29T04:54 Cem Yiğit Üzümoğlu'nun Kazım Koyuncu'ya dönüşümü: Rolü için  -> ValueError: yanıt okunamadı",
@@ -14659,7 +14658,10 @@
   "2026-11-29T10:12 Eski Bölge Müdürü’nden Bolu tepkisi: \"Çocuklara ilk ulaşan o -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:16 Gazeteci Murat Ağırel’in cezaevi koşullarına ilişkin yeni aç -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:16 Okul önünde katledilen Filiz'in son sözleri yürek dağladı: ' -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:16 4 Türk kadın fizikçi, 6,3 milyon bilim insanını geride bırak -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
+  "2026-11-29T10:16 4 Türk kadın fizikçi, 6,3 milyon bilim insanını geride bırak -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:19 Guterres: Filistin halkının kendi kaderini tayin hakkı olmad -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:19 Yeni Partili Özgür Karabat'tan faiz eleştirisi: 'Ocak ayında -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:19 Eski Bölge Müdürü’nden Bolu tepkisi: \"Çocuklara ilk ulaşan o -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
  ],
  "x": {
   "bpthaber": {
