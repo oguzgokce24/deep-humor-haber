@@ -12101,6 +12101,55 @@
     "özgür"
    ],
    "at": "2026-11-29T11:00:44.481111+00:00"
+  },
+  {
+   "fp": [
+    "abd",
+    "den",
+    "dsö",
+    "kaldı",
+    "küba",
+    "yaptı",
+    "çağrı"
+   ],
+   "tok": [
+    "abd",
+    "adhan",
+    "asla",
+    "bedel",
+    "bulun",
+    "daki",
+    "den",
+    "direk",
+    "dolu",
+    "dsö",
+    "dünya",
+    "eller",
+    "genel",
+    "ghebr",
+    "hasta",
+    "hatır",
+    "ifade",
+    "kaldı",
+    "kayde",
+    "kocam",
+    "korid",
+    "küba",
+    "minik",
+    "onlar",
+    "sağlı",
+    "siyas",
+    "taşıy",
+    "tedro",
+    "umutl",
+    "yaptı",
+    "çağrı",
+    "çekiş",
+    "çocuk",
+    "ödeme",
+    "örgüt"
+   ],
+   "at": "2026-11-29T11:04:08.817435+00:00"
   }
  ],
  "posted": [
@@ -14842,13 +14891,10 @@
   "73e8e21bea": 1,
   "301afc65f7": 1,
   "87f4c36587": 1,
-  "d2669219ea": 2,
-  "375b543e77": 1
+  "375b543e77": 2,
+  "21b3b67d0a": 1
  },
  "fail_log": [
-  "2026-11-29T10:09 Gazeteci Murat Ağırel’in cezaevi koşullarına ilişkin yeni aç -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:12 Okul önünde katledilen Filiz'in son sözleri yürek dağladı: ' -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:12 Gazeteci Murat Ağırel’in cezaevi koşullarına ilişkin yeni aç -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:12 Eski Bölge Müdürü’nden Bolu tepkisi: \"Çocuklara ilk ulaşan o -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:16 Gazeteci Murat Ağırel’in cezaevi koşullarına ilişkin yeni aç -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:16 Okul önünde katledilen Filiz'in son sözleri yürek dağladı: ' -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
@@ -14885,7 +14931,10 @@
   "2026-11-29T10:57 DSÖ'den ABD'ye 'Küba' çağrısı: Yaptırımları kaldırın -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:00 Kemerburgaz’da feci olay: Çam kozalağı toplarken elektrik ak -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:00 Kartal'da yürüyüşten birlikte mücadele çağrısı: Vergide adal -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:00 DSÖ'den ABD'ye 'Küba' çağrısı: Yaptırımları kaldırın -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
+  "2026-11-29T11:00 DSÖ'den ABD'ye 'Küba' çağrısı: Yaptırımları kaldırın -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T11:04 Kemerburgaz’da feci olay: Çam kozalağı toplarken elektrik ak -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T11:04 DSÖ'den ABD'ye 'Küba' çağrısı: Yaptırımları kaldırın -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T11:04 İkinci el araç alım satımında dolandırıcılık uyarısı -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
  ],
  "x": {
   "bpthaber": {
