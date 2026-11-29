@@ -11725,23 +11725,91 @@
     "şartı"
    ],
    "at": "2026-11-29T02:46:30.019021+00:00"
+  },
+  {
+   "fp": [
+    "dışar",
+    "içeri",
+    "mektu",
+    "nefes"
+   ],
+   "tok": [
+    "acıla",
+    "acımı",
+    "acıyı",
+    "bal",
+    "biril",
+    "biz",
+    "dayan",
+    "dışar",
+    "eylem",
+    "güçte",
+    "insan",
+    "içeri",
+    "mektu",
+    "nefes",
+    "payla",
+    "sevin",
+    "sürdü",
+    "tepin",
+    "vazge",
+    "verdi",
+    "çalış",
+    "çoğal",
+    "üzeri"
+   ],
+   "at": "2026-11-29T02:58:55.814091+00:00"
+  },
+  {
+   "fp": [
+    "adale",
+    "büyüy",
+    "cezae",
+    "hak",
+    "ihlal",
+    "yetiş",
+    "çocuk"
+   ],
+   "tok": [
+    "adale",
+    "annel",
+    "annes",
+    "avuka",
+    "ayrıc",
+    "birli",
+    "bulun",
+    "büyüy",
+    "cansu",
+    "cezae",
+    "cezal",
+    "cisst",
+    "deki",
+    "derin",
+    "giyme",
+    "hak",
+    "henüz",
+    "hüküm",
+    "ihlal",
+    "kadın",
+    "korum",
+    "kız",
+    "siste",
+    "ten",
+    "tutul",
+    "vurgu",
+    "yakla",
+    "yaşıy",
+    "yerin",
+    "yetiş",
+    "yüzde",
+    "çocuk",
+    "çocuğ",
+    "şeker"
+   ],
+   "at": "2026-11-29T02:59:07.283434+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c96717670d",
-   "post_id": "529346797199852_1481609854078722",
-   "title": "Orkun Kökçü'den Hapoel Beer Sheva maçı sözleri: 'Bizim için milli mesele oldu'",
-   "at": "2026-11-26T23:22:45.848597+00:00",
-   "yazim": "claude",
-   "metin": "Orkun Kökçü, Gürcistan'daki olaylar için:\n\n“Öncelikle taraftarımıza geçmiş olsun demek istiyorum çünkü burada yaşananlar kabul edilebilecek şeyler değil. Polisin gücünü böyle kullanmaması lazım.”\n\n— Beşiktaş'ın Hapoel Beer Sheva maçı İstanbul dışında, Gürcistan'da oynandı. Taraftarlar stadı doldurdu.\n— Salih Özcan, Gürcistan polisinin taraftarlara biber gazı sıktığını ve 2-3 kişinin yaralandığını söyledi.\n— Beşiktaş maçı kazandı. Orkun Kökçü, kaçırdığı penaltının ardından gol attı.\n— Takım, şimdi Galatasaray derbisine hazırlanacak.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/spor/salih-ozcan-bu-aksam-oynanan-mac-milli-bir-mesele-oldu-3930455",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/orkun-kokcu-den-hapoel-beer-sheva-maci-sozleri-bizim-icin-milli-mesele-oldu-2559776",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/salih-ozcan-dan-hapoel-beer-sheva-aciklamasi-bu-mac-bizim-icin-milli-mesele-oldu-2559765",
-    "Sözcü Spor: https://www.sozcu.com.tr/salih-ozcan-mac-milli-bir-mesele-oldu-p384737"
-   ]
-  },
   {
    "id": "b201fd5235",
    "post_id": "529346797199852_1481616970744677",
@@ -14296,6 +14364,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/fon-vurgununda-tahliyeler-pes-pese-akp-baglantilari-yanit-bekliyor-749026"
    ]
+  },
+  {
+   "id": "f970dc93d8",
+   "post_id": "529346797199852_1483903130516061",
+   "title": "Çocuk adaleti yetişkin cezaevlerinde: Hak ihlalleri büyüyor",
+   "at": "2026-11-29T02:59:07.283434+00:00",
+   "yazim": "claude",
+   "metin": "Türkiye'deki cezaevlerinde bulunan 268 kız çocuğunun yaklaşık yüzde 70'i henüz hüküm giymeden tutuklu.\n\n— Kız çocukları yetişkin kadın cezaevlerinde tutuluyor.\n— Ayrıca 883 çocuk annesiyle birlikte cezaevinde yaşıyor.\n— CİSST'ten Avukat Cansu Şekerci, çocukları korumak yerine cezalandıran sistemin hak ihlallerini derinleştirdiğini vurguladı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/cocuk-adaleti-yetiskin-cezaevlerinde-hak-ihlalleri-buyuyor-749028"
+   ]
   }
  ],
  "fails": {
@@ -14448,17 +14527,9 @@
   "048dd54181": 2,
   "e6b66f9918": 2,
   "f97d8abd5e": 1,
-  "297cc275c9": 2
+  "32debc9bb8": 1
  },
  "fail_log": [
-  "2026-11-29T01:44 El temizlerken yapılan beş hata enfeksiyon riskini artırıyor -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:44 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:44 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:44 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:47 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:47 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:47 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:47 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
   "2026-11-29T01:47 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
   "2026-11-29T01:47 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
   "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
@@ -14490,7 +14561,15 @@
   "2026-11-29T02:34 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
   "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
   "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
-  "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı"
+  "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 Çocuk adaleti yetişkin cezaevlerinde: Hak ihlalleri büyüyor -> ValueError: yanıt okunamadı",
+  "2026-11-29T02:59 Çocuk adaleti yetişkin cezaevlerinde: Hak ihlalleri büyüyor -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
