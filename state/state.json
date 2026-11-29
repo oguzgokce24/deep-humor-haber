@@ -2,64 +2,6 @@
  "seen": [
   {
    "fp": [
-    "akade",
-    "bıçak",
-    "ege",
-    "kadın",
-    "nde",
-    "saldı",
-    "ünive"
-   ],
-   "tok": [
-    "akade",
-    "ardın",
-    "belir",
-    "bildi",
-    "binas",
-    "boğaz",
-    "bulun",
-    "bıçak",
-    "dehşe",
-    "durum",
-    "edebi",
-    "ege",
-    "fakül",
-    "görev",
-    "göste",
-    "güven",
-    "güçle",
-    "hasta",
-    "hiçbi",
-    "iyi",
-    "izmir",
-    "kadın",
-    "kaldı",
-    "kampü",
-    "koşul",
-    "müdah",
-    "müsam",
-    "nde",
-    "neden",
-    "olayı",
-    "perso",
-    "rektö",
-    "sağlı",
-    "sevk",
-    "tehli",
-    "tesli",
-    "tıp",
-    "uğray",
-    "çevre",
-    "öğren",
-    "öğret",
-    "ünive",
-    "üyesi",
-    "şidde"
-   ],
-   "at": "2026-11-27T12:16:00.874593+00:00"
-  },
-  {
-   "fp": [
     "başka",
     "cenaz",
     "düzen",
@@ -11658,6 +11600,78 @@
     "yüzde"
    ],
    "at": "2026-11-29T00:14:06.511175+00:00"
+  },
+  {
+   "fp": [
+    "düğüm",
+    "emekç",
+    "evren",
+    "manşe",
+    "çözec"
+   ],
+   "tok": [
+    "adımı",
+    "baskı",
+    "birle",
+    "boğuş",
+    "bunun",
+    "büyük",
+    "düğüm",
+    "düşük",
+    "emekç",
+    "evren",
+    "gelec",
+    "işsiz",
+    "karta",
+    "karşı",
+    "manşe",
+    "mitin",
+    "mücad",
+    "müdah",
+    "pahal",
+    "sınıf",
+    "tek",
+    "yol",
+    "yönel",
+    "çözec",
+    "çözüm",
+    "ücret"
+   ],
+   "at": "2026-11-29T00:17:38.139991+00:00"
+  },
+  {
+   "fp": [
+    "alanl",
+    "dayan",
+    "stat",
+    "yıkıl",
+    "özgür"
+   ],
+   "tok": [
+    "alanl",
+    "belge",
+    "beyaz",
+    "dayan",
+    "den",
+    "gönül",
+    "hafız",
+    "kadın",
+    "kayha",
+    "menek",
+    "mor",
+    "ordus",
+    "perde",
+    "sezen",
+    "stat",
+    "taşın",
+    "tribü",
+    "veren",
+    "yana",
+    "yıkıl",
+    "yıllı",
+    "özgür"
+   ],
+   "at": "2026-11-29T00:17:42.974820+00:00"
   }
  ],
  "posted": [
@@ -14387,19 +14401,9 @@
   "101bcc67cf": 1,
   "1b469c7088": 1,
   "95642d051e": 1,
-  "a3e85f97c5": 2,
-  "e3ed2b23e7": 2
+  "0f41afaf79": 1
  },
  "fail_log": [
-  "2026-11-28T23:56 ‘Yası değil, yaşam izin verdikçe yas tutmaya çalışan birini  -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:56 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:56 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:56 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:59 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:59 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:59 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:59 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
-  "2026-11-28T23:59 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
   "2026-11-28T23:59 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
   "2026-11-29T00:03 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
   "2026-11-29T00:03 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
@@ -14430,7 +14434,16 @@
   "2026-11-29T00:14 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
   "2026-11-29T00:14 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
   "2026-11-29T00:14 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:14 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı"
+  "2026-11-29T00:14 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Evrensel'in manşeti | Düğümü emekçi çözecek -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Yıkılan stat, özgürlük alanları ve dayanışma -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
