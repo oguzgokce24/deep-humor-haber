@@ -11693,6 +11693,48 @@
     "yıkan"
    ],
    "at": "2026-11-29T01:43:56.774652+00:00"
+  },
+  {
+   "fp": [
+    "besle",
+    "böbre",
+    "deste",
+    "erken",
+    "hasta",
+    "ilerl",
+    "kriti",
+    "sinsi",
+    "taşıy",
+    "önem"
+   ],
+   "tok": [
+    "alışk",
+    "aydın",
+    "besle",
+    "böbre",
+    "deste",
+    "dikka",
+    "diyet",
+    "dönem",
+    "düzen",
+    "efe",
+    "erken",
+    "gökçe",
+    "hasta",
+    "ilerl",
+    "kontr",
+    "kriti",
+    "kroni",
+    "sağlı",
+    "sinsi",
+    "taşıy",
+    "vakfı",
+    "vurgu",
+    "çeken",
+    "önem",
+    "önemi"
+   ],
+   "at": "2026-11-29T01:47:31.365079+00:00"
   }
  ],
  "posted": [
@@ -14423,18 +14465,10 @@
   "048dd54181": 2,
   "e6b66f9918": 2,
   "f97d8abd5e": 1,
-  "a81a333782": 2
+  "06dd03098e": 1,
+  "7870b75290": 1
  },
  "fail_log": [
-  "2026-11-29T00:37 Işığın yetmediği yerde... -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:37 Işığın yetmediği yerde... -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:37 Ah Beyoğlu, vah Beyoğlu! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:37 Ah Beyoğlu, vah Beyoğlu! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:37 Ah Beyoğlu, vah Beyoğlu! -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:10 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:10 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:10 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:10 Afet bölgesinde imar bilmecesi: 30 milyon dolarlık rant iddi -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-11-29T01:10 Afet bölgesinde imar bilmecesi: 30 milyon dolarlık rant iddi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-29T01:23 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
   "2026-11-29T01:23 ODTÜ'de promosyon tepkisi: 'İrademizi yok sayamazsınız' -> ValueError: yanıt okunamadı",
@@ -14465,7 +14499,16 @@
   "2026-11-29T01:44 El temizlerken yapılan beş hata enfeksiyon riskini artırıyor -> ValueError: yanıt okunamadı",
   "2026-11-29T01:44 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
   "2026-11-29T01:44 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
-  "2026-11-29T01:44 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı"
+  "2026-11-29T01:44 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Böbrek hastalığı sinsi ilerliyor: Erken beslenme desteği kri -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Ara tatil bitti, okul başladı: 'Çocukların duygularını gözar -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı",
+  "2026-11-29T01:47 Antibiyotik direnci alarm veriyor: Doğru tanı ve akılcı kull -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
