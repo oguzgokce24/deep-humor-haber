@@ -10105,23 +10105,70 @@
     "ülked"
    ],
    "at": "2026-11-29T18:51:24.528287+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "döner",
+    "motos",
+    "saldı",
+    "sarıy",
+    "silah",
+    "yaral"
+   ],
+   "tok": [
+    "ambul",
+    "aranı",
+    "araşt",
+    "ateş",
+    "açtı",
+    "boş",
+    "buldu",
+    "bulun",
+    "döner",
+    "düzen",
+    "etfal",
+    "eğiti",
+    "fatih",
+    "gelen",
+    "gelip",
+    "genç",
+    "hamid",
+    "hasta",
+    "ilçes",
+    "izler",
+    "kaldı",
+    "kaskl",
+    "kovan",
+    "kurşu",
+    "mahal",
+    "mehme",
+    "motos",
+    "nde",
+    "olay",
+    "plaka",
+    "resto",
+    "saat",
+    "sarıy",
+    "silah",
+    "siyah",
+    "sulta",
+    "sürüy",
+    "sıral",
+    "tehli",
+    "uzakl",
+    "yağdı",
+    "yaşan",
+    "yaşın",
+    "yerin",
+    "çalış",
+    "öğren",
+    "şişli"
+   ],
+   "at": "2026-11-29T19:03:57.658929+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7950efd105",
-   "post_id": "529346797199852_1481998357373205",
-   "title": "Batman’da suça özendirici paylaşım yapan 6 kişi gözaltına alındı",
-   "at": "2026-11-27T08:50:10.976028+00:00",
-   "yazim": "claude",
-   "metin": "Batman'da sanal medyadan gençleri suça ve silah kullanmaya özendiren paylaşım yapan 6 kişi gözaltına alındı.\n\n— Polis, suç örgütlerini ve silah kullanımını teşvik eden paylaşımlara yönelik çalışma başlattı. Özellikle gençleri hedef alan paylaşım yapan şüphelilerin adreslerine operasyon düzenlendi.\n\n— Adreslerde yapılan aramalarda 2 tabanca, 1 pompalı tüfek, 17 kartuş ve 54 fişek ele geçirildi.\n\n— Gözaltına alınan şüphelilerin emniyetteki işlemleri sürüyor.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/gencleri-suca-ozendiren-paylasimlara-operasyon-6-gozalti-p384856",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/batman-da-suca-ozendirici-paylasim-yapan-6-kisi-gozaltina-alindi-2559850",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/parkta-pompali-tufekle-saldiri-7-kisi-gozaltina-alindi-2559847",
-    "BPT (X): https://x.com/bpthaber/status/2126233940188901871"
-   ]
-  },
   {
    "id": "fc9f00460a",
    "post_id": "529346797199852_1482013384038369",
@@ -12677,6 +12724,20 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/dunya/bosna-hersek-te-3-u-diplomat-4-iran-vatandasi-casusluk-suphesiyle-sinir-disi-edildi-2560493",
     "BirGün: https://www.birgun.net/haber/bosna-hersek-te-3-u-diplomat-4-iran-vatandasi-casusluk-suphesiyle-sinir-disi-edildi-749128"
    ]
+  },
+  {
+   "id": "81f8355386",
+   "post_id": "529346797199852_1484666417106399",
+   "title": "Sarıyer’de dönerciye motosikletli saldırı! 19 yaşındaki genç yaralandı",
+   "at": "2026-11-29T19:03:57.658929+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Sarıyer ilçesinde motosikletle gelen 2 kişi bir dönerciye silahla ateş açtı, restorandaki 19 yaşındaki genç yaralandı.\n\nOlay saat 18.00 sıralarında Fatih Sultan Mehmet Mahallesi'nde yaşandı. Saldırganlar plakasız motosikletle olay yerinden uzaklaştı. Yaralı genç ambulansla Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi'ne kaldırıldı ve hayati tehlikesinin bulunmadığı öğrenildi.\n\n— Polis olay yerinde 2 boş kovan buldu.\n— Siyah kasklı şüphelilerin yakalanması için çalışma sürüyor.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/sariyer-de-donerciye-motosikletli-saldiri-19-yasindaki-genc-yaralandi-p385365",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/plakasiz-motosikletle-gelip-donerciye-silahla-saldirdilar-1-kisi-yaralandi-saldirganlar-araniyor-2560484",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/sariyerde-donerciye-silahli-saldiri-1-yarali-4877768",
+    "BirGün: https://www.birgun.net/haber/sariyer-de-donerciye-silahli-saldiri-1-yarali-749122"
+   ]
   }
  ],
  "fails": {
@@ -12896,7 +12957,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127113047370068307",
+   "since_id": "2127115484709667253",
    "started": true
   },
   "ajansmuhbir1923": {
