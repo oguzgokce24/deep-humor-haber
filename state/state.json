@@ -11776,20 +11776,57 @@
     "çağrı"
    ],
    "at": "2026-11-29T03:18:38.919388+00:00"
+  },
+  {
+   "fp": [
+    "bekli",
+    "emekl",
+    "istiy",
+    "vergi",
+    "zam",
+    "ımf"
+   ],
+   "tok": [
+    "aylık",
+    "bekli",
+    "buna",
+    "değer",
+    "değil",
+    "diye",
+    "düştü",
+    "ederk",
+    "ediyo",
+    "ekono",
+    "emekl",
+    "geçim",
+    "hakan",
+    "hakkı",
+    "istiy",
+    "işler",
+    "kasap",
+    "mücad",
+    "nin",
+    "nitel",
+    "pek",
+    "prof",
+    "sıkın",
+    "tipi",
+    "vergi",
+    "yakla",
+    "yolun",
+    "yönel",
+    "yükse",
+    "yılma",
+    "zam",
+    "zaten",
+    "önerd",
+    "öneri",
+    "ımf"
+   ],
+   "at": "2026-11-29T03:22:34.237885+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b201fd5235",
-   "post_id": "529346797199852_1481616970744677",
-   "title": "Resmi Gazete'de yayımlandı... Şahap Kavcıoğlu istifa etmişti: Yerine atanan isim belli oldu",
-   "at": "2026-11-26T23:33:45.070245+00:00",
-   "yazim": "claude",
-   "metin": "Yusuf Kenan Bağır, Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) Başkanlığına atandı. Atama Resmi Gazete'de yayımlandı ve Cumhurbaşkanı Erdoğan'ın imzasını taşıyor.\n\n— Bağır, fon soruşturmasına yönelik iddialarda adı geçen Şahap Kavcıoğlu'nun yerine geçiyor. Kavcıoğlu görevinden istifa ettiğini duyurmuştu.\n\n— Kavcıoğlu, kurumun daha fazla yıpranmaması için Cumhurbaşkanı Erdoğan'dan affını istediğini yazmıştı.\n\n— Hazine ve Maliye Bakanı Mehmet Şimşek, Bakanlık Teftiş Başkanlığı'nın ön inceleme raporunun ardından Kavcıoğlu hakkında soruşturma izni vermişti.\n\n— Bağır, daha önce İçişleri Bakanlığı ve Başbakanlıkta görev yapmış, ABD'deki Syracuse Üniversitesi'nde ekonomi doktorası almıştı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/resmi-gazete-de-yayimlandi-sahap-kavcioglu-istifa-etmisti-yerine-gelen-isim-belli-oldu-2559800"
-   ]
-  },
   {
    "id": "50b5dfc497",
    "post_id": "529346797199852_1481624320743942",
@@ -14344,6 +14381,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/cocuk-adaleti-yetiskin-cezaevlerinde-hak-ihlalleri-buyuyor-749028"
    ]
+  },
+  {
+   "id": "2f1ead4f64",
+   "post_id": "529346797199852_1483919023847805",
+   "title": "Emekli zam bekliyor, IMF vergi istiyor",
+   "at": "2026-11-29T03:22:34.237885+00:00",
+   "yazim": "claude",
+   "metin": "Ekonomist Hakkı Hakan Yılmaz, IMF'nin yüksek emekli aylıklarına vergi önerisi için:\n\n“Buna kadar düştüysek işler pek yolunda değildir.”\n\n— Yılmaz, IMF'nin önerisini “kasap tipi yaklaşım” diye niteledi.\n\n— IMF, Türkiye'ye yönelik değerlendirmesinde yüksek emekli aylıklarının vergilendirilmesini önerdi.\n\n— Milyonlarca emekli zaten geçim sıkıntısıyla mücadele ediyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/emekli-zam-bekliyor-imf-vergi-istiyor-749021"
+   ]
   }
  ],
  "fails": {
@@ -14496,12 +14544,9 @@
   "048dd54181": 2,
   "e6b66f9918": 2,
   "f97d8abd5e": 1,
-  "0378e4be3a": 1
+  "0378e4be3a": 2
  },
  "fail_log": [
-  "2026-11-29T02:34 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
-  "2026-11-29T02:34 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
-  "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
   "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
   "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
   "2026-11-29T02:59 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
@@ -14538,7 +14583,10 @@
   "2026-11-29T03:18 Yoksulluğa, yolsuzluğa, baskıya karşı: Bugün adres Kartal -> ValueError: yanıt okunamadı",
   "2026-11-29T03:18 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-11-29T03:18 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-11-29T03:18 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-11-29T03:18 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
