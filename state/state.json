@@ -11749,6 +11749,55 @@
     "şöyle"
    ],
    "at": "2026-11-29T00:21:17.963000+00:00"
+  },
+  {
+   "fp": [
+    "umut",
+    "veren",
+    "yazar",
+    "özgün"
+   ],
+   "tok": [
+    "acibe",
+    "adlı",
+    "bilin",
+    "cesed",
+    "edere",
+    "edili",
+    "edilm",
+    "esra",
+    "etraf",
+    "fark",
+    "farkl",
+    "genç",
+    "görün",
+    "hem",
+    "hikây",
+    "ileti",
+    "intih",
+    "ismi",
+    "kabul",
+    "kahya",
+    "kambu",
+    "kez",
+    "kurta",
+    "kızın",
+    "ndan",
+    "nın",
+    "roman",
+    "umut",
+    "veren",
+    "veril",
+    "yayın",
+    "yazar",
+    "yaşta",
+    "çirki",
+    "çıkan",
+    "ölüm",
+    "ölümü",
+    "özgün"
+   ],
+   "at": "2026-11-29T00:33:44.827767+00:00"
   }
  ],
  "posted": [
@@ -14477,18 +14526,10 @@
   "101bcc67cf": 1,
   "1b469c7088": 1,
   "95642d051e": 1,
-  "0f41afaf79": 2
+  "048dd54181": 1,
+  "e6b66f9918": 1
  },
  "fail_log": [
-  "2026-11-29T00:03 Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:03 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:07 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:07 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:07 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:07 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:07 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
   "2026-11-29T00:07 Gençlik hareketine savaş! -> ValueError: yanıt okunamadı",
   "2026-11-29T00:10 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
   "2026-11-29T00:10 Beynimizin gerçekten yalnız yüzde 10'unu mu kullanıyoruz? -> ValueError: yanıt okunamadı",
@@ -14519,7 +14560,16 @@
   "2026-11-29T00:17 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
   "2026-11-29T00:21 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
   "2026-11-29T00:21 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
-  "2026-11-29T00:21 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı"
+  "2026-11-29T00:21 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Umut veren özgün bir yazar -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Işığın yetmediği yerde... -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Işığın yetmediği yerde... -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Işığın yetmediği yerde... -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Ah Beyoğlu, vah Beyoğlu! -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Ah Beyoğlu, vah Beyoğlu! -> ValueError: yanıt okunamadı",
+  "2026-11-29T00:33 Ah Beyoğlu, vah Beyoğlu! -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
