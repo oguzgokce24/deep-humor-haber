@@ -11988,6 +11988,102 @@
     "çocuk"
    ],
    "at": "2026-11-29T10:43:48.862937+00:00"
+  },
+  {
+   "fp": [
+    "adale",
+    "binle",
+    "ekmek",
+    "karta",
+    "karşı",
+    "mitin",
+    "yoksu",
+    "özgür"
+   ],
+   "tok": [
+    "adale",
+    "başak",
+    "başlı",
+    "binle",
+    "dan",
+    "demok",
+    "deste",
+    "durağ",
+    "düzen",
+    "ekmek",
+    "emper",
+    "fazla",
+    "insan",
+    "karta",
+    "karşı",
+    "kitle",
+    "marma",
+    "mesle",
+    "meyda",
+    "mitin",
+    "nda",
+    "parti",
+    "polit",
+    "savaş",
+    "sendi",
+    "siyas",
+    "sömür",
+    "topla",
+    "yaşam",
+    "yoksu",
+    "yolsu",
+    "çağrı",
+    "önces",
+    "örgüt",
+    "özgür"
+   ],
+   "at": "2026-11-29T10:53:58.173098+00:00"
+  },
+  {
+   "fp": [
+    "2026",
+    "3",
+    "ales",
+    "anaht",
+    "cevap",
+    "görün",
+    "kitap",
+    "soru",
+    "sorul",
+    "yayım",
+    "zaman",
+    "ösym"
+   ],
+   "tok": [
+    "adayl",
+    "ales",
+    "anaht",
+    "ardın",
+    "açıla",
+    "cevap",
+    "duyur",
+    "ekran",
+    "erişi",
+    "gerçe",
+    "görün",
+    "günü",
+    "kasım",
+    "kitap",
+    "nasıl",
+    "odakl",
+    "pazar",
+    "pdf",
+    "peki",
+    "sonuç",
+    "soru",
+    "sorul",
+    "sınav",
+    "tarih",
+    "yayım",
+    "zaman",
+    "ösym"
+   ],
+   "at": "2026-11-29T10:53:59.918560+00:00"
   }
  ],
  "posted": [
@@ -14729,15 +14825,10 @@
   "73e8e21bea": 1,
   "301afc65f7": 1,
   "87f4c36587": 1,
-  "ae3ceee901": 2,
-  "b581e6bc45": 2,
   "a33acfea3c": 1,
-  "55b00d799e": 1
+  "55b00d799e": 2
  },
  "fail_log": [
-  "2026-11-29T08:05 Metropoll Araştırma'nın son anketinde çarpıcı sonuçlar: AK P -> ValueError: yanıt okunamadı",
-  "2026-11-29T08:05 Bayburt'ta kış uykusuna yatmayan anne ayı ve yavruları, karl -> ValueError: yanıt okunamadı",
-  "2026-11-29T08:05 Bayburt'ta kış uykusuna yatmayan anne ayı ve yavruları, karl -> ValueError: yanıt okunamadı",
   "2026-11-29T08:05 Bayburt'ta kış uykusuna yatmayan anne ayı ve yavruları, karl -> ValueError: yanıt okunamadı",
   "2026-11-29T09:21 Soğukta depoyu patlatıp motoru bozan hata: Ustalar kış önces -> ValueError: yanıt okunamadı",
   "2026-11-29T09:21 Soğukta depoyu patlatıp motoru bozan hata: Ustalar kış önces -> ValueError: yanıt okunamadı",
@@ -14774,7 +14865,10 @@
   "2026-11-29T10:47 Kartal'da yürüyüşten birlikte mücadele çağrısı: Vergide adal -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:50 Yoksulluğa ve sömürüye karşı kitlesel miting: Binler Kartal  -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:50 Mersin'de 2,1 milyar liralık kokain bulundu -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:50 2026 ALES/3 soru kitapçığı ve cevap anahtarı ne zaman erişim -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
+  "2026-11-29T10:50 2026 ALES/3 soru kitapçığı ve cevap anahtarı ne zaman erişim -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:54 Yoksulluğa ve sömürüye karşı kitlesel miting: Binler Kartal  -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:54 Mersin'de 2,1 milyar liralık kokain bulundu -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+  "2026-11-29T10:54 2026 ALES/3 soru kitapçığı ve cevap anahtarı ne zaman erişim -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
  ],
  "x": {
   "bpthaber": {
