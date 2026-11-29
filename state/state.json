@@ -11916,20 +11916,79 @@
     "şurup"
    ],
    "at": "2026-11-29T07:13:58.865180+00:00"
+  },
+  {
+   "fp": [
+    "185",
+    "atan",
+    "bin",
+    "ceza",
+    "kadın",
+    "motos",
+    "otomo",
+    "sürüc",
+    "tekme"
+   ],
+   "tok": [
+    "adli",
+    "alınd",
+    "arkad",
+    "atan",
+    "attığ",
+    "avcıl",
+    "başla",
+    "bin",
+    "ceza",
+    "cuma",
+    "edili",
+    "ehliy",
+    "ettiğ",
+    "geri",
+    "geçti",
+    "göre",
+    "görün",
+    "gün",
+    "güneş",
+    "güngö",
+    "günü",
+    "hakar",
+    "harek",
+    "iddia",
+    "ilçes",
+    "işlem",
+    "kadın",
+    "kanun",
+    "karay",
+    "kasım",
+    "kesil",
+    "konul",
+    "kısa",
+    "mahal",
+    "medya",
+    "men",
+    "motos",
+    "nde",
+    "olay",
+    "otomo",
+    "sosya",
+    "suçla",
+    "süred",
+    "sürüc",
+    "tartı",
+    "tehdi",
+    "tekme",
+    "topla",
+    "trafi",
+    "uygul",
+    "yayıl",
+    "yaşan",
+    "yaşın",
+    "çarpt"
+   ],
+   "at": "2026-11-29T07:26:41.544360+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ef6e2e736b",
-   "post_id": "529346797199852_1481785357394505",
-   "title": "Ekrem İmamoğlu, Cumhuriyet’e konuştu: '28 aylık Demokrasi Seferberliği ilan edelim. Gerisi kolay!'",
-   "at": "2026-11-27T03:36:32.623380+00:00",
-   "yazim": "claude",
-   "metin": "Cumhurbaşkanı adayı Ekrem İmamoğlu, Silivri'den konuştu:\n\n“Benim adaylığım engellense bile milletin iktidarı değiştirme iradesi engellenemeyecek. (...) Önemli olan adaylık değil, Türkiye’nin geleceği için beslenen bu hayaldir.”\n\n— Yanıtları, 614 gündür tutuklu olduğu Silivri Cezaevi'nden Cumhuriyet'e verdi.\n\n— Bir hafta içinde hakkındaki siyasi yasak kararı çıktı, ardından Danıştay diplomasının iptalini onadı.\n\n— Gazetenin sorusuna göre bu hukuki süreç, olası adaylığının önündeki en büyük engel haline geldi.\n\n— İBB davasında dosyadaki 21 gizli tanıktan yalnızca ikisinin üçüncü celsede dinlenebildiğini de anlattı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ekrem-imamoglu-cumhuriyet-e-konustu-28-aylik-demokrasi-seferberligi-ilan-edelim-gerisi-kolay-2559773"
-   ]
-  },
   {
    "id": "703360b063",
    "post_id": "529346797199852_1481794304060277",
@@ -14482,6 +14541,20 @@
     "Sözcü: https://www.sozcu.com.tr/unlu-profesoru-taklit-ederek-sahte-surup-sattilar-p385247",
     "Karar: https://www.karar.com/guncel-haberler/unlu-profesorun-goruntuleriyle-sahte-surup-reklami-suc-duyurusunda-2086893"
    ]
+  },
+  {
+   "id": "d45585d8f3",
+   "post_id": "529346797199852_1484095790496795",
+   "title": "Motosikletli kadına saldıran sürücüye 185 bin TL ceza, 60 gün men",
+   "at": "2026-11-29T07:26:41.544360+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Güngören ilçesinde trafikte tartıştığı kadın motosiklet sürücüsünün aracına tekme atan otomobil sürücüsü gözaltına alındı.\n\n— Olay 27 Kasım Cuma günü Güneştepe Mahallesi'nde yaşandı. Otomobil sürücüsünün motosiklete tekme attığı ve kadına hakaret ettiği iddia ediliyor.\n\n— Sosyal medyada yayılan görüntüler üzerine polis harekete geçti ve 22 yaşındaki sürücü kısa sürede yakalandı.\n\n— Sürücüye Karayolları Trafik Kanunu'na göre toplam 185 bin 662 lira ceza kesildi. Ehliyeti 60 gün geri alındı, aracı da 60 gün trafikten men edildi.\n\n— Sürücü hakkında tehdit ve hakaret suçlarından adli işlem başlatıldı.",
+   "sources": [
+    "NTV: https://www.ntv.com.tr/turkiye/video-motosiklete-tekme-atan-otomobil-surucusune-185-bin-tl-ceza-1753080",
+    "Sözcü: https://www.sozcu.com.tr/istanbul-da-kadin-motosiklet-surucusune-tekme-atan-surucuye-185-bin-lira-ceza-p385220",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/avcilar-da-motosiklet-surucusu-otomobile-arkadan-carpti-2560344",
+    "Evrensel: https://www.evrensel.net/haber/6011661/motosikletli-kadina-saldiran-surucuye-185-bin-tl-ceza-60-gun-men?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   ]
   }
  ],
  "fails": {
@@ -14638,7 +14711,8 @@
   "c3328f2771": 1,
   "74da38a975": 1,
   "f40e4804de": 1,
-  "04c73e38d1": 1
+  "04c73e38d1": 1,
+  "8cafc10107": 1
  },
  "fail_log": [
   "2026-11-29T03:15 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
@@ -14685,7 +14759,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126935149401018412",
+   "since_id": "2126940133593317389",
    "started": true
   },
   "ajansmuhbir1923": {
