@@ -2,40 +2,6 @@
  "seen": [
   {
    "fp": [
-    "başka",
-    "beled",
-    "cezae",
-    "fevzi",
-    "milas",
-    "olsa",
-    "sesle",
-    "suçum",
-    "topuz",
-    "tutuk",
-    "zerre",
-    "üzülm"
-   ],
-   "tok": [
-    "ancak",
-    "beled",
-    "cezae",
-    "durum",
-    "fevzi",
-    "milas",
-    "olsa",
-    "olunc",
-    "sesle",
-    "suçsu",
-    "suçum",
-    "topuz",
-    "zerre",
-    "üzülm",
-    "üzülü"
-   ],
-   "at": "2026-11-27T15:37:06.829421+00:00"
-  },
-  {
-   "fp": [
     "bakan",
     "büyük",
     "hava",
@@ -11795,20 +11761,118 @@
     "şimdi"
    ],
    "at": "2026-11-29T03:35:22.722338+00:00"
+  },
+  {
+   "fp": [
+    "bulun",
+    "cesed",
+    "dönme",
+    "evde",
+    "faruk",
+    "yangı",
+    "çıkan"
+   ],
+   "tok": [
+    "bulun",
+    "cesed",
+    "devri",
+    "dönme",
+    "evde",
+    "faruk",
+    "katlı",
+    "soban",
+    "yalnı",
+    "yangı",
+    "yaşay",
+    "yaşın",
+    "çankı",
+    "çıkan"
+   ],
+   "at": "2026-11-29T03:47:58.038649+00:00"
+  },
+  {
+   "fp": [
+    "arası",
+    "dava",
+    "dergâ",
+    "haciz",
+    "harar",
+    "ilişk",
+    "karde",
+    "kondu",
+    "menzi",
+    "rotte",
+    "süren",
+    "sürüy",
+    "şeyh"
+   ],
+   "tok": [
+    "adıyl",
+    "arası",
+    "avro",
+    "avrol",
+    "ayınd",
+    "ağust",
+    "başla",
+    "başvu",
+    "beri",
+    "bin",
+    "bina",
+    "binan",
+    "borcu",
+    "cemaa",
+    "dayan",
+    "dergâ",
+    "elhüs",
+    "erol",
+    "faali",
+    "haciz",
+    "harar",
+    "holla",
+    "hükme",
+    "ilişk",
+    "istem",
+    "karde",
+    "kenti",
+    "kira",
+    "kiral",
+    "kondu",
+    "malik",
+    "malla",
+    "menzi",
+    "mil",
+    "miras",
+    "muall",
+    "mübar",
+    "mücad",
+    "mühür",
+    "mürit",
+    "nin",
+    "nın",
+    "olmad",
+    "ortak",
+    "otomo",
+    "parça",
+    "refah",
+    "rotte",
+    "stich",
+    "süren",
+    "sürüy",
+    "taşın",
+    "vakfı",
+    "vastg",
+    "welzi",
+    "yakla",
+    "yürüt",
+    "ödeme",
+    "şeyh",
+    "şirke",
+    "şubat"
+   ],
+   "at": "2026-11-29T03:48:07.303899+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "fc8250ddb0",
-   "post_id": "529346797199852_1481633424076365",
-   "title": "Kervanpınar’da tel örgülerin ardında 1 ay: ‘Toprağımız bize yasaklandı’",
-   "at": "2026-11-26T23:58:55.396911+00:00",
-   "yazim": "claude",
-   "metin": "Diyarbakır'ın Kervanpınar köyünde köylüler, tel örgülerle kapatılan meraları için bir aydır nöbet tutuyor.\n\n— Diyarbakır 1. İdare Mahkemesi, köydeki Zenkar-2 projesinin yürütmesini 4 Kasım 2026'da durdurdu.\n— Buna rağmen Zenkar-1 sahasında çalışmalar sürüyor ve kadınlar ile çocuklar jandarma barikatının önünde nöbette.\n\nKöylü Saynur Çiftçi:\n\n“Buralar bizim toprağımız, bizim varlığımız. (...) Hayvanlarımız köyün etrafında otlayamıyor, aç kaldı.”",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011377/kervanpinar-da-tel-orgulerin-ardinda-1-ay-topragimiz-bize-yasaklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "dd8691f174",
    "post_id": "529346797199852_1481641650742209",
@@ -14363,6 +14427,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/arastirma-diller-degisse-de-beynin-anlami-isleyisi-degismiyor/?utm_source=rss&utm_medium=rss&utm_campaign=arastirma-diller-degisse-de-beynin-anlami-isleyisi-degismiyor"
    ]
+  },
+  {
+   "id": "11a395e1a1",
+   "post_id": "529346797199852_1483938160512558",
+   "title": "Menzil’de Rotterdam dergâhına ilişkin kardeşler arası süren dava hararetlenerek sürüyor: Şeyh dergâhı haciz kondurdu!",
+   "at": "2026-11-29T03:48:07.303899+00:00",
+   "yazim": "claude",
+   "metin": "Hollanda'nın Rotterdam kentindeki Menzil cemaati dergâhının taşınır mallarına, kardeşi Mübarek Elhüseyni'nin başvurusu üzerine haciz kondu ve bina mühürlendi.\n\n— Haciz, Rotterdam Mahkemesi'nin kararına dayanıyor. Dergâh \"Mualla Refah Vakfı\" adıyla faaliyet yürütüyor.\n— Dava, Mübarek'in dergâhtaki müritlerden kira borcu istemesiyle başladı. Müritler 64 bin 645 avroluk (yaklaşık 3 milyon 638 bin 446 TL) borcu ödemedi.\n— Mahkeme daha önce müritlerin binanın \"kiralananın maliki (ortak)\" olmadığına hükmetmişti.\n— Dava şubat ayından beri sürüyor ve kardeşler arasındaki miras mücadelesinin parçası.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/menzil-de-rotterdam-dergahina-iliskin-kardesler-arasi-suren-dava-hararetlenerek-suruyor-seyh-dergahi-haciz-kondurdu-2560268"
+   ]
   }
  ],
  "fails": {
@@ -14514,13 +14589,9 @@
   "95642d051e": 1,
   "048dd54181": 2,
   "e6b66f9918": 2,
-  "f97d8abd5e": 1,
-  "0378e4be3a": 2
+  "f97d8abd5e": 1
  },
  "fail_log": [
-  "2026-11-29T02:46 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
-  "2026-11-29T02:59 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
-  "2026-11-29T02:59 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
   "2026-11-29T02:59 Yalçın Küçük'le iki yıl aynı cezaevinde: Anılar kitap oldu -> ValueError: yanıt okunamadı",
   "2026-11-29T02:59 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
   "2026-11-29T02:59 İçeriden dışarıya mektuplar: İlk nefes son nefes -> ValueError: yanıt okunamadı",
@@ -14557,7 +14628,10 @@
   "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-11-29T03:22 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-11-29T03:35 Araştırma: Diller değişse de beynin anlamı işleyişi değişmiy -> ValueError: yanıt okunamadı"
+  "2026-11-29T03:35 Araştırma: Diller değişse de beynin anlamı işleyişi değişmiy -> ValueError: yanıt okunamadı",
+  "2026-11-29T03:48 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-11-29T03:48 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: yanıt okunamadı",
+  "2026-11-29T03:48 Yangın çıkan evde Faruk Dönmez'in cansız bedeni bulundu -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
