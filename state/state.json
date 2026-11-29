@@ -11794,21 +11794,90 @@
     "çağrı"
    ],
    "at": "2026-11-29T06:01:46.732143+00:00"
+  },
+  {
+   "fp": [
+    "etkil",
+    "istan",
+    "oluyo",
+    "sağan"
+   ],
+   "tok": [
+    "anado",
+    "artır",
+    "avrup",
+    "bazı",
+    "başla",
+    "bekle",
+    "boyun",
+    "bugün",
+    "civar",
+    "derec",
+    "devam",
+    "dönüş",
+    "düşec",
+    "düşme",
+    "edece",
+    "esece",
+    "etkil",
+    "etkis",
+    "eşlik",
+    "fatih",
+    "fırtı",
+    "gece",
+    "genel",
+    "geçen",
+    "göre",
+    "gün",
+    "güçlü",
+    "hafta",
+    "hava",
+    "hızla",
+    "ila",
+    "ilerl",
+    "ilçel",
+    "inece",
+    "ise",
+    "itiba",
+    "içind",
+    "kentt",
+    "kilom",
+    "kuvve",
+    "köprü",
+    "mehme",
+    "meteo",
+    "müdür",
+    "nde",
+    "nden",
+    "nün",
+    "olums",
+    "oluyo",
+    "pazar",
+    "perşe",
+    "rüzga",
+    "saatl",
+    "saatt",
+    "sabah",
+    "salı",
+    "sağan",
+    "sulta",
+    "sürüc",
+    "sıcak",
+    "tahmi",
+    "yakas",
+    "yağış",
+    "yaşam",
+    "zaman",
+    "zorla",
+    "çarşa",
+    "çeker",
+    "çekti",
+    "şidde"
+   ],
+   "at": "2026-11-29T06:14:22.733436+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "6a6db2b18b",
-   "post_id": "529346797199852_1481728644066843",
-   "title": "2 trilyon avroluk bütçede kriz: AB liderleri uzlaşamadı",
-   "at": "2026-11-27T02:23:09.653205+00:00",
-   "yazim": "claude",
-   "metin": "AB liderleri, 2028-2034 dönemi için 2 trilyon avroluk bütçede uzlaşamadı.\n\n— Yedi ülke harcamalarda daha fazla kesinti istiyor, üye ülkelerin çoğunluğu ise tarım ve bölgesel kalkınma fonlarının korunmasını savunuyor.\n— Müzakerelerde Ukrayna'ya verilmesi önerilen 45 milyar avroluk kredi teklifi de ele alındı.\n— Bütçe görüşmelerinin 17 Aralık'ta yeniden sürdürülmesi kararlaştırıldı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/2-trilyon-avroluk-butcede-kriz-ab-liderleri-uzlasamadi-748714",
-    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/dunya/ab-liderleri-yeni-butcede-anlasma-saglayamadi-43392625"
-   ]
-  },
   {
    "id": "34799b3a89",
    "post_id": "529346797199852_1481741060732268",
@@ -14357,6 +14426,18 @@
    "sources": [
     "Karar: https://www.karar.com/dunya-haberleri/israilde-koalisyon-pazarliklari-eisenkot-netanyahuyu-muzakereye-davet-2086885"
    ]
+  },
+  {
+   "id": "ea0c59e9cd",
+   "post_id": "529346797199852_1484044737168567",
+   "title": "İstanbul'da sağanak ve fırtına etkili oluyor: Sıcaklıklar düşmeye devam edecek",
+   "at": "2026-11-29T06:14:22.733436+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'da sağanak ve fırtına etkili oluyor, köprüde sürücüler zorlandı.\n\nAnadolu ve Avrupa yakasında sabah saatlerinde yağış şiddetlendi, bazı ilçelerde kuvvetli rüzgar da eşlik etti.\n\n— Rüzgar zaman zaman fırtınaya dönüştü ve Fatih Sultan Mehmet Köprüsü'nden geçen bazı sürücüler ilerlemekte güçlük çekti.\n— Meteoroloji Genel Müdürlüğü'nün tahminine göre rüzgar gün boyunca saatte 75 ila 90 kilometre hızla esecek.\n— Geçen hafta 20 derece civarında olan hava sıcaklığı bugün 9 dereceye düşecek.\n— Pazartesi 6, salı 5 dereceye inecek; çarşamba ve perşembe ise sıcaklık 4 dereceye kadar düşecek.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/istanbulda-saganak-etkili-oluyor-964771.html",
+    "Karar: https://www.karar.com/sehir-haberleri/istanbulda-saganak-ve-firtina-etkili-oluyor-sicakliklar-dusmeye-devam-2086886"
+   ]
   }
  ],
  "fails": {
@@ -14557,7 +14638,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2126917979094819024",
+   "since_id": "2126920654943396241",
    "started": true
   },
   "ajansmuhbir1923": {
