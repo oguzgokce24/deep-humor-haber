@@ -8667,6 +8667,50 @@
     "çalış"
    ],
    "at": "2026-11-30T01:42:43.132941+00:00"
+  },
+  {
+   "fp": [
+    "akp",
+    "açtır",
+    "defte",
+    "eski",
+    "hesab",
+    "seçim"
+   ],
+   "tok": [
+    "akp",
+    "arası",
+    "açtır",
+    "defte",
+    "den",
+    "eski",
+    "geçmi",
+    "gider",
+    "görev",
+    "gözle",
+    "hazır",
+    "hesab",
+    "ilişk",
+    "isiml",
+    "kadro",
+    "kulis",
+    "kurul",
+    "kırgı",
+    "mille",
+    "parti",
+    "seçim",
+    "seçme",
+    "sürdü",
+    "temas",
+    "uzakl",
+    "yapan",
+    "yenid",
+    "yerel",
+    "yönet",
+    "çevir",
+    "üzeri"
+   ],
+   "at": "2026-11-30T01:45:58.650644+00:00"
   }
  ],
  "posted": [
@@ -11411,13 +11455,10 @@
   "3ac009a79c": 1,
   "3192554090": 1,
   "ed817d9e26": 2,
-  "96eff93709": 2,
-  "02431d4edd": 1
+  "02431d4edd": 2,
+  "b030427302": 1
  },
  "fail_log": [
-  "2026-11-29T11:17 İBB kentsel dönüşüm müjdesi: 1 milyon 300 bin TL yapım ve eş -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:21 Menopoz direksiyonda da etkisini sürdürüyor: Kadınların traf -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:21 Burak Yeter'in uzay hayali gerçek oldu: 55 bin feet’te dünya -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:21 TCMB Başkanı Karahan: Enflasyondaki iyileşme öngördüğümüzden -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T16:03 Fenerbahçe tribünleri: \"Kahrolsun İsrail, Filistin'e özgürlü -> ValueError: yanıt okunamadı",
   "2026-11-29T16:03 Fenerbahçe tribünleri: \"Kahrolsun İsrail, Filistin'e özgürlü -> ValueError: yanıt okunamadı",
@@ -11454,7 +11495,10 @@
   "2026-11-30T01:39 AKP’de seçim hesabı eski defterleri açtırdı -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:42 Beynimiz aynı anda birden çok işi yapmaya 'uygun değil' -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:42 AKP’de seçim hesabı eski defterleri açtırdı -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T01:42 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key"
+  "2026-11-30T01:42 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:46 AKP’de seçim hesabı eski defterleri açtırdı -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:46 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:46 Gözler silah ruhsatı için verilen sağlık raporlarına çevrild -> RuntimeError: API: invalid x-api-key"
  ],
  "x": {
   "bpthaber": {
