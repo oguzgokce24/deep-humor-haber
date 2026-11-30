@@ -2,86 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bahçe",
-    "camla",
-    "düştü",
-    "iha",
-    "kırıl",
-    "rize",
-    "çay"
-   ],
-   "tok": [
-    "aldı",
-    "anlat",
-    "anını",
-    "ardın",
-    "bahçe",
-    "bazı",
-    "bekle",
-    "biri",
-    "bulun",
-    "bölge",
-    "camla",
-    "cisim",
-    "civar",
-    "değer",
-    "düşme",
-    "düştü",
-    "düşün",
-    "ekipl",
-    "etkis",
-    "ettiğ",
-    "evin",
-    "evler",
-    "geniş",
-    "giriş",
-    "gövde",
-    "güven",
-    "hasar",
-    "hava",
-    "iha",
-    "ilçes",
-    "incel",
-    "infil",
-    "insan",
-    "kanat",
-    "kapat",
-    "köy",
-    "kırıl",
-    "metre",
-    "nin",
-    "nokta",
-    "olay",
-    "olayd",
-    "olmad",
-    "oluşt",
-    "oluşu",
-    "otomo",
-    "pamit",
-    "parça",
-    "patla",
-    "rize",
-    "saat",
-    "sakin",
-    "sesi",
-    "uçak",
-    "yakla",
-    "yakın",
-    "yatmı",
-    "yerin",
-    "çay",
-    "çayel",
-    "çevre",
-    "çukur",
-    "ölen",
-    "önlem",
-    "şey",
-    "şidde"
-   ],
-   "at": "2026-11-29T08:56:06.445572+00:00"
-  },
-  {
-   "fp": [
     "2",
     "bilim",
     "gönde",
@@ -4377,20 +4297,51 @@
     "şirke"
    ],
    "at": "2026-11-30T20:46:13.345560+00:00"
+  },
+  {
+   "fp": [
+    "maça",
+    "seris",
+    "çıktı"
+   ],
+   "tok": [
+    "attı",
+    "beşik",
+    "bordo",
+    "depla",
+    "galat",
+    "galib",
+    "geçti",
+    "golü",
+    "gözte",
+    "hafta",
+    "halin",
+    "kazan",
+    "lider",
+    "mavil",
+    "maç",
+    "maça",
+    "muçi",
+    "puanı",
+    "reis",
+    "seris",
+    "tamam",
+    "thoma",
+    "trabz",
+    "yener",
+    "yenil",
+    "yle",
+    "yönet",
+    "yükse",
+    "çıkar",
+    "çıktı",
+    "üst",
+    "üste"
+   ],
+   "at": "2026-11-30T20:59:08.183668+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "25b6697475",
-   "post_id": "529346797199852_1482387507334290",
-   "title": "Süleymancılar operasyonunda 5'inci dalga: 18 kişi tutuklandı, 4 kişiye adli kontrol",
-   "at": "2026-11-27T16:17:36.622321+00:00",
-   "yazim": "claude",
-   "metin": "Süleymancılar cemaatine yönelik soruşturmada gözaltına alınan 22 şüpheliden 18'i tutuklandı, 4 kişi adli kontrol şartıyla serbest bırakıldı.\n\n— Bu, soruşturmanın beşinci dalgası. Gözaltına alınanlar mahkemeye çıkarıldı.\n— Süleymancılar olarak bilinen cemaate yönelik soruşturma, dalgalar halinde sürüyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/suleymancilar-sorusturmasinda-karar-18-kisi-tutuklandi-4-kisiye-adli-2086685"
-   ]
-  },
   {
    "id": "7930d6b6c6",
    "post_id": "529346797199852_1482398030666571",
@@ -6962,6 +6913,18 @@
     "TRT Haber: https://www.trthaber.com/haber/dunya/nvidia-israilde-yapay-zeka-fabrikasi-kuracak-964941.html",
     "Evrensel: https://www.evrensel.net/haber/6011905/nvidia-israil-de-200-binin-uzerinde-cipin-kullanilacagi-yapay-zeka-fabrikasi-kuracak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    ]
+  },
+  {
+   "id": "22e65422b0",
+   "post_id": "529346797199852_1485792210327153",
+   "title": "Trabzonspor, Göztepe'yi Muçi'yle geçti: Galibiyet serisi sekiz maça çıktı",
+   "at": "2026-11-30T20:59:08.183668+00:00",
+   "yazim": "claude",
+   "metin": "Trabzonspor, Göztepe deplasmanında 1-0 kazandı ve galibiyet serisini sekiz maça çıkardı.\n\n— Golü Muçi attı.\n— Thomas Reis yönetiminde üst üste sekiz maç kazanan bordo-mavililerin puanı 31'e yükseldi.\n— Galatasaray'ın Beşiktaş'a yenilmesi halinde Trabzonspor haftayı lider tamamlayacak.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/spor/galatasaray-yenilmezlik-serisini-9-maca-cikardi-3931340",
+    "BirGün: https://www.birgun.net/haber/trabzonspor-goztepe-yi-muci-yle-gecti-galibiyet-serisi-sekiz-maca-cikti-749323"
+   ]
   }
  ],
  "fails": {
@@ -7137,12 +7100,10 @@
   "3ac009a79c": 1,
   "3192554090": 1,
   "ed817d9e26": 2,
-  "0762402939": 1
+  "0762402939": 1,
+  "c0e8f3d409": 1
  },
  "fail_log": [
-  "2026-11-30T01:42 Beynimiz aynı anda birden çok işi yapmaya 'uygun değil' -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T01:42 AKP’de seçim hesabı eski defterleri açtırdı -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T01:42 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:46 AKP’de seçim hesabı eski defterleri açtırdı -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:46 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:46 Gözler silah ruhsatı için verilen sağlık raporlarına çevrild -> RuntimeError: API: invalid x-api-key",
@@ -7179,12 +7140,15 @@
   "2026-11-30T19:00 Beşiktaş-Galatasaray derbisi: İlk yarı 1-1 sona erdi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T19:42 Ceza İnfaz Kurumu'ndan 'İmamoğlu' açıklaması: Herhangi bir b -> ValueError: yanıt okunamadı",
   "2026-11-30T20:33 Ece Üner'in savcılık ifadesi ortaya çıktı: \"Kimseden talimat -> ValueError: yanıt okunamadı",
-  "2026-11-30T20:33 Ece Üner'in savcılık ifadesi ortaya çıktı: \"Kimseden talimat -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-11-30T20:33 Ece Üner'in savcılık ifadesi ortaya çıktı: \"Kimseden talimat -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-11-30T20:59 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-11-30T20:59 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-11-30T20:59 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127503194469396926",
+   "since_id": "2127505247975117090",
    "started": true
   },
   "ajansmuhbir1923": {
