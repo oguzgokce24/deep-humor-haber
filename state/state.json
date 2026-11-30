@@ -11324,13 +11324,11 @@
   "bda6318539": 1,
   "3ac009a79c": 1,
   "3192554090": 1,
-  "f87b8913b7": 1,
-  "ed817d9e26": 1
+  "f87b8913b7": 2,
+  "ed817d9e26": 2,
+  "8d958989f3": 1
  },
  "fail_log": [
-  "2026-11-29T11:00 DSÖ'den ABD'ye 'Küba' çağrısı: Yaptırımları kaldırın -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:04 Kemerburgaz’da feci olay: Çam kozalağı toplarken elektrik ak -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:04 DSÖ'den ABD'ye 'Küba' çağrısı: Yaptırımları kaldırın -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:04 İkinci el araç alım satımında dolandırıcılık uyarısı -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:07 İsrailli yerleşimciler İspanyol gazeteciye saldırdı -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:07 Kemerburgaz’da feci olay: Çam kozalağı toplarken elektrik ak -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
@@ -11367,7 +11365,10 @@
   "2026-11-30T01:23 Heyelan panik yarattı: 5 katlı bina tahliye edildi -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:26 İspanya’da Franco sonrası bir ilk: Sağ blok Mecliste çoğunlu -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:26 2026 yılında dört kez zam yapan lokantalar yeni yılda yüzde  -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T01:26 Malatya’da tünel içerisinde kaza: 1 yaralı -> RuntimeError: API: invalid x-api-key"
+  "2026-11-30T01:26 Malatya’da tünel içerisinde kaza: 1 yaralı -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:29 2026 yılında dört kez zam yapan lokantalar yeni yılda yüzde  -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:29 Malatya’da tünel içerisinde kaza: 1 yaralı -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:29 Mahkeme, öldürülen Sedef Güler’in annesinin yaptığı başvurud -> RuntimeError: API: invalid x-api-key"
  ],
  "x": {
   "bpthaber": {
