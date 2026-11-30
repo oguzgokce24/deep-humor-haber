@@ -6530,20 +6530,88 @@
     "ını"
    ],
    "at": "2026-11-30T10:31:57.392956+00:00"
+  },
+  {
+   "fp": [
+    "banu",
+    "karar",
+    "komşu",
+    "köpeğ",
+    "parla",
+    "yakal",
+    "öldür"
+   ],
+   "tok": [
+    "ailes",
+    "ait",
+    "alaba",
+    "ali",
+    "anlat",
+    "açıla",
+    "ağızl",
+    "banu",
+    "beyli",
+    "birbi",
+    "cezas",
+    "cinsi",
+    "darbe",
+    "davad",
+    "davan",
+    "drago",
+    "duruş",
+    "eksik",
+    "ertel",
+    "evcil",
+    "fenom",
+    "gelme",
+    "gezdi",
+    "gezer",
+    "gider",
+    "görül",
+    "götür",
+    "hapis",
+    "hayva",
+    "husus",
+    "iddia",
+    "ikinc",
+    "isiml",
+    "isted",
+    "kara",
+    "katıl",
+    "klini",
+    "komşu",
+    "köpek",
+    "köpeğ",
+    "kılıç",
+    "leo",
+    "mart",
+    "medya",
+    "murat",
+    "nde",
+    "neden",
+    "olay",
+    "parla",
+    "savcı",
+    "sosya",
+    "suçun",
+    "tanık",
+    "tasma",
+    "verdi",
+    "veter",
+    "yakın",
+    "yasem",
+    "yaşan",
+    "yıl",
+    "yıla",
+    "çıkar",
+    "öldür",
+    "ısırd",
+    "şen"
+   ],
+   "at": "2026-11-30T10:44:30.529233+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "4468280be4",
-   "post_id": "529346797199852_1482118730694501",
-   "title": "TGC: Erişim engeli, yayın durdurma, gözaltı ve tutuklulukla gazetecilik yapılmaz!",
-   "at": "2026-11-27T11:25:19.061313+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye Gazeteciler Cemiyeti, Halk TV'deki gözaltılar ve 12 Punto'ya erişim engeli için:\n\n“Erişim engeli, yayın durdurma, gözaltı ve tutuklulukla gazetecilik yapılmaz!”\n\n— Halk TV soruşturmasında 12 kişi hakkında gözaltı talimatı verildi ve dokuz kişi gözaltına alındı. Gözaltına alınanlar arasında kanalın üç gazetecisi de var.\n\n— 12 Punto'nun 330 bin takipçili Instagram hesabına erişim engeli getirildi.\n\n— Savcılık, gazetecilerin ödeme karşılığında “talimatlı” haber yaptığını iddia ediyor. TGC ise bu iddiaların somut delillerle ortaya konmasını istedi.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011464/tgc-erisim-engeli-yayin-durdurma-gozalti-ve-tutuklulukla-gazetecilik-yapilmaz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "495701f0dc",
    "post_id": "529346797199852_1482129964026711",
@@ -9109,6 +9177,20 @@
     "BirGün: https://www.birgun.net/haber/derbinin-var-hakemi-aciklandi-749236",
     "Karar: https://www.karar.com/spor-haberleri/besiktas-galatasaray-derbisinin-var-hakemi-belli-oldu-2-2087086"
    ]
+  },
+  {
+   "id": "8e295714df",
+   "post_id": "529346797199852_1485286903711017",
+   "title": "Köpeği komşusunun köpeğini öldürmüştü: Banu Parlak hakkında yakalama kararı",
+   "at": "2026-11-30T10:44:30.529233+00:00",
+   "yazim": "claude",
+   "metin": "Beylikdüzü'nde köpeğinin komşusunun köpeğini öldürdüğü davada, sosyal medya fenomeni Banu Parlak hakkında yakalama kararı çıkarıldı.\n\nMahkeme, iki duruşmaya da gelmeyen Parlak hakkında yakalama kararı verdi.\n\n— Olay 24 Mart 2024'te yaşandı. Parlak'ın alabay cinsi 'Drago' isimli köpeği tasmasız ve ağızlıksız gezerken komşusunun 'Leo' isimli köpeğine saldırdı.\n— Saldırıda Kılıç ailesinden bir kişi de yaralandı. Leo, götürüldüğü veteriner kliniğinde hayatını kaybetti.\n— Savcılık, Parlak için 'evcil hayvanı öldürme' suçundan 4 yıl, 'evcil hayvanın saldırması' suçundan 2 yıla kadar hapis cezası istedi.\n— Davanın ikinci duruşmasında tanık Ali Murat Şen, köpeklerin birbirini ısırdığını anlattı. Duruşma, eksik hususların giderilmesi için ertelendi.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/gundem/fenomen-banu-parlak-hakkinda-yakalama-karari-3931213",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/yasam/sosyal-medya-fenomeni-banu-parlak-hakkinda-yakalama-karari-2560680",
+    "Karar: https://www.karar.com/guncel-haberler/kopegi-komsusunun-kopegini-oldurmustu-banu-parlak-hakkinda-yakalama-2087105",
+    "BPT (X): https://x.com/bpthaber/status/2127350811852144665"
+   ]
   }
  ],
  "fails": {
@@ -9330,7 +9412,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127348495895941190",
+   "since_id": "2127351320902549630",
    "started": true
   },
   "ajansmuhbir1923": {
