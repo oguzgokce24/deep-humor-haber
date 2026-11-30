@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write              # iş bitince bir sonrakini kendisi başlatır
 
 concurrency:
   group: haber
@@ -54,3 +55,6 @@ jobs:
             [ $SECONDS -ge $END ] && break
             sleep 180
           done
+          # GitHub'ın zamanlayıcısı saatlerce gecikebiliyor: kesintisiz çalışma için bir sonraki işi hemen başlat.
+          # Durdurmak için: GitHub > Actions > Deep Humor Haber > Disable workflow
+          if [ "$PRIVATE" = "false" ]; then gh workflow run haber.yml --ref main -R "${{ github.repository }}" || true; fi
