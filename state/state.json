@@ -8679,6 +8679,46 @@
     "üzeri"
    ],
    "at": "2026-11-30T01:36:12.611825+00:00"
+  },
+  {
+   "fp": [
+    "beyaz",
+    "daval",
+    "geniş",
+    "hukuk",
+    "kod",
+    "takip"
+   ],
+   "tok": [
+    "ahmet",
+    "aksak",
+    "ardın",
+    "avuka",
+    "açıla",
+    "belir",
+    "beyaz",
+    "birli",
+    "bırak",
+    "daval",
+    "dayan",
+    "duruş",
+    "genel",
+    "geniş",
+    "hukuk",
+    "inisi",
+    "katıl",
+    "kod",
+    "mehle",
+    "neden",
+    "sağlı",
+    "sendi",
+    "takip",
+    "vakal",
+    "yaşan",
+    "yoğun",
+    "şidde"
+   ],
+   "at": "2026-11-30T01:39:27.439473+00:00"
   }
  ],
  "posted": [
@@ -11423,13 +11463,10 @@
   "3ac009a79c": 1,
   "3192554090": 1,
   "ed817d9e26": 2,
-  "27471b02a2": 2,
-  "73b2848b2e": 1
+  "73b2848b2e": 2,
+  "96eff93709": 1
  },
  "fail_log": [
-  "2026-11-29T11:10 Rally against poverty and exploitation: Thousands march to K -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:14 İBB kentsel dönüşüm müjdesi: 1 milyon 300 bin TL yapım ve eş -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T11:14 TCMB Başkanı Karahan: Enflasyondaki iyileşme öngördüğümüzden -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:14 Rally against poverty and exploitation: Thousands march to K -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:17 Burak Yeter'in uzay hayali gerçek oldu: 55 bin feet’te dünya -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T11:17 TCMB Başkanı Karahan: Enflasyondaki iyileşme öngördüğümüzden -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
@@ -11466,7 +11503,10 @@
   "2026-11-30T01:32 ‘Beyaz Kod’ davalarında hukuki takip genişliyor -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:36 Mahkeme, öldürülen Sedef Güler’in annesinin yaptığı başvurud -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:36 ‘Beyaz Kod’ davalarında hukuki takip genişliyor -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T01:36 Beynimiz aynı anda birden çok işi yapmaya 'uygun değil' -> RuntimeError: API: invalid x-api-key"
+  "2026-11-30T01:36 Beynimiz aynı anda birden çok işi yapmaya 'uygun değil' -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:39 ‘Beyaz Kod’ davalarında hukuki takip genişliyor -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:39 Beynimiz aynı anda birden çok işi yapmaya 'uygun değil' -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:39 AKP’de seçim hesabı eski defterleri açtırdı -> RuntimeError: API: invalid x-api-key"
  ],
  "x": {
   "bpthaber": {
