@@ -2,62 +2,6 @@
  "seen": [
   {
    "fp": [
-    "alanı",
-    "arnav",
-    "başke",
-    "döndü",
-    "karış",
-    "savaş",
-    "sokak",
-    "tiran"
-   ],
-   "tok": [
-    "alanı",
-    "ambul",
-    "arnav",
-    "başke",
-    "başla",
-    "belir",
-    "birbi",
-    "devle",
-    "durum",
-    "döndü",
-    "ekipl",
-    "girdi",
-    "hasta",
-    "hatay",
-    "ilçes",
-    "incel",
-    "itfai",
-    "kaldı",
-    "karış",
-    "kavşa",
-    "kazan",
-    "neden",
-    "olay",
-    "ortal",
-    "otomo",
-    "peş",
-    "peşe",
-    "reyha",
-    "savaş",
-    "sağlı",
-    "sevk",
-    "sokak",
-    "sürüy",
-    "sıkış",
-    "tedav",
-    "tesli",
-    "tiran",
-    "yerin",
-    "çarpı",
-    "çıkar",
-    "önünd"
-   ],
-   "at": "2026-11-28T20:12:30.484137+00:00"
-  },
-  {
-   "fp": [
     "120",
     "beled",
     "belçi",
@@ -7195,21 +7139,59 @@
     "ürüne"
    ],
    "at": "2026-11-30T08:02:25.452046+00:00"
+  },
+  {
+   "fp": [
+    "ekimd",
+    "geril",
+    "işsiz",
+    "oranı",
+    "tüik"
+   ],
+   "tok": [
+    "appea",
+    "artar",
+    "aya",
+    "azala",
+    "azald",
+    "bakıl",
+    "bin",
+    "cinsi",
+    "diken",
+    "duyur",
+    "düşer",
+    "ekimd",
+    "erkek",
+    "first",
+    "gençl",
+    "geril",
+    "göre",
+    "istat",
+    "istih",
+    "işsiz",
+    "kadın",
+    "kurum",
+    "linka",
+    "oranı",
+    "post",
+    "puan",
+    "sayıs",
+    "site",
+    "the",
+    "tüik",
+    "veril",
+    "yaş",
+    "yükse",
+    "yüzde",
+    "çalış",
+    "çıktı",
+    "öncek",
+    "önces"
+   ],
+   "at": "2026-11-30T08:14:55.077243+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "215f8ac32b",
-   "post_id": "529346797199852_1482087437364297",
-   "title": "AFP’ye siber saldırı düzenlendi: Haber platformu erişime kapatıldı",
-   "at": "2026-11-27T10:47:00.831054+00:00",
-   "yazim": "claude",
-   "metin": "Fransa merkezli haber ajansı AFP'ye siber saldırı düzenlendi ve abonelerin içerik aldığı AFP Forum platformu erişime kapatıldı.\n\nSaldırının Paris saatiyle 01.30'da başladığı, ajansın çalışanlarına gönderdiği iç e-postada belirtildi.\n\n— AFP Forum üzerinden aboneler haber, fotoğraf ve diğer içerikleri görüntüleyip indirebiliyordu.\n— Güvenlik ekipleri saldırıya müdahale etti ve olası zararları önlemek için platform kapatıldı.\n— Saldırıyı kimin gerçekleştirdiği henüz açıklanmadı. Platformun ne zaman yeniden açılacağı da belli değil.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/afpye-siber-saldiri-duzenlendi-haber-platformu-erisime-kapatildi-748778",
-    "Karar: https://www.karar.com/dunya-haberleri/afpye-siber-saldiri-abonelerin-kullandigi-platform-kapatildi-2086613"
-   ]
-  },
   {
    "id": "d32138e433",
    "post_id": "529346797199852_1482097127363328",
@@ -9768,6 +9750,19 @@
     "Habertürk: https://www.haberturk.com/gundem/son-dakika-haberler-adana-da-kacak-tutun-uretimi-yapan-2-fabrikaya-operasyon-204-milyon-760-bin-tl-degerinde-makine-ve-malzeme-ele-gecirildi-3931138",
     "Sözcü: https://www.sozcu.com.tr/iki-fabrikada-204-milyon-760-bin-liralik-kacak-esya-ele-gecirildi-p385491",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/yer-adana-kacak-tutun-mamulleri-ureten-2-fabrikaya-operasyon-2560573"
+   ]
+  },
+  {
+   "id": "282c1d0ff3",
+   "post_id": "529346797199852_1485177767055264",
+   "title": "TÜİK: İşsizlik oranı azaldı",
+   "at": "2026-11-30T08:14:55.077243+00:00",
+   "yazim": "claude",
+   "metin": "Türkiye'de ekimde işsizlik oranı bir önceki aya göre 0,1 puan düşerek yüzde 8,3 oldu.\n\n— TÜİK verilerine göre işsiz sayısı 29 bin azalarak 2 milyon 937 bin kişi oldu.\n\n— Çalışanların sayısı 131 bin artarak 32 milyon 582 bin kişiye çıktı. İstihdam oranı 0,2 puan yükselerek yüzde 48,5 oldu.\n\n— Gençlerde (15-24 yaş) işsizlik bir ay öncesine göre 0,5 puan azalarak yüzde 14,4 oldu.\n\n— Cinsiyete göre bakıldığında işsizlik erkeklerde yüzde 6,8, kadınlarda yüzde 11,1 oldu.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/finans-haberler/son-dakika-tuik-acikladi-issizlik-orani-ekimde-yuzde-8-3e-geriledi-3499464",
+    "Habertürk: https://www.haberturk.com/ekonomi/ekimde-issizlik-geriledi-3931139",
+    "Diken: https://www.diken.com.tr/tuik-issizlik-orani-azaldi-2/?utm_source=rss&utm_medium=rss&utm_campaign=tuik-issizlik-orani-azaldi-2"
    ]
   }
  ],
