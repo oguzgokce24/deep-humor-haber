@@ -4128,6 +4128,78 @@
     "ücret"
    ],
    "at": "2026-11-30T23:47:31.846729+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "dusan",
+    "getir",
+    "golle",
+    "istiy",
+    "puanı",
+    "vlaho"
+   ],
+   "tok": [
+    "aktar",
+    "ardın",
+    "berab",
+    "beşik",
+    "biten",
+    "derbi",
+    "dusan",
+    "galat",
+    "getir",
+    "golcü",
+    "golle",
+    "görüş",
+    "istiy",
+    "puanı",
+    "sözle",
+    "sırp",
+    "ten",
+    "vlaho"
+   ],
+   "at": "2026-11-30T23:51:18.635158+00:00"
+  },
+  {
+   "fp": [
+    "kades",
+    "kadın",
+    "kendi",
+    "korus",
+    "kulla",
+    "münfe",
+    "semin",
+    "ünive",
+    "şidde"
+   ],
+   "tok": [
+    "ardı",
+    "bakır",
+    "bırak",
+    "gerçe",
+    "göz",
+    "izmir",
+    "kades",
+    "kadın",
+    "kapsa",
+    "karşı",
+    "kasım",
+    "kendi",
+    "korun",
+    "korus",
+    "kulla",
+    "kurum",
+    "mücad",
+    "münfe",
+    "perso",
+    "semin",
+    "sorum",
+    "yönel",
+    "ünive",
+    "şidde"
+   ],
+   "at": "2026-11-30T23:51:25.866453+00:00"
   }
  ],
  "posted": [
@@ -6886,21 +6958,11 @@
   "3192554090": 1,
   "ed817d9e26": 2,
   "0762402939": 1,
-  "c0e8f3d409": 2,
   "7d5c1ba7bd": 1,
   "327453a7b9": 1,
-  "ec064faeed": 2
+  "ff4eba4f90": 1
  },
  "fail_log": [
-  "2026-11-30T02:08 Altın şirketlerine vergi kıyağı: Milyonlar kasalarına kaldı -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T02:08 ‘Sağlıklı yaşamak ayrıcalık değil, herkesin hakkı olmalı’ -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T07:37 'Fon' soruşturmasında 14 yeni gözaltı: Üst düzey isimler ara -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T15:45 Meksika'nın Chiapas eyaletinde 6,8 büyüklüğünde deprem meyda -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T16:23 Halk TV soruşturmasında gözaltına alınan üç kişiye adli kont -> ValueError: yanıt okunamadı",
-  "2026-11-30T18:09 X hesaplarına siber saldırı soruşturması. Gözaltına alınan 3 -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-11-30T18:22 Beşiktaş tribünleri: \"Susturmaya çalıştığınız ses, Beşiktaş  -> ValueError: yanıt okunamadı",
-  "2026-11-30T18:22 Beşiktaş tribünleri: \"Susturmaya çalıştığınız ses, Beşiktaş  -> ValueError: yanıt okunamadı",
-  "2026-11-30T18:22 Beşiktaş tribünleri: \"Susturmaya çalıştığınız ses, Beşiktaş  -> ValueError: yanıt okunamadı",
   "2026-11-30T18:35 Göztepe karşısında hata yapmadı: Trabzonspor, 3 puanı Muçi i -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T18:35 Göztepe karşısında hata yapmadı: Trabzonspor, 3 puanı Muçi i -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T19:00 Beşiktaş-Galatasaray derbisi: İlk yarı 1-1 sona erdi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -6931,7 +6993,16 @@
   "2026-11-30T23:47 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
   "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı"
+  "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
+  "2026-11-30T23:51 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-11-30T23:51 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-11-30T23:51 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-11-30T23:51 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
+  "2026-11-30T23:51 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
+  "2026-11-30T23:51 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
+  "2026-11-30T23:51 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
+  "2026-11-30T23:51 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
+  "2026-11-30T23:51 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
