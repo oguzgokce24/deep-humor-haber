@@ -2,102 +2,6 @@
  "seen": [
   {
    "fp": [
-    "adale",
-    "binle",
-    "ekmek",
-    "karta",
-    "karşı",
-    "mitin",
-    "yoksu",
-    "özgür"
-   ],
-   "tok": [
-    "adale",
-    "başak",
-    "başlı",
-    "binle",
-    "dan",
-    "demok",
-    "deste",
-    "durağ",
-    "düzen",
-    "ekmek",
-    "emper",
-    "fazla",
-    "insan",
-    "karta",
-    "karşı",
-    "kitle",
-    "marma",
-    "mesle",
-    "meyda",
-    "mitin",
-    "nda",
-    "parti",
-    "polit",
-    "savaş",
-    "sendi",
-    "siyas",
-    "sömür",
-    "topla",
-    "yaşam",
-    "yoksu",
-    "yolsu",
-    "çağrı",
-    "önces",
-    "örgüt",
-    "özgür"
-   ],
-   "at": "2026-11-29T10:53:58.173098+00:00"
-  },
-  {
-   "fp": [
-    "2026",
-    "3",
-    "ales",
-    "anaht",
-    "cevap",
-    "görün",
-    "kitap",
-    "soru",
-    "sorul",
-    "yayım",
-    "zaman",
-    "ösym"
-   ],
-   "tok": [
-    "adayl",
-    "ales",
-    "anaht",
-    "ardın",
-    "açıla",
-    "cevap",
-    "duyur",
-    "ekran",
-    "erişi",
-    "gerçe",
-    "görün",
-    "günü",
-    "kasım",
-    "kitap",
-    "nasıl",
-    "odakl",
-    "pazar",
-    "pdf",
-    "peki",
-    "sonuç",
-    "soru",
-    "sorul",
-    "sınav",
-    "tarih",
-    "yayım",
-    "zaman",
-    "ösym"
-   ],
-   "at": "2026-11-29T10:53:59.918560+00:00"
-  },
-  {
-   "fp": [
     "1",
     "136",
     "2",
@@ -4184,22 +4088,62 @@
     "şehit"
    ],
    "at": "2026-11-30T22:43:49.073880+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "adana",
+    "ağır",
+    "devri",
+    "motos",
+    "yaral",
+    "ölü"
+   ],
+   "tok": [
+    "abdül",
+    "adana",
+    "ambul",
+    "ağır",
+    "başla",
+    "bulva",
+    "ceyhu",
+    "devri",
+    "feci",
+    "geldi",
+    "genç",
+    "hasta",
+    "ilgil",
+    "ilçes",
+    "ise",
+    "kaldı",
+    "kazas",
+    "kazay",
+    "kemal",
+    "kontr",
+    "konum",
+    "meyda",
+    "motos",
+    "nda",
+    "nın",
+    "olay",
+    "orhan",
+    "saat",
+    "sarma",
+    "sürüc",
+    "sıral",
+    "turga",
+    "yaşın",
+    "yerin",
+    "yolcu",
+    "yüreğ",
+    "çıkan",
+    "çıkar",
+    "şehir"
+   ],
+   "at": "2026-11-30T22:56:14.977148+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1e6c2d472d",
-   "post_id": "529346797199852_1482509457322095",
-   "title": "4 katlı binada patlama: Çıkan yangın söndürüldü, 1 kişi yaralandı",
-   "at": "2026-11-27T18:36:54.588753+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul Küçükçekmece'de 4 katlı binanın bodrum katındaki dairede patlama oldu, ardından çıkan yangın söndürüldü.\n\n— Olay saat 18.00 sıralarında Mehmet Akif Mahallesi Karanfil Sokak'ta yaşandı.\n— Patlamanın nedeni henüz bilinmiyor. Olay yerine polis, sağlık ve itfaiye ekipleri sevk edildi.\n— Dairede bulunan 1 kişi yaralandı ve ambulansla hastaneye kaldırıldı.\n— Yanan daire ve içindeki eşyalar kullanılamaz hale geldi. Olayla ilgili inceleme başlatıldı.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-patlama-964684.html",
-    "CNN Türk: https://www.cnnturk.com/turkiye/istanbulda-4-katli-binada-patlama-vatandaslar-mahsur-kaldi-yarali-var-3498965",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/4-katli-binada-patlama-cikan-yangin-sonduruldu-1-kisi-yaralandi-2560028"
-   ]
-  },
   {
    "id": "38e79daf32",
    "post_id": "529346797199852_1482519747321066",
@@ -6767,6 +6711,20 @@
     "Sabah: https://www.sabah.com.tr/gundem/2026/11/30/abdde-kritik-f-35-gorusmesi-bakan-guler-pentagonda",
     "NTV: https://www.ntv.com.tr/turkiye/pentagonda-kritik-gorusme-gulerden-f-35-mesaji-1753348"
    ]
+  },
+  {
+   "id": "3481f2e8c3",
+   "post_id": "529346797199852_1485863423653365",
+   "title": "Adana'da motosiklet devrildi: 1 ölü, 1 ağır yaralı",
+   "at": "2026-11-30T22:56:14.977148+00:00",
+   "yazim": "claude",
+   "metin": "Adana'nın Yüreğir ilçesinde kontrolden çıkan motosiklet devrildi, sürücü hayatını kaybetti.\n\n— Kaza saat 22.30 sıralarında Orhan Kemal Bulvarı'nda meydana geldi. Sürücü 24 yaşındaki bir genç olay yerinde öldü.\n\n— Motosikletin yolcusu 19 yaşındaki bir genç ağır yaralandı ve ambulansla Adana Şehir Hastanesi'ne kaldırıldı.\n\n— Polis kazayla ilgili soruşturma başlattı.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/adanada-motosiklet-devrildi-1-olu-1-yarali-7711353",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/adana-da-motosiklet-devrildi-1-olu-1-agir-yarali-2560886",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/adanada-motosiklet-kazasi-1-olu-1-agir-yarali-4878241",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/adanada-motosiklet-devrildi-1-olu-1-yarali-7711353"
+   ]
   }
  ],
  "fails": {
@@ -6993,7 +6951,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127531848230133901",
+   "since_id": "2127536627354313079",
    "started": true
   },
   "ajansmuhbir1923": {
