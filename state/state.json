@@ -2,62 +2,6 @@
  "seen": [
   {
    "fp": [
-    "dışın",
-    "eğiti",
-    "kırım",
-    "pist",
-    "samsu",
-    "uçağı",
-    "uğrad"
-   ],
-   "tok": [
-    "almad",
-    "altya",
-    "ardın",
-    "arff",
-    "belir",
-    "bölge",
-    "diğer",
-    "durum",
-    "duyur",
-    "dışın",
-    "ekipl",
-    "eğiti",
-    "gitti",
-    "haval",
-    "henüz",
-    "hızla",
-    "iniş",
-    "iyi",
-    "kazan",
-    "kurtu",
-    "kırım",
-    "nda",
-    "neden",
-    "olayı",
-    "pilot",
-    "pist",
-    "pistt",
-    "samsu",
-    "sağlı",
-    "solo",
-    "sıras",
-    "ulaşt",
-    "uçağı",
-    "uçuş",
-    "uğrad",
-    "uğray",
-    "yapan",
-    "yara",
-    "çarşa",
-    "çıkar",
-    "çıktı",
-    "öğren"
-   ],
-   "at": "2026-11-28T13:16:38.489132+00:00"
-  },
-  {
-   "fp": [
     "4",
     "6",
     "alarm",
@@ -11220,14 +11164,12 @@
   "df8fe8f953": 1,
   "bda6318539": 1,
   "3ac009a79c": 1,
-  "e99b6200e8": 1,
+  "e99b6200e8": 2,
   "3192554090": 1,
-  "dcf563668c": 1
+  "dcf563668c": 2,
+  "5e7b7b4da7": 1
  },
  "fail_log": [
-  "2026-11-29T10:50 2026 ALES/3 soru kitapçığı ve cevap anahtarı ne zaman erişim -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:54 Yoksulluğa ve sömürüye karşı kitlesel miting: Binler Kartal  -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T10:54 Mersin'de 2,1 milyar liralık kokain bulundu -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:54 2026 ALES/3 soru kitapçığı ve cevap anahtarı ne zaman erişim -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:57 Mersin'de 2,1 milyar liralık kokain bulundu -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "2026-11-29T10:57 Kartal'da yürüyüşten birlikte mücadele çağrısı: Vergide adal -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
@@ -11264,7 +11206,10 @@
   "2026-11-29T18:51 Türk Polis Teşkilatı: \"Sadakatleri ve dostluklarıyla yüzyıll -> ValueError: yanıt okunamadı",
   "2026-11-30T01:16 MasterChef'te veda gecesi: Son 10 belli oldu! -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:16 ABD Başkanı Trump: (İspanya seçimleri hk.) \"Sanchez seçimi k -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T01:16 Heyelan panik yarattı: 5 katlı bina tahliye edildi -> RuntimeError: API: invalid x-api-key"
+  "2026-11-30T01:16 Heyelan panik yarattı: 5 katlı bina tahliye edildi -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:19 İspanya’da Franco sonrası bir ilk: Sağ blok Mecliste çoğunlu -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:19 MasterChef'te veda gecesi: Son 10 belli oldu! -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:19 Heyelan panik yarattı: 5 katlı bina tahliye edildi -> RuntimeError: API: invalid x-api-key"
  ],
  "x": {
   "bpthaber": {
