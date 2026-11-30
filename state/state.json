@@ -8711,6 +8711,52 @@
     "üzeri"
    ],
    "at": "2026-11-30T01:45:58.650644+00:00"
+  },
+  {
+   "fp": [
+    "bulga",
+    "eriyo",
+    "gece",
+    "muafi",
+    "sona",
+    "sınır",
+    "türki"
+   ],
+   "tok": [
+    "arka",
+    "bekle",
+    "bulga",
+    "bölge",
+    "denet",
+    "derle",
+    "derne",
+    "devre",
+    "elekt",
+    "eriyo",
+    "gece",
+    "geçiş",
+    "girme",
+    "icra",
+    "kalma",
+    "kolay",
+    "konun",
+    "konus",
+    "kurul",
+    "muafi",
+    "nakli",
+    "planı",
+    "sağla",
+    "schen",
+    "siste",
+    "sona",
+    "süres",
+    "sınır",
+    "tır",
+    "ulusl",
+    "yenid",
+    "üzeri"
+   ],
+   "at": "2026-11-30T01:49:15.063078+00:00"
   }
  ],
  "posted": [
@@ -11455,13 +11501,10 @@
   "3ac009a79c": 1,
   "3192554090": 1,
   "ed817d9e26": 2,
-  "02431d4edd": 2,
-  "b030427302": 1
+  "b030427302": 2,
+  "1a5e3d1231": 1
  },
  "fail_log": [
-  "2026-11-29T11:21 TCMB Başkanı Karahan: Enflasyondaki iyileşme öngördüğümüzden -> RuntimeError: API: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
-  "2026-11-29T16:03 Fenerbahçe tribünleri: \"Kahrolsun İsrail, Filistin'e özgürlü -> ValueError: yanıt okunamadı",
-  "2026-11-29T16:03 Fenerbahçe tribünleri: \"Kahrolsun İsrail, Filistin'e özgürlü -> ValueError: yanıt okunamadı",
   "2026-11-29T16:03 Fenerbahçe tribünleri: \"Kahrolsun İsrail, Filistin'e özgürlü -> ValueError: yanıt okunamadı",
   "2026-11-29T16:03 Fenerbahçe tribünleri: \"Gazze'nin acısı tüm dünyanın utancıd -> ValueError: yanıt okunamadı",
   "2026-11-29T16:03 Fenerbahçe tribünleri: \"Gazze'nin acısı tüm dünyanın utancıd -> ValueError: yanıt okunamadı",
@@ -11498,7 +11541,10 @@
   "2026-11-30T01:42 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:46 AKP’de seçim hesabı eski defterleri açtırdı -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:46 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
-  "2026-11-30T01:46 Gözler silah ruhsatı için verilen sağlık raporlarına çevrild -> RuntimeError: API: invalid x-api-key"
+  "2026-11-30T01:46 Gözler silah ruhsatı için verilen sağlık raporlarına çevrild -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:49 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:49 Gözler silah ruhsatı için verilen sağlık raporlarına çevrild -> RuntimeError: API: invalid x-api-key",
+  "2026-11-30T01:49 ‘Sağlıklı yaşamak ayrıcalık değil, herkesin hakkı olmalı’ -> RuntimeError: API: invalid x-api-key"
  ],
  "x": {
   "bpthaber": {
