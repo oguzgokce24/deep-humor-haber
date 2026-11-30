@@ -4336,20 +4336,57 @@
     "çanak"
    ],
    "at": "2026-11-30T22:18:35.731837+00:00"
+  },
+  {
+   "fp": [
+    "acı",
+    "beşik",
+    "geçir",
+    "hayat",
+    "kalp",
+    "kaybe",
+    "krizi",
+    "taraf"
+   ],
+   "tok": [
+    "acı",
+    "ailes",
+    "ardın",
+    "başsa",
+    "berab",
+    "beyaz",
+    "beşik",
+    "biten",
+    "derbi",
+    "diled",
+    "duyur",
+    "galat",
+    "hafta",
+    "kalp",
+    "krizi",
+    "kulüb",
+    "lig",
+    "maçı",
+    "maçın",
+    "olay",
+    "otopa",
+    "siyah",
+    "stady",
+    "süper",
+    "taraf",
+    "trend",
+    "tüpra",
+    "vefat",
+    "yaptı",
+    "yaşam",
+    "yaşan",
+    "yitir",
+    "önces"
+   ],
+   "at": "2026-11-30T22:31:13.234532+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7b55f1297c",
-   "post_id": "529346797199852_1482475333992174",
-   "title": "Fon vurgunu soruşturmasında bir tahliye daha: Prof. Dr. Ali Paslı serbest",
-   "at": "2026-11-27T17:55:14.494156+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'daki fon vurgunu soruşturmasında tutuklu bulunan Adil Katılım Bankası yöneticisi Prof. Dr. Ali Paslı tahliye edildi.\n\n— Paslı hakkında konutu terk etmeme ve yurt dışına çıkış yasağı uygulanmasına karar verildi.\n— Paslı, 11 Kasım'da tutuklanmıştı. 26 Kasım'da savcılığa üçüncü kez ifade vermesinin ardından tutukluluk durumu yeniden değerlendirildi.\n— Sulh ceza hâkimliği, delilleri karartma şüphesinin bulunmadığına dikkat çekti.\n— Aynı soruşturmada eski Aile ve Sosyal Politikalar Bakanı Fatma Betül Sayan Kaya da 24 Kasım'da sağlık sorunları gerekçesiyle ev hapsi şartıyla tahliye edilmişti.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/fon-vurgunu-sorusturmasinda-bir-tahliye-daha-prof-dr-ali-pasli-serbest-2086693"
-   ]
-  },
   {
    "id": "d84767c0cf",
    "post_id": "529346797199852_1482498967323144",
@@ -6917,6 +6954,19 @@
     "Sözcü: https://www.sozcu.com.tr/budo-sefer-iptalleri-30-kasim-2026-p385700",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/budo-nun-12-seferi-iptal-edildi-2560847"
    ]
+  },
+  {
+   "id": "f566ce1412",
+   "post_id": "529346797199852_1485847153654992",
+   "title": "Beşiktaş acı haberi duyurdu: Siyah-beyazlı taraftar hayatını kaybetti",
+   "at": "2026-11-30T22:31:13.234532+00:00",
+   "yazim": "claude",
+   "metin": "Beşiktaş taraftarı, Galatasaray derbisinden önce Tüpraş Stadyumu otoparkında kalp krizi geçirerek hayatını kaybetti.\n\n— Olay, derbinin 1-1 berabere biten Trendyol Süper Lig 13. hafta maçından önce yaşandı.\n— Beşiktaş Kulübü, taraftarın vefatını açıkladı ve ailesine başsağlığı diledi.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/besiktas-aci-haberi-duyurdu-siyah-beyazli-taraftar-hayatini-kaybetti-2560883",
+    "Karar: https://www.karar.com/spor-haberleri/derbiden-aci-haber-kalp-krizi-geciren-taraftar-hayatini-kaybetti-2087230",
+    "Sözcü Spor: https://www.sozcu.com.tr/besiktasgalatasaray-maci-oncesi-kalp-krizi-geciren-taraftardan-aci-haber-p385710"
+   ]
   }
  ],
  "fails": {
@@ -7099,7 +7149,6 @@
   "5e1b930d23": 1
  },
  "fail_log": [
-  "2026-11-30T01:49 Bulgaristan’ın Türkiye’ye sınır muafiyeti bu gece sona eriyo -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:49 Gözler silah ruhsatı için verilen sağlık raporlarına çevrild -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:49 ‘Sağlıklı yaşamak ayrıcalık değil, herkesin hakkı olmalı’ -> RuntimeError: API: invalid x-api-key",
   "2026-11-30T01:52 Fon skandalında iktidar halkı ikna edemedi: Halk isimleri is -> RuntimeError: API: invalid x-api-key",
@@ -7138,12 +7187,13 @@
   "2026-11-30T20:59 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T21:49 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T21:49 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
-  "2026-11-30T21:49 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı"
+  "2026-11-30T21:49 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
+  "2026-11-30T22:31 Beşiktaş acı haberi duyurdu: Siyah-beyazlı taraftar hayatını -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127522695071817910",
+   "since_id": "2127527802400579791",
    "started": true
   },
   "ajansmuhbir1923": {
