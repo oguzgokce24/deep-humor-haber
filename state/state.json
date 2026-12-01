@@ -4859,22 +4859,96 @@
     "yüzde"
    ],
    "at": "2026-12-01T01:41:01.850700+00:00"
+  },
+  {
+   "fp": [
+    "42",
+    "ayına",
+    "bakan",
+    "bin",
+    "etmiş",
+    "güler",
+    "güçha",
+    "işare",
+    "kasım",
+    "libre",
+    "motor",
+    "ses",
+    "test",
+    "yok"
+   ],
+   "tok": [
+    "adet",
+    "aynı",
+    "ayı",
+    "ayına",
+    "ayınd",
+    "basın",
+    "başla",
+    "belir",
+    "bin",
+    "bitme",
+    "duyur",
+    "dönem",
+    "düşün",
+    "edile",
+    "erdi",
+    "ererk",
+    "etmiş",
+    "gerçe",
+    "getir",
+    "gücü",
+    "gücün",
+    "güler",
+    "günde",
+    "güçha",
+    "güçlü",
+    "güçte",
+    "hafta",
+    "itiba",
+    "itki",
+    "işare",
+    "jet",
+    "kaan",
+    "kasım",
+    "konuy",
+    "libre",
+    "millî",
+    "motor",
+    "msb",
+    "nasıl",
+    "nered",
+    "nin",
+    "nun",
+    "ortad",
+    "rağme",
+    "savun",
+    "ses",
+    "sona",
+    "sorgu",
+    "söyle",
+    "tanıt",
+    "test",
+    "testi",
+    "testl",
+    "topla",
+    "turbo",
+    "tusaş",
+    "uçağı",
+    "yakın",
+    "yapıl",
+    "yaşar",
+    "yok",
+    "yolla",
+    "yılla",
+    "çalış",
+    "üretm",
+    "ürett"
+   ],
+   "at": "2026-12-01T01:54:02.009603+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "e926c238f2",
-   "post_id": "529346797199852_1482644663975241",
-   "title": "TCMB, bir ödeme kuruluşunun faaliyet iznini iptal etti",
-   "at": "2026-11-27T21:49:33.131047+00:00",
-   "yazim": "claude",
-   "metin": "Merkez Bankası, Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.'nin faaliyet iznini iptal etti.\n\n— Karar Resmi Gazete'de yayımlandı.\n\n— Şirkete 17 Ekim 2024'te verilen elektronik para kuruluşu izni, 6493 sayılı Kanun'un ilgili maddeleri uyarınca iptal edildi.\n\n— Böylece şirket, elektronik para kuruluşu olarak faaliyet gösteremeyecek.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-fintlixin-faaliyet-iznini-iptal-etti/4141068",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/tcmb-bir-odeme-kurulusunun-faaliyet-iznini-iptal-etti-2560078",
-    "Evrensel: https://www.evrensel.net/haber/6011538/merkez-bankasi-fintlix-in-faaliyet-iznini-iptal-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "69ba75fa6e",
    "post_id": "529346797199852_1482652673974440",
@@ -7426,6 +7500,17 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/aym-konkordato-surecinde-verilen-tedbir-kararlarina-karsi-kanun-yolu-yasagini-iptal-etti-konkordatoda-yargi-denetimi-2560812",
     "Yeni Şafak: https://www.yenisafak.com/gundem/konkordato-surecindeki-tedbire-yargi-yolu-4878267"
    ]
+  },
+  {
+   "id": "53592dc1e4",
+   "post_id": "529346797199852_1485974056975635",
+   "title": "Bakan Güler test için kasım ayına işaret etmişti: 42 bin librelik Güçhan motorundan ses yok",
+   "at": "2026-12-01T01:54:02.009603+00:00",
+   "yazim": "claude",
+   "metin": "Bakan Güler'in kasımda test edileceğini söylediği Güçhan jet motorunun testi, kasım ayı bitmesine rağmen yapılmadı.\n\n— Millî Savunma Bakanı Yaşar Güler, F-35 motoruna yakın güçte tanıtılan Güçhan Turbofan Jet Motoru'nun testlerinin kasım ayından itibaren başlayacağını açıklamıştı.\n\n— Motorun 42 bin librelik itki gücü ürettiği belirtilmişti. Bu, F-35'in 43 bin librelik gücüne çok yakın.\n\n— Kasım ayı sona erdi ama ortada bir test yok. MSB de ne haftalık basın toplantılarında ne de başka bir yolla konuyu gündeme getirdi.\n\nAynı dönemde TUSAŞ'ın KAAN uçağı için 35 bin librelik motor üretmeye yıllardır çalıştığı düşünülürse, MSB'nin 6 adet 42 bin librelik motoru nasıl ürettiği de sorgulanıyordu.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/bakan-guler-test-icin-kasim-ayina-isaret-etmisti-42-bin-librelik-guchan-motorundan-ses-yok-2560808"
+   ]
   }
  ],
  "fails": {
@@ -7606,13 +7691,10 @@
   "327453a7b9": 1,
   "318d8e4292": 2,
   "de0ec3a985": 1,
-  "903ab18d7c": 1,
+  "903ab18d7c": 2,
   "f751fc9228": 1
  },
  "fail_log": [
-  "2026-11-30T23:47 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T23:47 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T23:47 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T23:47 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T23:47 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
@@ -7649,7 +7731,10 @@
   "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
   "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı"
+  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
