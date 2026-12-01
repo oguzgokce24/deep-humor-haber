@@ -9712,20 +9712,57 @@
     "çekme"
    ],
    "at": "2026-12-01T20:33:06.541851+00:00"
+  },
+  {
+   "fp": [
+    "den",
+    "ece",
+    "etmiy",
+    "gözal",
+    "hiçbi",
+    "ilişk",
+    "kabul",
+    "suçla",
+    "sürec",
+    "üner"
+   ],
+   "tok": [
+    "aldığ",
+    "ardın",
+    "belge",
+    "belir",
+    "bilgi",
+    "dair",
+    "den",
+    "ece",
+    "elden",
+    "etmed",
+    "etmiy",
+    "günlü",
+    "hiçbi",
+    "ifade",
+    "ilişk",
+    "kabul",
+    "kayna",
+    "kendi",
+    "maaşı",
+    "olmad",
+    "sunuc",
+    "suçla",
+    "söyle",
+    "sözle",
+    "sürec",
+    "telif",
+    "yapan",
+    "yer",
+    "yönel",
+    "ücret",
+    "üner"
+   ],
+   "at": "2026-12-01T20:46:05.490640+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b8e4bcb62f",
-   "post_id": "529346797199852_1483585580547816",
-   "title": "Prof. Dr. Orhan Şen açıkladı: İstanbul’a kar yağacak mı?",
-   "at": "2026-11-28T18:53:15.990546+00:00",
-   "yazim": "claude",
-   "metin": "Prof. Dr. Orhan Şen, İstanbul'a kar yağıp yağmayacağını anlattı:\n\n“Bu sefer İstanbul’da görmeyeceğiz çünkü İstanbul’da sıcaklık 8 derecenin altına düşmüyor.”\n\n— Balkanlar ve kuzeyden gelen soğuk hava pazartesi ve salı günlerinden itibaren Türkiye'yi etkisi altına alacak.\n— Güneydoğu Anadolu ve Akdeniz dışında kalan bölgelerde sıcaklıklar 8-9 derece düşecek.\n— Kar yağışı pazar gecesi Trakya'da başlayıp Çatalca'ya kadar ulaşacak.\n— Soğuk hava önümüzdeki cuma gününe kadar sürecek.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/prof-dr-orhan-sen-acikladi-istanbula-kar-yagacak-mi-2086864"
-   ]
-  },
   {
    "id": "98cf824163",
    "post_id": "529346797199852_1483594883880219",
@@ -12347,6 +12384,17 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/spk-26-fonu-yeniden-alim-ve-satima-acti-2561234",
     "BirGün: https://www.birgun.net/haber/spk-26-yatirim-fonunun-yeniden-alim-ve-satima-acildigini-duyurdu-749572"
    ]
+  },
+  {
+   "id": "0d84c3ee7a",
+   "post_id": "529346797199852_1486879663551741",
+   "title": "Ece Üner'den gözaltı sürecine ilişkin açıklama: Hiçbir suçlamayı kabul etmiyorum",
+   "at": "2026-12-01T20:46:05.490640+00:00",
+   "yazim": "claude",
+   "metin": "Sunucu Ece Üner, dört günlük gözaltı sürecinin ardından kendisine yöneltilen suçlamaları kabul etmediğini söyledi.\n\nÜner, maaşının kaynağına dair bir bilgisi olmadığını belirtti. Elden aldığı telif ücretinin sözleşmesinde yer aldığını ve belgeli olduğunu ifade etti.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/ece-uner-den-gozalti-surecine-iliskin-aciklama-hicbir-suclamayi-kabul-etmiyorum-749566"
+   ]
   }
  ],
  "fails": {
@@ -12542,15 +12590,10 @@
   "35703a55f2": 1,
   "a68f6c88c3": 1,
   "a8791b477f": 1,
-  "08d5a51c80": 1
+  "08d5a51c80": 2,
+  "81fe1ea3d5": 1
  },
  "fail_log": [
-  "2026-12-01T15:31 KKTC'deki gemi faciasında hayatını kaybetti! Baba şüphelendi -> ValueError: cümle yarım kalmış: '— Genç,'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T16:35 Ankara'da 'kaçak botoks ürünü' operasyonunda 43 zanlı gözalt -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T17:26 ’Çingeneler sizi’ diyen tekstil patronu adli kontrol şartıyl -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
-  "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
-  "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
   "2026-12-01T17:52 Bakan Çiftçi'den Yunanistan'a 'siyah maskeliler' uyarısı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T17:52 Bakan Çiftçi'den Yunanistan'a 'siyah maskeliler' uyarısı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T18:18 HBO duyurdu: Harry Potter dizisinin ilk iki bölümü aynı gün  -> ValueError: yanıt okunamadı",
@@ -12584,7 +12627,13 @@
   "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
   "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
   "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı"
+  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:46 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:46 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-01T20:46 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
