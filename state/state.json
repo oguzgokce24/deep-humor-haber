@@ -6173,20 +6173,72 @@
     "çalış"
    ],
    "at": "2026-12-01T06:25:11.276015+00:00"
+  },
+  {
+   "fp": [
+    "değiş",
+    "fener",
+    "kadro",
+    "karar",
+    "uefa"
+   ],
+   "tok": [
+    "ake",
+    "aldı",
+    "antre",
+    "ara",
+    "ardın",
+    "asens",
+    "atlat",
+    "başak",
+    "başla",
+    "den",
+    "değiş",
+    "erzur",
+    "fazla",
+    "fener",
+    "forma",
+    "giyec",
+    "günde",
+    "hafta",
+    "hazır",
+    "jayde",
+    "kadro",
+    "kalan",
+    "karşı",
+    "kriti",
+    "laciv",
+    "lask",
+    "lig",
+    "linz",
+    "liste",
+    "maçta",
+    "maçın",
+    "mağlu",
+    "natha",
+    "nin",
+    "nun",
+    "ooste",
+    "oyunc",
+    "sahad",
+    "sahas",
+    "sakat",
+    "sarı",
+    "süper",
+    "süren",
+    "uefa",
+    "ver",
+    "verme",
+    "yenil",
+    "yer",
+    "yerin",
+    "çalış",
+    "çıkar"
+   ],
+   "at": "2026-12-01T06:38:02.423136+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "203752fe07",
-   "post_id": "529346797199852_1482859127287128",
-   "title": "Koruyucu sağlığa değil şirketlere pay",
-   "at": "2026-11-28T03:28:41.601571+00:00",
-   "yazim": "claude",
-   "metin": "2027 sağlık bütçesinde koruyucu hekimlik geri planda kalırken tedavi hizmetleri ve şirket ödemeleri öne çıkıyor.\n\n— Kamu-özel işbirliğiyle işletilen 18 şehir hastanesine kira ve hizmet alımı adıyla 160,6 milyar lira aktarılması planlanıyor.\n— Uzmanlar, sağlıkta piyasalaşma ve taşeronlaşmanın derinleştiğine dikkat çekiyor.\n— Uzmanlara göre çözüm: “Çözüm ücretsiz, eşit ve kamucu bir sağlık sistemi.”",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/koruyucu-sagliga-degil-sirketlere-pay-748865"
-   ]
-  },
   {
    "id": "2d01882cc0",
    "post_id": "529346797199852_1482868383952869",
@@ -8734,6 +8786,19 @@
     "Yeni Şafak: https://www.yenisafak.com/video/gundem/diyarbakirda-tefecilik-operasyonu-4-kisi-tutuklandi-4878314",
     "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/diyarbakirda-tefecilik-operasyonu-4-supheli-tutuklandi-diyarbakir-haberleri-4878302"
    ]
+  },
+  {
+   "id": "d24b1ed918",
+   "post_id": "529346797199852_1486178783621829",
+   "title": "Fenerbahçe'de kritik karar: UEFA listesi değişiyor",
+   "at": "2026-12-01T06:38:02.423136+00:00",
+   "yazim": "claude",
+   "metin": "Fenerbahçe'de UEFA listesi değişiyor: sakatlığını atlatan Oosterwolde ve Nathan Ake antrenmanda yer aldı.\n\n— Oosterwolde, Erzurumspor FK maçının ardından LASK Linz karşılaşmasında forma giyeceğini açıkladı.\n— Fenerbahçe, Süper Lig'in 13. haftasında sahasında Erzurumspor FK'yi mağlup etti.\n— Sarı-lacivertliler ara vermeden Başakşehir maçının hazırlıklarına başladı.\n— Son maçta ilk 11'de başlayan ve en az 60 dakika sahada kalan oyuncular yenileme çalışması yaptı.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/spor/futbol/fenerbahceden-uefa-kadrosunda-degisiklik-3499746",
+    "Sözcü Spor: https://www.sozcu.com.tr/fenerbahcede-kritik-karar-uefa-listesi-degisiyor-p385754",
+    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/sporarena/fenerbahcede-karar-kadrodan-cikariliyor-43396818"
+   ]
   }
  ],
  "fails": {
@@ -8927,8 +8992,6 @@
   "925ebe5e25": 1
  },
  "fail_log": [
-  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
-  "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
@@ -8966,7 +9029,9 @@
   "2026-12-01T06:25 Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan e -> ValueError: yanıt okunamadı",
   "2026-12-01T06:25 Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan e -> ValueError: yanıt okunamadı",
   "2026-12-01T06:25 Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan e -> ValueError: yanıt okunamadı",
-  "2026-12-01T06:25 Su dolu kuyuya düşen 4 yaşındaki Nefes’in beyin ölümü gerçek -> ValueError: yanıt okunamadı"
+  "2026-12-01T06:25 Su dolu kuyuya düşen 4 yaşındaki Nefes’in beyin ölümü gerçek -> ValueError: yanıt okunamadı",
+  "2026-12-01T06:38 Fenerbahçe'de kritik karar: UEFA listesi değişiyor -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-01T06:38 Fenerbahçe'de kritik karar: UEFA listesi değişiyor -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
