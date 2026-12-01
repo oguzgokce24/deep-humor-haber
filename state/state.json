@@ -2,64 +2,6 @@
  "seen": [
   {
    "fp": [
-    "8",
-    "adapa",
-    "bıçak",
-    "kavga",
-    "kişi",
-    "nda",
-    "yaral"
-   ],
-   "tok": [
-    "adapa",
-    "alanı",
-    "altın",
-    "alınd",
-    "arası",
-    "başla",
-    "bitti",
-    "bıçak",
-    "darp",
-    "değil",
-    "durum",
-    "dönüş",
-    "ekipl",
-    "grup",
-    "hasta",
-    "henüz",
-    "ilgil",
-    "ilçes",
-    "iyi",
-    "kaldı",
-    "kanlı",
-    "kavga",
-    "kısa",
-    "mahal",
-    "nda",
-    "ndeki",
-    "neden",
-    "nın",
-    "olay",
-    "olayl",
-    "pazar",
-    "sakar",
-    "sağlı",
-    "sevk",
-    "silah",
-    "sonuc",
-    "süred",
-    "tartı",
-    "tedav",
-    "yerin",
-    "çevre",
-    "çıkan",
-    "öğren",
-    "şeker"
-   ],
-   "at": "2026-11-29T19:29:01.529874+00:00"
-  },
-  {
-   "fp": [
     "30",
     "gözle",
     "istan",
@@ -6300,20 +6242,64 @@
     "şoför"
    ],
    "at": "2026-12-01T07:28:33.645337+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "6",
+    "ankar",
+    "ağır",
+    "hafif",
+    "minib",
+    "otomo",
+    "servi",
+    "ticar",
+    "yaral",
+    "çarpı"
+   ],
+   "tok": [
+    "ardın",
+    "ağır",
+    "başla",
+    "birin",
+    "bulun",
+    "devle",
+    "diyal",
+    "durum",
+    "feci",
+    "hafif",
+    "halin",
+    "hasta",
+    "ilçes",
+    "incel",
+    "kaldı",
+    "kavşa",
+    "kazan",
+    "minib",
+    "müdah",
+    "neden",
+    "nın",
+    "otomo",
+    "park",
+    "saat",
+    "sabah",
+    "servi",
+    "siliv",
+    "sürüc",
+    "sıral",
+    "taşıy",
+    "ticar",
+    "yandı",
+    "yolcu",
+    "çarpı",
+    "çubuk",
+    "önünd",
+    "öğren"
+   ],
+   "at": "2026-12-01T07:41:03.073536+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "4b067afc12",
-   "post_id": "529346797199852_1482907913948916",
-   "title": "Sınır Tanımayan Doktorlar: İsrail'in Gazze'de kliniğimize düzenlediği saldırıda 2 çalışanımız hayatını kaybetti",
-   "at": "2026-11-28T04:36:21.162086+00:00",
-   "yazim": "claude",
-   "metin": "İsrail ordusunun Gazze'de Sınır Tanımayan Doktorlar (MSF) kliniğine düzenlediği saldırıda 2 kişi hayatını kaybetti.\n\n— Saldırı ateşkese rağmen gerçekleşti. Ateşkes 10 Ekim 2025'te yürürlüğe girmişti.\n— Ölenler MSF'de bekçi olarak çalışan iki kişi. Örgütün Gazze'de öldürdüğü çalışan sayısı 17'ye çıktı.\n— MSF, \"Bu, doğrudan Sınır Tanımayan Doktorlara yönelik bir saldırıdır.\" dedi.\n— İsrail ordusu saldırıyı kabul etti. Öldürülenlerin \"MSF için çalışan Hamas mensupları olduğunu\" öne sürdü.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011543/sinir-tanimayan-doktorlar-israil-in-gazze-de-klinigimize-duzenledigi-saldirida-2-calisanimiz-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "5a111ea539",
    "post_id": "529346797199852_1482916837281357",
@@ -8870,6 +8856,22 @@
     "Habertürk: https://www.haberturk.com/gundem/son-dakika-haberleri-sakiz-kazasi-oksuruk-krizine-girdi-21-kisi-olumden-dondu-3931401",
     "Karar: https://www.karar.com/guncel-haberler/sakiz-cigneyen-otobus-soforu-oksuruk-krizine-girdi-21-kisi-olumden-dondu-2087277",
     "BPT (X): https://x.com/bpthaber/status/2127666002485772710"
+   ]
+  },
+  {
+   "id": "0537e70c52",
+   "post_id": "529346797199852_1486222173617490",
+   "title": "Ankara'da servis minibüsü ile hafif ticari araç çarpıştı: 1'i ağır, 6 yaralı",
+   "at": "2026-12-01T07:41:03.073536+00:00",
+   "yazim": "claude",
+   "metin": "Ankara'nın Çubuk ilçesinde diyaliz hastalarını taşıyan servis minibüsü ile hafif ticari araç çarpıştı, 1'i ağır 6 kişi yaralandı.\n\nKaza sabah saat 07.00 sıralarında Çubuk Devlet Hastanesi önündeki kavşakta oldu.\n\n— Çarpışan araçların sürücüleri ile minibüsteki dört yolcu yaralandı.\n— Yaralılar ilk müdahalenin ardından hastaneye kaldırıldı.\n— Yaralılardan birinin durumunun ağır olduğu öğrenildi.\n— Polis, kazanın nedenini incelemeye başladı.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/ankarada-servis-araci-otomobille-carpisti-6-yarali-964989.html",
+    "Sözcü: https://www.sozcu.com.tr/ankara-da-diyaliz-hastalarini-tasiyan-servis-minibusu-kaza-yapti-1-i-agir-6-yarali-p385783",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ankara-da-feci-kaza-servis-minibusu-ile-hafif-ticari-arac-carpisti-1-i-agir-6-yarali-2560913",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/silivride-park-halindeki-hafif-ticari-arac-yandi-istanbul-silivri-selimpasa-haberleri-4878299",
+    "Evrensel: https://www.evrensel.net/haber/6011934/hasta-tasiyan-servis-minibusu-ile-hafif-ticari-arac-carpisti-1-i-agir-6-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "BirGün: https://www.birgun.net/haber/ankara-da-servis-minibusu-ile-hafif-ticari-arac-carpisti-1-i-agir-6-yarali-749384"
    ]
   }
  ],
