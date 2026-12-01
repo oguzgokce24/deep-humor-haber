@@ -5899,20 +5899,75 @@
     "ıban"
    ],
    "at": "2026-12-01T05:34:05.646940+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "bin",
+    "ceza",
+    "kavga",
+    "lira",
+    "sürüc",
+    "trafi"
+   ],
+   "tok": [
+    "adliy",
+    "başla",
+    "belge",
+    "beyko",
+    "bin",
+    "birbi",
+    "birin",
+    "bulun",
+    "büyüy",
+    "bırak",
+    "cadde",
+    "ceza",
+    "cezas",
+    "daimi",
+    "diğer",
+    "edere",
+    "edile",
+    "fizik",
+    "görün",
+    "gün",
+    "idari",
+    "ikisi",
+    "inere",
+    "inip",
+    "iptal",
+    "kaste",
+    "kasım",
+    "kavga",
+    "kimli",
+    "konul",
+    "kulla",
+    "medya",
+    "men",
+    "olay",
+    "otomo",
+    "para",
+    "serbe",
+    "sevk",
+    "sosya",
+    "suçun",
+    "sözlü",
+    "sürüc",
+    "tartı",
+    "tespi",
+    "topla",
+    "trafi",
+    "uygul",
+    "veril",
+    "yayıl",
+    "yaşan",
+    "yoğun",
+    "çalış"
+   ],
+   "at": "2026-12-01T05:46:55.957029+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "5a2a00a13a",
-   "post_id": "529346797199852_1482821710624203",
-   "title": "YENİ Parti'den 'adaylık' yorumu: Tek ve ortak hedef iktidar",
-   "at": "2026-11-28T02:33:52.409133+00:00",
-   "yazim": "claude",
-   "metin": "YENİ Parti'den İmamoğlu'nun siyasi yasağının ardından adaylık tartışmasına yanıt:\n\nYENİ Parti kurmayları:\n\n“Tek odağımız iktidar. Adaylık tartışmasıyla zam kaybetmeyecek, tüm kadrolarımızla birlikte inançla sandığa yürüyeceğiz.”\n\n— Parti, adaylık tartışmasını \"iktidarın ihtiyacı olan tartışma\" olarak nitelendirdi.\n\n— İmamoğlu'nun \"Önemli olan adaylık değil, Türkiye'nin geleceği için beslenen hayaldir\" sözlerinin altını çizdiler.\n\n— Kurmaylara göre hedef, bu hayali gerçekleştirmek için \"sahaya inmek\".",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/yeni-parti-den-adaylik-yorumu-tek-ve-ortak-hedef-iktidar-748880"
-   ]
-  },
   {
    "id": "154f93be9f",
    "post_id": "529346797199852_1482830430623331",
@@ -8449,6 +8504,18 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/tapuda-guvenli-odeme-sistemi-bugun-zorunlu-oluyor-4878292",
     "Karar: https://www.karar.com/ekonomi-haberleri/tasinmaz-satislarinda-yeni-donem-tapuda-guvenli-odeme-sistemi-basladi-2087248"
    ]
+  },
+  {
+   "id": "7b8289fade",
+   "post_id": "529346797199852_1486142790292095",
+   "title": "Beykoz'da trafik kavgası: İki sürücüye 180'er bin lira ceza",
+   "at": "2026-12-01T05:46:55.957029+00:00",
+   "yazim": "claude",
+   "metin": "Beykoz'da trafikte tartışan iki sürücü araçlarından inip kavga etti, ikisine de 180'er bin lira ceza verildi.\n\n— Olay, 27 Kasım'da yoğun trafikli bir caddede yaşandı. Sözlü tartışma büyüyünce sürücüler birbirine fiziksel saldırıda bulundu.\n— Sosyal medyada yayılan görüntüler üzerine çalışma başlatan polis, iki sürücüyü kimliklerini tespit ederek yakaladı.\n— Sürücülerden birinin belgesi daimi olarak iptal edildi, diğerinin belgesine 60 gün el konuldu.\n— İki sürücünün kullandığı araçlar da 60 gün trafikten men edildi.\n— Kasten yaralama suçundan adliyeye sevk edilen şüpheliler serbest bırakıldı.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/trafikte-kavga-eden-iki-surucuye-360-bin-lira-ceza-964952.html",
+    "Sözcü: https://www.sozcu.com.tr/beykozda-trafik-kavgasi-iki-surucuye-180er-bin-lira-ceza-p385744"
+   ]
   }
  ],
  "fails": {
@@ -8634,16 +8701,11 @@
   "a223c033e9": 2,
   "067184cdfc": 2,
   "3b4a8fdc49": 2,
-  "49a968ce25": 1,
-  "8875ee02c0": 1
+  "49a968ce25": 2,
+  "8875ee02c0": 1,
+  "24ef855040": 1
  },
  "fail_log": [
-  "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
@@ -8677,12 +8739,18 @@
   "2026-12-01T05:21 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:21 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:21 7 aylık bekleyiş sona erdi: Doğu Karadeniz’in 15 milyon yıll -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-01T05:21 7 aylık bekleyiş sona erdi: Doğu Karadeniz’in 15 milyon yıll -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-01T05:21 7 aylık bekleyiş sona erdi: Doğu Karadeniz’in 15 milyon yıll -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-01T05:47 📍 Rusya'da kış. ❄️ -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:47 📍 Rusya'da kış. ❄️ -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:47 📍 Rusya'da kış. ❄️ -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127637077743554766",
+   "since_id": "2127638072078876799",
    "started": true
   },
   "ajansmuhbir1923": {
