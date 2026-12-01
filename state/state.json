@@ -5012,21 +5012,80 @@
     "ülke"
    ],
    "at": "2026-12-01T02:06:39.323503+00:00"
+  },
+  {
+   "fp": [
+    "adeta",
+    "aliağ",
+    "ardın",
+    "den",
+    "facia",
+    "habaş",
+    "isig",
+    "işçi",
+    "mezar",
+    "rapor"
+   ],
+   "tok": [
+    "adeta",
+    "aldı",
+    "aliağ",
+    "ardın",
+    "bulun",
+    "bölge",
+    "cinay",
+    "demir",
+    "den",
+    "dikka",
+    "dörtt",
+    "fabri",
+    "facia",
+    "gemi",
+    "gerçe",
+    "göre",
+    "habaş",
+    "hazır",
+    "hiçbi",
+    "ilçed",
+    "ilçes",
+    "isig",
+    "izmir",
+    "işkol",
+    "işlet",
+    "işçi",
+    "işçin",
+    "kimya",
+    "mecli",
+    "metal",
+    "mezar",
+    "nda",
+    "ndaki",
+    "ndeki",
+    "nin",
+    "patla",
+    "rapor",
+    "sayı",
+    "sendi",
+    "söküm",
+    "ten",
+    "yakla",
+    "yana",
+    "yaşam",
+    "yaşan",
+    "yer",
+    "yitir",
+    "çekiy",
+    "çelik",
+    "ölmes",
+    "ölüml",
+    "örgüt",
+    "üçü",
+    "üçünü"
+   ],
+   "at": "2026-12-01T02:19:21.628844+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "41f7d1f722",
-   "post_id": "529346797199852_1482660150640359",
-   "title": "Teknoloji devleri mahkemelik oldu: OpenAI’dan Apple’a karşı dava",
-   "at": "2026-11-27T22:14:50.178070+00:00",
-   "yazim": "claude",
-   "metin": "OpenAI, Apple'a karşı California'da karşı dava açtı; iki şirket arasındaki ticari sır kavgası mahkemeye taşındı.\n\nOpenAI, Apple'ın ortak donanım tedarikçilerini kendileriyle çalışmamaları için baskı altına aldığını ileri sürdü.\n\n— Dava dilekçesinde Apple'ın, geniş kapsamlı istihdam kısıtlamalarıyla OpenAI'ın yetenekli mühendislere ulaşmasını engellemeye çalıştığı da iddia ediliyor.\n— OpenAI, Apple'ın bu gücünü rakipleri piyasa dışında bırakmak için hukuka aykırı biçimde kullandığını savunuyor.\n— Apple, 10 Temmuz'da iki eski çalışanı ve OpenAI'ı, şirketin ticari sırlarını kullanmakla suçlayarak dava açmıştı. Bu dava, OpenAI'ın karşı davasının çıkış noktası oldu.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/ekonomi/openai-apple-a-karsi-dava-acti-3930740",
-    "Karar: https://www.karar.com/teknoloji-haberleri/teknoloji-devleri-mahkemelik-oldu-openaidan-applea-karsi-dava-2086710"
-   ]
-  },
   {
    "id": "f7f9a69942",
    "post_id": "529346797199852_1482670687305972",
@@ -7574,6 +7633,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/franco-nun-ruhu-dondu-ispanya-da-sandiktan-sag-ittifak-cikti-749346"
    ]
+  },
+  {
+   "id": "dba38a89bf",
+   "post_id": "529346797199852_1485994906973550",
+   "title": "Adeta işçi mezarlığı: HABAŞ faciasının ardından İSİG'den Aliağa raporu",
+   "at": "2026-12-01T02:19:21.628844+00:00",
+   "yazim": "claude",
+   "metin": "İzmir'in Aliağa ilçesinde 2013'ten bu yana en az 154 işçi iş cinayetlerinde hayatını kaybetti.\n\nBu sayı, HABAŞ Demir Çelik Fabrikası'ndaki patlamada 19 işçinin ölmesinin ardından İSİG Meclisi'nin hazırladığı raporda yer aldı.\n\n— Ölümlerin yaklaşık dörtte üçü metal, gemi ve kimya işkollarında yaşandı.\n— Rapor, Gemi Söküm Bölgesi'ndeki 22 işletmenin hiçbirinde örgütlü sendika bulunmadığına dikkat çekiyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/adeta-isci-mezarligi-habas-faciasinin-ardindan-isig-den-aliaga-raporu-749337"
+   ]
   }
  ],
  "fails": {
@@ -7755,12 +7825,10 @@
   "318d8e4292": 2,
   "de0ec3a985": 1,
   "903ab18d7c": 2,
-  "f751fc9228": 1
+  "f751fc9228": 1,
+  "6d4d0acce5": 1
  },
  "fail_log": [
-  "2026-11-30T23:47 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:47 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
   "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
   "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
   "2026-11-30T23:51 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -7797,7 +7865,10 @@
   "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
   "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı"
+  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
