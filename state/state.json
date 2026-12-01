@@ -7581,22 +7581,80 @@
     "şirke"
    ],
    "at": "2026-12-01T11:42:31.397201+00:00"
+  },
+  {
+   "fp": [
+    "altın",
+    "batı",
+    "filis",
+    "israi",
+    "işgal",
+    "kilis",
+    "şeria"
+   ],
+   "tok": [
+    "abd",
+    "abud",
+    "aldı",
+    "aldıl",
+    "altın",
+    "ateşe",
+    "avust",
+    "batı",
+    "başla",
+    "birka",
+    "bulun",
+    "büyük",
+    "daki",
+    "dille",
+    "dini",
+    "duvar",
+    "eisen",
+    "faali",
+    "filis",
+    "gerçe",
+    "giriş",
+    "gün",
+    "hedef",
+    "hucka",
+    "ibran",
+    "ingil",
+    "israi",
+    "işgal",
+    "kez",
+    "kilis",
+    "kunda",
+    "köyün",
+    "kınad",
+    "latin",
+    "lider",
+    "manas",
+    "mike",
+    "nin",
+    "nın",
+    "ordus",
+    "otomo",
+    "oynay",
+    "rahib",
+    "rol",
+    "savaş",
+    "sert",
+    "sloga",
+    "taybe",
+    "tepki",
+    "uygul",
+    "verdi",
+    "yalnı",
+    "yaptı",
+    "yazıl",
+    "yerle",
+    "şeria",
+    "şirke"
+   ],
+   "at": "2026-12-01T11:55:19.436752+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "65d1b57017",
-   "post_id": "529346797199852_1483113773928330",
-   "title": "Ay yüzeyinin 100 metre altında dört dev yeraltı tüneli adayı tespit edildi",
-   "at": "2026-11-28T09:33:21.611536+00:00",
-   "yazim": "claude",
-   "metin": "Ay'ın yüzeyinin yaklaşık 100 metre altında, genişliği bir kilometreyi geçebilen dört dev yeraltı tüneli adayı bulundu.\n\n— Bilim insanları, Ay'ın kütle çekimindeki küçük değişimleri inceleyerek bu boşlukların izini sürdü.\n— Çalışmayı Illinois Chicago Üniversitesi'nden Juan Losarcos ve Andrew Dombard yürüttü ve sonuçlar Icarus dergisinde yayımlandı.\n— Bu yapıların astronotları radyasyondan ve aşırı sıcaklık farklarından koruyabileceği belirtiliyor.\n— Kesin varlıklarının doğrulanması için radar gözlemleri gerekiyor, çünkü kütle çekimi farkları yeraltındaki kaya yoğunluğundan da kaynaklanabiliyor.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/dunya/ay-yuzeyinin-altinda-devasa-yeralti-tunelleri-tespit-edildi-964726.html",
-    "CNN Türk: https://www.cnnturk.com/dunya/ay-yuzeyinin-altinda-devasa-yeralti-tunelleri-tespit-edildi-3499095",
-    "Karar: https://www.karar.com/teknoloji-haberleri/ay-yuzeyinin-100-metre-altinda-dort-dev-yeralti-tuneli-adayi-tespit-2086761"
-   ]
-  },
   {
    "id": "dd9e589d2e",
    "post_id": "529346797199852_1483123143927393",
@@ -10188,6 +10246,20 @@
     "CNN Türk: https://www.cnnturk.com/video/dunya/estonyadan-rusya-hamlesi-sinir-kapilari-6-ay-boyunca-kapatildi-3500010",
     "Habertürk: https://www.haberturk.com/dunya/estonya-rusya-ile-sinir-kapilarini-kapatti-3931470"
    ]
+  },
+  {
+   "id": "b48db926b2",
+   "post_id": "529346797199852_1486413006931740",
+   "title": "İsrailli yerleşimciler, işgal altındaki Batı Şeria'da kiliseleri ve rahibin aracını ateşe verdi",
+   "at": "2026-12-01T11:55:19.436752+00:00",
+   "yazim": "claude",
+   "metin": "İsrailli yerleşimciler, Batı Şeria'daki Taybeh köyünde bir kiliseyi ateşe verdi.\n\n— Abud köyündeki Latin Manastırı Kilisesi'ne de kundaklama girişiminde bulunuldu.\n\n— Kilisenin duvarlarına İbranice \"Dini Savaş\" sloganları yazıldı.\n\n— İsrail polisi her iki saldırı için soruşturma başlattı.\n\n— ABD'nin İsrail Büyükelçisi Mike Huckabee, saldırıları sert bir dille kınadı.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-24-filistinliyi-gozaltina-aldi/4143902",
+    "Euronews: https://tr.euronews.com/2026/12/01/israilli-yerlesimciler-isgal-altindaki-bati-seriada-kiliseleri-ve-rahibin-aracini-atese-ve",
+    "CNN Türk: https://www.cnnturk.com/video/dunya/bati-seriada-bu-kez-kiliseleri-hedef-aldilar-3499955",
+    "Evrensel: https://www.evrensel.net/haber/6012012/eisenkot-ve-filistinli-liderlerden-bati-seria-daki-kilise-saldirilarina-tepki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   ]
   }
  ],
  "fails": {
@@ -10382,7 +10454,6 @@
   "9f533bf8ea": 1
  },
  "fail_log": [
-  "2026-12-01T05:04 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:17 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:17 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:17 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
@@ -10421,7 +10492,8 @@
   "2026-12-01T10:00 Yıllara göre asgari ücret: Geçmiş yıllarda asgari ücret ne k -> ValueError: yanıt okunamadı",
   "2026-12-01T10:00 Yıllara göre asgari ücret: Geçmiş yıllarda asgari ücret ne k -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T10:26 Beyaz Saray'da 'America in Bloom' Noel süslemeleri: Melania  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T10:51 Yeni düzenleme yolda: 'Yeni nesil suç örgütlerine terör infa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-01T10:51 Yeni düzenleme yolda: 'Yeni nesil suç örgütlerine terör infa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-01T11:55 İsrailli yerleşimciler, işgal altındaki Batı Şeria'da kilise -> ValueError: cümle yarım kalmış: 'Taybeh'teki Melkit'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
