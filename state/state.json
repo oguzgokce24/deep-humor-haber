@@ -5492,20 +5492,68 @@
     "öngör"
    ],
    "at": "2026-12-01T04:26:21.701765+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "4",
+    "blokt",
+    "iskel",
+    "işçi",
+    "kalan",
+    "kurta",
+    "mahsu",
+    "mersi"
+   ],
+   "tok": [
+    "arıza",
+    "bildi",
+    "blokt",
+    "bloğu",
+    "cephe",
+    "durum",
+    "dış",
+    "ekipl",
+    "elekt",
+    "erdem",
+    "gelen",
+    "ihbar",
+    "ilçes",
+    "iskel",
+    "itfai",
+    "iyi",
+    "işçi",
+    "işçil",
+    "kalan",
+    "kaldı",
+    "kalmı",
+    "kat",
+    "katla",
+    "katlı",
+    "kurta",
+    "mahal",
+    "mahsu",
+    "merdi",
+    "mersi",
+    "nci",
+    "ncı",
+    "ndeki",
+    "neden",
+    "olay",
+    "onarı",
+    "otomo",
+    "sağlı",
+    "seviy",
+    "sıras",
+    "tömük",
+    "yapan",
+    "yaşan",
+    "çevre"
+   ],
+   "at": "2026-12-01T04:39:03.048165+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d4dcfe3fd8",
-   "post_id": "529346797199852_1482762660630108",
-   "title": "Bakan Gürlek, foncu eski Bakan Kaya’nın tahliyesine ilişkin ‘tutuklama istisna bir tedbirdir’ dedi: Adaletsizliğin ‘fon’ müziği!",
-   "at": "2026-11-28T01:05:14.587610+00:00",
-   "yazim": "claude",
-   "metin": "Adalet Bakanı Akın Gürlek, 18 gün tutuklu kalan eski bakan Fatma Betül Sayan Kaya'nın tahliyesini savundu:\n\n“Tutuklama nedeninin bulunması halinde başvurulacak istisnai bir koruma tedbiridir.”\n\n— Gürlek, Kaya'nın geri dönüşüm hesabına borcunu ödemesinin hukuki sorumluluğunu ortadan kaldırmayacağını da söyledi.\n\n— Ancak birçok muhalif gazeteci için aynı istisna uygulanmadı.\n\n— Şu an 2 gazeteci toplam 436 gündür tutuklu, son iki yılda 8 gazeteci de toplam 773 gün tutuklu kaldı.\n\n— Komedyen Deniz Göktaş, \"kaçma şüphesiyle\" 88 gün cezaevinde tutuldu.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/bakan-gurlek-foncu-eski-bakan-kaya-nin-tahliyesine-iliskin-tutuklama-istisna-bir-tedbirdir-dedi-adaletsizligin-fon-muzigi-2560074"
-   ]
-  },
   {
    "id": "fff9926110",
    "post_id": "529346797199852_1482770403962667",
@@ -8038,6 +8086,19 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/resmi-gazete-yayimladi-kamu-kurumlarinin-mali-raporlamasina-yeni-duzenleme-749361"
    ]
+  },
+  {
+   "id": "a100b78cba",
+   "post_id": "529346797199852_1486095293630178",
+   "title": "Mersin'de 12 katlı iki blokta mahsur kalan 4 işçi kurtarıldı",
+   "at": "2026-12-01T04:39:03.048165+00:00",
+   "yazim": "claude",
+   "metin": "Mersin'in Erdemli ilçesinde dış cephe onarımı yapan 4 işçi, elektrik arızası nedeniyle iskelelerde mahsur kaldı. İtfaiye ekipleri işçileri kurtardı.\n\n— Olay, Tömük Mahallesi'ndeki 12 katlı iki bloğun cephesinde yaşandı. İşçiler 6'ncı ve 7'nci katlardaki iskelelerde kalmıştı.\n— Çevredekilerin ihbarı üzerine gelen itfaiye ekipleri, işçileri merdivenli araçla kurtardı.\n— İşçilerin sağlık durumunun iyi olduğu bildirildi.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/iki-blokta-iskelelerde-mahsur-kalan-4-isci-kurtarildi-p385722",
+    "Evrensel: https://www.evrensel.net/haber/6011917/mersin-de-12-katli-iki-blokta-mahsur-kalan-4-isci-kurtarildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "BirGün: https://www.birgun.net/haber/mersin-de-dis-cephe-onarimi-sirasinda-iskelelerde-mahsur-kalan-4-isci-kurtarildi-749359"
+   ]
   }
  ],
  "fails": {
@@ -8221,12 +8282,10 @@
   "903ab18d7c": 2,
   "f751fc9228": 1,
   "a223c033e9": 2,
-  "067184cdfc": 1
+  "067184cdfc": 1,
+  "3b4a8fdc49": 1
  },
  "fail_log": [
-  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:03 Osman Kavala 3 bin 318 gündür hapiste -> ValueError: cümle yarım kalmış: 'vala tahliye edilmedi. Avrupa Konseyi de'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
@@ -8263,7 +8322,10 @@
   "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
   "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı"
+  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
