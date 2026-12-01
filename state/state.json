@@ -5248,20 +5248,63 @@
     "ödeye"
    ],
    "at": "2026-12-01T02:45:03.282753+00:00"
+  },
+  {
+   "fp": [
+    "halk",
+    "mecli",
+    "mütea",
+    "ret",
+    "serve",
+    "yok",
+    "yurtt"
+   ],
+   "tok": [
+    "akp",
+    "amaçl",
+    "aynı",
+    "bütçe",
+    "edilm",
+    "eleşt",
+    "garan",
+    "görüş",
+    "günde",
+    "haklı",
+    "halk",
+    "halkı",
+    "harca",
+    "ise",
+    "kabul",
+    "komis",
+    "koydu",
+    "liral",
+    "mecli",
+    "mesai",
+    "mhp",
+    "milya",
+    "mütea",
+    "onayl",
+    "ortay",
+    "oylar",
+    "redde",
+    "ret",
+    "saat",
+    "saatl",
+    "serve",
+    "sorun",
+    "süreç",
+    "tamam",
+    "veril",
+    "yok",
+    "yurtt",
+    "çözme",
+    "çözüm",
+    "önerg"
+   ],
+   "at": "2026-12-01T02:57:57.097074+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7a68c850a2",
-   "post_id": "529346797199852_1482685060637868",
-   "title": "CHP'li Gülsever: Araçtan saat 15.00’ten itibaren haber alınamazken ilgili birimlere neden 19.10’da bilgi verildi?",
-   "at": "2026-11-27T22:57:30.222368+00:00",
-   "yazim": "claude",
-   "metin": "CHP Kadın Kolları Genel Başkanı Ayten Gülsever, Bolu'da irtibatı kesilen araç için:\n\n“Araçtan saat 15.00’ten itibaren haber alınamazken ilgili birimlere neden 19.10’da bilgi verildi?”\n\n— Araçta, Kocaeli Çocuk Evleri Sitesi Müdürlüğü'nde kalan 10 kız çocuğu ile 3 görevli bulunuyordu.\n— Araç, Bolu'daki Yedigöller ve Gölcük Tabiat Parkı gezisinin dönüşünde irtibatını kaybetti.\n— Gülsever, gezi görevlendirmesini kimin yaptığını, görevlilerin kimliklerini ve alınan güvenlik önlemlerini de sordu.\n— Olayın tüm yönleriyle açıklanmasını ve varsa ihmallerin ortaya çıkarılmasını istedi.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011539/chp-li-gulsever-aractan-saat-1500-ten-itibaren-haber-alinamazken-ilgili-birimlere-neden-1910-da-bilgi-verildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "742784a819",
    "post_id": "529346797199852_1482693203970387",
@@ -7800,6 +7843,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/yurttas-kira-ve-fatura-icin-gidadan-kisiyor-yoksulluk-siniri-123-bin-856-liraya-ulasti-749333"
    ]
+  },
+  {
+   "id": "96e13b3f17",
+   "post_id": "529346797199852_1486022940304080",
+   "title": "Meclis'te halk yok: Yurttaşa ret, müteahhide servet",
+   "at": "2026-12-01T02:57:57.097074+00:00",
+   "yazim": "claude",
+   "metin": "AKP ve MHP, 2027 bütçesinin komisyon görüşmelerinde halkın sorunlarına çözüm için verilen tüm önergeleri reddetti.\n\n— Komisyon, bütçe görüşmelerine 212 saat harcadı.\n— Aynı süreçte müteahhitlere yüz milyarlarca liralık garantiler onaylandı.\n— Yurttaşın sorunlarını çözmeyi amaçlayan önergelerin tamamı ise kabul edilmedi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/meclis-te-halk-yok-yurttasa-ret-muteahhide-servet-749329"
+   ]
   }
  ],
  "fails": {
@@ -7982,17 +8036,10 @@
   "de0ec3a985": 1,
   "903ab18d7c": 2,
   "f751fc9228": 1,
-  "a223c033e9": 1
+  "a223c033e9": 2,
+  "c6aad2897e": 1
  },
  "fail_log": [
-  "2026-11-30T23:51 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:51 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:55 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:55 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:55 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:55 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:55 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:55 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
   "2026-11-30T23:55 Bilim insanları en iyi 20 protein kaynağını sıraladı: Türk m -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
@@ -8024,7 +8071,15 @@
   "2026-12-01T02:45 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
   "2026-12-01T02:45 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
   "2026-12-01T02:45 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:45 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı"
+  "2026-12-01T02:45 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
