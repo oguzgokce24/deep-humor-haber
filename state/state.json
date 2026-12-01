@@ -6116,20 +6116,66 @@
     "çalış"
    ],
    "at": "2026-12-01T06:12:22.514204+00:00"
+  },
+  {
+   "fp": [
+    "4",
+    "diyar",
+    "opera",
+    "tefec",
+    "tutuk",
+    "şüphe"
+   ],
+   "tok": [
+    "adliy",
+    "altın",
+    "alına",
+    "belir",
+    "cezae",
+    "diyar",
+    "eylem",
+    "faali",
+    "faizl",
+    "firar",
+    "gsm",
+    "gönde",
+    "göste",
+    "harek",
+    "hesap",
+    "ihtiy",
+    "ila",
+    "ilçes",
+    "incel",
+    "kapsa",
+    "kişil",
+    "liral",
+    "mali",
+    "nakit",
+    "ofis",
+    "para",
+    "pos",
+    "sektö",
+    "semti",
+    "sevk",
+    "sürüy",
+    "tefec",
+    "tekni",
+    "tespi",
+    "tutar",
+    "verdi",
+    "yakla",
+    "yapan",
+    "yaptı",
+    "yapıl",
+    "yeniş",
+    "yerin",
+    "yüzde",
+    "çalış"
+   ],
+   "at": "2026-12-01T06:25:11.276015+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "40edafe529",
-   "post_id": "529346797199852_1482851100621264",
-   "title": "Emekçiye zulüm, tadilata 70,9 milyon TL",
-   "at": "2026-11-28T03:15:56.395446+00:00",
-   "yazim": "claude",
-   "metin": "Kadıköy, Konya Ereğli, İzmir Merkez ve Bursa İnegöl dahil 10 PTT binasının tadilatına 70,9 milyon TL harcandığı öğrenildi.\n\n— Harcama, çalışanların kötü koşullarıyla ve mobbing iddialarıyla gündeme gelen PTT'de ortaya çıktı.\n\n— Yani kurumun bir yanda emekçilerin şikayetleriyle anıldığı bir dönemde, binalara on milyonlarca lira gidiyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/emekciye-zulum-tadilata-70-9-milyon-tl-748868"
-   ]
-  },
   {
    "id": "203752fe07",
    "post_id": "529346797199852_1482859127287128",
@@ -8672,6 +8718,22 @@
     "Sözcü: https://www.sozcu.com.tr/cezaevine-uyusturucu-sevkiyatina-operasyon-kiyafetlere-emdirip-iceri-soktular-p385738",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/cezaevlerine-uzanan-uyusturucu-hatti-desifre-edildi-9-ilcede-operasyon-2560896"
    ]
+  },
+  {
+   "id": "e515a6fc30",
+   "post_id": "529346797199852_1486169953622712",
+   "title": "Diyarbakır'da tefecilere operasyon! 4 şüpheli tutuklandı",
+   "at": "2026-12-01T06:25:11.276015+00:00",
+   "yazim": "claude",
+   "metin": "Diyarbakır'da tefecilik ve POS tefeciliği yapan 4 şüpheli tutuklandı.\n\n— Operasyon, Yenişehir ilçesinin Ofis semtinde GSM ve altın sektöründe faaliyet gösteren bir iş yerine yapıldı.\n— Şüphelilerin nakit ihtiyacı olan kişilere yüzde 5 ila 10 faizle para verdiği belirlendi.\n— Yapılan teknik ve mali incelemelerde 14 eylem kapsamında yaklaşık 137 milyon TL tutarında şüpheli hesap hareketi tespit edildi.\n— Gözaltına alınan 4 şüpheli adliyeye sevk edildi ve mahkemece tutuklanarak cezaevine gönderildi.\n— Firari 1 şüphelinin yakalanması için çalışmalar sürüyor.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/diyarbakirda-137-milyon-liralik-tefecilik-operasyonu-964960.html",
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/diyarbakirda-tefecilik-operasyonu-4-tutuklama-43396812",
+    "Sözcü: https://www.sozcu.com.tr/diyarbakir-da-tefecilere-operasyon-4-supheli-tutuklandi-p385746",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/diyarbakir-da-tefecilik-operasyonu-4-tutuklama-2560899",
+    "Yeni Şafak: https://www.yenisafak.com/video/gundem/diyarbakirda-tefecilik-operasyonu-4-kisi-tutuklandi-4878314",
+    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/diyarbakirda-tefecilik-operasyonu-4-supheli-tutuklandi-diyarbakir-haberleri-4878302"
+   ]
   }
  ],
  "fails": {
@@ -8860,13 +8922,11 @@
   "49a968ce25": 2,
   "8875ee02c0": 1,
   "24ef855040": 1,
-  "b4c5ed6bdc": 1
+  "b4c5ed6bdc": 1,
+  "cbad6f4d1b": 1,
+  "925ebe5e25": 1
  },
  "fail_log": [
-  "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
   "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
   "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
@@ -8902,12 +8962,16 @@
   "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
   "2026-12-01T05:59 NASA'nın Curiosity keşif aracı, 2023 yılında Mars yüzeyinde  -> ValueError: yanıt okunamadı",
   "2026-12-01T05:59 NASA'nın Curiosity keşif aracı, 2023 yılında Mars yüzeyinde  -> ValueError: yanıt okunamadı",
-  "2026-12-01T05:59 NASA'nın Curiosity keşif aracı, 2023 yılında Mars yüzeyinde  -> ValueError: yanıt okunamadı"
+  "2026-12-01T05:59 NASA'nın Curiosity keşif aracı, 2023 yılında Mars yüzeyinde  -> ValueError: yanıt okunamadı",
+  "2026-12-01T06:25 Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan e -> ValueError: yanıt okunamadı",
+  "2026-12-01T06:25 Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan e -> ValueError: yanıt okunamadı",
+  "2026-12-01T06:25 Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan e -> ValueError: yanıt okunamadı",
+  "2026-12-01T06:25 Su dolu kuyuya düşen 4 yaşındaki Nefes’in beyin ölümü gerçek -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127643400258072624",
+   "since_id": "2127649089223561352",
    "started": true
   },
   "ajansmuhbir1923": {
