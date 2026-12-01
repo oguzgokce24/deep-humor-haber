@@ -8821,20 +8821,57 @@
     "şikay"
    ],
    "at": "2026-12-01T17:26:27.163839+00:00"
+  },
+  {
+   "fp": [
+    "9",
+    "beşik",
+    "galat",
+    "pfdk",
+    "sevk"
+   ],
+   "tok": [
+    "ardın",
+    "ayrıl",
+    "beşik",
+    "den",
+    "derbi",
+    "disip",
+    "edild",
+    "feder",
+    "futbo",
+    "galat",
+    "gönde",
+    "günde",
+    "hafta",
+    "kulüb",
+    "kulüp",
+    "kurul",
+    "kötü",
+    "lig",
+    "madde",
+    "maçı",
+    "neden",
+    "nın",
+    "olayl",
+    "pfdk",
+    "profe",
+    "saha",
+    "sevk",
+    "sonla",
+    "süper",
+    "talim",
+    "tezah",
+    "tff",
+    "topla",
+    "uyarı",
+    "yapıl",
+    "çirki"
+   ],
+   "at": "2026-12-01T17:39:21.165686+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "975301bc2a",
-   "post_id": "529346797199852_1483431027229938",
-   "title": "Dün tahliye edilen gazeteci Mustafa Balcı: “Meğer 2 milyar liralık hırsızlık yapsam 19 günde özgürmüşüm”",
-   "at": "2026-11-28T15:43:35.076664+00:00",
-   "yazim": "claude",
-   "metin": "Beraat edip tahliye edilen gazeteci Mustafa Balcı:\n\n“Meğer iki cümlelik bir paylaşım yerine iki milyar liralık hırsızlık yapsam sadece 19 günde özgürlüğüme kavuşabilirmişim.”\n\n— Balcı, fon soruşturması kapsamında 50 gün tutuklu kaldıktan sonra dün İstanbul'daki ilk duruşmada beraat etti.\n— Tutuklanmasının nedeni, AKP Sözcüsü Ömer Çelik ile fon soruşturmasında adı geçen Osman Arıkan Nacar'ın birlikte göründüğü fotoğrafı paylaşması oldu.\n— Savcılık, Balcı için 10 yıl 10 aya kadar hapis cezası istemişti.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011629/dun-tahliye-edilen-gazeteci-mustafa-balci-meger-2-milyar-liralik-hirsizlik-yapsam-19-gunde-ozgurmusum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "f6e92d3ff4",
    "post_id": "529346797199852_1483442217228819",
@@ -11450,6 +11487,21 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/cingeneler-sizi-diyen-tekstil-patronu-serbest-birakildi-4878626",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/calisanlara-irkci-ve-hakaret-icerikli-ifadeler-kullanan-isveren-adli-kontrolle-serbest-birakildi-7712089"
    ]
+  },
+  {
+   "id": "aab7238196",
+   "post_id": "529346797199852_1486734353566272",
+   "title": "Derbinin ardından... Beşiktaş ile Galatasaray PFDK'ye sevk edildi!",
+   "at": "2026-12-01T17:39:21.165686+00:00",
+   "yazim": "claude",
+   "metin": "TFF, Beşiktaş ile Galatasaray'ı derbideki çirkin tezahürat ve saha olayları nedeniyle PFDK'ya sevk etti.\n\n— Sevk, Futbol Disiplin Talimatı'nın 53. maddesi (çirkin ve kötü tezahürat) ile 52. maddesi (saha olayları) uyarınca yapıldı.\n\n— Süper Lig'in 13. haftasının ardından toplam 9 kulüp disiplin kuruluna gönderildi.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/spor/super-lig-den-9-kulup-pfdk-ya-sevk-edildi-3931592",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/derbinin-ardindan-besiktas-ile-galatasaray-pfdk-ye-sevk-edildi-2561174",
+    "BirGün: https://www.birgun.net/haber/galatasaray-ve-besiktas-pfdk-ye-sevk-edildi-749548",
+    "Sözcü Spor: https://www.sozcu.com.tr/tff-super-ligden-9-kulubu-pfdkya-sevk-etti-p385957",
+    "Sözcü Spor: https://www.sozcu.com.tr/galatasaray-maci-sonlari-oldu-besiktasta-2-ayrilik-gundemde-p385942"
+   ]
   }
  ],
  "fails": {
@@ -11643,12 +11695,10 @@
   "925ebe5e25": 1,
   "9f533bf8ea": 1,
   "35703a55f2": 1,
-  "22f87b8c01": 2
+  "22f87b8c01": 3,
+  "eab886b3f6": 1
  },
  "fail_log": [
-  "2026-12-01T05:17 Esfender Korkmaz: Türkiye'de iktisatçılardan oluşan ekonomi  -> ValueError: yanıt okunamadı",
-  "2026-12-01T05:17 Esfender Korkmaz: Türkiye'de iktisatçılardan oluşan ekonomi  -> ValueError: yanıt okunamadı",
-  "2026-12-01T05:17 Esfender Korkmaz: Türkiye'de iktisatçılardan oluşan ekonomi  -> ValueError: yanıt okunamadı",
   "2026-12-01T05:21 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:21 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:21 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
@@ -11685,7 +11735,10 @@
   "2026-12-01T15:18 Bahçeli şikayet etmişti: Gazeteciler Gözde Şeker ve İbrahim  -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-01T15:31 KKTC'deki gemi faciasında hayatını kaybetti! Baba şüphelendi -> ValueError: cümle yarım kalmış: '— Genç,'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T16:35 Ankara'da 'kaçak botoks ürünü' operasyonunda 43 zanlı gözalt -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T17:26 ’Çingeneler sizi’ diyen tekstil patronu adli kontrol şartıyl -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-01T17:26 ’Çingeneler sizi’ diyen tekstil patronu adli kontrol şartıyl -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
+  "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
+  "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
