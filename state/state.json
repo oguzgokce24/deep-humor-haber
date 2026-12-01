@@ -6557,20 +6557,75 @@
     "şirke"
    ],
    "at": "2026-12-01T08:44:42.511560+00:00"
+  },
+  {
+   "fp": [
+    "acil",
+    "angel",
+    "durum",
+    "fırtı",
+    "hayat",
+    "ilan",
+    "los",
+    "tehli",
+    "uyarı",
+    "şidde"
+   ],
+   "tok": [
+    "abd",
+    "acil",
+    "alarm",
+    "angel",
+    "açabi",
+    "ağaçl",
+    "baskı",
+    "bekle",
+    "beled",
+    "bölge",
+    "devri",
+    "durum",
+    "elekt",
+    "etkil",
+    "evden",
+    "fırtı",
+    "göre",
+    "halkı",
+    "hatla",
+    "ilan",
+    "karşı",
+    "kent",
+    "kenti",
+    "kesin",
+    "kopma",
+    "kuvve",
+    "kısa",
+    "los",
+    "neden",
+    "nin",
+    "olabi",
+    "riski",
+    "rüzga",
+    "süred",
+    "tahli",
+    "tehli",
+    "uyarı",
+    "yangı",
+    "yapıl",
+    "yazıl",
+    "yağış",
+    "yaşay",
+    "yol",
+    "yoğun",
+    "yönet",
+    "çalış",
+    "çağır",
+    "çevre",
+    "şidde"
+   ],
+   "at": "2026-12-01T08:57:22.694225+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "56a222d7a8",
-   "post_id": "529346797199852_1482960347277006",
-   "title": "ABD’li siyasetçiler, şirketler ve Türk vekil hedefte: X hesaplarına siber saldırı soruşturması",
-   "at": "2026-11-28T05:53:40.088771+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da X platformuna yönelik siber saldırı soruşturmasında 4 şüpheli hakkında gözaltı kararı verildi.\n\n— Şüphelilerin, Türkiye üzerinden kurdukları bilişim sistemleriyle X'in altyapısına saldırarak çok sayıda hesabı ele geçirdiği öne sürülüyor.\n— Ele geçirildiği belirtilen hesaplar arasında ABD Başkanı Donald Trump'ın kabine üyelerinin, ABD Kongre üyelerinin ve TBMM'de görevli bir milletvekilinin hesapları bulunuyor.\n— Şüphelilerin adreslerinde arama yapılarak dijital materyallere el konuldu.\n— Soruşturmayı İstanbul Cumhuriyet Başsavcılığı, X Corp.'un şikâyeti üzerine başlattı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/abd-li-siyasetciler-sirketler-ve-turk-vekil-hedefte-x-hesaplarina-siber-saldiri-sorusturmasi-2560091"
-   ]
-  },
   {
    "id": "827d7cf5f3",
    "post_id": "529346797199852_1482969910609383",
@@ -9152,6 +9207,21 @@
     "BirGün: https://www.birgun.net/haber/fon-vurgunu-skandali-spk-den-101-kisi-hakkinda-suc-duyurusu-749406",
     "Karar: https://www.karar.com/ekonomi-haberleri/fon-skandalinda-spk-harekete-gecti-101-kisi-hakkinda-suc-duyurusu-2087310"
    ]
+  },
+  {
+   "id": "0c067755a6",
+   "post_id": "529346797199852_1486276750278699",
+   "title": "Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan edildi",
+   "at": "2026-12-01T08:57:22.694225+00:00",
+   "yazim": "claude",
+   "metin": "ABD'nin Los Angeles kentinde beklenen şiddetli fırtına nedeniyle acil durum ilan edildi.\n\n— Kent yönetimi, yoğun yağış, kuvvetli rüzgar, su baskını ve elektrik kesintisi riskine karşı halkı evden çalışmaya çağırdı.\n\n— Belediyenin yazılı açıklamasına göre yoğun yağış ve şiddetli rüzgar kısa sürede etkili olabilir. Ağaçların devrilmesi ve elektrik hatlarının kopması da bekleniyor.\n\n— Yangın bölgelerinde yaşayanlara tahliye uyarısı yapıldı.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/los-angeles-ve-cevresinde-siddetlenmesi-beklenen-firtina-icin-hayati-tehlike-uyarisi-/4143647",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/dunya/los-angeles-icin-firtina-uyarisi-acil-durum-ilan-edildi-2560901",
+    "Evrensel: https://www.evrensel.net/haber/6011928/los-angeles-icin-siddetli-firtina-uyarisi-acil-durum-ilan-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "BirGün: https://www.birgun.net/haber/abd-de-firtina-uyarisi-los-angeles-ta-acil-durum-ilan-edildi-749377",
+    "Karar: https://www.karar.com/dunya-haberleri/los-angelesta-firtina-alarmi-hayati-tehlike-uyarisi-yapildi-2087311"
+   ]
   }
  ],
  "fails": {
@@ -9346,7 +9416,6 @@
   "9f533bf8ea": 1
  },
  "fail_log": [
-  "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
@@ -9385,12 +9454,13 @@
   "2026-12-01T07:03 Oxford 2026 yılının kelimesini açıkladı: Slopaganda ne demek -> ValueError: yanıt okunamadı",
   "2026-12-01T07:03 Oxford 2026 yılının kelimesini açıkladı: Slopaganda ne demek -> ValueError: yanıt okunamadı",
   "2026-12-01T07:03 Oxford 2026 yılının kelimesini açıkladı: Slopaganda ne demek -> ValueError: yanıt okunamadı",
-  "2026-12-01T08:44 Fon skandalında SPK harekete geçti: 101 kişi hakkında suç du -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-01T08:44 Fon skandalında SPK harekete geçti: 101 kişi hakkında suç du -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-01T08:57 Los Angeles için şiddetli fırtına uyarısı: Acil durum ilan e -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127684182256083405",
+   "since_id": "2127688124759220565",
    "started": true
   },
   "ajansmuhbir1923": {
