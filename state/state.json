@@ -6352,20 +6352,76 @@
     "öğren"
    ],
    "at": "2026-12-01T08:06:34.054864+00:00"
+  },
+  {
+   "fp": [
+    "368",
+    "opera",
+    "siber",
+    "suç",
+    "yakal",
+    "şüphe"
+   ],
+   "tok": [
+    "adli",
+    "avcı",
+    "ayrıc",
+    "ağını",
+    "bahis",
+    "bursa",
+    "dahil",
+    "dan",
+    "dolan",
+    "düzen",
+    "dışı",
+    "erişi",
+    "faizs",
+    "gazia",
+    "günde",
+    "hesap",
+    "istis",
+    "izmir",
+    "içi",
+    "içişl",
+    "kalbi",
+    "kapsa",
+    "kaçam",
+    "kontr",
+    "konul",
+    "kredi",
+    "medya",
+    "mersi",
+    "mücad",
+    "müste",
+    "nakit",
+    "nitel",
+    "oltal",
+    "otomo",
+    "para",
+    "ruhsa",
+    "sahte",
+    "siber",
+    "silah",
+    "sitel",
+    "sosya",
+    "suç",
+    "suçla",
+    "uygul",
+    "uyuşt",
+    "vaadi",
+    "vatan",
+    "yasa",
+    "yatır",
+    "yetki",
+    "yönel",
+    "çevri",
+    "çocuk",
+    "üzeri"
+   ],
+   "at": "2026-12-01T08:19:12.417578+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "3fe9c2a483",
-   "post_id": "529346797199852_1482936050612769",
-   "title": "Tayvan: Çin'e ait askeri hava araçları ada çevresinde 33 uçuş yaptı",
-   "at": "2026-11-28T05:16:04.469691+00:00",
-   "yazim": "claude",
-   "metin": "Çin'e ait 33 askeri hava aracı, dünden bu sabaha kadar Tayvan çevresinde uçuş yaptı.\n\n— Tayvan Savunma Bakanlığı'na göre uçaklar arasında savaş jetleri, bombardıman uçakları ve İHA'lar vardı.\n— Uçuşların 27'si Tayvan Boğazı'ndaki orta çizgiyi geçti.\n— Ada çevresinde ayrıca 8 Çin savaş gemisi ve 4 resmi gemi görüldü.\n— Tayvan ordusu durumu izledi ve devriye uçakları, savaş gemileri ile kıyı füze sistemlerini devreye sokarak karşılık verdi.\n— Bakanlık dünkü açıklamasında, uçuşların Çin'in Batı Pasifik'teki hava-deniz tatbikatı ve uzun mesafe uçuş eğitimiyle bağlantılı olduğunu değerlendirdiğini belirtmişti.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011544/tayvan-cin-e-ait-askeri-hava-araclari-ada-cevresinde-33-ucus-yapti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "25326af907",
    "post_id": "529346797199852_1482944083945299",
@@ -8938,6 +8994,20 @@
     "Sözcü: https://www.sozcu.com.tr/aksaray-da-vahsetin-detaylari-ortaya-cikti-once-darp-etti-sonra-oldurdu-cesediyle-kilometrelerce-p385779",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ayni-ailede-25-gun-arayla-iki-kadin-cinayeti-otomobilde-oldurup-cesediyle-25-kilometre-dolasmis-2560929"
    ]
+  },
+  {
+   "id": "252c53a529",
+   "post_id": "529346797199852_1486249003614807",
+   "title": "17 il merkezli siber suç operasyonu: 233 şüpheli tutuklandı",
+   "at": "2026-12-01T08:19:12.417578+00:00",
+   "yazim": "claude",
+   "metin": "17 ilde yapılan siber suç operasyonlarında 368 şüpheli yakalandı, 233'ü tutuklandı.\n\n— Operasyonlar son beş günde İstanbul, İzmir, Bursa, Gaziantep ve Mersin dahil 17 ilde düzenlendi.\n— Şüpheliler sosyal medya ve sahte oltalama siteleri üzerinden yatırım vaadi ve faizsiz kredi gibi konularla vatandaşları dolandırıyordu.\n— Ayrıca yasa dışı bahis, hesaplara yetkisiz erişim ve çocuk müstehcenliği suçları da operasyonun kapsamında.\n— 96 şüpheli hakkında adli kontrol uygulandı. Operasyonlarda ruhsatsız silahlar, uyuşturucu, nakit para ve 15 araç da ele geçirildi.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/gundem/siber-suc-operasyonlarinda-368-supheli-yakalandi-965002.html",
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/siber-suclarla-mucadele-operasyonlari-368-supheli-yakalandi-43397027",
+    "Sözcü: https://www.sozcu.com.tr/siber-suc-aginin-kalbine-operasyon-avci-dan-kacamadilar-p385733",
+    "Karar: https://www.karar.com/guncel-haberler/17-il-merkezli-siber-suc-operasyonu-233-supheli-tutuklandi-2087299"
+   ]
   }
  ],
  "fails": {
@@ -9176,7 +9246,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127675578572501092",
+   "since_id": "2127676676092088756",
    "started": true
   },
   "ajansmuhbir1923": {
