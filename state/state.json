@@ -10300,6 +10300,81 @@
     "yüzle"
    ],
    "at": "2026-12-01T22:48:29.921690+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "arakl",
+    "asliy",
+    "biga",
+    "ceza",
+    "hakim",
+    "hukuk",
+    "mahke",
+    "memur",
+    "satış",
+    "sulh"
+   ],
+   "tok": [
+    "adana",
+    "anado",
+    "antal",
+    "arakl",
+    "asliy",
+    "ayval",
+    "biga",
+    "ceza",
+    "fikrî",
+    "gazio",
+    "gires",
+    "hakim",
+    "hakla",
+    "hende",
+    "hukuk",
+    "konya",
+    "kırşe",
+    "memur",
+    "satış",
+    "sorgu",
+    "sulh",
+    "sınai"
+   ],
+   "at": "2026-12-01T22:52:11.448290+00:00"
+  },
+  {
+   "fp": [
+    "asliy",
+    "ceza",
+    "gazio",
+    "mahke"
+   ],
+   "tok": [
+    "asliy",
+    "ceza",
+    "gazio"
+   ],
+   "at": "2026-12-01T22:52:19.551942+00:00"
+  },
+  {
+   "fp": [
+    "narin",
+    "psm",
+    "ragıb",
+    "zorlu"
+   ],
+   "tok": [
+    "alaca",
+    "aralı",
+    "narin",
+    "nde",
+    "plati",
+    "psm",
+    "ragıb",
+    "sahne",
+    "turkc",
+    "zorlu"
+   ],
+   "at": "2026-12-01T22:52:24.174165+00:00"
   }
  ],
  "posted": [
@@ -13133,22 +13208,10 @@
   "a8791b477f": 1,
   "08d5a51c80": 2,
   "81fe1ea3d5": 1,
-  "71a079f4f4": 2,
-  "6ecb5240fc": 2,
-  "5503163c90": 2,
   "de711b8666": 1,
   "64dc9fc329": 1
  },
  "fail_log": [
-  "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:46 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:46 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T20:46 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
-  "2026-12-01T21:24 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T21:24 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T21:24 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T21:24 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-01T21:24 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-01T21:24 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-01T21:37 İki Oscar ödüllü İngiliz oyuncu Michael Caine, 93 yaşında ha -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -13179,7 +13242,16 @@
   "2026-12-01T22:48 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-01T22:48 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-01T22:48 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:48 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı"
+  "2026-12-01T22:48 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:52 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
