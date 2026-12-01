@@ -4415,23 +4415,71 @@
     "şikay"
    ],
    "at": "2026-12-01T00:11:59.806272+00:00"
+  },
+  {
+   "fp": [
+    "ara",
+    "duyur",
+    "eğiti",
+    "gün",
+    "kars",
+    "kırkl",
+    "taşım",
+    "valil",
+    "veril"
+   ],
+   "tok": [
+    "aldı",
+    "ara",
+    "aralı",
+    "aynı",
+    "açabi",
+    "bazı",
+    "bildi",
+    "buzla",
+    "duyur",
+    "engel",
+    "eğiti",
+    "gün",
+    "günü",
+    "hamil",
+    "hava",
+    "idari",
+    "ilçed",
+    "ilçel",
+    "ilçes",
+    "izinl",
+    "kamu",
+    "kapsı",
+    "kar",
+    "kars",
+    "karşı",
+    "kofça",
+    "kurum",
+    "kırkl",
+    "neden",
+    "nin",
+    "olums",
+    "perso",
+    "riski",
+    "salı",
+    "sayıl",
+    "sinop",
+    "taşım",
+    "valil",
+    "veril",
+    "vize",
+    "yarın",
+    "yağış",
+    "yol",
+    "yoğun",
+    "çalış",
+    "şartl"
+   ],
+   "at": "2026-12-01T00:24:31.152601+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "954f999d55",
-   "post_id": "529346797199852_1482581063981601",
-   "title": "Özgür Özel: 'Türkiye haftaya bugün başka bir şey konuşuyor olacak'",
-   "at": "2026-11-27T20:14:06.209017+00:00",
-   "yazim": "claude",
-   "metin": "Özgür Özel, Erdoğan'ın seçim kazanma şansı olmadığını söyledi:\n\n“Bu ekonomik şartlarda Erdoğan'ın seçim kazanma şansı yok. İnsanlar artık yoruldu.”\n\n— Yeni Parti Genel Başkanı Özel, Koza TV'deki canlı yayında bunu açıkladı.\n— Erdoğan'ın milletin adayı İmamoğlu'nu ön seçim günü hapse attığını ileri sürdü.\n— Gelecek hafta cuma günü Ankara'da aday konusunda açıklama yapacağını söyledi.",
-   "sources": [
-    "Euronews: https://tr.euronews.com/2026/11/27/ozgur-ozel-turkiye-haftaya-bugun-baska-bir-sey-konusuyor-olacak",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-canli-yayinda-dikkat-ceken-fatma-betul-sayan-kaya-sozleri-2560021",
-    "Evrensel: https://www.evrensel.net/haber/6011525/yeni-parti-genel-baskani-ozgur-ozel-tarihin-en-buyuk-vurgunuyla-karsi-karsiyayiz-sorumlusu-erdogan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "BirGün: https://www.birgun.net/haber/ozgur-ozel-bugun-fon-vurgununda-bu-noktaya-geldiysek-sorumlusu-erdogan-748857"
-   ]
-  },
   {
    "id": "3c13724f77",
    "post_id": "529346797199852_1482589910647383",
@@ -6992,6 +7040,20 @@
    "metin": "Çalışanların yüzde 47'si yapay zeka yüzünden performans beklentilerinin arttığını söylüyor.\n\nPERYÖN ile CBOT'un Nisan-Ağustos 2026 arasında yaptığı ankete göre Türkiye'nin yapay zeka skoru 100 üzerinden 62 çıktı.\n\n— Çalışanların yüzde 42'si daha hızlı ve yoğun çalışmak zorunda kaldığını, yüzde 37'si ise zihinsel yorgunluğunun arttığını söylüyor.\n— İşini kaybetmekten kaygılananların oranı yalnızca yüzde 13.\n— Araştırmaya göre yapay zekadan sağlanan verimlilik, iş yükünü hafifletmek yerine daha yüksek performans taleplerine dönüşüyor.",
    "sources": [
     "Karar: https://www.karar.com/teknoloji-haberleri/yapay-zeka-issizlik-yaratir-mi-yapay-zeka-is-sektorlerini-nasil-2087236"
+   ]
+  },
+  {
+   "id": "4f4a79fdec",
+   "post_id": "529346797199852_1485916716981369",
+   "title": "Kırklareli'nin iki ilçesinde eğitime bir gün ara verildi",
+   "at": "2026-12-01T00:24:31.152601+00:00",
+   "yazim": "claude",
+   "metin": "Kırklareli'nin Kofçaz ve Vize ilçelerinde yoğun kar yağışı nedeniyle eğitime yarın, 1 Aralık Salı günü ara verildi.\n\n— Kırklareli Valiliği, yağışın ve olumsuz hava şartlarının yol açabileceği buzlanma riskine karşı kararı aldı.\n— Ara, iki ilçedeki tüm eğitim kurumlarını kapsıyor.\n— Valilik, kamu kurumlarında çalışan engelli ve hamile personelin de aynı gün idari izinli sayılacağını bildirdi.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/kirklareli-ve-sinopun-bazi-ilcelerinde-egitime-bir-gun-ara-verildi-964947.html",
+    "Milliyet: https://www.milliyet.com.tr/gundem/kars-valiligi-duyurdu-tasimali-egitime-ara-verildi-7711503",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/kirklareli-nin-iki-ilcesinde-egitime-bir-gun-ara-verildi-2560861",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/kars-valiligi-duyurdu-tasimali-egitime-ara-verildi-7711503"
    ]
   }
  ],
