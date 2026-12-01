@@ -10272,6 +10272,34 @@
     "üsküd"
    ],
    "at": "2026-12-01T22:28:12.844782+00:00"
+  },
+  {
+   "fp": [
+    "eve",
+    "gençl",
+    "işsiz",
+    "kim"
+   ],
+   "tok": [
+    "biri",
+    "büyüy",
+    "eve",
+    "gelen",
+    "genç",
+    "gençl",
+    "günde",
+    "işsiz",
+    "kim",
+    "medya",
+    "mizah",
+    "nin",
+    "seçim",
+    "sorun",
+    "sosya",
+    "yenid",
+    "yüzle"
+   ],
+   "at": "2026-12-01T22:48:29.921690+00:00"
   }
  ],
  "posted": [
@@ -13105,23 +13133,13 @@
   "a8791b477f": 1,
   "08d5a51c80": 2,
   "81fe1ea3d5": 1,
-  "71a079f4f4": 1,
-  "6ecb5240fc": 1,
-  "b5ed38e282": 2,
+  "71a079f4f4": 2,
+  "6ecb5240fc": 2,
   "5503163c90": 2,
   "de711b8666": 1,
   "64dc9fc329": 1
  },
  "fail_log": [
-  "2026-12-01T19:29 Dershane ve kaynak kitap masrafı şehirde sıfırlandı: 8 bin 5 -> ValueError: yanıt okunamadı",
-  "2026-12-01T19:29 Dershane ve kaynak kitap masrafı şehirde sıfırlandı: 8 bin 5 -> ValueError: yanıt okunamadı",
-  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
-  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
-  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
-  "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
   "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
   "2026-12-01T20:46 Google ile Apple entegrasyonu tamamlandı: Gemini, CarPlay ek -> ValueError: yanıt okunamadı",
   "2026-12-01T20:46 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
@@ -13152,7 +13170,16 @@
   "2026-12-01T22:45 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
   "2026-12-01T22:45 Yayıncı kuruluş açıkladı: Beşiktaş - Galatasaray derbisinde  -> ValueError: yanıt okunamadı",
   "2026-12-01T22:45 Yayıncı kuruluş açıkladı: Beşiktaş - Galatasaray derbisinde  -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:45 Yayıncı kuruluş açıkladı: Beşiktaş - Galatasaray derbisinde  -> ValueError: yanıt okunamadı"
+  "2026-12-01T22:45 Yayıncı kuruluş açıkladı: Beşiktaş - Galatasaray derbisinde  -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 Her eve bir işsiz: Kim bu ‘ev gençleri’? -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 Her eve bir işsiz: Kim bu ‘ev gençleri’? -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 Her eve bir işsiz: Kim bu ‘ev gençleri’? -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T22:48 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
