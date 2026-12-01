@@ -5639,20 +5639,43 @@
     "üzeri"
    ],
    "at": "2026-12-01T04:51:52.518783+00:00"
+  },
+  {
+   "fp": [
+    "75",
+    "91",
+    "akary",
+    "aştı",
+    "benzi",
+    "motor",
+    "zam"
+   ],
+   "tok": [
+    "akary",
+    "aralı",
+    "ardın",
+    "arttı",
+    "artış",
+    "ayın",
+    "ayını",
+    "aştı",
+    "benzi",
+    "doğu",
+    "fiyat",
+    "geldi",
+    "günün",
+    "iller",
+    "ise",
+    "litre",
+    "motor",
+    "yükse",
+    "zam",
+    "çıktı"
+   ],
+   "at": "2026-12-01T05:04:30.246762+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "900e25917f",
-   "post_id": "529346797199852_1482794560626918",
-   "title": "Bolu'da geziye giden çocukları taşıyan araç bulundu: Durumları iyi",
-   "at": "2026-11-28T01:55:14.832935+00:00",
-   "yazim": "claude",
-   "metin": "Bakan Mahinur Özdemir Göktaş, Bolu'da haber alınamayan çocuklar için:\n\n“Çocuklarımız ve bütün ekip sağ. Araç bir bataklığa saplanmış. Ekiplerimiz kendileriyle iletişim kurdular. Durumları çok iyi.”\n\n— Kocaeli'deki Çocuk Evleri Sitesi'nden 14-17 yaş arasında 10 kız çocuğu ve 3 personel, Bolu'daki Yedigöller ve Gölcük Tabiat Parkı'na günübirlik geziye gitmişti.\n\n— Araçla bağlantı 15.00'ten sonra kesildi. Son GPS sinyali Yedigöller Kapankaya Seyir Terası mevkisinden alındı.\n\n— Jandarma ve AFAD'a haber verildi, bölgeye arama kurtarma ekipleri sevk edildi.",
-   "sources": [
-    "Diken: https://www.diken.com.tr/boluda-geziye-giden-cocuklari-tasiyan-arac-bulundu-durumlari-iyi/?utm_source=rss&utm_medium=rss&utm_campaign=boluda-geziye-giden-cocuklari-tasiyan-arac-bulundu-durumlari-iyi"
-   ]
-  },
   {
    "id": "14960b1ed0",
    "post_id": "529346797199852_1482803533959354",
@@ -8187,6 +8210,17 @@
    "sources": [
     "Euronews: https://tr.euronews.com/2026/12/01/giritte-artan-gocmen-akini-yunanistan-siginma-basvurularini-durdurabilir"
    ]
+  },
+  {
+   "id": "83ee8aa143",
+   "post_id": "529346797199852_1486113650295009",
+   "title": "Akaryakıtta yeni zam: Motorin 91 TL'yi, benzin 75 TL'yi aştı",
+   "at": "2026-12-01T05:04:30.246762+00:00",
+   "yazim": "claude",
+   "metin": "Akaryakıtta aralık ayının ilk gününde zam geldi; doğu illerinde motorinin litresi 91,10 TL'ye, benzinin litresi 75,30 TL'ye çıktı.\n\n— Benzinin litre fiyatı 4,15 TL arttı.\n— Motorinin litre fiyatı 3,60 TL arttı.",
+   "sources": [
+    "Evrensel: https://www.evrensel.net/haber/6011922/akaryakitta-yeni-zam-motorin-91-tl-yi-benzin-75-tl-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   ]
   }
  ],
  "fails": {
@@ -8371,12 +8405,10 @@
   "f751fc9228": 1,
   "a223c033e9": 2,
   "067184cdfc": 2,
-  "3b4a8fdc49": 2
+  "3b4a8fdc49": 2,
+  "58ebb0dfb1": 1
  },
  "fail_log": [
-  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
   "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
   "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
   "2026-12-01T02:32 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
@@ -8413,7 +8445,10 @@
   "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
-  "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı"
+  "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:04 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:04 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:04 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
