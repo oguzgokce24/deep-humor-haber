@@ -9522,22 +9522,108 @@
     "çıkar"
    ],
    "at": "2026-12-01T19:16:16.276007+00:00"
+  },
+  {
+   "fp": [
+    "12",
+    "adana",
+    "akıyo",
+    "aralı",
+    "bize",
+    "dan",
+    "mitin",
+    "serma",
+    "yetmi",
+    "zengi",
+    "çağrı",
+    "ürett"
+   ],
+   "tok": [
+    "adana",
+    "akıyo",
+    "aralı",
+    "basın",
+    "bize",
+    "dan",
+    "disk",
+    "emekl",
+    "emekç",
+    "gençl",
+    "inönü",
+    "işçil",
+    "kadın",
+    "kesk",
+    "mitin",
+    "nda",
+    "parkı",
+    "serma",
+    "tmmob",
+    "ttb",
+    "yapar",
+    "yetmi",
+    "zengi",
+    "çağrı",
+    "çağır",
+    "ürett"
+   ],
+   "at": "2026-12-01T19:29:01.059058+00:00"
+  },
+  {
+   "fp": [
+    "aforo",
+    "ataya",
+    "gelen",
+    "grubu",
+    "katol",
+    "nın",
+    "olmad",
+    "onayı",
+    "papa",
+    "pisko",
+    "teyit",
+    "vatik"
+   ],
+   "tok": [
+    "adı",
+    "aforo",
+    "atadı",
+    "atanm",
+    "ataya",
+    "ayınd",
+    "aziz",
+    "başı",
+    "bildi",
+    "devle",
+    "edild",
+    "edile",
+    "gelen",
+    "gerek",
+    "grubu",
+    "hakkı",
+    "isviç",
+    "katol",
+    "kendi",
+    "kilis",
+    "leo",
+    "nin",
+    "nun",
+    "nın",
+    "olmad",
+    "onayı",
+    "papa",
+    "pisko",
+    "pius",
+    "rahip",
+    "temmu",
+    "teyit",
+    "toplu",
+    "vatik",
+    "veril"
+   ],
+   "at": "2026-12-01T19:29:08.723204+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "4292d591f0",
-   "post_id": "529346797199852_1483522910554083",
-   "title": "Ankara'da yasa dışı bahis operasyonu: 20 kişi tutuklandı",
-   "at": "2026-11-28T17:30:26.358547+00:00",
-   "yazim": "claude",
-   "metin": "Sakarya merkezli 14 ilde yasa dışı bahis ve suç örgütü operasyonunda 81 şüpheli tutuklandı.\n\n— Emniyet ekipleri, banka hesaplarında 6 milyar 105 milyon liralık işlem hacmi tespit edilen 96 şüpheliyi yakaladı.\n— \"Yaramazlar\" adlı örgütün yasa dışı bahis siteleri için banka hesapları topladığı, hesap kiralayanların para nakline aracılık ettiği belirlendi.\n— Operasyon 24 Kasım'da Sakarya dahil 14 ilde eş zamanlı düzenlendi. Evlerde ve iş yerlerinde çok sayıda banka kartı, GSM hattı ve dijital materyal ele geçirildi.\n— Adliyeye sevk edilen şüphelilerden 15'i adli kontrol şartıyla serbest bırakıldı.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/ankara-merkezli-yasa-disi-bahis-sorusturmasinda-20-supheli-tutuklandi/4141602",
-    "NTV: https://www.ntv.com.tr/turkiye/hesaplarinda-6-milyar-liralik-hareketlilik-tespit-edildi-yasa-disi-bahis-agina-81-tutuklama-1753034",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ankara-da-yasa-disi-bahis-operasyonu-20-kisi-tutuklandi-2560265"
-   ]
-  },
   {
    "id": "20e91b4c7a",
    "post_id": "529346797199852_1483532490553125",
@@ -12153,6 +12239,17 @@
     "DW Türkçe: https://www.dw.com/tr/alman-otomotivinde-bir-deprem-daha-ford-üretimi-durduruyor/a-80110401?maca=tur-rss-tur-all-1495-xml-mrss",
     "BirGün: https://www.birgun.net/haber/koln-deki-ford-tesislerinde-uretim-2028de-durdurulacak-sendikadan-mucadele-cagrisi-749557"
    ]
+  },
+  {
+   "id": "8cdfb2fc7b",
+   "post_id": "529346797199852_1486821656890875",
+   "title": "Vatikan: Papa'nın onayı olmadan piskopos atayan Katolik gelenekçi grubun aforozu teyit edildi",
+   "at": "2026-12-01T19:29:08.723204+00:00",
+   "yazim": "claude",
+   "metin": "Vatikan, Papa'nın onayı olmadan piskopos atayan İsviçre merkezli gelenekçi grubun aforoz kararını teyit etti.\n\n— Grubun adı Aziz Papa 10. Pius Rahip Topluluğu.\n— Aforoz kararı temmuz ayında, Papa 14. Leo'nun onayı olmadan piskopos atanması gerekçesiyle verilmişti.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/vatikan-papa-nin-onayi-olmadan-piskopos-atayan-katolik-gelenekci-grubun-aforozu-teyit-edildi-749559"
+   ]
   }
  ],
  "fails": {
@@ -12347,15 +12444,9 @@
   "9f533bf8ea": 1,
   "35703a55f2": 1,
   "a68f6c88c3": 1,
-  "ef767130af": 2
+  "a8791b477f": 1
  },
  "fail_log": [
-  "2026-12-01T09:10 Oxford Sözlüğü'nün 2026 yılı kelimesi: 'Slopaganda' seçildi -> ValueError: yanıt okunamadı",
-  "2026-12-01T10:00 Yıllara göre asgari ücret: Geçmiş yıllarda asgari ücret ne k -> ValueError: yanıt okunamadı",
-  "2026-12-01T10:00 Yıllara göre asgari ücret: Geçmiş yıllarda asgari ücret ne k -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T10:26 Beyaz Saray'da 'America in Bloom' Noel süslemeleri: Melania  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T10:51 Yeni düzenleme yolda: 'Yeni nesil suç örgütlerine terör infa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T11:55 İsrailli yerleşimciler, işgal altındaki Batı Şeria'da kilise -> ValueError: cümle yarım kalmış: 'Taybeh'teki Melkit'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T12:46 BM raporu: İsrail'in Lübnan'daki eylemleri savaş suçu sayıla -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T13:49 81 ilde sahte ürün operasyonu: 571 internet sitesine ilaç sa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T15:18 Bahçeli şikayet etmişti: Gazeteciler Gözde Şeker ve İbrahim  -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -12389,7 +12480,13 @@
   "2026-12-01T18:50 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
   "2026-12-01T18:50 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
   "2026-12-01T18:50 Ersun Yanal'dan olay şampiyonluk yorumu! Süper Lig'in kırılm -> ValueError: yanıt okunamadı",
-  "2026-12-01T18:50 Ersun Yanal'dan olay şampiyonluk yorumu! Süper Lig'in kırılm -> ValueError: yanıt okunamadı"
+  "2026-12-01T18:50 Ersun Yanal'dan olay şampiyonluk yorumu! Süper Lig'in kırılm -> ValueError: yanıt okunamadı",
+  "2026-12-01T19:29 Dershane ve kaynak kitap masrafı şehirde sıfırlandı: 8 bin 5 -> ValueError: yanıt okunamadı",
+  "2026-12-01T19:29 Dershane ve kaynak kitap masrafı şehirde sıfırlandı: 8 bin 5 -> ValueError: yanıt okunamadı",
+  "2026-12-01T19:29 Dershane ve kaynak kitap masrafı şehirde sıfırlandı: 8 bin 5 -> ValueError: yanıt okunamadı",
+  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
+  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
+  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
