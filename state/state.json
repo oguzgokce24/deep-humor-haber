@@ -2,56 +2,6 @@
  "seen": [
   {
    "fp": [
-    "ekimd",
-    "geril",
-    "işsiz",
-    "oranı",
-    "tüik"
-   ],
-   "tok": [
-    "appea",
-    "artar",
-    "aya",
-    "azala",
-    "azald",
-    "bakıl",
-    "bin",
-    "cinsi",
-    "diken",
-    "duyur",
-    "düşer",
-    "ekimd",
-    "erkek",
-    "first",
-    "gençl",
-    "geril",
-    "göre",
-    "istat",
-    "istih",
-    "işsiz",
-    "kadın",
-    "kurum",
-    "linka",
-    "oranı",
-    "post",
-    "puan",
-    "sayıs",
-    "site",
-    "the",
-    "tüik",
-    "veril",
-    "yaş",
-    "yükse",
-    "yüzde",
-    "çalış",
-    "çıktı",
-    "öncek",
-    "önces"
-   ],
-   "at": "2026-11-30T08:14:55.077243+00:00"
-  },
-  {
-   "fp": [
     "1",
     "aralı",
     "başlı",
@@ -9695,23 +9645,90 @@
     "şidde"
    ],
    "at": "2026-12-01T20:07:22.271454+00:00"
+  },
+  {
+   "fp": [
+    "hava",
+    "ihtiy",
+    "istan",
+    "neden",
+    "olanl",
+    "otell",
+    "soğuk",
+    "valil",
+    "yerle"
+   ],
+   "tok": [
+    "acil",
+    "aland",
+    "almad",
+    "anlaş",
+    "arama",
+    "artır",
+    "ayrıc",
+    "açık",
+    "barın",
+    "belir",
+    "bildi",
+    "bin",
+    "bulun",
+    "devre",
+    "dilen",
+    "dondu",
+    "edild",
+    "etkis",
+    "evsiz",
+    "genel",
+    "gerek",
+    "giyim",
+    "gören",
+    "görün",
+    "gıda",
+    "hava",
+    "havad",
+    "ihtiy",
+    "ilçed",
+    "işlem",
+    "kalan",
+    "kalıy",
+    "karşı",
+    "kaç",
+    "kent",
+    "kişil",
+    "kulla",
+    "medya",
+    "misaf",
+    "neden",
+    "olanl",
+    "olmay",
+    "oteld",
+    "otell",
+    "parkt",
+    "payla",
+    "sağlı",
+    "sokak",
+    "sosya",
+    "soğuk",
+    "soğuğ",
+    "sürdü",
+    "usulü",
+    "valil",
+    "vatan",
+    "yanın",
+    "yapıl",
+    "yaşay",
+    "yer",
+    "yeri",
+    "yerle",
+    "yönel",
+    "yönte",
+    "çalış",
+    "çağrı"
+   ],
+   "at": "2026-12-01T20:20:10.354001+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "5a0344b68c",
-   "post_id": "529346797199852_1483560053883702",
-   "title": "İçişleri Bakanı Çiftçi: 841 kişinin 45 ülkeden iadesi sağlandı",
-   "at": "2026-11-28T18:19:33.754413+00:00",
-   "yazim": "claude",
-   "metin": "İçişleri Bakanı Mustafa Çiftçi, bu yıl 45 ülkeden toplam 841 kişinin iadesinin sağlandığını açıkladı.\n\n— Bakan, Akit TV canlı yayınındaki sorulara yanıt verirken bu bilgiyi paylaştı.\n— Ayrıca 301 bin kişinin kimlik ve sürücü belgesinin yenilenme zamanının geldiğini hatırlattı.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-bu-sene-841-kisinin-45-ulkeden-iadelerini-sagladik/4141579",
-    "TRT Haber: https://www.trthaber.com/haber/gundem/bakan-ciftci-bu-sene-icerisinde-841-kisinin-45-ulkeden-yurt-disindan-iadelerini-sagladik-964757.html",
-    "Sabah: https://www.sabah.com.tr/gundem/2026/11/28/icisleri-bakani-ciftci-devletimizin-herhangi-bir-gecikmesi-yok",
-    "NTV: https://www.ntv.com.tr/turkiye/icisleri-bakani-ciftci-841-kisinin-45-ulkeden-iadesi-saglandi-1753037"
-   ]
-  },
   {
    "id": "63d5129b67",
    "post_id": "529346797199852_1483570057216035",
@@ -12325,6 +12342,21 @@
    "sources": [
     "Diken: https://www.diken.com.tr/soykirim-karari-bir-seyi-degistirmedi-arakanlilara-saldiri-suruyor-bm-dehset-icinde/?utm_source=rss&utm_medium=rss&utm_campaign=soykirim-karari-bir-seyi-degistirmedi-arakanlilara-saldiri-suruyor-bm-dehset-icinde"
    ]
+  },
+  {
+   "id": "5298862532",
+   "post_id": "529346797199852_1486863376886703",
+   "title": "Son dakika! İstanbul Valiliğinden soğuk hava açıklaması",
+   "at": "2026-12-01T20:20:10.354001+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'da soğuk havada sokakta kalan 1.095 evsiz vatandaş anlaşmalı otellere yerleştirildi.\n\n— Kent genelinde 39 ilçedeki 46 anlaşmalı otelde kalıyorlar. Barınmanın yanında gıda, giyim ve sağlık ihtiyaçları da karşılanıyor.\n\n— İstanbul Valiliği, sokakta, parkta ya da açık alanda barınacak yeri olmayan kişileri görenlerin 112 Acil Çağrı Merkezi'ni araması gerektiğini söyledi.\n\n— Valilik ayrıca sosyal medyada paylaşılan sokak görüntülerinin \"yeni bir dilencilik usulü\" olarak kullanıldığını belirtti. Açıklamada bu yöntemi kaç kişinin kullandığı ve bu kişiler hakkında işlem yapılıp yapılmadığı yer almadı.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/istanbul-valiligi-soguk-hava-nedeniyle-ihtiyaci-olanlar-otellere-yerlestirildi-7712155",
+    "Habertürk: https://www.haberturk.com/gundem/istanbul-valiligi-soguk-hava-nedeniyle-ihtiyaci-olanlar-otellere-yerlestirildi-3931622",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/istanbulda-dondurucu-soguga-karsi-valilik-devrede-bin-95-kisi-otellere-yerlestirildi-4878647",
+    "Karar: https://www.karar.com/guncel-haberler/son-dakika-istanbul-valiliginden-soguk-hava-aciklamasi-2087425",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/istanbul-valiligi-soguk-hava-nedeniyle-ihtiyaci-olanlar-otellere-yerlestirildi-7712155"
+   ]
   }
  ],
  "fails": {
@@ -12519,12 +12551,10 @@
   "9f533bf8ea": 1,
   "35703a55f2": 1,
   "a68f6c88c3": 1,
-  "a8791b477f": 1
+  "a8791b477f": 1,
+  "08d5a51c80": 1
  },
  "fail_log": [
-  "2026-12-01T12:46 BM raporu: İsrail'in Lübnan'daki eylemleri savaş suçu sayıla -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T13:49 81 ilde sahte ürün operasyonu: 571 internet sitesine ilaç sa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T15:18 Bahçeli şikayet etmişti: Gazeteciler Gözde Şeker ve İbrahim  -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-01T15:31 KKTC'deki gemi faciasında hayatını kaybetti! Baba şüphelendi -> ValueError: cümle yarım kalmış: '— Genç,'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T16:35 Ankara'da 'kaçak botoks ürünü' operasyonunda 43 zanlı gözalt -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T17:26 ’Çingeneler sizi’ diyen tekstil patronu adli kontrol şartıyl -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -12561,7 +12591,10 @@
   "2026-12-01T19:29 Dershane ve kaynak kitap masrafı şehirde sıfırlandı: 8 bin 5 -> ValueError: yanıt okunamadı",
   "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
   "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
-  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı"
+  "2026-12-01T19:29 Adana’dan 12 Aralık mitingine çağrı: “Ürettiğimiz zenginlik  -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı",
+  "2026-12-01T20:20 GTA 6, PS5 ve Xbox konsollarına ağır geldi: Tamir servisleri -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
