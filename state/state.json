@@ -5083,24 +5083,71 @@
     "üçünü"
    ],
    "at": "2026-12-01T02:19:21.628844+00:00"
+  },
+  {
+   "fp": [
+    "aramı",
+    "eylem",
+    "farma",
+    "gören",
+    "işçil",
+    "işçis",
+    "kanse",
+    "kapıs",
+    "kiray",
+    "tedav",
+    "var",
+    "ödeye",
+    "şirke"
+   ],
+   "tok": [
+    "acar",
+    "almak",
+    "aramı",
+    "belir",
+    "beyko",
+    "bin",
+    "bulun",
+    "daki",
+    "deki",
+    "depos",
+    "dgd",
+    "dilen",
+    "eylem",
+    "farma",
+    "genel",
+    "gören",
+    "işçi",
+    "işçil",
+    "işçis",
+    "kanse",
+    "kapıl",
+    "kapıs",
+    "kiray",
+    "lojis",
+    "maaş",
+    "onlar",
+    "sanca",
+    "sen",
+    "tazmi",
+    "tedav",
+    "tepki",
+    "var",
+    "yaptı",
+    "çalış",
+    "ödenm",
+    "ödeye",
+    "ölüm",
+    "öncül",
+    "önünd",
+    "ücret",
+    "şikay",
+    "şirke"
+   ],
+   "at": "2026-12-01T02:32:04.455151+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "f7f9a69942",
-   "post_id": "529346797199852_1482670687305972",
-   "title": "SPK'den 3 gerçek, 7 tüzel kişiye 55,3 milyon liralık idari para cezası",
-   "at": "2026-11-27T22:32:03.938449+00:00",
-   "yazim": "claude",
-   "metin": "SPK, TERA ve PEKGY hisselerindeki işlemler nedeniyle Tera Portföy Yönetimi AŞ'ye 2 yıl işlem yasağı getirdi ve 167 kişi hakkında suç duyurusunda bulundu.\n\n— Ayrıca DCT Trading Dış Ticaret AŞ, Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım AŞ ve Akdeniz Yatırım Holding AŞ'ye para cezası kesildi.\n— Suç duyurusu listesinde Birleşim Grup Enerji Yatırımları AŞ ile ilgili 58, TERA ile ilgili 49, PEKGY ile ilgili 26, Pasifik Eurasia Lojistik ile ilgili 20 ve Skyalp ile ilgili 14 kişi yer alıyor.\n— DCT Trading'de halka arz yükümlülüklerinin dolanılarak hisselerin satışa çıkarılması nedeniyle 6 kişi ve kuruluşa ayrı ayrı 8 milyon 878 bin lira idari para cezası verildi.\n— Suç duyurusu kararı alınan bazı kişilerin lisansları da işlem yasağı süresince iptal edildi.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/ekonomi/spkden-553-milyon-liralik-idari-para-cezasi-964705.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/spkden-55-3-milyon-liralik-idari-para-cezasi-43393841",
-    "Habertürk: https://www.haberturk.com/ekonomi/spk-den-55-3-milyon-liralik-idari-para-cezasi-3930745",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/spk-yeni-bultenini-yayimladi-167-kisiye-suc-duyurusu-milyonlarca-liralik-para-cezalari-2560083",
-    "BirGün: https://www.birgun.net/haber/spk-den-3-gercek-7-tuzel-kisiye-55-3-milyon-liralik-idari-para-cezasi-748896"
-   ]
-  },
   {
    "id": "5f2cd58578",
    "post_id": "529346797199852_1482677817305259",
@@ -7644,6 +7691,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/adeta-isci-mezarligi-habas-faciasinin-ardindan-isig-den-aliaga-raporu-749337"
    ]
+  },
+  {
+   "id": "165aee13e5",
+   "post_id": "529346797199852_1486004366972604",
+   "title": "Farmakim işçisi şirketin kapısında eylem yaptı: \"İşçiler kirayı ödeyemiyor, aramızda kanser tedavisi gören var\"",
+   "at": "2026-12-01T02:32:04.455151+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul Sancaktepe'deki Farmakim Lojistik deposunda çalışan 70 işçi, maaş ve tazminatlarının ödenmemesine tepki olarak şirketin Beykoz'daki genel merkezi önünde eylem yaptı.\n\n— Eylemi DGD-SEN öncülüğünde yaptılar. İşçiler, Çalışma Bakanlığına onlarca şikayette bulunduklarını söyledi.\n\nDGD-SEN Genel Başkanı Acar:\n\n“28 bin TL ölüm ücretini almak için kapılarda mı dilenelim?”",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/farmakim-iscisi-sirketin-kapisinda-eylem-yapti-isciler-kirayi-odeyemiyor-aramizda-kanser-tedavisi-goren-var-749336"
+   ]
   }
  ],
  "fails": {
@@ -7826,12 +7884,9 @@
   "de0ec3a985": 1,
   "903ab18d7c": 2,
   "f751fc9228": 1,
-  "6d4d0acce5": 1
+  "6d4d0acce5": 2
  },
  "fail_log": [
-  "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:47 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:51 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T23:51 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T23:51 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T23:51 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
@@ -7868,7 +7923,10 @@
   "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
   "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı"
+  "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:32 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:32 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
+  "2026-12-01T02:32 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
