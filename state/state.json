@@ -6485,21 +6485,81 @@
     "özell"
    ],
    "at": "2026-12-01T08:31:45.597764+00:00"
+  },
+  {
+   "fp": [
+    "101",
+    "5",
+    "duyur",
+    "işlem",
+    "kişi",
+    "spk",
+    "suç"
+   ],
+   "tok": [
+    "adım",
+    "borsa",
+    "bulun",
+    "dan",
+    "deki",
+    "den",
+    "diğer",
+    "dolan",
+    "duyur",
+    "düzen",
+    "elekt",
+    "enerj",
+    "esenb",
+    "fon",
+    "fırça",
+    "gerek",
+    "gerçe",
+    "getir",
+    "geçti",
+    "giriş",
+    "harek",
+    "hisse",
+    "holdi",
+    "ilişk",
+    "iptal",
+    "ise",
+    "isme",
+    "izmir",
+    "işlem",
+    "kişil",
+    "krizi",
+    "kurul",
+    "lisan",
+    "neden",
+    "pay",
+    "piyas",
+    "sanay",
+    "serma",
+    "skand",
+    "sorum",
+    "spk",
+    "suç",
+    "tatlı",
+    "tekno",
+    "tera",
+    "teşki",
+    "tutul",
+    "tüzel",
+    "uygul",
+    "verdi",
+    "vurgu",
+    "yaptı",
+    "yapıl",
+    "yasak",
+    "yasağ",
+    "yatır",
+    "yıl",
+    "şirke"
+   ],
+   "at": "2026-12-01T08:44:42.511560+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "043050d07c",
-   "post_id": "529346797199852_1482952693944438",
-   "title": "Şafakta böyle gözaltına alındı: Tutuklandı",
-   "at": "2026-11-28T05:41:10.680456+00:00",
-   "yazim": "claude",
-   "metin": "Reyhanlı ilçesinde, sanal medyada yaptığı canlı yayında Türkiye Cumhuriyeti, polis teşkilatı ve şehitlere hakaret ettiği belirlenen bir şüpheli gözaltına alındı ve tutuklandı.\n\n— Polis, şüphelinin kimliğini ve adresini tespit etti. Ekipler şafak vakti bu adrese operasyon düzenledi.\n— Ters kelepçe ile gözaltına alınan şüpheli, emniyetteki sorgusunun ardından adliyeye sevk edildi.\n— Hâkim karşısına çıkan şüpheli tutuklandı.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/gundem/son-dakika-haber-safakta-kapisi-calindi-ters-kelepceyle-alindi-sehide-hakaret-etti-tutuklandi-3930752",
-    "Sözcü: https://www.sozcu.com.tr/safakta-boyle-gozaltina-alindi-tutuklandi-p385019"
-   ]
-  },
   {
    "id": "56a222d7a8",
    "post_id": "529346797199852_1482960347277006",
@@ -9076,6 +9136,22 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/karsta-kar-ve-tipi-57-koy-yolunu-ulasima-kapatti-kars-haberleri-4878399",
     "Yeni Şafak: https://www.yenisafak.com/video/gundem/karsta-kar-yagisi-ulasimi-olumsuz-etkiledi-koy-yollarinda-karla-mucadele-basladi-4878343"
    ]
+  },
+  {
+   "id": "f1363615fb",
+   "post_id": "529346797199852_1486268193612888",
+   "title": "Fon skandalında SPK harekete geçti: 101 kişi hakkında suç duyurusu",
+   "at": "2026-12-01T08:44:42.511560+00:00",
+   "yazim": "claude",
+   "metin": "Sermaye Piyasası Düzenleme Kurulu (SPK), 5 hissedeki işlemler nedeniyle 101 kişi hakkında suç duyurusunda bulundu.\n\n— Suç duyurusu, İzmir Fırça Sanayi, Esenboğa Elektrik, Tatlıpınar Enerji, Girişim Elektrik ve Tera Yatırım Teknoloji Holding'deki işlemler nedeniyle yapıldı.\n— Kurul, 101 gerçek kişi ve 5 tüzel kişiye borsa ve diğer teşkilatlanmış piyasalarda 2 yıl işlem yasağı getirdi.\n— 52 kişinin lisansı da iptal edildi.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/ekonomi/spkdan-106-kisi-ve-sirkete-2-yil-islem-yasagi-965005.html",
+    "Habertürk: https://www.haberturk.com/ekonomi/spk-den-101-gercek-kisi-ve-5-tuzel-kisiye-borsada-islem-yasagi-3931431",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/fon-sorusturmasinda-yeni-adim-spk-5-hissedeki-islemlere-iliskin-101-kisi-hakkinda-suc-duyurusunda-bulundu-2560958",
+    "Evrensel: https://www.evrensel.net/haber/6011952/borsa-islemlerinde-spk-dan-101-kisiye-suc-duyurusu-101-kisi-ve-5-sirkete-yasak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "BirGün: https://www.birgun.net/haber/fon-vurgunu-skandali-spk-den-101-kisi-hakkinda-suc-duyurusu-749406",
+    "Karar: https://www.karar.com/ekonomi-haberleri/fon-skandalinda-spk-harekete-gecti-101-kisi-hakkinda-suc-duyurusu-2087310"
+   ]
   }
  ],
  "fails": {
@@ -9271,7 +9347,6 @@
  },
  "fail_log": [
   "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
-  "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
   "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
@@ -9309,12 +9384,13 @@
   "2026-12-01T06:38 Fenerbahçe'de kritik karar: UEFA listesi değişiyor -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-01T07:03 Oxford 2026 yılının kelimesini açıkladı: Slopaganda ne demek -> ValueError: yanıt okunamadı",
   "2026-12-01T07:03 Oxford 2026 yılının kelimesini açıkladı: Slopaganda ne demek -> ValueError: yanıt okunamadı",
-  "2026-12-01T07:03 Oxford 2026 yılının kelimesini açıkladı: Slopaganda ne demek -> ValueError: yanıt okunamadı"
+  "2026-12-01T07:03 Oxford 2026 yılının kelimesini açıkladı: Slopaganda ne demek -> ValueError: yanıt okunamadı",
+  "2026-12-01T08:44 Fon skandalında SPK harekete geçti: 101 kişi hakkında suç du -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127676676092088756",
+   "since_id": "2127684182256083405",
    "started": true
   },
   "ajansmuhbir1923": {
