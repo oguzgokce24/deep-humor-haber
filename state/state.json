@@ -4793,21 +4793,75 @@
     "yüzde"
    ],
    "at": "2026-12-01T01:28:09.146025+00:00"
+  },
+  {
+   "fp": [
+    "konko",
+    "sürec",
+    "tedbi",
+    "yargı",
+    "yolu"
+   ],
+   "tok": [
+    "alaca",
+    "anaya",
+    "arası",
+    "asliy",
+    "aykır",
+    "aym",
+    "batı",
+    "başvu",
+    "borçl",
+    "bulun",
+    "denet",
+    "düzen",
+    "engel",
+    "etkil",
+    "gerek",
+    "getir",
+    "girec",
+    "göre",
+    "hakkı",
+    "hem",
+    "hükme",
+    "icra",
+    "iflas",
+    "imkân",
+    "iptal",
+    "itira",
+    "kanun",
+    "kapat",
+    "karşı",
+    "konko",
+    "madde",
+    "mal",
+    "merci",
+    "mülki",
+    "nun",
+    "olduğ",
+    "oybir",
+    "sürec",
+    "süreç",
+    "tahsi",
+    "taşın",
+    "tedbi",
+    "ticar",
+    "varlı",
+    "veril",
+    "yargı",
+    "yasa",
+    "yasağ",
+    "yol",
+    "yolu",
+    "yolun",
+    "yükse",
+    "yürür",
+    "yüzde"
+   ],
+   "at": "2026-12-01T01:41:01.850700+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c711432f97",
-   "post_id": "529346797199852_1482632907309750",
-   "title": "YENİ Partili Çakırözer: \"TRT başta olmak üzere ülkedeki medyanın yüzde 95'i iktidarın tekelinde\"",
-   "at": "2026-11-27T21:32:26.737540+00:00",
-   "yazim": "claude",
-   "metin": "YENİ Parti Eskişehir Milletvekili Utku Çakırözer, medya için:\n\n“TRT başta olmak üzere ülkedeki medyanın yüzde 95'i iktidarın tekelinde.”\n\n— Çakırözer, gerçeği söyleyen az sayıdaki kanalın da susturulmak istendiğini ifade etti.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/yeni-partili-cakirozer-trt-basta-olmak-uzere-ulkedeki-medyanin-yuzde-95-i-iktidarin-tekelinde-748872",
-    "BirGün: https://www.birgun.net/haber/yeni-partili-cakirozer-trt-basta-olmak-uzere-ulkedeki-medyanin-yuzde-95-inin-iktidarin-tekelinde-748869"
-   ]
-  },
   {
    "id": "e926c238f2",
    "post_id": "529346797199852_1482644663975241",
@@ -7360,6 +7414,18 @@
     "Habertürk: https://www.haberturk.com/ekonomi/borsa-istanbul-da-yukari-yonlu-devre-kesici-esigi-yuzde-5-oldu-3931357",
     "BirGün: https://www.birgun.net/haber/borsa-istanbul-da-yukari-yonlu-devre-kesici-uygulanacak-tetikleme-orani-belli-oldu-749355"
    ]
+  },
+  {
+   "id": "711d84cd97",
+   "post_id": "529346797199852_1485965273643180",
+   "title": "AYM, konkordato sürecinde verilen tedbir kararlarına karşı kanun yolu yasağını iptal etti: Konkordatoda yargı denetimi",
+   "at": "2026-12-01T01:41:01.850700+00:00",
+   "yazim": "claude",
+   "metin": "Anayasa Mahkemesi, konkordato sürecindeki tedbir kararlarına karşı kanun yolunu kapatan düzenlemeyi oybirliğiyle iptal etti.\n\n— Kapatılan yol, İcra ve İflas Kanunu'nun 287. maddesindeki 2018 düzenlemesiyle getirilmişti. İptal başvurusunu Ankara Batı 1. Asliye Ticaret Mahkemesi yaptı.\n\n— AYM'ye göre tedbir kararları hem borçlunun mal varlığını hem de alacaklıların tahsil imkânını etkiliyor. Bu yüzden itirazların başka bir yargı merciine taşınabilmesi gerekiyor.\n\n— Düzenleme, mülkiyet hakkı ve etkili başvuru hakkına aykırı bulundu. İptal kararı 9 ay sonra yürürlüğe girecek.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/aym-konkordato-surecinde-verilen-tedbir-kararlarina-karsi-kanun-yolu-yasagini-iptal-etti-konkordatoda-yargi-denetimi-2560812",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/konkordato-surecindeki-tedbire-yargi-yolu-4878267"
+   ]
   }
  ],
  "fails": {
@@ -7539,15 +7605,11 @@
   "7d5c1ba7bd": 1,
   "327453a7b9": 1,
   "318d8e4292": 2,
-  "de0ec3a985": 1
+  "de0ec3a985": 1,
+  "903ab18d7c": 1,
+  "f751fc9228": 1
  },
  "fail_log": [
-  "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:34 Şamil Tayyar sessizliğini bozdu: 'Yazma' diyen, baskı uygula -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T23:34 Şamil Tayyar sessizliğini bozdu: 'Yazma' diyen, baskı uygula -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T23:47 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T23:47 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T23:47 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-11-30T23:47 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
@@ -7581,7 +7643,13 @@
   "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:03 Osman Kavala 3 bin 318 gündür hapiste -> ValueError: cümle yarım kalmış: 'vala tahliye edilmedi. Avrupa Konseyi de'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-01T01:03 Osman Kavala 3 bin 318 gündür hapiste -> ValueError: cümle yarım kalmış: 'vala tahliye edilmedi. Avrupa Konseyi de'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
