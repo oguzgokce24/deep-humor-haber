@@ -5551,20 +5551,97 @@
     "çevre"
    ],
    "at": "2026-12-01T04:39:03.048165+00:00"
+  },
+  {
+   "fp": [
+    "akını",
+    "artan",
+    "başvu",
+    "durdu",
+    "girit",
+    "göçme",
+    "sığın",
+    "yunan"
+   ],
+   "tok": [
+    "adası",
+    "akını",
+    "alabi",
+    "alına",
+    "arası",
+    "ardın",
+    "artan",
+    "askıy",
+    "açıkç",
+    "başvu",
+    "bekle",
+    "belir",
+    "bin",
+    "bine",
+    "büyük",
+    "denet",
+    "devam",
+    "diğer",
+    "durdu",
+    "durum",
+    "edile",
+    "ege",
+    "etmes",
+    "geldi",
+    "gelec",
+    "gelen",
+    "geliş",
+    "geri",
+    "geçen",
+    "girit",
+    "gönde",
+    "göç",
+    "göçme",
+    "gücün",
+    "gün",
+    "günde",
+    "hafta",
+    "halin",
+    "hava",
+    "hüküm",
+    "ifade",
+    "ila",
+    "insan",
+    "kontr",
+    "kıyıl",
+    "libya",
+    "makam",
+    "nokta",
+    "olmad",
+    "otomo",
+    "planl",
+    "plevr",
+    "redde",
+    "sert",
+    "seviy",
+    "sudan",
+    "sürer",
+    "sığın",
+    "tek",
+    "thano",
+    "topla",
+    "ulaşm",
+    "ulaşı",
+    "uyarı",
+    "uçuş",
+    "vatan",
+    "yapıl",
+    "yunan",
+    "yüzde",
+    "yüzle",
+    "çoğun",
+    "önlem",
+    "üzeri"
+   ],
+   "at": "2026-12-01T04:51:52.518783+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "fff9926110",
-   "post_id": "529346797199852_1482770403962667",
-   "title": "Ilgım Apartmanı davasında yeni bilirkişi raporu tepki çekti: Etki var, kusuru yok!",
-   "at": "2026-11-28T01:17:49.783584+00:00",
-   "yazim": "claude",
-   "metin": "Ilgım Apartmanı davasında yeni bilirkişi raporuna göre, zemin etüdünü hazırlayan N.Ç. asli kusurlu bulundu.\n\n— 6 Şubat depremlerinde en az 47 kişinin öldüğü apartman davasında müteahhit, yapı denetim görevlileri ve bazı belediye personeli tali kusurlu bulundu.\n— Duruşmadan bir gün sonra sunulan rapor, depremin yapısal sorumluluğu ortadan kaldırmadığını ve taşıyıcı sistemde hatalar bulunduğunu belirtti.\n— Ailesini depremde kaybeden avukat, önceki raporda asli kusur gösterilen etriye kancası hatasının yeni raporda yer almadığına dikkat çekti.\n— Avukat “Adalet arayışımızdan vazgeçmeyeceğiz.” dedi.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ilgim-apartmani-davasinda-yeni-bilirkisi-raporu-tepki-cekti-etki-var-kusuru-yok-2560085"
-   ]
-  },
   {
    "id": "900e25917f",
    "post_id": "529346797199852_1482794560626918",
@@ -8099,6 +8176,17 @@
     "Evrensel: https://www.evrensel.net/haber/6011917/mersin-de-12-katli-iki-blokta-mahsur-kalan-4-isci-kurtarildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
     "BirGün: https://www.birgun.net/haber/mersin-de-dis-cephe-onarimi-sirasinda-iskelelerde-mahsur-kalan-4-isci-kurtarildi-749359"
    ]
+  },
+  {
+   "id": "b356a4c437",
+   "post_id": "529346797199852_1486104743629233",
+   "title": "Girit'te artan göçmen akını: Yunanistan sığınma başvurularını durdurabilir",
+   "at": "2026-12-01T04:51:52.518783+00:00",
+   "yazim": "claude",
+   "metin": "Girit Adası'na son haftalarda her gün yüzlerce göçmen ulaşırken Yunanistan Göç Bakanı Thanos Plevris, durum sürerse sığınma başvurularının askıya alınabileceği uyarısını yaptı.\n\n— Plevris, Libya üzerinden gelenlerin 30 bine, Ege üzerinden gelenlerin 9 bine ulaşmasını beklediklerini söyledi.\n\n— Son dört günde 2 bin 500 ila 3 bin arasında göçmen geldi ve gelenlerin büyük çoğunluğu Sudan vatandaşı.\n\n— Plevris, Libya'da yapılan insansız hava aracı saldırılarının ardından Libya makamlarının gücünü tek bir noktada topladığını, bu yüzden diğer kıyılarda denetim olmadığını belirtti.\n\n— Geçen hafta reddedilen 114 kişinin geri gönderilmesi için bir uçuş yapıldı, gelecek hafta bir uçuş daha planlanıyor.",
+   "sources": [
+    "Euronews: https://tr.euronews.com/2026/12/01/giritte-artan-gocmen-akini-yunanistan-siginma-basvurularini-durdurabilir"
+   ]
   }
  ],
  "fails": {
@@ -8282,16 +8370,10 @@
   "903ab18d7c": 2,
   "f751fc9228": 1,
   "a223c033e9": 2,
-  "067184cdfc": 1,
-  "3b4a8fdc49": 1
+  "067184cdfc": 2,
+  "3b4a8fdc49": 2
  },
  "fail_log": [
-  "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:41 İspanya’da sağın yükselişi sandığa yansıdı: Katalonya’da sol -> ValueError: yanıt okunamadı",
-  "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T01:54 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
   "2026-12-01T02:19 Müzikle çocukların geleceğine: İklim Tamkan, Ferdi Zeyrek’in -> ValueError: yanıt okunamadı",
@@ -8325,7 +8407,13 @@
   "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
   "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
   "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
-  "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı"
+  "2026-12-01T04:39 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:51 Ruşen Çakır yorumladı: Özgür Özel’in asisti, Ekrem İmamoğlu’ -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı",
+  "2026-12-01T04:51 Peru'da doğal gaz kazısında bin yıllık iki antik mezar bulun -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
