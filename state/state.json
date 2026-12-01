@@ -4576,22 +4576,77 @@
     "üyesi"
    ],
    "at": "2026-12-01T00:49:46.692734+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "318",
+    "bin",
+    "gündü",
+    "hapis",
+    "kaval",
+    "osman"
+   ],
+   "tok": [
+    "aktiv",
+    "aleyh",
+    "alınd",
+    "anaya",
+    "ancak",
+    "appea",
+    "aralı",
+    "avrup",
+    "aşama",
+    "başvu",
+    "beraa",
+    "bin",
+    "birey",
+    "cezae",
+    "derha",
+    "diken",
+    "ekim",
+    "first",
+    "gazia",
+    "gönde",
+    "gündü",
+    "hakla",
+    "hapis",
+    "ihlal",
+    "ikinc",
+    "insan",
+    "itiba",
+    "karşı",
+    "kasım",
+    "kaval",
+    "komit",
+    "konse",
+    "linka",
+    "nın",
+    "osman",
+    "oyla",
+    "oylam",
+    "post",
+    "prose",
+    "redde",
+    "salıv",
+    "siliv",
+    "site",
+    "sivil",
+    "sundu",
+    "tahli",
+    "the",
+    "toplu",
+    "verdi",
+    "yediy",
+    "yenid",
+    "yönün",
+    "çıktı",
+    "şubat"
+   ],
+   "at": "2026-12-01T01:02:54.315429+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "4e7201e785",
-   "post_id": "529346797199852_1482605717312469",
-   "title": "Cevdet Yılmaz'dan 'HGS' açıklaması: 'Yeğenimle ilgili iddiayı kendisine soracağım'",
-   "at": "2026-11-27T20:51:53.277383+00:00",
-   "yazim": "claude",
-   "metin": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, yeğeni hakkındaki iddiaya:\n\n“Yeğenim ile ilgili bir iddia dile getirildi. Benim kişisel olarak bilgim yok. (...) Ama o var mıdır yok mudur ben de kendisine soracağım. Böyle bir şeye ben aracılık yapmadım.”\n\n— Yılmaz, TBMM Plan ve Bütçe Komisyonunda İYİ Parti Samsun Milletvekili Erhan Usta'nın sorusunu yanıtladı.\n— Konu, yeğeni avukat Serhat Yılmaz'ın HGS kaynaklı icra takipleriyle gündeme gelmesi.\n— Yılmaz, bu icra takiplerinin hukuka aykırı olmadığını savundu. Ahlaki boyuta ilişkin değerlendirmeyi ise kamuoyuna bıraktı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/cevdet-yilmaz-da-hgs-aciklamasi-yegenimle-ilgili-iddiayi-kendisine-soracagim-2560065",
-    "Evrensel: https://www.evrensel.net/haber/6011531/cevdet-yilmaz-dan-hgs-kaynakli-icra-takipleriyle-gundeme-gelen-yegenine-iliskin-aciklama-bilgim-yok-kendisine-soracagim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "BirGün: https://www.birgun.net/haber/cevdet-yilmaz-dan-hgs-aciklamasi-yegenimle-ilgili-iddiayi-kendisine-soracagim-benim-boyle-bir-seye-aracilik-yapmami-istemedi-748867"
-   ]
-  },
   {
    "id": "8ae445f1db",
    "post_id": "529346797199852_1482615657311475",
@@ -7144,6 +7199,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kesinlesmis-tahliye-karari-hakim-degistirilerek-kaldirildi-ankara-barosu-ndan-av-erdogan-akdogdu-icin-aciklama-749352"
    ]
+  },
+  {
+   "id": "b4de17ef02",
+   "post_id": "529346797199852_1485940656978975",
+   "title": "Osman Kavala 3 bin 318 gündür hapiste",
+   "at": "2026-12-01T01:02:54.315429+00:00",
+   "yazim": "claude",
+   "metin": "Sivil toplum aktivisti Osman Kavala, 3 bin 318 gündür tutuklu.\n\n— Kavala, 18 Ekim 2017'de Gaziantep'te gözaltına alındı ve 1 Kasım'da tutuklanarak Silivri Cezaevi'ne gönderildi.\n— Avrupa İnsan Hakları Mahkemesi, 10 Aralık 2019'da Kavala'nın derhal salıverilmesi yönünde karar verdi.\n— 18 Şubat 2020'de beraat ve tahliye kararı çıktı, ancak Kavala yeni bir gözaltı kararıyla yeniden tutuklandı.\n— Anayasa Mahkemesi, 29 Aralık 2020'de bireysel başvuruyu yediye karşı sekiz oyla reddetti.\n— Avrupa Konseyi bakanlar komitesi, 2 Şubat 2022'de Türkiye aleyhine ihlal prosedürünün ikinci aşamasını oylamaya sundu.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/osman-kavala-3-bin-318-gundur-hapiste/?utm_source=rss&utm_medium=rss&utm_campaign=osman-kavala-3-bin-318-gundur-hapiste"
+   ]
   }
  ],
  "fails": {
@@ -7326,7 +7392,6 @@
   "de0ec3a985": 1
  },
  "fail_log": [
-  "2026-11-30T23:34 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
   "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
   "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
@@ -7365,7 +7430,8 @@
   "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
+  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T01:03 Osman Kavala 3 bin 318 gündür hapiste -> ValueError: cümle yarım kalmış: 'vala tahliye edilmedi. Avrupa Konseyi de'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
