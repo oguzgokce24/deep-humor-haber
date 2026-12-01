@@ -5965,20 +5965,99 @@
     "çalış"
    ],
    "at": "2026-12-01T05:46:55.957029+00:00"
+  },
+  {
+   "fp": [
+    "huang",
+    "jense",
+    "nvidi"
+   ],
+   "tok": [
+    "abd",
+    "adına",
+    "alice",
+    "ameri",
+    "açık",
+    "bazı",
+    "bağla",
+    "bildi",
+    "biliş",
+    "birli",
+    "bulut",
+    "casus",
+    "ceo",
+    "değiş",
+    "dışı",
+    "dışın",
+    "edili",
+    "edilm",
+    "etme",
+    "evlil",
+    "geliş",
+    "geniş",
+    "getir",
+    "görev",
+    "gün",
+    "günü",
+    "hafta",
+    "huang",
+    "iade",
+    "iddia",
+    "ifade",
+    "ihrac",
+    "ilişk",
+    "ise",
+    "istif",
+    "jense",
+    "kapal",
+    "kapsa",
+    "kongr",
+    "kontr",
+    "konum",
+    "korum",
+    "kriti",
+    "megas",
+    "mevzu",
+    "müşte",
+    "nde",
+    "neden",
+    "nun",
+    "nvidi",
+    "nın",
+    "oturu",
+    "pazar",
+    "pekin",
+    "perfo",
+    "perşe",
+    "polit",
+    "progr",
+    "salı",
+    "senat",
+    "singa",
+    "skand",
+    "sorgu",
+    "takip",
+    "tekno",
+    "uyum",
+    "verec",
+    "yapay",
+    "yurt",
+    "yönet",
+    "yönle",
+    "yükse",
+    "zekâ",
+    "zorun",
+    "çalış",
+    "çin",
+    "çiple",
+    "önces",
+    "önlem",
+    "üzeri"
+   ],
+   "at": "2026-12-01T05:59:39.844229+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "154f93be9f",
-   "post_id": "529346797199852_1482830430623331",
-   "title": "MGK bildirisi iktidarın 'zamana yayma' stratejisini belgeledi",
-   "at": "2026-11-28T02:46:53.486242+00:00",
-   "yazim": "claude",
-   "metin": "MGK, çerçeve yasanın kabulünün ardından ikinci kez toplandı ve 9 maddelik bir bildiri yayımladı.\n\n— DEM Parti Sözcüsü Ayşegül Doğan, sürecin \"teyit-tespit\" tartışmalarına sıkıştırıldığına tepki gösterdi.\n— Doğan, oyalamaya son verilmesini ve adımların hızlandırılmasını istedi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/mgk-bildirisi-iktidarin-zamana-yayma-stratejisini-belgeledi-748878"
-   ]
-  },
   {
    "id": "65dffd7cb0",
    "post_id": "529346797199852_1482839427289098",
@@ -8516,6 +8595,18 @@
     "TRT Haber: https://www.trthaber.com/haber/turkiye/trafikte-kavga-eden-iki-surucuye-360-bin-lira-ceza-964952.html",
     "Sözcü: https://www.sozcu.com.tr/beykozda-trafik-kavgasi-iki-surucuye-180er-bin-lira-ceza-p385744"
    ]
+  },
+  {
+   "id": "82c9fbfc6f",
+   "post_id": "529346797199852_1486151290291245",
+   "title": "Casusluk skandalı: Nvidia CEO'su Jensen Huang, ABD Kongresinde sorgulanacak",
+   "at": "2026-12-01T05:59:39.844229+00:00",
+   "yazim": "claude",
+   "metin": "Casusluk skandalında sorgulanacak Nvidia CEO'su Jensen Huang:\n\n“Amerikan teknolojisini korumak için Kongre ve ABD yönetimiyle birlikte çalışırken mevzuata uyum programlarımızı ve koruma önlemlerimizi genişletiyoruz.”\n\n— Huang, salı günü ABD Kongresi'nde kapalı oturumda, perşembe günü ise Senato'nun açık oturumunda ifade verecek.\n— Evlilik dışı ilişkiler ve Çin bağlantılı casusluk iddiaları nedeniyle istifa eden Huang, 11 gün sonra göreve iade edilmişti.\n— Nvidia'nın gelişmiş yapay zekâ çiplerinin Singapur merkezli Megaspeed üzerinden Çin'e yönlendirildiği iddia ediliyor.\n— Megaspeed'i daha önce yöneten Alice Huang'ın Pekin adına çalıştığından şüphelenildiği bildiriliyor.\n— Nvidia, pazartesi günü yurt dışındaki bazı bulut müşterilerine çiplerin konumunu takip etme şartı getiren yeni ihracat politikasını açıkladı.",
+   "sources": [
+    "Euronews: https://tr.euronews.com/2026/12/01/casusluk-skandali-nvidia-ceosu-jensen-huang-abd-kongresinde-sorgulanacak",
+    "Habertürk: https://www.haberturk.com/ekonomi/nvidia-ve-jensen-huang-icin-kritik-hafta-ifade-verecek-3931377"
+   ]
   }
  ],
  "fails": {
@@ -8703,12 +8794,10 @@
   "3b4a8fdc49": 2,
   "49a968ce25": 2,
   "8875ee02c0": 1,
-  "24ef855040": 1
+  "24ef855040": 1,
+  "b4c5ed6bdc": 1
  },
  "fail_log": [
-  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
@@ -8745,12 +8834,15 @@
   "2026-12-01T05:47 📍 Rusya'da kış. ❄️ -> ValueError: yanıt okunamadı",
   "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
   "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
-  "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı"
+  "2026-12-01T05:47 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:59 NASA'nın Curiosity keşif aracı, 2023 yılında Mars yüzeyinde  -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:59 NASA'nın Curiosity keşif aracı, 2023 yılında Mars yüzeyinde  -> ValueError: yanıt okunamadı",
+  "2026-12-01T05:59 NASA'nın Curiosity keşif aracı, 2023 yılında Mars yüzeyinde  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127638072078876799",
+   "since_id": "2127643400258072624",
    "started": true
   },
   "ajansmuhbir1923": {
