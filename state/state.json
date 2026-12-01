@@ -5302,20 +5302,71 @@
     "önerg"
    ],
    "at": "2026-12-01T02:57:57.097074+00:00"
+  },
+  {
+   "fp": [
+    "hava",
+    "soğuk",
+    "sürec"
+   ],
+   "tok": [
+    "akşam",
+    "alan",
+    "aldı",
+    "altın",
+    "antal",
+    "artac",
+    "ayın",
+    "azalm",
+    "başla",
+    "bekle",
+    "belir",
+    "boyu",
+    "boyun",
+    "bölüm",
+    "büyük",
+    "dahil",
+    "derec",
+    "dilek",
+    "etkis",
+    "fırtı",
+    "gün",
+    "günü",
+    "günün",
+    "hafif",
+    "hafta",
+    "hava",
+    "havan",
+    "hisse",
+    "itiba",
+    "kar",
+    "karay",
+    "kodlu",
+    "konya",
+    "meteo",
+    "nin",
+    "olums",
+    "perşe",
+    "rüzga",
+    "saatl",
+    "sarı",
+    "soğuk",
+    "sürec",
+    "sürüy",
+    "sıcak",
+    "una",
+    "uyarı",
+    "uzman",
+    "yakın",
+    "yağış",
+    "yaşan",
+    "çalış",
+    "şidde"
+   ],
+   "at": "2026-12-01T03:10:40.945342+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "742784a819",
-   "post_id": "529346797199852_1482693203970387",
-   "title": "Uganda: Afrika'nın ilk mRNA Ebola aşı denemesi başladı",
-   "at": "2026-11-27T23:10:19.683695+00:00",
-   "yazim": "claude",
-   "metin": "Uganda, Bundibugyo Ebola türüne karşı Afrika'nın ilk mRNA aşı denemesine başladı.\n\n— Aşı, ABD'li ilaç şirketi Moderna ile birlikte geliştirildi; 1 ile 65 yaş arasındaki 224 sağlıklı gönüllü denemeye katılacak.\n\n— Komşu Kongo Demokratik Cumhuriyeti'nde mayıs ayından bu yana 11 binden fazla vaka kaydedildi, 5 bin 700'den fazla kişi hayatını kaybetti.\n\n— Bu Ebola türüne karşı onaylanmış bir aşı ya da tedavi henüz yok.\n\n— Gavi ise Oxford Üniversitesi ile geliştirilen başka bir deneysel aşının 1,5 milyon dozunu satın almak için anlaşma imzaladı.",
-   "sources": [
-    "Euronews: https://tr.euronews.com/2026/11/27/uganda-afrikanin-ilk-mrna-ebola-asi-denemesi-basladi"
-   ]
-  },
   {
    "id": "71e7a60add",
    "post_id": "529346797199852_1482703740636000",
@@ -7854,6 +7905,18 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/meclis-te-halk-yok-yurttasa-ret-muteahhide-servet-749329"
    ]
+  },
+  {
+   "id": "54abf0fdde",
+   "post_id": "529346797199852_1486032706969770",
+   "title": "Soğuk hava Türkiye'yi etkisi altına aldı: Yağış hafta boyu sürecek",
+   "at": "2026-12-01T03:10:40.945342+00:00",
+   "yazim": "claude",
+   "metin": "Soğuk ve yağışlı hava Türkiye'nin büyük bölümünde sürüyor. İstanbul'da rüzgarın etkisiyle sıcaklık iki gün daha 0 dereceye yakın hissedilecek.\n\n— Meteoroloji Uzmanı Dilek Çalışkan, şiddetli rüzgarın Perşembe gününe kadar süreceğini söyledi.\n\n— Ankara'da akşam saatlerinde kar yağışı başlayacak ve etkisi artacak. Antalya-Konya karayolunda olumsuzluk yaşanabileceği belirtildi.\n\n— Meteoroloji, İstanbul dahil 18 il için sarı kodlu kar ve fırtına uyarısı yaptı.\n\n— Soğuk havanın etkisi ayın 10'una kadar sürecek. Perşembe günü rüzgar ve yağışta azalma bekleniyor.",
+   "sources": [
+    "NTV: https://www.ntv.com.tr/turkiye/galeri-soguk-ve-yagisli-hava-surecek-istanbulda-iki-gun-daha-0-derece-hissedilecek-1753352",
+    "Sözcü: https://www.sozcu.com.tr/soguk-hava-turkiye-yi-etkisi-altina-aldi-yagis-hafta-boyu-surecek-p385724"
+   ]
   }
  ],
  "fails": {
@@ -8037,12 +8100,9 @@
   "903ab18d7c": 2,
   "f751fc9228": 1,
   "a223c033e9": 2,
-  "c6aad2897e": 1
+  "c6aad2897e": 2
  },
  "fail_log": [
-  "2026-11-30T23:55 Bilim insanları en iyi 20 protein kaynağını sıraladı: Türk m -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
@@ -8079,7 +8139,10 @@
   "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
   "2026-12-01T02:58 HIV kontrol altında ancak ayrımcılık sürüyor: \"Yalnız değili -> ValueError: yanıt okunamadı",
   "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı",
-  "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı"
+  "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
