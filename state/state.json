@@ -9035,21 +9035,64 @@
     "üstün"
    ],
    "at": "2026-12-01T18:05:30.553073+00:00"
+  },
+  {
+   "fp": [
+    "dahil",
+    "dan",
+    "edilm",
+    "europ",
+    "frans",
+    "kural",
+    "made",
+    "nin",
+    "taleb",
+    "tepki",
+    "türki"
+   ],
+   "tok": [
+    "alanı",
+    "artık",
+    "avrup",
+    "aynı",
+    "açama",
+    "bilir",
+    "bugün",
+    "dahil",
+    "dan",
+    "değ",
+    "değil",
+    "edilm",
+    "ertes",
+    "europ",
+    "frans",
+    "göste",
+    "gün",
+    "güney",
+    "hangi",
+    "japon",
+    "kapıy",
+    "karşı",
+    "kim",
+    "kore",
+    "kural",
+    "made",
+    "nin",
+    "ondan",
+    "savun",
+    "sonra",
+    "taleb",
+    "tepki",
+    "uzana",
+    "yarın",
+    "önerd",
+    "öneri",
+    "ülkey"
+   ],
+   "at": "2026-12-01T18:18:01.405640+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7f3fe50e7e",
-   "post_id": "529346797199852_1483464047226636",
-   "title": "Ahmet Şık'tan \"Metreküp Mimarlık\" dosyası: Kamu bankalarının rolü ne?",
-   "at": "2026-11-28T16:21:40.258458+00:00",
-   "yazim": "claude",
-   "metin": "TİP İstanbul Milletvekili Ahmet Şık, kamu bankalarıyla çalışan Metreküp Mimarlık'ın konkordato sürecindeki finansman ilişkilerinin incelenmesini istedi.\n\n— Şık'a göre şirketin kredi limiti 150-200 milyon TL'den yaklaşık 7 milyar TL'ye çıkarıldı, oysa yıllık cirosu 1 milyar TL'nin altındaydı.\n— Ziraat Portföy'ün yönettiği fon, şirketin 350 milyon TL'lik kira sertifikası ihracının 130 milyon TL'lik kısmını satın aldı.\n— Şirket 5 Kasım 2026'da konkordato mühleti aldı ve Şık, dosyada yaklaşık 10 milyar TL'lik bir finansal hacim bulunduğunu belirtti.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011632/ahmet-sik-tan-metrekup-mimarlik-aciklamasi-10-milyar-tl-lik-finansman-agi-arastirilsin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "BirGün: https://www.birgun.net/haber/ahmet-sik-tan-metrekup-mimarlik-dosyasi-kamu-bankalarinin-rolu-ne-748992"
-   ]
-  },
   {
    "id": "ae0038d27c",
    "post_id": "529346797199852_1483475907225450",
@@ -11670,6 +11713,17 @@
    "sources": [
     "Evrensel: https://www.evrensel.net/haber/6012071/belgeselci-kazim-kizil-ozgur-ozel-cezaevinde-beni-de-okuttu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    ]
+  },
+  {
+   "id": "8a5e68cf68",
+   "post_id": "529346797199852_1486768066896234",
+   "title": "Fransa'dan Türkiye'nin \"Made in Europe\" kurallarına dahil edilmesi talebine tepki",
+   "at": "2026-12-01T18:18:01.405640+00:00",
+   "yazim": "claude",
+   "metin": "Fransa, \"Made in Europe\" önerisine tepki gösterdi:\n\n“Bugün Kore'ye, yarın Japonya'ya, ertesi gün Türkiye'ye ve ondan sonraki gün kim bilir hangi ülkeye kapıyı açamayız. Güney Kore veya Japonya'ya kadar uzanan bir Avrupa alanı artık Avrupa alanı değildir.”\n\n— Fransa, Japonya ve Güney Kore'nin \"Made in Europe\" kurallarına dahil edilmesini önerdiğini savundu.\n— Tepki, Türkiye'nin de aynı kurallara dahil edilmesi talebine karşı da gösterildi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/fransa-dan-turkiye-nin-made-in-europe-kurallarina-dahil-edilmesi-talebine-tepki-749549"
+   ]
   }
  ],
  "fails": {
@@ -11863,12 +11917,10 @@
   "925ebe5e25": 1,
   "9f533bf8ea": 1,
   "35703a55f2": 1,
-  "eab886b3f6": 1
+  "eab886b3f6": 1,
+  "9b450987f6": 1
  },
  "fail_log": [
-  "2026-12-01T05:21 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
-  "2026-12-01T05:21 7 aylık bekleyiş sona erdi: Doğu Karadeniz’in 15 milyon yıll -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-01T05:21 7 aylık bekleyiş sona erdi: Doğu Karadeniz’in 15 milyon yıll -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-01T05:47 📍 Rusya'da kış. ❄️ -> ValueError: yanıt okunamadı",
   "2026-12-01T05:47 📍 Rusya'da kış. ❄️ -> ValueError: yanıt okunamadı",
   "2026-12-01T05:47 📍 Rusya'da kış. ❄️ -> ValueError: yanıt okunamadı",
@@ -11905,7 +11957,10 @@
   "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
   "2026-12-01T17:39 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
   "2026-12-01T17:52 Bakan Çiftçi'den Yunanistan'a 'siyah maskeliler' uyarısı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T17:52 Bakan Çiftçi'den Yunanistan'a 'siyah maskeliler' uyarısı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-01T17:52 Bakan Çiftçi'den Yunanistan'a 'siyah maskeliler' uyarısı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-01T18:18 HBO duyurdu: Harry Potter dizisinin ilk iki bölümü aynı gün  -> ValueError: yanıt okunamadı",
+  "2026-12-01T18:18 HBO duyurdu: Harry Potter dizisinin ilk iki bölümü aynı gün  -> ValueError: yanıt okunamadı",
+  "2026-12-01T18:18 HBO duyurdu: Harry Potter dizisinin ilk iki bölümü aynı gün  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
