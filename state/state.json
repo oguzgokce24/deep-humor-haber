@@ -10221,21 +10221,96 @@
     "zekay"
    ],
    "at": "2026-12-01T22:02:27.033027+00:00"
+  },
+  {
+   "fp": [
+    "azınl",
+    "değiş",
+    "doku",
+    "düşen",
+    "kendi",
+    "memle",
+    "ortay",
+    "tamam",
+    "yerel",
+    "çıktı",
+    "şehir"
+   ],
+   "tok": [
+    "alan",
+    "azınl",
+    "bingö",
+    "birço",
+    "demog",
+    "denge",
+    "değiş",
+    "doku",
+    "doğan",
+    "doğma",
+    "doğum",
+    "dönüş",
+    "düzce",
+    "düşen",
+    "edirn",
+    "elazı",
+    "fazla",
+    "grubu",
+    "grup",
+    "göre",
+    "gözle",
+    "göç",
+    "harek",
+    "hem",
+    "hemşe",
+    "ilind",
+    "iller",
+    "ise",
+    "istat",
+    "izmir",
+    "kalab",
+    "kendi",
+    "kurum",
+    "kökte",
+    "kırkl",
+    "manis",
+    "memle",
+    "muğla",
+    "nüfus",
+    "olmay",
+    "olurk",
+    "oluşt",
+    "oluşu",
+    "ortay",
+    "sanay",
+    "serdi",
+    "sivas",
+    "sürdü",
+    "tamam",
+    "tunce",
+    "turiz",
+    "tüik",
+    "vatan",
+    "veren",
+    "veril",
+    "yalov",
+    "yapıs",
+    "yerel",
+    "yeri",
+    "yoğun",
+    "yönel",
+    "yılı",
+    "çeken",
+    "çorum",
+    "çıktı",
+    "çıkıy",
+    "öne",
+    "önüne",
+    "şehir"
+   ],
+   "at": "2026-12-01T22:15:28.419462+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "fa1adf2252",
-   "post_id": "529346797199852_1483656210540753",
-   "title": "1,2 milyon kişinin verisi çalınmıştı: Belçika'daki siber saldırı 120'den fazla belediyeye yayılmış olabilir",
-   "at": "2026-11-28T20:25:08.788490+00:00",
-   "yazim": "claude",
-   "metin": "Belçika'nın Flaman Bölgesi'nde yaklaşık 1,2 milyon kişinin verisini çalan siber saldırı, 120'den fazla belediyeye yayılmış olabilir.\n\n— Daha önce 86 olarak açıklanan belediye sayısı yükselmiş görünüyor.\n— Etkilenen belediyelerle ilgili incelemeler sürüyor.\n— Resmi bildirimlerin 1 Aralık'ta yapılabileceği aktarılıyor.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/belcikada-120den-fazla-belediye-siber-saldiridan-etkilenmis-olabilir/4141638",
-    "BirGün: https://www.birgun.net/haber/1-2-milyon-kisinin-verisi-calinmisti-belcika-daki-siber-saldiri-120-den-fazla-belediyeye-yayilmis-olabilir-749005"
-   ]
-  },
   {
    "id": "614db6f601",
    "post_id": "529346797199852_1483664783873229",
@@ -12856,6 +12931,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/fincher-brad-pittin-perugunu-yapay-zekayla-duzeltmis-sinemaya-zarar-vermiyor/?utm_source=rss&utm_medium=rss&utm_campaign=fincher-brad-pittin-perugunu-yapay-zekayla-duzeltmis-sinemaya-zarar-vermiyor"
    ]
+  },
+  {
+   "id": "beae62ce55",
+   "post_id": "529346797199852_1486935726879468",
+   "title": "Kendi memleketinde azınlığa düşen şehirler ortaya çıktı: Yerel doku tamamen değişti",
+   "at": "2026-12-01T22:15:28.419462+00:00",
+   "yazim": "claude",
+   "metin": "TÜİK'in 2025 doğum yeri verilerine göre birçok ilde en kalabalık hemşehri grubu, kendi ilinde doğmayan vatandaşlardan oluşuyor.\n\n— İstanbul'da en kalabalık grup Sivaslılar. İstanbul, hem en çok nüfus çeken hem de en çok göç veren il olmayı sürdürdü.\n— Ankara'da Çorumlular, İzmir'de Manisalılar en kalabalık grubu oluşturuyor.\n— Yalova, Düzce, Kırklareli, Edirne ve Muğla'da en kalabalık grup İstanbul'da doğanlar.\n— Tunceli ve Bingöl'de ise Elazığlılar öne çıkıyor.\n\nSanayi ve turizm merkezlerine yönelen göç, illerin nüfus yapısını değiştirdi.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/hangi-ilde-en-cok-nereli-yasiyor-en-cok-goc-veren-sehir-hangisi-yeni-2087450"
+   ]
   }
  ],
  "fails": {
@@ -13057,7 +13143,6 @@
   "6ecb5240fc": 1
  },
  "fail_log": [
-  "2026-12-01T18:30 HBO duyurdu: Harry Potter dizisinin ilk iki bölümü aynı gün  -> ValueError: yanıt okunamadı",
   "2026-12-01T18:30 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
   "2026-12-01T18:30 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
   "2026-12-01T18:30 Yılda sadece 4 ay çıkıyor, yazın mideyi yoruyor: Gaziantep’t -> ValueError: yanıt okunamadı",
@@ -13096,7 +13181,8 @@
   "2026-12-01T21:24 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-01T21:24 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-01T21:24 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T21:37 İki Oscar ödüllü İngiliz oyuncu Michael Caine, 93 yaşında ha -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-12-01T21:37 İki Oscar ödüllü İngiliz oyuncu Michael Caine, 93 yaşında ha -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-01T22:15 Kendi memleketinde azınlığa düşen şehirler ortaya çıktı: Yer -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
