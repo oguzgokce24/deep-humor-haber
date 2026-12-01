@@ -2,75 +2,6 @@
  "seen": [
   {
    "fp": [
-    "geçid",
-    "kapat",
-    "kar",
-    "karab",
-    "trafi",
-    "van"
-   ],
-   "tok": [
-    "akşam",
-    "alarm",
-    "arası",
-    "bahçe",
-    "başla",
-    "durdu",
-    "duyur",
-    "düştü",
-    "düşür",
-    "etkil",
-    "geçic",
-    "geçid",
-    "görüş",
-    "gün",
-    "günlü",
-    "hakka",
-    "hava",
-    "hızla",
-    "içind",
-    "kalma",
-    "kapat",
-    "kar",
-    "karab",
-    "karay",
-    "kayma",
-    "kenti",
-    "kesim",
-    "kilom",
-    "korum",
-    "kurub",
-    "mesaf",
-    "nde",
-    "neden",
-    "nin",
-    "olums",
-    "otomo",
-    "rakım",
-    "saat",
-    "saatl",
-    "sis",
-    "sürüc",
-    "takip",
-    "tipi",
-    "trafi",
-    "ulaşı",
-    "van",
-    "yağmu",
-    "yağış",
-    "yetki",
-    "yolu",
-    "yolun",
-    "yoğun",
-    "yükse",
-    "çağrı",
-    "üzeri",
-    "şartl"
-   ],
-   "at": "2026-11-29T16:16:17.192838+00:00"
-  },
-  {
-   "fp": [
     "3",
     "4",
     "bosna",
@@ -5514,20 +5445,56 @@
     "çıkar"
    ],
    "at": "2026-12-01T04:13:35.924220+00:00"
+  },
+  {
+   "fp": [
+    "düzen",
+    "gazet",
+    "kamu",
+    "kurum",
+    "mali",
+    "rapor",
+    "resmi",
+    "yayım"
+   ],
+   "tok": [
+    "aktar",
+    "amaçl",
+    "bütçe",
+    "devle",
+    "durum",
+    "düzen",
+    "gazet",
+    "gelec",
+    "genel",
+    "göre",
+    "harca",
+    "hazır",
+    "hizme",
+    "kalac",
+    "kamu",
+    "kapas",
+    "kurul",
+    "kurum",
+    "mali",
+    "muhas",
+    "nesil",
+    "nun",
+    "rapor",
+    "resmi",
+    "resmî",
+    "stand",
+    "varlı",
+    "yayım",
+    "yükle",
+    "yüküm",
+    "çerçe",
+    "öngör"
+   ],
+   "at": "2026-12-01T04:26:21.701765+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7f24071798",
-   "post_id": "529346797199852_1482754583964249",
-   "title": "BM'ye göre açlığın pençesindeki beş yer",
-   "at": "2026-11-28T00:52:44.250115+00:00",
-   "yazim": "claude",
-   "metin": "Sudan, Güney Sudan, Somali, Kuzey Nijerya ve Yemen, dünyada açlık riskinin en yüksek olduğu ülkeler arasında. BM'nin FAO ve WFP ile birlikte hazırladığı rapora göre bu beş ülke ve bölgede yaklaşık 200 milyon kişi yaşıyor.\n\n— Çatışmalar aileleri yerinden etti, tarım ve ticareti aksattı, insani yardımın önünü kesti.\n— Sudan'da yaklaşık 19,5 milyon kişi ağır açlıkla karşı karşıya.\n— El Nino'ya bağlı kuraklık, Afrika'nın güneyindeki bazı bölgelerde hasadı tehdit ediyor.\n— Dünya genelinde 16 bölgede akut açlığın Mayıs 2027'ye kadar kötüleşmesi bekleniyor.\n— WFP'ye göre 2022-2025 arasında bu ülkelere yapılan insani yardım yüzde 62 azaldı.",
-   "sources": [
-    "Diken: https://www.diken.com.tr/bmye-gore-acligin-pencesindeki-bes-yer/?utm_source=rss&utm_medium=rss&utm_campaign=bmye-gore-acligin-pencesindeki-bes-yer"
-   ]
-  },
   {
    "id": "d4dcfe3fd8",
    "post_id": "529346797199852_1482762660630108",
@@ -8059,6 +8026,17 @@
    "metin": "Yargıtay, cezaevine girdiği için işe gidemeyen bir işçinin devamsızlık gerekçesiyle işten çıkarılmasını hukuka aykırı buldu.\n\n— İşçi, kesinleşmiş hapis cezası nedeniyle işe devam edemedi.\n— Yargıtay, bu durumun iradi devamsızlık sayılamayacağını belirtti.\n— Karara göre işçi kıdem tazminatı almaya hak kazandı.\n— Karar, kanun yararına bozma yoluyla verildi.",
    "sources": [
     "BirGün: https://www.birgun.net/haber/cezaevine-girdigi-icin-isten-cikarilmisti-yargitay-karari-bozdu-749360"
+   ]
+  },
+  {
+   "id": "ab5894c387",
+   "post_id": "529346797199852_1486086153631092",
+   "title": "Resmi Gazete yayımladı: Kamu kurumlarının mali raporlamasına yeni düzenleme",
+   "at": "2026-12-01T04:26:21.701765+00:00",
+   "yazim": "claude",
+   "metin": "Kamu kurumları mali durumlarını yeni bir çerçeveye göre raporlayacak.\n\n— Devlet Muhasebesi Standartları Kurulu'nun hazırladığı genel amaçlı mali raporlama çerçevesi Resmi Gazete'de yayımlandı.\n\n— Yeni düzenlemeyle kamu hizmeti kapasitesi, varlıklar ve yükümlülükler raporlanacak.\n\n— Bütçe harcamaları ile gelecek nesillere kalacak mali yükler de raporlanacak.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/resmi-gazete-yayimladi-kamu-kurumlarinin-mali-raporlamasina-yeni-duzenleme-749361"
    ]
   }
  ],
