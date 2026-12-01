@@ -4294,6 +4294,43 @@
     "ınsti"
    ],
    "at": "2026-11-30T23:55:22.315172+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "500",
+    "950",
+    "başla",
+    "damız",
+    "kilos",
+    "kıska",
+    "maliy",
+    "yılba",
+    "önces"
+   ],
+   "tok": [
+    "ancak",
+    "anlat",
+    "arttı",
+    "başla",
+    "berta",
+    "damız",
+    "kaz",
+    "kendi",
+    "kilos",
+    "kıska",
+    "maliy",
+    "taleb",
+    "tosun",
+    "tunce",
+    "yapan",
+    "yetiş",
+    "yükse",
+    "yılba",
+    "zorla",
+    "önces"
+   ],
+   "at": "2026-12-01T00:08:14.285571+00:00"
   }
  ],
  "posted": [
@@ -7053,19 +7090,10 @@
   "0762402939": 1,
   "7d5c1ba7bd": 1,
   "327453a7b9": 1,
-  "ff4eba4f90": 2,
-  "318d8e4292": 1
+  "318d8e4292": 2,
+  "de0ec3a985": 1
  },
  "fail_log": [
-  "2026-11-30T20:59 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T20:59 Dusan Vlahovic'ten derbi sözleri: 'Gollerim üç puanı getirsi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T21:49 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
-  "2026-11-30T21:49 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
-  "2026-11-30T21:49 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
-  "2026-11-30T22:31 Beşiktaş acı haberi duyurdu: Siyah-beyazlı taraftar hayatını -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T22:43 Pentagon'da kritik görüşme: Güler'den F-35 mesajı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-11-30T23:34 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:34 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T23:34 GATES işçisi: Geleceğimizi patronların iki dudağı arasına bı -> ValueError: yanıt okunamadı",
   "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
   "2026-11-30T23:34 Üniversitede şiddeti münferitleştiren seminer: Kadınlar kend -> ValueError: yanıt okunamadı",
@@ -7096,7 +7124,16 @@
   "2026-11-30T23:55 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
   "2026-11-30T23:55 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
   "2026-11-30T23:55 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
-  "2026-11-30T23:55 Bilim insanları en iyi 20 protein kaynağını sıraladı: Türk m -> ValueError: yanıt okunamadı"
+  "2026-11-30T23:55 Bilim insanları en iyi 20 protein kaynağını sıraladı: Türk m -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
