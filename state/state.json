@@ -5364,22 +5364,112 @@
     "şidde"
    ],
    "at": "2026-12-01T03:10:40.945342+00:00"
+  },
+  {
+   "fp": [
+    "500",
+    "alınd",
+    "ameli",
+    "böbre",
+    "kilom",
+    "nijer",
+    "uzakt",
+    "yakla",
+    "ötede"
+   ],
+   "tok": [
+    "afrik",
+    "alınd",
+    "ameli",
+    "batı",
+    "bağla",
+    "bekle",
+    "böbre",
+    "cerra",
+    "edere",
+    "gerçe",
+    "hasta",
+    "hazır",
+    "ihtim",
+    "ikinc",
+    "kanse",
+    "karşı",
+    "kilom",
+    "kopma",
+    "nijer",
+    "nın",
+    "robot",
+    "saatl",
+    "siste",
+    "teler",
+    "uzakl",
+    "uzakt",
+    "uzma",
+    "yakla",
+    "yanın",
+    "ötede"
+   ],
+   "at": "2026-12-01T03:23:12.601666+00:00"
+  },
+  {
+   "fp": [
+    "deste",
+    "dışar",
+    "dışı",
+    "hukuk",
+    "kayna",
+    "kurum",
+    "thy",
+    "uçtu"
+   ],
+   "tok": [
+    "aldı",
+    "aldığ",
+    "altun",
+    "alına",
+    "arala",
+    "arası",
+    "avuka",
+    "belir",
+    "bulun",
+    "bünye",
+    "bürol",
+    "danış",
+    "deste",
+    "doğru",
+    "dışar",
+    "dışı",
+    "dışın",
+    "faali",
+    "fatma",
+    "göste",
+    "hava",
+    "hizme",
+    "hukuk",
+    "iddia",
+    "ilişk",
+    "karşı",
+    "kayna",
+    "konul",
+    "kurum",
+    "mevzu",
+    "nin",
+    "rağme",
+    "sayıd",
+    "thy",
+    "uzman",
+    "uçtu",
+    "yer",
+    "yolla",
+    "yönel",
+    "yönet",
+    "çalış",
+    "ülkel"
+   ],
+   "at": "2026-12-01T03:23:28.236034+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "71e7a60add",
-   "post_id": "529346797199852_1482703740636000",
-   "title": "Marmara, Kuzey Ege ve Batı Karadeniz için fırtına uyarısı",
-   "at": "2026-11-27T23:28:35.306960+00:00",
-   "yazim": "claude",
-   "metin": "Meteoroloji Genel Müdürlüğü, Marmara, Kuzey Ege ve Batı Karadeniz için kuvvetli fırtına uyarısı yaptı.\n\n— Batı Karadeniz'de rüzgar yarın akşam saatlerinden itibaren doğu ve kuzeydoğudan kuvvetli fırtına olarak esecek.\n— Kuzey Ege'de rüzgar yarın akşam saatlerinden sonra kuzey ve kuzeydoğudan kuvvetli fırtına olacak. Açıklarda yer yer 10 kuvvetinde tam fırtına bekleniyor.\n— Marmara'da kuzey ve kuzeydoğudan kuvvetli fırtına pazar günü ilk saatlerden itibaren başlayacak.\n— Fırtınaların salı günü akşam saatlerinden sonra etkisini kaybetmesi bekleniyor.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/marmara-kuzey-ege-ve-bati-karadeniz-icin-firtina-uyarisi/4140991",
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/marmara-kuzey-ege-ve-bati-karadeniz-icin-firtina-uyarisi-964702.html",
-    "Evrensel: https://www.evrensel.net/haber/6011535/marmara-kuzey-ege-ve-bati-karadeniz-icin-firtina-uyarisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "a9270ccd4c",
    "post_id": "529346797199852_1482711040635270",
@@ -7917,6 +8007,17 @@
     "NTV: https://www.ntv.com.tr/turkiye/galeri-soguk-ve-yagisli-hava-surecek-istanbulda-iki-gun-daha-0-derece-hissedilecek-1753352",
     "Sözcü: https://www.sozcu.com.tr/soguk-hava-turkiye-yi-etkisi-altina-aldi-yagis-hafta-boyu-surecek-p385724"
    ]
+  },
+  {
+   "id": "7b860b2d49",
+   "post_id": "529346797199852_1486041883635519",
+   "title": "THY’de kaynak 'dışarıya' uçtu: Kurum dışı hukuk desteği",
+   "at": "2026-12-01T03:23:28.236034+00:00",
+   "yazim": "claude",
+   "metin": "Türk Hava Yolları, bünyesinde çok sayıda avukat çalıştırmasına rağmen dışarıdan avukatlardan danışmanlık aldı.\n\n— Bu avukatlar arasında bir kişinin avukatının da yer aldığı belirtildi.\n— THY yönetimi, faaliyet gösterilen ülkelerin mevzuatına ilişkin konularda \"uzman hukuk bürolarından\" danışmanlık alınabildiğini söyledi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/thyde-kaynak-disariya-uctu-kurum-disi-hukuk-destegi-749342"
+   ]
   }
  ],
  "fails": {
@@ -8100,15 +8201,9 @@
   "903ab18d7c": 2,
   "f751fc9228": 1,
   "a223c033e9": 2,
-  "c6aad2897e": 2
+  "067184cdfc": 1
  },
  "fail_log": [
-  "2026-12-01T00:08 Kilosu 950 TL, damızlığı 3.500 TL: Yılbaşı öncesi maliyet kı -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 1 Aralık Dünya AIDS Günü: Dünyada azalan vakalar, Türkiye’de -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-01T00:08 GÖLBAŞI (ADIYAMAN) 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-01T01:03 Osman Kavala 3 bin 318 gündür hapiste -> ValueError: cümle yarım kalmış: 'vala tahliye edilmedi. Avrupa Konseyi de'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T01:41 Atakum Belediyesi işçilerinden dayanışma çağrısı: Umutla, in -> ValueError: yanıt okunamadı",
@@ -8142,7 +8237,13 @@
   "2026-12-01T02:58 Meclis'te halk yok: Yurttaşa ret, müteahhide servet -> ValueError: yanıt okunamadı",
   "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
   "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
-  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı"
+  "2026-12-01T03:10 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:23 Nijerya'da uzaktan ameliyat: yaklaşık 500 kilometre öteden b -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı",
+  "2026-12-01T03:23 Peru'da tesadüfi keşif: Bin yıllık iki antik mezar bulundu -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
