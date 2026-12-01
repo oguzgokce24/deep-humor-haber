@@ -5807,21 +5807,101 @@
     "ıslah"
    ],
    "at": "2026-12-01T05:21:28.996926+00:00"
+  },
+  {
+   "fp": [
+    "başlı",
+    "bugün",
+    "dönem",
+    "güven",
+    "satış",
+    "siste",
+    "tapud",
+    "ödeme"
+   ],
+   "tok": [
+    "alıcı",
+    "amacı",
+    "amaçl",
+    "aralı",
+    "arsa",
+    "artık",
+    "aşama",
+    "banka",
+    "bağlı",
+    "başla",
+    "başlı",
+    "başvu",
+    "bilgi",
+    "bloke",
+    "bugün",
+    "bunu",
+    "devir",
+    "devre",
+    "devri",
+    "dolan",
+    "dönem",
+    "dışı",
+    "dışıl",
+    "edile",
+    "ekran",
+    "geliş",
+    "genel",
+    "gerçe",
+    "girdi",
+    "girec",
+    "girer",
+    "gönde",
+    "güven",
+    "halkb",
+    "hav",
+    "havuz",
+    "hesab",
+    "hırsı",
+    "iade",
+    "isteğ",
+    "itiba",
+    "işlet",
+    "kadas",
+    "kapsa",
+    "karşı",
+    "kayıt",
+    "kendi",
+    "korum",
+    "kulla",
+    "müdür",
+    "mülk",
+    "nakit",
+    "numar",
+    "para",
+    "paray",
+    "refer",
+    "riskl",
+    "satıc",
+    "satış",
+    "siste",
+    "sms",
+    "tamam",
+    "tapu",
+    "tapud",
+    "taşın",
+    "ticar",
+    "uygul",
+    "vakıf",
+    "web",
+    "yapıl",
+    "yeri",
+    "ziraa",
+    "zorun",
+    "ödeme",
+    "ürete",
+    "üzeri",
+    "ıban"
+   ],
+   "at": "2026-12-01T05:34:05.646940+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c6306a389b",
-   "post_id": "529346797199852_1482811940625180",
-   "title": "Tutuklulukta 'istisnai' tırmanış: 8 ayda 9 bin 617 artış",
-   "at": "2026-11-28T02:20:57.493846+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'de tutuklu sayısı 8 ayda 9 bin 617 kişi arttı.\n\n— Nisan 2026'da 62 bin 514 olan tutuklu sayısı, Kasım ayı itibarıyla 72 bini aştı.\n\n— Ceza Muhakemeleri Kanunu ve Adalet Bakanı Akın Gürlek, tutuklamayı \"istisna\" olarak tanımlıyor.\n\n— Yine de kaynağa göre tutuklama, medya ve muhalefete yönelik baskılar nedeniyle olağan hale geldi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/tutuklulukta-istisnai-tirmanis-8-ayda-9-bin-617-artis-748885",
-    "BirGün: https://www.birgun.net/haber/tutuklulukta-istisnai-tirmanis-8-ayda-9-bin-617-artis-748884"
-   ]
-  },
   {
    "id": "5a2a00a13a",
    "post_id": "529346797199852_1482821710624203",
@@ -8355,6 +8435,20 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/7-aylik-bekleyis-sona-erdi-dogu-karadenizin-15-milyon-yillik-doga-2087247"
    ]
+  },
+  {
+   "id": "0426e50fea",
+   "post_id": "529346797199852_1486134456959595",
+   "title": "Taşınmaz satışlarında yeni dönem: Tapuda Güvenli Ödeme Sistemi başladı",
+   "at": "2026-12-01T05:34:05.646940+00:00",
+   "yazim": "claude",
+   "metin": "Taşınmaz satışlarında Güvenli Ödeme Sistemi 1 Aralık'ta devreye girdi. Sistem, alıcı ve satıcıyı dolandırıcılık, hırsızlık ve kayıt dışı satış risklerine karşı korumayı amaçlıyor.\n\n— İlk aşamada kullanım isteğe bağlı. Tapuda nakit ödeme yapılırsa para bu sistem üzerinden gönderilecek.\n\n— Satıcı, Web Tapu üzerinden başvuruyu başlatıp IBAN bilgisini girecek. Tapu ve Kadastro Genel Müdürlüğü bir referans numarası üretecek ve bunu SMS ile alıcıya ve satıcıya gönderecek.\n\n— Alıcı, kendi bankasının uygulamasındaki \"taşınmaz güvenli ödeme\" ekranına bu numarayı girerek parayı havuz hesabına gönderecek.\n\n— Para, tapu devri tamamlanana kadar havuz hesabında bloke edilecek. Devir gerçekleşmezse para alıcıya iade edilecek.\n\n— İlk aşamada havuz hesabını Ziraat Bankası, VakıfBank ve Halkbank işletecek.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/gundem/tapuda-guvenli-odeme-donemi-bugun-basliyor-964955.html",
+    "CNN Türk: https://www.cnnturk.com/ekonomi/ev-arsa-is-yeri-mulk-satislarinda-yeni-donem-guvenli-odeme-sistemi-artik-zorunlu-3499718",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/tapuda-guvenli-odeme-sistemi-bugun-zorunlu-oluyor-4878292",
+    "Karar: https://www.karar.com/ekonomi-haberleri/tasinmaz-satislarinda-yeni-donem-tapuda-guvenli-odeme-sistemi-basladi-2087248"
+   ]
   }
  ],
  "fails": {
@@ -8588,7 +8682,7 @@
  "x": {
   "bpthaber": {
    "id": "2955315479",
-   "since_id": "2127536627354313079",
+   "since_id": "2127637077743554766",
    "started": true
   },
   "ajansmuhbir1923": {
