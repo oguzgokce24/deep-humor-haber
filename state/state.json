@@ -8025,24 +8025,60 @@
     "ıvan"
    ],
    "at": "2026-12-01T15:05:49.024645+00:00"
+  },
+  {
+   "fp": [
+    "bahçe",
+    "beraa",
+    "etmiş",
+    "gazet",
+    "gözde",
+    "ibrah",
+    "kahve",
+    "şeker",
+    "şikay"
+   ],
+   "tok": [
+    "alan",
+    "ateş",
+    "avuka",
+    "aşama",
+    "bahçe",
+    "beraa",
+    "bulun",
+    "cinay",
+    "davay",
+    "devle",
+    "edemi",
+    "etme",
+    "etmiş",
+    "gazet",
+    "gerek",
+    "gözde",
+    "hakar",
+    "hakla",
+    "ibrah",
+    "iftir",
+    "istin",
+    "kahve",
+    "katıl",
+    "konu",
+    "neden",
+    "nin",
+    "sinan",
+    "suçla",
+    "sıras",
+    "taleb",
+    "yargı",
+    "yayın",
+    "çıktı",
+    "şeker",
+    "şikay"
+   ],
+   "at": "2026-12-01T15:18:33.084361+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2413f5ac92",
-   "post_id": "529346797199852_1483285007244540",
-   "title": "Yarın Gökçeada ve Bozcaada hattında yapılacak seferler iptal edildi",
-   "at": "2026-11-28T13:04:04.227508+00:00",
-   "yazim": "claude",
-   "metin": "Çanakkale'de Gökçeada ve Bozcaada hattında yarın yapılacak tüm feribot seferleri iptal edildi.\n\n— Çanakkale Boğazı'ndaki ulaşımı sağlayan GESTAŞ Deniz Ulaşım, olumsuz hava koşulları nedeniyle Kabatepe-Gökçeada ve Geyikli-Bozcaada hatlarındaki planlı tüm seferlerin iptal edildiğini duyurdu.\n\n— Diğer güzergahlarda ulaşımın normal seyredeceği belirtildi.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/gokceada-ve-bozcaada-hattinda-feribotlara-hava-engeli-964748.html",
-    "CNN Türk: https://www.cnnturk.com/turkiye/gokceada-ve-bozcaada-hattinda-feribotlara-hava-engeli-3499140",
-    "Sözcü: https://www.sozcu.com.tr/gokceada-ve-bozcaada-hattinda-yarin-yapilacak-tum-feribot-seferleri-iptal-edildi-p385111",
-    "Evrensel: https://www.evrensel.net/haber/6011603/gokceada-ve-bozcaada-hattinda-yarin-yapilacak-feribot-seferleri-iptal-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "BirGün: https://www.birgun.net/haber/yarin-gokceada-ve-bozcaada-hattinda-yapilacak-seferler-iptal-edildi-748974"
-   ]
-  },
   {
    "id": "f306fc9221",
    "post_id": "529346797199852_1483295900576784",
@@ -10648,6 +10684,17 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/imzalar-atildi-turkiye-ile-bulgaristan-arasinda-yeni-sinir-kapisi-4878566",
     "BirGün: https://www.birgun.net/haber/turkiye-ve-bulgaristan-arasinda-yeni-sinir-kapisi-acilacak-749521"
    ]
+  },
+  {
+   "id": "bb82f26e30",
+   "post_id": "529346797199852_1486606643579043",
+   "title": "Bahçeli şikayet etmişti: Gazeteciler Gözde Şeker ve İbrahim Kahveci beraat etti",
+   "at": "2026-12-01T15:18:33.084361+00:00",
+   "yazim": "claude",
+   "metin": "Gazeteciler Gözde Şeker ve İbrahim Kahveci beraat etti.\n\nDevlet Bahçeli'nin şikayeti üzerine, Sinan Ateş cinayetini konu alan yayınları nedeniyle \"hakaret\" ve \"iftira\" suçlamasıyla yargılanan iki gazeteci hakkında karar çıktı.\n\n— Yargılama sırasında Bahçeli'nin avukatları davaya katılma talebinde bulunmadı.\n— Bu nedenle Bahçeli'nin avukatları kararı istinaf edemiyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/bahceli-sikayet-etmisti-gazeteciler-gozde-seker-ve-ibrahim-kahveci-beraat-etti-749535"
+   ]
   }
  ],
  "fails": {
@@ -10843,7 +10890,6 @@
   "35703a55f2": 1
  },
  "fail_log": [
-  "2026-12-01T05:17 Aykurt Nuhoğlu: Kadıköy'ün geleceğine kim karar verecek? -> ValueError: yanıt okunamadı",
   "2026-12-01T05:17 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
   "2026-12-01T05:17 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
   "2026-12-01T05:17 Yılın Oxford kelimesi belli oldu: Slopaganda -> ValueError: yanıt okunamadı",
@@ -10882,7 +10928,8 @@
   "2026-12-01T10:51 Yeni düzenleme yolda: 'Yeni nesil suç örgütlerine terör infa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T11:55 İsrailli yerleşimciler, işgal altındaki Batı Şeria'da kilise -> ValueError: cümle yarım kalmış: 'Taybeh'teki Melkit'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T12:46 BM raporu: İsrail'in Lübnan'daki eylemleri savaş suçu sayıla -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-01T13:49 81 ilde sahte ürün operasyonu: 571 internet sitesine ilaç sa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-01T13:49 81 ilde sahte ürün operasyonu: 571 internet sitesine ilaç sa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-01T15:18 Bahçeli şikayet etmişti: Gazeteciler Gözde Şeker ve İbrahim  -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
