@@ -10585,23 +10585,82 @@
     "üzeri"
    ],
    "at": "2026-12-01T23:46:16.265088+00:00"
+  },
+  {
+   "fp": [
+    "eğiti",
+    "ilçed",
+    "kar",
+    "okull",
+    "sayıd",
+    "tatil",
+    "vurdu",
+    "yağış"
+   ],
+   "tok": [
+    "alınd",
+    "ara",
+    "aralı",
+    "aynı",
+    "bazı",
+    "beyşe",
+    "buzla",
+    "cihan",
+    "deki",
+    "demir",
+    "dereb",
+    "doğan",
+    "durdu",
+    "duyur",
+    "engel",
+    "etkil",
+    "eğiti",
+    "genel",
+    "gümüş",
+    "gün",
+    "günü",
+    "hamil",
+    "hava",
+    "idari",
+    "ilçed",
+    "ilçel",
+    "ilçes",
+    "ise",
+    "izinl",
+    "kar",
+    "kofça",
+    "konya",
+    "koşul",
+    "kırkl",
+    "nde",
+    "neden",
+    "nın",
+    "okull",
+    "olums",
+    "perso",
+    "sadec",
+    "saray",
+    "sayıd",
+    "sayıl",
+    "seydi",
+    "tatil",
+    "taşım",
+    "valil",
+    "veril",
+    "vize",
+    "vurdu",
+    "yalnı",
+    "yağış",
+    "yurt",
+    "çarşa",
+    "öğren",
+    "öğret",
+    "ılgın"
+   ],
+   "at": "2026-12-01T23:59:12.227997+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "bd02d422fe",
-   "post_id": "529346797199852_1483716440534730",
-   "title": "Hatay'da 5 aracın karıştığı zincirleme kazada 5 yaralı: Hamile kadının durumu ağır",
-   "at": "2026-11-28T22:02:02.109120+00:00",
-   "yazim": "claude",
-   "metin": "Hatay'ın Reyhanlı ilçesinde 5 otomobilin karıştığı zincirleme kazada 5 kişi yaralandı.\n\nKaza, Reyhanlı Devlet Hastanesi önündeki kavşakta meydana geldi. Araçlar peş peşe çarpıştı ve bazı yaralılar sıkıştıkları araçlardan itfaiye ekiplerince çıkarıldı.\n\n— Yaralılardan biri ağır durumda. Hastaneye kaldırılan bu kişinin hamile olduğu öğrenildi.\n— Yaralılar ambulanslarla Reyhanlı Devlet Hastanesi'ne kaldırıldı ve tedavileri sürüyor.\n— Kazayla ilgili inceleme başlatıldı.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/zincirleme-kazada-5-kisi-yaralandi-p385184",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/hatay-da-5-aracin-karistigi-zincirleme-kazada-5-yarali-hamile-kadinin-durumu-agir-2560331",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/mersinin-mut-ilcesinde-zincirleme-kaza-5-yarali-4877534",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/reyhanlida-5-aracli-zincirleme-kaza-5-yarali-4877510"
-   ]
-  },
   {
    "id": "db3b3b9364",
    "post_id": "529346797199852_1483724153867292",
@@ -13220,6 +13279,18 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/tdt-ortak-kontuar-uygulamasi-hangi-havalimanlarinda-var-tdt-2087454"
    ]
+  },
+  {
+   "id": "9753326662",
+   "post_id": "529346797199852_1487004776872563",
+   "title": "Kar yağışı eğitimi vurdu: Çok sayıda il ve ilçede okullar tatil edildi",
+   "at": "2026-12-01T23:59:12.227997+00:00",
+   "yazim": "claude",
+   "metin": "Kar ve buzlanma nedeniyle 2 Aralık Çarşamba günü Kırklareli, Gümüşhane ve Konya'nın bazı ilçelerinde okullar tatil edildi.\n\n— Kırklareli'nde Demirköy ve Vize'de eğitim ve öğretime bir gün ara verildi, Kofçaz'da ise yalnızca taşımalı eğitim durduruldu.\n— Konya'da Doğanhisar, Derebucak, Ilgın, Seydişehir ve Beyşehir'de tüm okullarda eğitime bir gün ara verildi. Cihanbeyli'de sadece taşımalı eğitim durdu.\n— Gümüşhane Valiliği, taşımalı eğitimdeki okullarda eğitime bir gün ara verildiğini duyurdu. Saray ilçesinde de taşımalı öğrenciler için aynı karar alındı.\n— Kırklareli'nde Demirköy ve Vize'deki engelli ve hamile personel o gün idari izinli sayılacak.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/okullar-yarin-tatil-mi-2-aralik-2026-p385991",
+    "Sözcü Son Dakika: https://www.sozcu.com.tr/okullar-yarin-tatil-mi-2-aralik-2026-p385991"
+   ]
   }
  ],
  "fails": {
@@ -13420,12 +13491,10 @@
   "de711b8666": 1,
   "64dc9fc329": 1,
   "fc51035923": 1,
-  "d086e0978c": 1
+  "d086e0978c": 1,
+  "cf94e80692": 1
  },
  "fail_log": [
-  "2026-12-01T22:41 Her eve bir işsiz: Kim bu ‘ev gençleri’? -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:41 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:41 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
   "2026-12-01T22:41 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
   "2026-12-01T22:41 Jensen Huang'tan sorgu öncesi Kongre'ye açıklama: 'Gizli bil -> ValueError: cümle yarım kalmış: 'da ciddi hatalar\" yaptığını kabul ederek'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-01T22:41 Jensen Huang'tan sorgu öncesi Kongre'ye açıklama: 'Gizli bil -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -13462,7 +13531,10 @@
   "2026-12-01T23:08 “Karanlıkta Islık Çalanlar” 4 Aralık’ta vizyonda -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
-  "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı"
+  "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
+  "2026-12-01T23:59 TBB Engelli Hakları Komisyonu’ndan ÖTV düzenlemesine karşı d -> ValueError: yanıt okunamadı",
+  "2026-12-01T23:59 TBB Engelli Hakları Komisyonu’ndan ÖTV düzenlemesine karşı d -> ValueError: yanıt okunamadı",
+  "2026-12-01T23:59 TBB Engelli Hakları Komisyonu’ndan ÖTV düzenlemesine karşı d -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
