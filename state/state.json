@@ -11129,20 +11129,52 @@
     "şikay"
    ],
    "at": "2026-12-02T01:07:27.866354+00:00"
+  },
+  {
+   "fp": [
+    "amazo",
+    "kaldı",
+    "pozis",
+    "yüzle"
+   ],
+   "tok": [
+    "abd",
+    "aldı",
+    "amazo",
+    "bazı",
+    "bekle",
+    "birim",
+    "deste",
+    "etkil",
+    "gider",
+    "görev",
+    "hakla",
+    "insan",
+    "içind",
+    "işten",
+    "kaldı",
+    "kariy",
+    "kayna",
+    "kıdem",
+    "mağaz",
+    "pozis",
+    "sağlı",
+    "sigor",
+    "sunul",
+    "tazmi",
+    "ticar",
+    "yapıl",
+    "yenid",
+    "yerle",
+    "yüzle",
+    "çalış",
+    "çıkar",
+    "şirke"
+   ],
+   "at": "2026-12-02T01:20:04.744385+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "db2dfdfa90",
-   "post_id": "529346797199852_1483830980523276",
-   "title": "Afet bölgesinde imar bilmecesi: 30 milyon dolarlık rant iddiası",
-   "at": "2026-11-29T01:10:45.291613+00:00",
-   "yazim": "claude",
-   "metin": "Hatay'ın Arsuz ilçesinde tarım arazilerini konut alanına çeviren imar değişikliğinden dört gün önce, arazi sahibi Hatay Büyükşehir Belediyesi'ne 10 bin metrekarelik hisse bağışladı.\n\n— Bağış, planın değişmesinden dört gün önce yapıldı.\n— YENİ Partili Semir Köse, planla 30 milyon dolarlık rant yaratıldığını öne sürdü.\n— Köse, değer artışından kamuya aktarılması gereken payın hesaplanıp hesaplanmadığını yargıya taşıdı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/afet-bolgesinde-imar-bilmecesi-30-milyon-dolarlik-rant-iddiasi-749019"
-   ]
-  },
   {
    "id": "f9dab5f7db",
    "post_id": "529346797199852_1483838243855883",
@@ -13755,6 +13787,18 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ongun-ifadesinde-agirel-e-atif-yapti-2561219"
    ]
+  },
+  {
+   "id": "923fe48c6b",
+   "post_id": "529346797199852_1487055843534123",
+   "title": "Amazon'da yüzlerce pozisyon kaldırılacak: İki birim etkilenecek",
+   "at": "2026-12-02T01:20:04.744385+00:00",
+   "yazim": "claude",
+   "metin": "ABD merkezli Amazon, bazı birimlerinde yüzlerce pozisyonu kaldırıyor.\n\n— İşten çıkarmaların insan kaynakları ve mağazalar birimlerini etkilemesi bekleniyor.\n— Başka bir göreve yerleştirilemeyen çalışanlara kıdem tazminatı, kariyer desteği ve sağlık sigortası gibi haklar sunulacak.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/ekonomi/amazon-yuzlerce-pozisyonu-kaldirma-karari-aldi-3931649",
+    "BirGün: https://www.birgun.net/haber/amazon-da-yuzlerce-pozisyon-kaldirilacak-iki-birim-etkilenecek-749606"
+   ]
   }
  ],
  "fails": {
@@ -13960,8 +14004,6 @@
   "a4f98eec18": 1
  },
  "fail_log": [
-  "2026-12-01T23:08 “Karanlıkta Islık Çalanlar” 4 Aralık’ta vizyonda -> ValueError: yanıt okunamadı",
-  "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
   "2026-12-01T23:59 TBB Engelli Hakları Komisyonu’ndan ÖTV düzenlemesine karşı d -> ValueError: yanıt okunamadı",
@@ -13999,7 +14041,9 @@
   "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
   "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
   "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:07 Murat Ongun, İBB Davası'ndaki sözlerine ilişkin ifade verdi: -> ValueError: cümle yarım kalmış: 'atlar ayrıca tutuklu gazeteci Murat Ağır'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-02T01:07 Murat Ongun, İBB Davası'ndaki sözlerine ilişkin ifade verdi: -> ValueError: cümle yarım kalmış: 'atlar ayrıca tutuklu gazeteci Murat Ağır'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T01:20 Amazon'da yüzlerce pozisyon kaldırılacak: İki birim etkilene -> ValueError: yanıt okunamadı",
+  "2026-12-02T01:20 Amazon'da yüzlerce pozisyon kaldırılacak: İki birim etkilene -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
