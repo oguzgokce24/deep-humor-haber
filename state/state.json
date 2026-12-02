@@ -11060,20 +11060,78 @@
     "ısrar"
    ],
    "at": "2026-12-02T00:54:45.292386+00:00"
+  },
+  {
+   "fp": [
+    "atıf",
+    "ağıre",
+    "davas",
+    "ibb",
+    "ifade",
+    "ilişk",
+    "murat",
+    "ndaki",
+    "ongun",
+    "sözle",
+    "tutuk",
+    "verdi",
+    "yazar"
+   ],
+   "tok": [
+    "atıf",
+    "avuka",
+    "ağıre",
+    "baskı",
+    "başla",
+    "başsa",
+    "berab",
+    "celal",
+    "danış",
+    "davas",
+    "ekrem",
+    "etme",
+    "gazet",
+    "giriş",
+    "girme",
+    "hakar",
+    "ibb",
+    "iddia",
+    "ifade",
+    "ilişk",
+    "imamo",
+    "isted",
+    "kapsa",
+    "kastı",
+    "kendi",
+    "mensu",
+    "murat",
+    "ndaki",
+    "nun",
+    "ona",
+    "ongun",
+    "rüşve",
+    "savcı",
+    "savun",
+    "siliv",
+    "sundu",
+    "sözle",
+    "sürmü",
+    "tanım",
+    "taşım",
+    "verdi",
+    "yargı",
+    "yazar",
+    "yazıl",
+    "yönel",
+    "çakma",
+    "öne",
+    "şahse",
+    "şikay"
+   ],
+   "at": "2026-12-02T01:07:27.866354+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "20696cf0f0",
-   "post_id": "529346797199852_1483797943859913",
-   "title": "Türk hibritine Avrupa bariyeri",
-   "at": "2026-11-29T00:21:17.963000+00:00",
-   "yazim": "claude",
-   "metin": "Avrupa Birliği, hibrit otomobil ithalatına Türkiye için 126 bin 320 araçlık kota getirdi.\n\n— Kota 200 gün geçerli olacak ve 1 Aralık 2026'da yürürlüğe girecek.\n— Aynı düzenlemede Çin'e 191 bin 780, Japonya'ya 170 bin 889 araçlık daha yüksek limit tanındı.\n— Türkiye geçen yıl AB'ye yaklaşık 200 bin hibrit otomobil ihraç etti. Kota bu hacmi karşılıyor gibi görünse de planlanan üretim artışı için yetersiz kalabilir.\n\nOtomotiv Endüstrisi İhracatçıları Birliği (OİB) Başkanı Kemal Yazıcı ise şöyle dedi: “Türkiye Çin ile neden aynı listede.”\n\nHyundai, Renault ve Toyota'nın Türkiye'deki yeni hibrit yatırımlarının da bu kararla sekteye uğrayacağı belirtiliyor.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/turk-hibritine-avrupa-bariyeri-2086865"
-   ]
-  },
   {
    "id": "db2dfdfa90",
    "post_id": "529346797199852_1483830980523276",
@@ -13686,6 +13744,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/yeni-partili-enginyurt-tan-fon-vurgunu-cikisi-kimseye-para-falan-odenmedi-ana-parayi-alan-yok-749602"
    ]
+  },
+  {
+   "id": "7fe28b5c14",
+   "post_id": "529346797199852_1487048440201530",
+   "title": "Murat Ongun, İBB Davası'ndaki sözlerine ilişkin ifade verdi: Tutuklu yazarımız Murat Ağırel’e atıf",
+   "at": "2026-12-02T01:07:27.866354+00:00",
+   "yazim": "claude",
+   "metin": "İmamoğlu'nun danışmanı Murat Ongun, Celal Çakmak'a yönelik hakaret soruşturmasında ifade verdi.\n\n— Soruşturma, Çakmak'ın şikayeti üzerine Silivri Cumhuriyet Başsavcılığı tarafından başlatıldı.\n\n— Ongun, Çakmak'ı şahsen tanımadığını ve ona hakaret etme kastı taşımadığını savundu.\n\n— Çakmak, 2025'te Ongun'un kendisinden 20 milyon TL rüşvet istediğini öne sürmüştü. Bu iddia, İBB davasının iddianamesine girmemişti.\n\n— Ongun'un avukatları, tutuklu gazeteci Murat Ağırel'in Çakmak ve beraberindekilerin yargı mensuplarına baskı girişimlerine ilişkin yazılarını savcılığa sundu.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ongun-ifadesinde-agirel-e-atif-yapti-2561219"
+   ]
   }
  ],
  "fails": {
@@ -13892,7 +13961,6 @@
  },
  "fail_log": [
   "2026-12-01T23:08 “Karanlıkta Islık Çalanlar” 4 Aralık’ta vizyonda -> ValueError: yanıt okunamadı",
-  "2026-12-01T23:08 “Karanlıkta Islık Çalanlar” 4 Aralık’ta vizyonda -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 Agah Uğur Koleksiyonu’ndan “Akıl Kârı Değil” -> ValueError: yanıt okunamadı",
@@ -13930,7 +13998,8 @@
   "2026-12-02T00:41 Sofranın yükü öğrencinin maaşında -> ValueError: cümle yarım kalmış: 'şim, MESEM'deki bu büyümenin ucuz iş güc'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
   "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
-  "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı"
+  "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
+  "2026-12-02T01:07 Murat Ongun, İBB Davası'ndaki sözlerine ilişkin ifade verdi: -> ValueError: cümle yarım kalmış: 'atlar ayrıca tutuklu gazeteci Murat Ağır'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
