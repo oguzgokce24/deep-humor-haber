@@ -12363,20 +12363,72 @@
     "zamlı"
    ],
    "at": "2026-12-02T05:29:55.964167+00:00"
+  },
+  {
+   "fp": [
+    "50",
+    "açıkl",
+    "battı",
+    "den",
+    "göçme",
+    "hayat",
+    "kaybe",
+    "kişi",
+    "seneg",
+    "tekne"
+   ],
+   "tok": [
+    "ahşap",
+    "alabo",
+    "bargn",
+    "battı",
+    "belir",
+    "benze",
+    "bulun",
+    "bölge",
+    "cenaz",
+    "dakar",
+    "den",
+    "değil",
+    "edere",
+    "ekono",
+    "fazla",
+    "genç",
+    "geçen",
+    "giden",
+    "gitme",
+    "göçme",
+    "henüz",
+    "ispan",
+    "işsiz",
+    "kasab",
+    "kat",
+    "kurta",
+    "kuzey",
+    "mil",
+    "morit",
+    "nakli",
+    "neden",
+    "seneg",
+    "sürüy",
+    "sıkın",
+    "taşıy",
+    "tekne",
+    "ulaşm",
+    "yakla",
+    "yaşam",
+    "yitir",
+    "yol",
+    "yola",
+    "çalış",
+    "çıkan",
+    "ölmüş",
+    "üzere"
+   ],
+   "at": "2026-12-02T05:42:40.251269+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ffd606bf42",
-   "post_id": "529346797199852_1484035363836171",
-   "title": "İsrail'de koalisyon pazarlıkları: Eisenkot, Netanyahu'yu müzakereye davet etti",
-   "at": "2026-11-29T06:01:46.732143+00:00",
-   "yazim": "claude",
-   "metin": "İsrail'de Yashar Partisi lideri Gadi Eisenkot, Netanyahu'yu bu gece Herzliya'daki bir otelde müzakereye davet etti.\n\n— Bennett'in aktardığına göre Netanyahu, dönüşümlü başbakanlıkta ilk sırayı Eisenkot'a bırakacak.\n\n— Eisenkot, muhalefet blokunun ayrıntılı teklifini geçen pazar Netanyahu'ya ilettiklerini ama Likud'dan henüz yanıt alamadıklarını söyledi.\n\n— Lapid, Netanyahu'nun son açıklamalarını “apaçık bir aldatmaca” olarak nitelendirdi.\n\n— Bennett ise teklifin samimiyetinin kanıtlanması gerektiğini belirtti.",
-   "sources": [
-    "Karar: https://www.karar.com/dunya-haberleri/israilde-koalisyon-pazarliklari-eisenkot-netanyahuyu-muzakereye-davet-2086885"
-   ]
-  },
   {
    "id": "ea0c59e9cd",
    "post_id": "529346797199852_1484044737168567",
@@ -14994,6 +15046,19 @@
     "Karar: https://www.karar.com/ekonomi-haberleri/yeni-partili-yavuzyilmazdan-dogalgaz-fatura-hesaplama-sitesi-1-2087470",
     "Diken: https://www.diken.com.tr/yeni-parti-vekilden-hesaplama-sitesi-dogalgazda-fatura-oyununu-boz/?utm_source=rss&utm_medium=rss&utm_campaign=yeni-parti-vekilden-hesaplama-sitesi-dogalgazda-fatura-oyununu-boz"
    ]
+  },
+  {
+   "id": "3676e39002",
+   "post_id": "529346797199852_1487245086848532",
+   "title": "Senegal açıklarında göçmen teknesi battı: En az 50 kişi hayatını kaybetti",
+   "at": "2026-12-02T05:42:40.251269+00:00",
+   "yazim": "claude",
+   "metin": "Senegal'in Dakar bölgesindeki Bargny kasabasından İspanya'ya gitmek üzere yola çıkan göçmen teknesi, Moritanya açıklarında battı ve en az 50 kişi hayatını kaybetti.\n\n— Teknede yaklaşık 300 kişinin bulunduğu belirtiliyor. Kurtarma çalışmaları ve cenazelerin nakli sürüyor.\n— Teknenin neden battığı henüz belirlenmiş değil.\n— Ekonomik sıkıntılar ve genç işsizliği nedeniyle yola çıkan göçmenler, ahşap teknelerle yaklaşık 800 mil yol kat ederek İspanya'ya ulaşmaya çalışıyor.\n— Geçen ay Senegal'in kuzeyinde de benzer bir kazada en az 39 kişi ölmüştü.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/dunya/moritanya-aciklarinda-gocmen-teknesi-alabora-oldu-220den-fazla-kisi-hayatini-kaybetti-965107.html",
+    "BirGün: https://www.birgun.net/haber/senegal-aciklarinda-gocmen-teknesi-batti-en-az-50-kisi-hayatini-kaybetti-749615",
+    "Karar: https://www.karar.com/dunya-haberleri/senegalden-ispanyaya-giden-gocmen-teknesi-batti-en-az-50-olu-2087469"
+   ]
   }
  ],
  "fails": {
@@ -15209,8 +15274,6 @@
   "80cdfe76e6": 1
  },
  "fail_log": [
-  "2026-12-02T03:10 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -15248,7 +15311,9 @@
   "2026-12-02T05:17 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: yanıt okunamadı",
   "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'az faturası hesaplama sitesi hazırladık”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T05:42 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T05:42 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
