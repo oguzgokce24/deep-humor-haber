@@ -12520,20 +12520,86 @@
     "üzeri"
    ],
    "at": "2026-12-02T05:55:28.502796+00:00"
+  },
+  {
+   "fp": [
+    "02",
+    "12",
+    "2",
+    "2026",
+    "aralı",
+    "başla",
+    "durum",
+    "güne",
+    "hava",
+    "nasıl"
+   ],
+   "tok": [
+    "akden",
+    "aksam",
+    "altın",
+    "arala",
+    "aralı",
+    "avro",
+    "baskı",
+    "batı",
+    "batıs",
+    "bazı",
+    "başla",
+    "bekle",
+    "bildi",
+    "bugün",
+    "bulun",
+    "dikka",
+    "doğu",
+    "durum",
+    "ege",
+    "genel",
+    "gram",
+    "güne",
+    "hava",
+    "heyel",
+    "hızı",
+    "hızın",
+    "iller",
+    "isted",
+    "karad",
+    "karşı",
+    "kilom",
+    "kocae",
+    "kodlu",
+    "kuvve",
+    "kıyı",
+    "marma",
+    "meteo",
+    "müdür",
+    "nasıl",
+    "neden",
+    "olaca",
+    "olunm",
+    "orta",
+    "rapor",
+    "rüzga",
+    "saatt",
+    "sarı",
+    "sel",
+    "sinop",
+    "ulaşa",
+    "ulaşı",
+    "uyarı",
+    "yalov",
+    "yayım",
+    "yağış",
+    "yerel",
+    "yetki",
+    "çıkab",
+    "öngör",
+    "şidde"
+   ],
+   "at": "2026-12-02T06:08:16.196388+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b1739d9d91",
-   "post_id": "529346797199852_1484053543834353",
-   "title": "Bakan Çiftçi’den 301 bin belge için yenileme çağrısı: Kimlik ve ehliyetlerde süre uyarısı",
-   "at": "2026-11-29T06:26:59.982950+00:00",
-   "yazim": "claude",
-   "metin": "İçişleri Bakanı Mustafa Çiftçi, yıl sonu için uyardı:\n\n“301 bin kimliğin, aynı zamanda sürücü belgesinin yenilenme vakti geldi. Henüz vakit varken yenilesinler, cezalı duruma düşmesinler.”\n\n— Yıl sonunda süresi dolacak 301 bin kimlik ve sürücü belgesi var.\n— 2017'de kullanılmaya başlanan biyometrik kimlik kartlarının geçerlilik süresi 10 yıl.\n— Çiftçi, vatandaşları kimlik ve ehliyetlerinin son kullanma tarihlerini kontrol etmeye çağırdı.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/bakan-ciftciden-301-bin-belge-icin-yenileme-cagrisi-kimlik-ve-2086889"
-   ]
-  },
   {
    "id": "efa7920cf9",
    "post_id": "529346797199852_1484062513833456",
@@ -15152,6 +15218,21 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/motorine-bu-hafta-ikinci-zam-geliyor-lpgye-indirim-akaryakitta-2087472"
    ]
+  },
+  {
+   "id": "4be1b9f302",
+   "post_id": "529346797199852_1487262450180129",
+   "title": "Meteoroloji açıkladı: 2 Aralık 2026 hava durumu raporu... Bugün hava nasıl olacak?",
+   "at": "2026-12-02T06:08:16.196388+00:00",
+   "yazim": "claude",
+   "metin": "Meteoroloji, İstanbul'un da aralarında olduğu 21 il için kuvvetli yağış ve rüzgar nedeniyle sarı kodlu uyarı yayımladı.\n\n— Marmara, Kıyı Ege ve Batı Karadeniz'in batısında rüzgarın hızı saatte 90 kilometreye kadar çıkabilecek.\n— Orta ve Doğu Akdeniz ile bazı Marmara ve Karadeniz illerinde yağış kuvvetli olacak; Yalova, Kocaeli ve Sinop'ta yağışın yerel olarak şiddetleneceği öngörülüyor.\n— Yetkililer sel, su baskını, heyelan ve ulaşım aksamalarına karşı dikkatli olunmasını istedi.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/video/hava-durumu/cnn-turk-hava-durumu/hava-durumu-02-12-2026-3500029",
+    "CNN Türk: https://www.cnnturk.com/hava-durumu/cnn-turk-hava-durumu/hava-durumu-02-12-2026-3500028",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-2-aralik-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2561246",
+    "Diken: https://www.diken.com.tr/gram-altin-gune-nasil-basladi-2-aralik-2026/?utm_source=rss&utm_medium=rss&utm_campaign=gram-altin-gune-nasil-basladi-2-aralik-2026",
+    "Diken: https://www.diken.com.tr/dolar-ve-avro-gune-nasil-basladi-2-aralik-2026/?utm_source=rss&utm_medium=rss&utm_campaign=dolar-ve-avro-gune-nasil-basladi-2-aralik-2026"
+   ]
   }
  ],
  "fails": {
@@ -15368,7 +15449,6 @@
  },
  "fail_log": [
   "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -15406,7 +15486,8 @@
   "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'az faturası hesaplama sitesi hazırladık”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T05:42 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T05:42 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-12-02T05:42 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T06:08 Meteoroloji açıkladı: 2 Aralık 2026 hava durumu raporu... Bu -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
