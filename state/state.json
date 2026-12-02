@@ -12197,20 +12197,95 @@
     "ünive"
    ],
    "at": "2026-12-02T05:04:03.864450+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "araşt",
+    "ayda",
+    "diyer",
+    "kaybı",
+    "mak",
+    "parti",
+    "rekor",
+    "tarih"
+   ],
+   "tok": [
+    "ali",
+    "alıyo",
+    "arası",
+    "araşt",
+    "ardın",
+    "ayda",
+    "aylık",
+    "belir",
+    "birin",
+    "dediğ",
+    "den",
+    "dilim",
+    "diyer",
+    "dönem",
+    "erdoğ",
+    "etkis",
+    "fon",
+    "gelec",
+    "geçti",
+    "gitme",
+    "göre",
+    "görül",
+    "günde",
+    "güven",
+    "hangi",
+    "hâlâ",
+    "iktid",
+    "ilişk",
+    "kaybı",
+    "kez",
+    "kulat",
+    "kurul",
+    "kısa",
+    "mak",
+    "mehme",
+    "muhal",
+    "nin",
+    "nın",
+    "parti",
+    "recep",
+    "rekor",
+    "sahib",
+    "sandı",
+    "seçme",
+    "siyas",
+    "sonuç",
+    "söyle",
+    "süred",
+    "sırad",
+    "tarih",
+    "tayyi",
+    "topla",
+    "ulaşı",
+    "uzak",
+    "uzakl",
+    "verec",
+    "verem",
+    "vurgu",
+    "yana",
+    "yaşad",
+    "yaşıy",
+    "yer",
+    "yönel",
+    "yönet",
+    "yükse",
+    "yüzde",
+    "zaman",
+    "ölçüd",
+    "ülken",
+    "üzeri"
+   ],
+   "at": "2026-12-02T05:17:19.538167+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7a56329c01",
-   "post_id": "529346797199852_1484004710505903",
-   "title": "Honduras'ta yolcu otobüsü uçuruma yuvarlandı: 9 ölü, 28 yaralı",
-   "at": "2026-11-29T05:19:34.603562+00:00",
-   "yazim": "claude",
-   "metin": "Honduras'ın Comayagua ilinde yolcu otobüsü ile kamyonet çarpıştı, uçuruma yuvarlanan otobüste 9 kişi öldü.\n\nÖlenler arasında otobüs şoförü de var. Kazada 28 kişi yaralandı.\n\n— Otobüs, başkent Tegucigalpa'nın yaklaşık 170 kilometre batısındaki La Esperanza kasabasına gidiyordu.\n\n— Arama kurtarma ekipleri bölgede çalışma yaptı. Bir görevli, bazı yolcuların çarpışmanın ardından araçtan dışarı savrulduğunu söyledi.\n\n— Kazanın nedeni henüz netleşmedi.",
-   "sources": [
-    "Karar: https://www.karar.com/dunya-haberleri/hondurasta-yolcu-otobusu-ucuruma-yuvarlandi-9-olu-28-yarali-2086883"
-   ]
-  },
   {
    "id": "7c33c2a072",
    "post_id": "529346797199852_1484013580505016",
@@ -14826,6 +14901,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/eski-yok-baskanvekili-prof-dr-ozgencten-imamoglunun-diplomasi-2087464"
    ]
+  },
+  {
+   "id": "dc828d2cbf",
+   "post_id": "529346797199852_1487229566850084",
+   "title": "MAK Araştırma 'AK Parti tarihinde bir ilk' diyerek açıkladı: Üç ayda rekor oy kaybı",
+   "at": "2026-12-02T05:17:19.538167+00:00",
+   "yazim": "claude",
+   "metin": "Fon vurgununun ardından MAK Araştırma Yöneticisi Mehmet Ali Kulat, AK Parti için:\n\n“AK Parti kurulduğu günden bu yana kısa zaman dilimlerinde bu kadar yüksek oy kaybını yaşadığı ilk dönemi yaşıyor.”\n\n— Kulat'a göre parti son üç ayda yüzde 5'in üzerinde oy kaybetti ve bu, partinin tarihinde ilk kez görülüyor.\n— AK Parti'den uzaklaşan seçmen muhalefete yönelmedi. Kulat, bu seçmenin “Kararsıza geçti” dediğini söyledi.\n— Kulat'a göre sandığa gitmeyeceğini söyleyenlerle hangi partiye oy vereceğine karar veremeyenlerin toplamı üç seçmenden birine ulaşıyor.\n— Kulat'ın araştırmasında Cumhurbaşkanı Recep Tayyip Erdoğan, ülkenin geleceği için güvenilen siyasetçiler arasında hâlâ ilk sırada yer alıyor.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/mak-arastirma-ak-parti-tarihinde-bir-ilk-diyerek-acikladi-uc-ayda-rekor-2087467"
+   ]
   }
  ],
  "fails": {
@@ -15036,15 +15122,11 @@
   "c9b1d43ab6": 1,
   "42784fb7d5": 1,
   "4e332fb74d": 1,
-  "a1e54ce650": 1
+  "a1e54ce650": 1,
+  "e120d9bca0": 1,
+  "80cdfe76e6": 1
  },
  "fail_log": [
-  "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T03:10 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T03:10 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: yanıt okunamadı",
-  "2026-12-02T03:10 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T03:10 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-02T03:10 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:10 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -15078,7 +15160,13 @@
   "2026-12-02T04:47 Kansu Yıldırım: İzmir'in Aliağa ilçesi sermayenin merkezileş -> ValueError: yanıt okunamadı",
   "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
   "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
-  "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı"
+  "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
+  "2026-12-02T05:17 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T05:17 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T05:17 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: yanıt okunamadı",
+  "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'az faturası hesaplama sitesi hazırladık”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
