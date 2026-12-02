@@ -11929,20 +11929,85 @@
     "şidde"
    ],
    "at": "2026-12-02T03:14:16.469456+00:00"
+  },
+  {
+   "fp": [
+    "400",
+    "arabi",
+    "ler",
+    "yolcu"
+   ],
+   "tok": [
+    "aldığ",
+    "arabi",
+    "bunun",
+    "dan",
+    "hava",
+    "iddia",
+    "ikna",
+    "isten",
+    "ler",
+    "milya",
+    "nin",
+    "rusya",
+    "satıl",
+    "savun",
+    "siste",
+    "suudi",
+    "verer",
+    "yolcu",
+    "yürüt",
+    "çalış"
+   ],
+   "at": "2026-12-02T03:18:11.885673+00:00"
+  },
+  {
+   "fp": [
+    "belge",
+    "cebin",
+    "gered",
+    "kendi",
+    "kirli",
+    "nda",
+    "yurtt",
+    "çayı"
+   ],
+   "tok": [
+    "belge",
+    "bin",
+    "bolu",
+    "bulun",
+    "cebin",
+    "ceple",
+    "dair",
+    "daki",
+    "devam",
+    "gered",
+    "harca",
+    "kalıc",
+    "kendi",
+    "kirli",
+    "kurum",
+    "liray",
+    "mücad",
+    "nda",
+    "rağme",
+    "resmi",
+    "sonun",
+    "süren",
+    "ulaşı",
+    "verer",
+    "yazış",
+    "yurtt",
+    "yıldı",
+    "yıllı",
+    "çayı",
+    "çözüm"
+   ],
+   "at": "2026-12-02T03:18:30.086192+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "f970dc93d8",
-   "post_id": "529346797199852_1483903130516061",
-   "title": "Çocuk adaleti yetişkin cezaevlerinde: Hak ihlalleri büyüyor",
-   "at": "2026-11-29T02:59:07.283434+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'deki cezaevlerinde bulunan 268 kız çocuğunun yaklaşık yüzde 70'i henüz hüküm giymeden tutuklu.\n\n— Kız çocukları yetişkin kadın cezaevlerinde tutuluyor.\n— Ayrıca 883 çocuk annesiyle birlikte cezaevinde yaşıyor.\n— CİSST'ten Avukat Cansu Şekerci, çocukları korumak yerine cezalandıran sistemin hak ihlallerini derinleştirdiğini vurguladı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/cocuk-adaleti-yetiskin-cezaevlerinde-hak-ihlalleri-buyuyor-749028"
-   ]
-  },
   {
    "id": "2f1ead4f64",
    "post_id": "529346797199852_1483919023847805",
@@ -14556,6 +14621,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/yuzde-75-indirim-iddiasi-kanitlanamadi-kozmetik-firmasina-1-milyon-tl-yi-asan-ceza-749609"
    ]
+  },
+  {
+   "id": "dffdacbf2d",
+   "post_id": "529346797199852_1487144363525271",
+   "title": "Gerede Çayı'nda kirliliği yurttaşlar kendi cebinden belgeledi",
+   "at": "2026-12-02T03:18:30.086192+00:00",
+   "yazim": "claude",
+   "metin": "Bolu'daki Gerede Çayı'nda 27 yıldır süren kirliliği yurttaşlar dört yıllık mücadeleyle belgeledi.\n\n— Resmi kurumlarla yazışmalara rağmen kirlilik için kalıcı bir çözüm bulunamadı.\n— Yurttaşlar 400-500 bin lira harcayarak kirliliği belgeledi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/gerede-cayi-nda-kirliligi-yurttaslar-kendi-cebinden-belgeledi-749575"
+   ]
   }
  ],
  "fails": {
@@ -14760,14 +14836,9 @@
   "859da9a5bf": 1,
   "a4f98eec18": 1,
   "8165384968": 1,
-  "eb881f9aa1": 2,
-  "056eb842cd": 2
+  "056eb842cd": 3
  },
  "fail_log": [
-  "2026-12-02T02:10 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
-  "2026-12-02T02:18 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
-  "2026-12-02T02:18 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
-  "2026-12-02T02:18 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
   "2026-12-02T02:21 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
   "2026-12-02T02:21 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
   "2026-12-02T02:21 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
@@ -14803,7 +14874,11 @@
   "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T03:18 Gerede Çayı'nda kirliliği yurttaşlar kendi cebinden belgeled -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
