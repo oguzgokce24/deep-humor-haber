@@ -2,63 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "2",
-    "afyon",
-    "biri",
-    "evde",
-    "facia",
-    "kişi",
-    "yangı",
-    "yaral",
-    "çocuk",
-    "öldü",
-    "ölü"
-   ],
-   "tok": [
-    "adike",
-    "afyon",
-    "ahşap",
-    "ağır",
-    "bağlı",
-    "belde",
-    "belir",
-    "binay",
-    "biri",
-    "dudu",
-    "durum",
-    "evde",
-    "facia",
-    "henüz",
-    "ilçes",
-    "incel",
-    "inegö",
-    "kadın",
-    "kısa",
-    "neden",
-    "olayı",
-    "pazar",
-    "saat",
-    "sabah",
-    "sardı",
-    "süred",
-    "sürüy",
-    "sıral",
-    "torun",
-    "umul",
-    "var",
-    "yangı",
-    "yaşın",
-    "çay",
-    "çocuk",
-    "çıkan",
-    "çıktı",
-    "çıkış"
-   ],
-   "at": "2026-12-01T07:53:55.060941+00:00"
-  },
-  {
-   "fp": [
     "25",
     "cesed",
     "dolaş",
@@ -13113,20 +13056,59 @@
     "şirke"
    ],
    "at": "2026-12-02T19:50:59.739322+00:00"
+  },
+  {
+   "fp": [
+    "kişi",
+    "opera",
+    "tutuk",
+    "uyuşt"
+   ],
+   "tok": [
+    "adli",
+    "alına",
+    "aralı",
+    "arama",
+    "arası",
+    "ayrıc",
+    "bin",
+    "bonza",
+    "bulun",
+    "bırak",
+    "düzen",
+    "evler",
+    "fişek",
+    "geçti",
+    "gram",
+    "hap",
+    "imal",
+    "ise",
+    "kasım",
+    "kilo",
+    "kokai",
+    "kontr",
+    "madde",
+    "mersi",
+    "metam",
+    "para",
+    "ruhsa",
+    "sakar",
+    "sente",
+    "serbe",
+    "silah",
+    "taban",
+    "tarih",
+    "ticar",
+    "uyuşt",
+    "yönel",
+    "çeşit",
+    "üzerl",
+    "şartı"
+   ],
+   "at": "2026-12-02T20:03:32.006286+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "85c5afca38",
-   "post_id": "529346797199852_1485886023651105",
-   "title": "Şamil Tayyar sessizliğini bozdu: 'Yazma' diyen, baskı uygulayan kimse olmadı",
-   "at": "2026-11-30T23:34:33.143396+00:00",
-   "yazim": "claude",
-   "metin": "Fon vurgunu soruşturmasında ifade veren eski milletvekili Şamil Tayyar, sessizliğini bozarak kendisine \"yazma\" diyen ya da baskı uygulayan kimse olmadığını söyledi.\n\n— Tayyar, iki ameliyat geçirdiğini ve fizik tedavi gördüğünü, sağlık sorunlarına odaklandığı için bir süre yazmadığını anlattı.\n— Ailesinin polemiklerden yorulduğunu ve siyasetten uzak durmasını istediğini belirtti.\n— Tayyar, Tera suç örgütü yöneticilerinin kendisine karşı kumpas kurduğunu öne sürmüştü.\n\nTayyar, sosyal medyadaki kutuplaşmaya dikkat çekti:\n\n“Maalesef, bu mecrada da toplumsal ve siyasal kutuplaşmanın en şiddetli hali yaşanıyor.”",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011913/samil-tayyar-sessizligini-bozdu-yazma-diyen-baski-uygulayan-kimse-olmadi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "99155c7e56",
    "post_id": "529346797199852_1485898323649875",
@@ -15727,6 +15709,18 @@
     "Evrensel: https://www.evrensel.net/haber/6012248/akp-siyasi-ve-hukuki-isler-baskanligina-hayati-yazici-nin-yerine-haydar-ali-yildiz-atandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
     "BirGün: https://www.birgun.net/haber/okcular-vakfi-nin-eski-baskani-haydar-ali-yildiz-akp-nin-siyasi-ve-hukuki-islerinin-basina-getirildi-749802",
     "Karar: https://www.karar.com/guncel-haberler/son-dakika-hayati-yazicinin-yerine-atanan-isim-belli-oldu-2087655"
+   ]
+  },
+  {
+   "id": "0108e9181a",
+   "post_id": "529346797199852_1487937133445994",
+   "title": "Mersin’de uyuşturucu operasyonu: 19 kişi tutuklandı",
+   "at": "2026-12-02T20:03:32.006286+00:00",
+   "yazim": "claude",
+   "metin": "Mersin'de uyuşturucu imal ve ticaretine yönelik operasyonlarda gözaltına alınan 20 şüpheliden 19'u tutuklandı.\n\n— Polis, 27 Kasım-2 Aralık 2026 tarihleri arasında düzenlenen operasyonlarda şüphelilerin evlerinde ve üzerlerinde arama yaptı.\n— Aramalarda 10 kilo 251 gram metamfetamin, 26 gram kokain, 518 sentetik hap ve 22 gram bonzai ele geçti.\n— Ayrıca 3 ruhsatsız tabanca, 401 fişek ve 206 bin 875 lira para bulundu.\n— Bir şüpheli ise adli kontrol şartıyla serbest bırakıldı.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/sakarya/sakaryada-uyusturucu-operasyonunda-yakalanan-kisi-tutuklandi-3500896",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/mersin-de-uyusturucu-operasyonu-19-kisi-tutuklandi-2561449"
    ]
   }
  ],
