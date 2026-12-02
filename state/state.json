@@ -11441,6 +11441,127 @@
     "üst"
    ],
    "at": "2026-12-02T01:54:06.449384+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "itiba",
+    "lik",
+    "milya",
+    "organ",
+    "tasar",
+    "yendi"
+   ],
+   "tok": [
+    "anlay",
+    "başla",
+    "beli",
+    "dolma",
+    "dönem",
+    "ekim",
+    "fazla",
+    "fırla",
+    "genel",
+    "gider",
+    "hakim",
+    "harca",
+    "iktid",
+    "itiba",
+    "kamu",
+    "kamun",
+    "lik",
+    "mayıs",
+    "milya",
+    "nin",
+    "nisan",
+    "ocak",
+    "olmay",
+    "olmaz",
+    "organ",
+    "süres",
+    "tasar",
+    "yendi",
+    "yürür"
+   ],
+   "at": "2026-12-02T02:17:49.829860+00:00"
+  },
+  {
+   "fp": [
+    "aland",
+    "den",
+    "diren",
+    "hakkı",
+    "kampa",
+    "parti"
+   ],
+   "tok": [
+    "aland",
+    "alına",
+    "belir",
+    "cezae",
+    "den",
+    "diplo",
+    "diren",
+    "dönüş",
+    "hakkı",
+    "hamle",
+    "iktid",
+    "imamo",
+    "kampa",
+    "karşı",
+    "kayna",
+    "kimse",
+    "konul",
+    "lider",
+    "mücad",
+    "nun",
+    "olmas",
+    "olund",
+    "ortay",
+    "parti",
+    "plana",
+    "sahip",
+    "umuts",
+    "özel",
+    "özetl"
+   ],
+   "at": "2026-12-02T02:17:58.551353+00:00"
+  },
+  {
+   "fp": [
+    "18",
+    "eylem",
+    "faşiz",
+    "halk",
+    "ispan",
+    "karşı",
+    "kentt",
+    "seçim"
+   ],
+   "tok": [
+    "antif",
+    "ardın",
+    "aşırı",
+    "binle",
+    "burad",
+    "doldu",
+    "eylem",
+    "faşiz",
+    "halk",
+    "ispan",
+    "karşı",
+    "kenti",
+    "kentt",
+    "meyda",
+    "nın",
+    "sağın",
+    "seçim",
+    "sokağ",
+    "zafer",
+    "çıkar",
+    "çıkma"
+   ],
+   "at": "2026-12-02T02:18:04.872290+00:00"
   }
  ],
  "posted": [
@@ -14271,15 +14392,9 @@
   "d086e0978c": 1,
   "859da9a5bf": 1,
   "a4f98eec18": 1,
-  "8165384968": 1,
-  "e17d27a66c": 3,
-  "a864cae545": 3,
-  "e916d8a591": 3
+  "8165384968": 1
  },
  "fail_log": [
-  "2026-12-02T00:54 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:07 Murat Ongun, İBB Davası'ndaki sözlerine ilişkin ifade verdi: -> ValueError: cümle yarım kalmış: 'atlar ayrıca tutuklu gazeteci Murat Ağır'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-02T01:20 Amazon'da yüzlerce pozisyon kaldırılacak: İki birim etkilene -> ValueError: yanıt okunamadı",
   "2026-12-02T01:20 Amazon'da yüzlerce pozisyon kaldırılacak: İki birim etkilene -> ValueError: yanıt okunamadı",
   "2026-12-02T01:32 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
   "2026-12-02T01:32 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
@@ -14316,7 +14431,10 @@
   "2026-12-02T02:07 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
   "2026-12-02T02:10 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
   "2026-12-02T02:10 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
-  "2026-12-02T02:10 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı"
+  "2026-12-02T02:10 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
+  "2026-12-02T02:18 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
+  "2026-12-02T02:18 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
+  "2026-12-02T02:18 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
