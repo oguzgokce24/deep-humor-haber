@@ -11821,6 +11821,83 @@
     "yaşın"
    ],
    "at": "2026-12-02T03:02:52.492880+00:00"
+  },
+  {
+   "fp": [
+    "araya",
+    "ben",
+    "farma",
+    "hakla",
+    "hizbu",
+    "işçil",
+    "patro",
+    "tehdi",
+    "yakın"
+   ],
+   "tok": [
+    "araya",
+    "arayı",
+    "ayrı",
+    "ben",
+    "devam",
+    "düşün",
+    "eylem",
+    "farma",
+    "görüş",
+    "hak",
+    "hakla",
+    "hizbu",
+    "işten",
+    "işçil",
+    "karşı",
+    "patro",
+    "sendi",
+    "senin",
+    "tehdi",
+    "uzman",
+    "yakın",
+    "yürüt",
+    "çıkar"
+   ],
+   "at": "2026-12-02T03:06:17.775651+00:00"
+  },
+  {
+   "fp": [
+    "artış",
+    "eczac",
+    "katla",
+    "kazı",
+    "mikta",
+    "onayı",
+    "çed",
+    "çıktı",
+    "üreti"
+   ],
+   "tok": [
+    "artış",
+    "bağlı",
+    "deki",
+    "eczac",
+    "esan",
+    "gümüş",
+    "hem",
+    "kapas",
+    "katla",
+    "kazı",
+    "köyü",
+    "maden",
+    "mikta",
+    "ndeki",
+    "niğde",
+    "ocağı",
+    "onayı",
+    "veril",
+    "çed",
+    "çıktı",
+    "üreti",
+    "şirke"
+   ],
+   "at": "2026-12-02T03:06:24.330990+00:00"
   }
  ],
  "posted": [
@@ -14652,13 +14729,9 @@
   "859da9a5bf": 1,
   "a4f98eec18": 1,
   "8165384968": 1,
-  "a9177692ed": 3,
-  "4878686bd6": 3
+  "55b872e850": 1
  },
  "fail_log": [
-  "2026-12-02T01:37 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
@@ -14695,7 +14768,10 @@
   "2026-12-02T03:02 Haklarını arayan Farmakim işçilerine patron yakınından tehdi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
   "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
-  "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı"
+  "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
+  "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
