@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "4",
-    "blokt",
-    "iskel",
-    "işçi",
-    "kalan",
-    "kurta",
-    "mahsu",
-    "mersi"
-   ],
-   "tok": [
-    "arıza",
-    "bildi",
-    "blokt",
-    "bloğu",
-    "cephe",
-    "durum",
-    "dış",
-    "ekipl",
-    "elekt",
-    "erdem",
-    "gelen",
-    "ihbar",
-    "ilçes",
-    "iskel",
-    "itfai",
-    "iyi",
-    "işçi",
-    "işçil",
-    "kalan",
-    "kaldı",
-    "kalmı",
-    "kat",
-    "katla",
-    "katlı",
-    "kurta",
-    "mahal",
-    "mahsu",
-    "merdi",
-    "mersi",
-    "nci",
-    "ncı",
-    "ndeki",
-    "neden",
-    "olay",
-    "onarı",
-    "otomo",
-    "sağlı",
-    "seviy",
-    "sıras",
-    "tömük",
-    "yapan",
-    "yaşan",
-    "çevre"
-   ],
-   "at": "2026-12-01T04:39:03.048165+00:00"
-  },
-  {
-   "fp": [
     "akını",
     "artan",
     "başvu",
@@ -12944,6 +12885,46 @@
     "şekli"
    ],
    "at": "2026-12-02T16:31:53.128122+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "2",
+    "abd",
+    "polis",
+    "saldı",
+    "silah",
+    "çocuk"
+   ],
+   "tok": [
+    "abd",
+    "aceve",
+    "ateşt",
+    "açtığ",
+    "barne",
+    "eve",
+    "eyale",
+    "girdi",
+    "jerse",
+    "kasab",
+    "kaçan",
+    "lacey",
+    "landy",
+    "memur",
+    "new",
+    "nin",
+    "rodri",
+    "silah",
+    "vurul",
+    "yaşam",
+    "yaşın",
+    "yetiş",
+    "yitir",
+    "çatış",
+    "çocuk",
+    "öldür"
+   ],
+   "at": "2026-12-02T16:44:32.220917+00:00"
   }
  ],
  "posted": [
@@ -15790,16 +15771,10 @@
   "0b080bd9c8": 1,
   "004239a70a": 1,
   "70c667c996": 2,
-  "281890d0d2": 2
+  "ceedc7a3eb": 1,
+  "3eeba4cf9a": 1
  },
  "fail_log": [
-  "2026-12-02T08:14 Kanada Başbakanı açıkladı: Hükümet ağlarına yapay zekâ deste -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-02T08:14 Kanada Başbakanı açıkladı: Hükümet ağlarına yapay zekâ deste -> ValueError: yanıt okunamadı",
-  "2026-12-02T08:52 Altında Son Durum | 2 Aralık 2026 Çarşamba Güncel Altın Fiya -> ValueError: yanıt okunamadı",
-  "2026-12-02T08:52 Altında Son Durum | 2 Aralık 2026 Çarşamba Güncel Altın Fiya -> ValueError: yanıt okunamadı",
-  "2026-12-02T09:43 Baklava ve geleneksel keçe yapımı UNESCO listesine eklendi -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T10:09 New Mexico'dan Musk'a Grok davası: Çocuk istismarı içeriği i -> ValueError: metinde kaynak/teyit yorumu var; bu cümleyi tamamen çıkar, sadece olayı anlat",
-  "2026-12-02T10:09 New Mexico'dan Musk'a Grok davası: Çocuk istismarı içeriği i -> ValueError: metinde kaynak/teyit yorumu var; bu cümleyi tamamen çıkar, sadece olayı anlat",
   "2026-12-02T10:47 Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul edecek -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T11:25 Londra'da gümüş çorba kasesi 15,9 milyon dolara satılarak re -> ValueError: yanıt okunamadı",
   "2026-12-02T11:25 Londra'da gümüş çorba kasesi 15,9 milyon dolara satılarak re -> ValueError: yanıt okunamadı",
@@ -15832,7 +15807,14 @@
   "2026-12-02T16:19 3 Aralık 2026 Perşembe Okullar Tatil mi? İşte Kar Tatili İla -> ValueError: yanıt okunamadı",
   "2026-12-02T16:19 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
   "2026-12-02T16:19 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
-  "2026-12-02T16:19 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı"
+  "2026-12-02T16:19 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
+  "2026-12-02T16:44 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
+  "2026-12-02T16:44 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
+  "2026-12-02T16:44 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
+  "2026-12-02T16:44 \"İbrahimoğlu diye soy isim mi olur?\" Devrim Nas, efsaneleşen -> ValueError: yanıt okunamadı",
+  "2026-12-02T16:44 \"İbrahimoğlu diye soy isim mi olur?\" Devrim Nas, efsaneleşen -> ValueError: yanıt okunamadı",
+  "2026-12-02T16:44 \"İbrahimoğlu diye soy isim mi olur?\" Devrim Nas, efsaneleşen -> ValueError: yanıt okunamadı",
+  "2026-12-02T16:44 İmamoğlu diploma haberleri sonrası tiye aldı: ‘Yandaş medyay -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
  ],
  "x": {
   "bpthaber": {
