@@ -2,48 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "fon",
-    "geliş",
-    "soruş",
-    "tutuk",
-    "yükse",
-    "şüphe"
-   ],
-   "tok": [
-    "adliy",
-    "alınd",
-    "başsa",
-    "bekle",
-    "biten",
-    "bugün",
-    "cezae",
-    "edile",
-    "edilm",
-    "emniy",
-    "eylül",
-    "fon",
-    "geliş",
-    "gönde",
-    "ilgil",
-    "işlem",
-    "kapsa",
-    "nda",
-    "ortas",
-    "patla",
-    "sayı",
-    "sayıs",
-    "sevk",
-    "veren",
-    "vurgu",
-    "yarın",
-    "yükse",
-    "yürüt"
-   ],
-   "at": "2026-11-30T20:07:25.976829+00:00"
-  },
-  {
-   "fp": [
     "ahmet",
     "anlay",
     "barış",
@@ -12745,21 +12703,60 @@
     "ödeme"
    ],
    "at": "2026-12-02T08:01:46.718650+00:00"
+  },
+  {
+   "fp": [
+    "125",
+    "ağlar",
+    "bin",
+    "hüküm",
+    "kanad",
+    "saldı",
+    "siber",
+    "çalın"
+   ],
+   "tok": [
+    "artac",
+    "ağlar",
+    "bazı",
+    "başba",
+    "belge",
+    "bildi",
+    "bin",
+    "birli",
+    "bulun",
+    "büyüy",
+    "carne",
+    "deste",
+    "dosya",
+    "dönem",
+    "düzen",
+    "dışiş",
+    "hüküm",
+    "kanad",
+    "konus",
+    "kulla",
+    "mark",
+    "otomo",
+    "siber",
+    "siste",
+    "tehdi",
+    "tür",
+    "unsur",
+    "uyard",
+    "uyarı",
+    "veril",
+    "yapay",
+    "yönel",
+    "zekâ",
+    "zekây",
+    "çalın",
+    "önümü"
+   ],
+   "at": "2026-12-02T08:14:28.734535+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c7cfbdfeb3",
-   "post_id": "529346797199852_1484156577157383",
-   "title": "Rize'de İHA olduğu değerlendirilen cisim çay bahçesine düştü: 4 evin camları kırıldı!",
-   "at": "2026-11-29T08:56:06.445572+00:00",
-   "yazim": "claude",
-   "metin": "Rize'nin Çayeli ilçesinde İHA olduğu değerlendirilen bir cisim çay bahçesine düştü.\n\n— Patlamanın etkisiyle çevredeki 4 evin camları kırıldı ve düşme noktasında yaklaşık 70 metrekarelik bir çukur oluştu.\n— Olay yerinde kanat ve gövde parçaları bulundu. Olayda ölen ya da yaralanan olmadı.\n— Cisimdeki patlayıcının infilak ettiği değerlendiriliyor. Jandarma bölgeye girişleri kapattı, PAMİT'in incelemesi bekleniyor.\n\nKöy sakinlerinden biri, patlama anını anlatırken:\n\n“Saat 01.30 civarıydı, yeni yatmıştım. Sesi çok yakındı. Uçak gibi bir şey düştüğünü düşündüm.”",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/rize-de-iha-oldugu-degerlendirilen-cisim-cay-bahcesine-dustu-4-evin-camlari-kirildi-2560360",
-    "Karar: https://www.karar.com/guncel-haberler/rizede-cay-bahcesine-iha-dustu-70-metrekarelik-cukur-olustu-evlerin-2086908"
-   ]
-  },
   {
    "id": "166ee207ca",
    "post_id": "529346797199852_1484168123822895",
@@ -15399,6 +15396,19 @@
     "Habertürk: https://www.haberturk.com/ekonomi/ticaret-bakanligi-taksitle-alisveris-konusunda-tuketicilere-uyarilarda-bulundu-3931733",
     "BirGün: https://www.birgun.net/haber/ticaret-bakanligi-ndan-taksitle-alisveris-aciklamasi-senet-ve-30-gunluk-sure-uyarisi-749623"
    ]
+  },
+  {
+   "id": "18ab4f184e",
+   "post_id": "529346797199852_1487354476837593",
+   "title": "Kanada Başbakanı açıkladı: Hükümet ağlarına yapay zekâ destekli saldırı, bazı veriler ele geçirildi",
+   "at": "2026-12-02T08:14:28.734535+00:00",
+   "yazim": "claude",
+   "metin": "Kanada Başbakanı Mark Carney, yapay zekâ araçlarını kullanan siber tehdit unsurlarının hükümet ağlarına saldırdığını ve bazı verileri ele geçirdiğini açıkladı.\n\n— Carney, yapay zekâyla birlikte siber saldırıların artacağı konusunda uyardı.\n\n— Başbakan, bu tür tehditlerin önümüzdeki dönemde daha da büyüyeceğini söyledi.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/kanadada-hukumet-aglarina-yonelik-siber-saldirilarda-en-az-125-bin-belgenin-calindigi-bildirildi/4144897",
+    "TRT Haber: https://www.trthaber.com/haber/dunya/kanada-disisleri-bakanligi-sistemine-siber-saldiri-en-az-125-bin-dosya-calindi-965117.html",
+    "BirGün: https://www.birgun.net/haber/kanada-basbakani-acikladi-hukumet-aglarina-yapay-zeka-destekli-saldiri-bazi-veriler-ele-gecirildi-749620"
+   ]
   }
  ],
  "fails": {
@@ -15615,8 +15625,6 @@
   "d3cc5cf8e6": 1
  },
  "fail_log": [
-  "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:18 Gerede Çayı'nda kirliliği yurttaşlar kendi cebinden belgeled -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15654,7 +15662,9 @@
   "2026-12-02T06:08 Meteoroloji açıkladı: 2 Aralık 2026 hava durumu raporu... Bu -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T07:24 AKP teşkilatlarında fon rahatsızlığı: Tahliye kararını halka -> ValueError: yanıt okunamadı",
   "2026-12-02T07:24 AKP teşkilatlarında fon rahatsızlığı: Tahliye kararını halka -> ValueError: yanıt okunamadı",
-  "2026-12-02T07:24 AKP teşkilatlarında fon rahatsızlığı: Tahliye kararını halka -> ValueError: yanıt okunamadı"
+  "2026-12-02T07:24 AKP teşkilatlarında fon rahatsızlığı: Tahliye kararını halka -> ValueError: yanıt okunamadı",
+  "2026-12-02T08:14 Kanada Başbakanı açıkladı: Hükümet ağlarına yapay zekâ deste -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T08:14 Kanada Başbakanı açıkladı: Hükümet ağlarına yapay zekâ deste -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
