@@ -11562,6 +11562,41 @@
     "çıkma"
    ],
    "at": "2026-12-02T02:18:04.872290+00:00"
+  },
+  {
+   "fp": [
+    "ailel",
+    "bırak",
+    "eylem",
+    "hasta",
+    "serbe",
+    "tutsa"
+   ],
+   "tok": [
+    "adale",
+    "ailel",
+    "annel",
+    "annes",
+    "ayşe",
+    "biz",
+    "bırak",
+    "dayan",
+    "derne",
+    "eylem",
+    "feder",
+    "fırat",
+    "hasta",
+    "hukuk",
+    "hüküm",
+    "istiy",
+    "med",
+    "serbe",
+    "sesle",
+    "tutsa",
+    "yapar",
+    "şiyar"
+   ],
+   "at": "2026-12-02T02:26:07.035278+00:00"
   }
  ],
  "posted": [
@@ -14393,14 +14428,10 @@
   "859da9a5bf": 1,
   "a4f98eec18": 1,
   "8165384968": 1,
-  "1629151fbf": 2,
-  "f4fb337c0a": 2,
-  "1e92b8b715": 2
+  "1629151fbf": 3,
+  "1e92b8b715": 3
  },
  "fail_log": [
-  "2026-12-02T01:32 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:32 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:32 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
   "2026-12-02T01:32 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
   "2026-12-02T01:34 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
   "2026-12-02T01:34 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
@@ -14437,7 +14468,10 @@
   "2026-12-02T02:21 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
   "2026-12-02T02:25 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
   "2026-12-02T02:25 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
-  "2026-12-02T02:25 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı"
+  "2026-12-02T02:25 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
+  "2026-12-02T02:26 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
+  "2026-12-02T02:26 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
+  "2026-12-02T02:26 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
