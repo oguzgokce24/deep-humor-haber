@@ -11774,6 +11774,53 @@
     "yüzde"
    ],
    "at": "2026-12-02T02:42:35.611542+00:00"
+  },
+  {
+   "fp": [
+    "6",
+    "abd",
+    "gta",
+    "hırsı",
+    "karak",
+    "kendi",
+    "soruş",
+    "tanıt",
+    "şüphe"
+   ],
+   "tok": [
+    "abd",
+    "alına",
+    "ana",
+    "ardın",
+    "başke",
+    "birin",
+    "dowde",
+    "dutch",
+    "duval",
+    "evler",
+    "gaspı",
+    "girdi",
+    "gta",
+    "göre",
+    "hırsı",
+    "jason",
+    "karak",
+    "kayıt",
+    "kendi",
+    "nin",
+    "nın",
+    "olay",
+    "otomo",
+    "oyunu",
+    "piyas",
+    "soygu",
+    "suçla",
+    "sürül",
+    "tanıt",
+    "washi",
+    "yaşın"
+   ],
+   "at": "2026-12-02T03:02:52.492880+00:00"
   }
  ],
  "posted": [
@@ -14605,15 +14652,10 @@
   "859da9a5bf": 1,
   "a4f98eec18": 1,
   "8165384968": 1,
-  "a9177692ed": 2,
-  "4878686bd6": 2,
-  "3e2e07f447": 2
+  "a9177692ed": 3,
+  "4878686bd6": 3
  },
  "fail_log": [
-  "2026-12-02T01:34 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:34 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
@@ -14649,7 +14691,11 @@
   "2026-12-02T02:55 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
   "2026-12-02T02:59 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
   "2026-12-02T02:59 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
-  "2026-12-02T02:59 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı"
+  "2026-12-02T02:59 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
+  "2026-12-02T03:02 Haklarını arayan Farmakim işçilerine patron yakınından tehdi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
+  "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
+  "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
