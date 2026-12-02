@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "acil",
-    "angel",
-    "durum",
-    "fırtı",
-    "hayat",
-    "ilan",
-    "los",
-    "tehli",
-    "uyarı",
-    "şidde"
-   ],
-   "tok": [
-    "abd",
-    "acil",
-    "alarm",
-    "angel",
-    "açabi",
-    "ağaçl",
-    "baskı",
-    "bekle",
-    "beled",
-    "bölge",
-    "devri",
-    "durum",
-    "elekt",
-    "etkil",
-    "evden",
-    "fırtı",
-    "göre",
-    "halkı",
-    "hatla",
-    "ilan",
-    "karşı",
-    "kent",
-    "kenti",
-    "kesin",
-    "kopma",
-    "kuvve",
-    "kısa",
-    "los",
-    "neden",
-    "nin",
-    "olabi",
-    "riski",
-    "rüzga",
-    "süred",
-    "tahli",
-    "tehli",
-    "uyarı",
-    "yangı",
-    "yapıl",
-    "yazıl",
-    "yağış",
-    "yaşay",
-    "yol",
-    "yoğun",
-    "yönet",
-    "çalış",
-    "çağır",
-    "çevre",
-    "şidde"
-   ],
-   "at": "2026-12-01T08:57:22.694225+00:00"
-  },
-  {
-   "fp": [
     "2026",
     "kelim",
     "oxfor",
@@ -13149,20 +13083,57 @@
     "şam"
    ],
    "at": "2026-12-02T20:54:06.738717+00:00"
+  },
+  {
+   "fp": [
+    "başka",
+    "bulun",
+    "eski",
+    "halde",
+    "hayat",
+    "kaybe",
+    "silah",
+    "vurul"
+   ],
+   "tok": [
+    "ardın",
+    "ağır",
+    "başis",
+    "başla",
+    "bulun",
+    "ekipl",
+    "eski",
+    "evind",
+    "eğiti",
+    "gelen",
+    "göğsü",
+    "halde",
+    "hasta",
+    "ihbar",
+    "ilgil",
+    "ilçes",
+    "incel",
+    "kaldı",
+    "kocae",
+    "kurta",
+    "müdah",
+    "nin",
+    "olay",
+    "olayl",
+    "rağme",
+    "sağlı",
+    "sen",
+    "sendi",
+    "silah",
+    "vurul",
+    "yaşın",
+    "yerin",
+    "şube"
+   ],
+   "at": "2026-12-02T21:06:38.632053+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "bb423f326b",
-   "post_id": "529346797199852_1485932333646474",
-   "title": "Kesinleşmiş tahliye kararı hakim değiştirilerek kaldırıldı: Ankara Barosu'ndan Av. Erdoğan Akdoğdu için açıklama",
-   "at": "2026-12-01T00:49:46.692734+00:00",
-   "yazim": "claude",
-   "metin": "Kesinleşen tahliye kararı kaldırılarak yeniden yakalama kararı çıkarıldı.\n\n— Kararın, kanunda bulunmayan bir yolla itiraz edildikten sonra kaldırıldığı belirtiliyor.\n— Dosyaya başka bir hakim görevlendirildi.\n\nAnkara Barosu, kararı için:\n\n“Kişi özgürlüğü aleyhine kanunda bulunmayan usuller yaratılamaz.”",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/kesinlesmis-tahliye-karari-hakim-degistirilerek-kaldirildi-ankara-barosu-ndan-av-erdogan-akdogdu-icin-aciklama-749352"
-   ]
-  },
   {
    "id": "b4de17ef02",
    "post_id": "529346797199852_1485940656978975",
@@ -15771,6 +15742,18 @@
     "Euronews: https://tr.euronews.com/2026/12/02/trumptan-suriyeye-askeri-yardimin-onunu-acan-karar",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/dunya/trump-in-suriye-ye-silah-satisinin-onunu-acan-karari-yururluge-girdi-2561489",
     "BirGün: https://www.birgun.net/haber/trump-in-suriye-ye-silah-satisinin-onunu-acan-karari-yururluge-girdi-749816"
+   ]
+  },
+  {
+   "id": "c46eecb8cd",
+   "post_id": "529346797199852_1487978406775200",
+   "title": "Evinde silahla vurulmuş halde bulundu: Eski sendika başkanı hayatını kaybetti",
+   "at": "2026-12-02T21:06:38.632053+00:00",
+   "yazim": "claude",
+   "metin": "Kocaeli'nin Başiskele ilçesinde evinde göğsünden silahla vurulmuş halde bulunan eski Türk Eğitim-Sen Kocaeli Şube Başkanı hastanede hayatını kaybetti.\n\n— İhbar üzerine olay yerine gelen sağlık ekipleri ilk müdahaleyi yaptı, ardından 56 yaşındaki eski şube başkanını hastaneye kaldırdı.\n\n— Hastanedeki tüm müdahaleye rağmen kurtarılamadı.\n\n— Polis olayla ilgili inceleme başlattı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/evinde-silahla-vurulmus-halde-bulundu-eski-sendika-baskani-hayatini-kaybetti-2561516",
+    "BirGün: https://www.birgun.net/haber/silahla-vurulmus-halde-bulunan-turk-egitim-sen-kocaeli-eski-sube-baskani-hayatini-kaybetti-749837"
    ]
   }
  ],
