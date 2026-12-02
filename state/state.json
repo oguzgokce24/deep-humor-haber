@@ -10890,25 +10890,68 @@
     "ücret"
    ],
    "at": "2026-12-02T00:28:47.701367+00:00"
+  },
+  {
+   "fp": [
+    "20",
+    "4",
+    "bağda",
+    "gündü",
+    "kalan",
+    "kurta",
+    "ton",
+    "uyumu",
+    "çürüm",
+    "üzümü"
+   ],
+   "tok": [
+    "ardın",
+    "ateşi",
+    "bağda",
+    "bağla",
+    "başın",
+    "bulam",
+    "bulun",
+    "değer",
+    "dönüş",
+    "fatma",
+    "gece",
+    "gökçe",
+    "gündü",
+    "günle",
+    "hazır",
+    "işin",
+    "kalan",
+    "kara",
+    "kayna",
+    "kazan",
+    "kurta",
+    "mahsu",
+    "mehme",
+    "mesai",
+    "odun",
+    "pekme",
+    "piyas",
+    "satış",
+    "sunac",
+    "sunul",
+    "süren",
+    "ton",
+    "tonla",
+    "uyumu",
+    "zahme",
+    "çalış",
+    "çürüm",
+    "çıkar",
+    "üreti",
+    "üzüm",
+    "üzüml",
+    "üzümü"
+   ],
+   "at": "2026-12-02T00:41:52.421985+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "90d073bc1f",
-   "post_id": "529346797199852_1483746373865070",
-   "title": "İzmir’de silahlı kavgada 4 kişi yaralandı",
-   "at": "2026-11-28T22:54:12.704095+00:00",
-   "yazim": "claude",
-   "metin": "İzmir'de silahlı kavgada 4 kişi yaralandı.\n\nOlay üzerine polis ve 112 Acil Sağlık ekipleri bölgeye gitti. Yaralılar ambulanslarla Buca Seyfi Demirsoy Eğitim ve Araştırma Hastanesi'ne götürülerek tedavi altına alındı.",
-   "sources": [
-    "Milliyet: https://www.milliyet.com.tr/gundem/kayseride-avmde-bicakli-kavga-1-kisi-yaralandi-7710172",
-    "Milliyet: https://www.milliyet.com.tr/gundem/izmirde-silahli-kavga-4-kisi-yaralandi-7710157",
-    "Sözcü: https://www.sozcu.com.tr/izmirde-silahli-kavgada-4-kisi-yaralandi-p385195",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/izmir-bucada-pompali-tufekli-kavga-4-kisi-yaralandi-4877529",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/kayseride-avmde-bicakli-kavga-1-kisi-yaralandi-7710172",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/izmirde-silahli-kavga-4-kisi-yaralandi-7710157"
-   ]
-  },
   {
    "id": "a08c890fd0",
    "post_id": "529346797199852_1483758163863891",
@@ -13523,6 +13566,17 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/kopru-otoyol-ve-hizli-trene-zam-2087430"
    ]
+  },
+  {
+   "id": "ca5699d4fb",
+   "post_id": "529346797199852_1487031190203255",
+   "title": "Bağda kalan 20 ton üzümü çürümekten kurtarmak için 4 gündür uyumuyorlar",
+   "at": "2026-12-02T00:41:52.421985+00:00",
+   "yazim": "claude",
+   "metin": "Piyasada değeri bulunmayan 20 ton üzüm, pekmeze dönüştürülüyor.\n\nBağlarda kalan son üzümler odun ateşindeki kazanlarda kaynatılıyor. Üreticiler, 4 gündür gece gündüz süren bu işin ardından pekmezleri satışa sunacak.\n\n— Üreticiler tonlarca mahsulü kurtarmak için gece gündüz kazan başında çalışıyor.\n— Hazırlanan pekmezler satışa çıkarılacak.",
+   "sources": [
+    "Karar: https://www.karar.com/foto-galeri/geleneksel-uzum-pekmezi-nasil-yapilir-uzum-sirasi-pekmeze-nasil-donusur-20-2087447"
+   ]
   }
  ],
  "fails": {
@@ -13725,15 +13779,10 @@
   "fc51035923": 1,
   "d086e0978c": 1,
   "859da9a5bf": 1,
-  "8d46545ae3": 1
+  "8d46545ae3": 2,
+  "a4f98eec18": 1
  },
  "fail_log": [
-  "2026-12-01T22:52 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:52 T.C. ARAKLI 1. ASLİYE CEZA MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:52 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:52 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:52 T.C. GAZİOSMANPAŞA 13. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-01T22:52 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
   "2026-12-01T22:52 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
   "2026-12-01T22:52 Ragıb Narin 5 Aralık’ta Zorlu PSM’de -> ValueError: yanıt okunamadı",
   "2026-12-01T23:08 “Karanlıkta Islık Çalanlar” 4 Aralık’ta vizyonda -> ValueError: yanıt okunamadı",
@@ -13767,7 +13816,13 @@
   "2026-12-02T00:28 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
   "2026-12-02T00:28 Doktora gitmeden hastalığınızı yaşınıza göre önceden haber v -> ValueError: yanıt okunamadı",
   "2026-12-02T00:28 Doktora gitmeden hastalığınızı yaşınıza göre önceden haber v -> ValueError: yanıt okunamadı",
-  "2026-12-02T00:28 Doktora gitmeden hastalığınızı yaşınıza göre önceden haber v -> ValueError: yanıt okunamadı"
+  "2026-12-02T00:28 Doktora gitmeden hastalığınızı yaşınıza göre önceden haber v -> ValueError: yanıt okunamadı",
+  "2026-12-02T00:41 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
+  "2026-12-02T00:41 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
+  "2026-12-02T00:41 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
+  "2026-12-02T00:41 Sofranın yükü öğrencinin maaşında -> ValueError: yanıt okunamadı",
+  "2026-12-02T00:41 Sofranın yükü öğrencinin maaşında -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T00:41 Sofranın yükü öğrencinin maaşında -> ValueError: cümle yarım kalmış: 'şim, MESEM'deki bu büyümenin ucuz iş güc'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
