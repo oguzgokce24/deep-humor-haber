@@ -2,68 +2,6 @@
  "seen": [
   {
    "fp": [
-    "hava",
-    "soğuk",
-    "sürec"
-   ],
-   "tok": [
-    "akşam",
-    "alan",
-    "aldı",
-    "altın",
-    "antal",
-    "artac",
-    "ayın",
-    "azalm",
-    "başla",
-    "bekle",
-    "belir",
-    "boyu",
-    "boyun",
-    "bölüm",
-    "büyük",
-    "dahil",
-    "derec",
-    "dilek",
-    "etkis",
-    "fırtı",
-    "gün",
-    "günü",
-    "günün",
-    "hafif",
-    "hafta",
-    "hava",
-    "havan",
-    "hisse",
-    "itiba",
-    "kar",
-    "karay",
-    "kodlu",
-    "konya",
-    "meteo",
-    "nin",
-    "olums",
-    "perşe",
-    "rüzga",
-    "saatl",
-    "sarı",
-    "soğuk",
-    "sürec",
-    "sürüy",
-    "sıcak",
-    "una",
-    "uyarı",
-    "uzman",
-    "yakın",
-    "yağış",
-    "yaşan",
-    "çalış",
-    "şidde"
-   ],
-   "at": "2026-12-01T03:10:40.945342+00:00"
-  },
-  {
-   "fp": [
     "500",
     "alınd",
     "ameli",
@@ -12957,22 +12895,70 @@
     "çalış"
    ],
    "at": "2026-12-02T15:02:17.771414+00:00"
+  },
+  {
+   "fp": [
+    "350",
+    "5",
+    "8",
+    "915",
+    "altın",
+    "başla",
+    "bekle",
+    "dekar",
+    "gazia",
+    "hasat",
+    "heyec",
+    "rekol",
+    "ton"
+   ],
+   "tok": [
+    "adana",
+    "akşam",
+    "aland",
+    "altın",
+    "bağlı",
+    "başla",
+    "bekle",
+    "bölge",
+    "dekar",
+    "edile",
+    "ekili",
+    "elbis",
+    "erken",
+    "fıstı",
+    "gazia",
+    "gönde",
+    "hasad",
+    "hasat",
+    "heyec",
+    "ilçed",
+    "ilçel",
+    "islah",
+    "işçil",
+    "mahal",
+    "mevsi",
+    "nda",
+    "ndeki",
+    "nurda",
+    "osman",
+    "rekol",
+    "sabah",
+    "satış",
+    "sürüy",
+    "tarım",
+    "ton",
+    "topla",
+    "yer",
+    "çalış",
+    "çıkar",
+    "üreti",
+    "ürünl"
+   ],
+   "at": "2026-12-02T15:15:13.535903+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "71128abfce",
-   "post_id": "529346797199852_1485693780336996",
-   "title": "Göztepe karşısında hata yapmadı: Trabzonspor, 3 puanı Muçi ile kaptı",
-   "at": "2026-11-30T18:35:16.919283+00:00",
-   "yazim": "claude",
-   "metin": "Trabzonspor, İzmir'de Göztepe'yi 1-0 yendi. Galibiyeti getiren gol Ernest Muçi'den geldi.\n\n— Muçi, 47. dakikada Mohamed Salah'ın asistiyle fileleri havalandırdı.\n— Trabzonspor, üst üste 8. lig galibiyetini aldı ve puanını 31'e yükseltti.\n— Göztepe 18 puanda kaldı.\n— Stefan Savic sarı kart gördüğü için Çorum FK maçında cezalı duruma düştü.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/spor/goztepe-trabzonspor-maci-ne-zaman-saat-kacta-hangi-kanalda-canli-yayinlanacak-3931080",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/goztepe-karsisinda-hata-yapmadi-trabzonspor-3-puani-muci-ile-kapti-2560793",
-    "Karar: https://www.karar.com/spor-haberleri/firtina-izmirde-esti-trabzonspordan-kritik-zafer-2087198"
-   ]
-  },
   {
    "id": "70374cb236",
    "post_id": "529346797199852_1485703990335975",
@@ -15597,6 +15583,17 @@
     "Yeni Şafak: https://www.yenisafak.com/dunya/suriyenin-ankara-buyukelciligi-14-yil-sonra-yeniden-acildi-4879077",
     "BirGün: https://www.birgun.net/haber/14-yilin-ardindan-suriye-nin-ankara-buyukelciligi-faaliyetlerine-basladi-749775"
    ]
+  },
+  {
+   "id": "3e1ff16603",
+   "post_id": "529346797199852_1487701143469593",
+   "title": "8.915 dekarda hasat heyecanı başladı: Gaziantep altınında 5.350 ton rekolte bekleniyor!",
+   "at": "2026-12-02T15:15:13.535903+00:00",
+   "yazim": "claude",
+   "metin": "Gaziantep'te yer fıstığı hasadı başladı, İslahiye ve Nurdağı'nda 5.350 ton rekolte bekleniyor.\n\n— İki ilçede toplam 8.915 dekarlık alanda yer fıstığı ekili.\n— Mevsimlik tarım işçileri sabah erkenden başlayıp akşama kadar hasatta çalışıyor.\n— İslahiye'ye bağlı Elbistanhöyüğü Mahallesi'ndeki hasat sürüyor.\n— Hasat edilen ürünler Gaziantep, Adana ve Osmaniye'ye gönderilerek satışa çıkarılıyor.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/8-915-dekarda-hasat-heyecani-basladi-gaziantep-altininda-5-350-ton-2087648"
+   ]
   }
  ],
  "fails": {
@@ -15811,10 +15808,10 @@
   "e120d9bca0": 1,
   "80cdfe76e6": 1,
   "d3cc5cf8e6": 1,
-  "917816dc3e": 1
+  "917816dc3e": 1,
+  "0b080bd9c8": 1
  },
  "fail_log": [
-  "2026-12-02T04:47 Kansu Yıldırım: İzmir'in Aliağa ilçesi sermayenin merkezileş -> ValueError: yanıt okunamadı",
   "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
   "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
   "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
@@ -15853,7 +15850,8 @@
   "2026-12-02T13:08 Londra'da gümüş çorba kasesi 15,9 milyon dolara satılarak re -> ValueError: yanıt okunamadı",
   "2026-12-02T13:08 Londra'da gümüş çorba kasesi 15,9 milyon dolara satılarak re -> ValueError: yanıt okunamadı",
   "2026-12-02T13:08 Londra'da gümüş çorba kasesi 15,9 milyon dolara satılarak re -> ValueError: yanıt okunamadı",
-  "2026-12-02T14:49 Thomas Reis'tan Trabzonspor açıklaması: 'Bulunduğumuz noktay -> ValueError: yanıt okunamadı"
+  "2026-12-02T14:49 Thomas Reis'tan Trabzonspor açıklaması: 'Bulunduğumuz noktay -> ValueError: yanıt okunamadı",
+  "2026-12-02T15:15 8.915 dekarda hasat heyecanı başladı: Gaziantep altınında 5. -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
