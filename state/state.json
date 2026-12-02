@@ -12946,22 +12946,85 @@
     "şık"
    ],
    "at": "2026-12-02T18:16:14.716866+00:00"
+  },
+  {
+   "fp": [
+    "dönüş",
+    "hukuk",
+    "infaz",
+    "intik",
+    "tanrı"
+   ],
+   "tok": [
+    "adale",
+    "adli",
+    "ağır",
+    "bakab",
+    "biliy",
+    "birle",
+    "bulun",
+    "cezae",
+    "derne",
+    "değin",
+    "dikka",
+    "diyar",
+    "durum",
+    "dönüş",
+    "engel",
+    "genel",
+    "geçen",
+    "geçil",
+    "grubu",
+    "göste",
+    "günde",
+    "gündü",
+    "hafta",
+    "hak",
+    "hasta",
+    "hukuk",
+    "ihlal",
+    "infaz",
+    "intik",
+    "işare",
+    "keyfi",
+    "konuş",
+    "kozağ",
+    "kurul",
+    "kurum",
+    "mahpu",
+    "mecli",
+    "mille",
+    "ndaki",
+    "nöbet",
+    "nın",
+    "parla",
+    "parti",
+    "rapor",
+    "selçu",
+    "sezgi",
+    "siyas",
+    "süren",
+    "tahli",
+    "tanrı",
+    "taşıd",
+    "tepki",
+    "tespi",
+    "tutul",
+    "tıp",
+    "vereb",
+    "verir",
+    "yakın",
+    "çalış",
+    "çağda",
+    "çekti",
+    "ölüml",
+    "önünd",
+    "önüne"
+   ],
+   "at": "2026-12-02T18:32:56.196748+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1b9fb8dec2",
-   "post_id": "529346797199852_1485832250323149",
-   "title": "2 katlı metruk binada çıkan yangın: Çatısı çöktü",
-   "at": "2026-11-30T22:05:54.098075+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'un Beyoğlu ilçesinde 2 katlı metruk bir binada çıkan yangın çatıya sıçradı ve çatı çöktü.\n\n— Yangın saat 22.30 sıralarında Gümüşsuyu Mahallesi Kazancı Yokuşu'nda çıktı.\n— İtfaiye ekipleri alevleri söndürdü, polis de çevrede güvenlik önlemi aldı.\n— Yangında ölen ya da yaralanan olmadı, bina hasar gördü.\n— Yangının çıkış nedeni henüz belli değil, inceleme başlatıldı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/2-katli-metruk-binada-cikan-yangin-catisi-coktu-2560871",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/beyoglunda-metruk-binada-yangin-catiya-sicradi-4878242",
-    "BPT (X): https://x.com/bpthaber/status/2127522695071817910"
-   ]
-  },
   {
    "id": "9085b8feb5",
    "post_id": "529346797199852_1485839986989042",
@@ -15569,6 +15632,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/ahmet-sikla-iliskisi-sorulmustu-ahmet-saymadi-60-gun-sonra-serbest-2087666"
    ]
+  },
+  {
+   "id": "206307c83e",
+   "post_id": "529346797199852_1487873773452330",
+   "title": "Tanrıkulu: İnfaz hukuku intikam hukukuna dönüştü",
+   "at": "2026-12-02T18:32:56.196748+00:00",
+   "yazim": "claude",
+   "metin": "Sezgin Tanrıkulu, Meclis'te hasta mahpuslar için:\n\n“Adli Tıp Kurumunun siyasi kararlar verebildiğini, siyasetin işaretine bakabildiğini bu parlamento da biliyor. (...) Siyaset işaret verirse bu ölümlerin önüne geçilebilir.”\n\n— Tanrıkulu, Meclis Genel Kurulu'ndaki konuşmasında cezaevlerindeki ağır hak ihlallerine dikkat çekti.\n— Adalet Bakanlığı önünde 16 gündür süren hasta mahpus yakınlarının adalet nöbetine de değindi.\n— Ağır hasta mahpusların tahliyesinin Adli Tıp Kurumu raporlarıyla engellenmesine tepki gösterdi.\n— Tutuklu Çağdaş Hukukçular Derneği Genel Başkanı Selçuk Kozağaçlı'nın durumunu da Meclis gündemine taşıdı.\n— Birleşmiş Milletler Keyfi Tutuklamalar Çalışma Grubu geçen hafta Kozağaçlı hakkında “ağır ihlal ve keyfi tutulma” tespitinde bulundu.",
+   "sources": [
+    "Evrensel: https://www.evrensel.net/haber/6012243/tanrikulu-infaz-hukuku-intikam-hukukuna-donustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   ]
   }
  ],
  "fails": {
@@ -15794,8 +15868,6 @@
   "2ef03d5d88": 1
  },
  "fail_log": [
-  "2026-12-02T16:19 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
-  "2026-12-02T16:19 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
   "2026-12-02T16:44 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
   "2026-12-02T16:44 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
   "2026-12-02T16:44 ABD'de silahlı saldırı: 2 çocuk ve 1 polis yaşamını yitirdi -> ValueError: yanıt okunamadı",
@@ -15833,7 +15905,9 @@
   "2026-12-02T18:29 Murat Aksoy ile Yeni Arayış (5): Çözüm sürecinde yeni aşama  -> ValueError: yanıt okunamadı",
   "2026-12-02T18:29 Murat Aksoy ile Yeni Arayış (5): Çözüm sürecinde yeni aşama  -> ValueError: yanıt okunamadı",
   "2026-12-02T18:29 Murat Aksoy ile Yeni Arayış (5): Çözüm sürecinde yeni aşama  -> ValueError: yanıt okunamadı",
-  "2026-12-02T18:29 Özgür Özel'den Erdoğan'a sert yanıt: 'Siz fon vurguncusu Fat -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
+  "2026-12-02T18:29 Özgür Özel'den Erdoğan'a sert yanıt: 'Siz fon vurguncusu Fat -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-12-02T18:33 Tanrıkulu: İnfaz hukuku intikam hukukuna dönüştü -> ValueError: cümle yarım kalmış: '— Tanrıkulu, tutuklu Çağda'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T18:33 Tanrıkulu: İnfaz hukuku intikam hukukuna dönüştü -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
