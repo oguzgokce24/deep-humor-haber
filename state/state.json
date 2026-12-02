@@ -14729,15 +14729,11 @@
   "859da9a5bf": 1,
   "a4f98eec18": 1,
   "8165384968": 1,
-  "55b872e850": 1
+  "55b872e850": 2,
+  "eb881f9aa1": 1,
+  "056eb842cd": 1
  },
  "fail_log": [
-  "2026-12-02T01:37 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-02T01:54 CHP kurultayı davasında 137 sayfalık gerekçeli kararın yalnı -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:54 CHP kurultayı davasında 137 sayfalık gerekçeli kararın yalnı -> ValueError: yanıt okunamadı",
   "2026-12-02T01:54 CHP kurultayı davasında 137 sayfalık gerekçeli kararın yalnı -> ValueError: yanıt okunamadı",
   "2026-12-02T02:07 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
   "2026-12-02T02:07 YENİ Parti’den kampanya: Her alanda direnme hakkı -> ValueError: yanıt okunamadı",
@@ -14771,7 +14767,13 @@
   "2026-12-02T03:02 ABD'de hırsızlık soruşturması: Şüpheli kendini GTA 6 karakte -> ValueError: yanıt okunamadı",
   "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-12-02T03:06 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T03:10 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T03:10 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: yanıt okunamadı",
+  "2026-12-02T03:10 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-02T03:10 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T03:10 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T03:10 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
