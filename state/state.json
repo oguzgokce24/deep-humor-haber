@@ -12633,20 +12633,75 @@
     "çalış"
    ],
    "at": "2026-12-02T07:11:14.931583+00:00"
+  },
+  {
+   "fp": [
+    "almay",
+    "den",
+    "evini",
+    "iski",
+    "perso",
+    "sahte",
+    "uyarı",
+    "yapma",
+    "ödeme"
+   ],
+   "tok": [
+    "adını",
+    "almay",
+    "alınm",
+    "bilgi",
+    "birim",
+    "bulun",
+    "böyle",
+    "den",
+    "dolan",
+    "durum",
+    "duyul",
+    "eve",
+    "evini",
+    "gelen",
+    "gelip",
+    "gerek",
+    "göste",
+    "herke",
+    "hiçbi",
+    "iski",
+    "isten",
+    "istiy",
+    "kapıy",
+    "kartı",
+    "karşı",
+    "kendi",
+    "kimli",
+    "kişil",
+    "kişis",
+    "kollu",
+    "konut",
+    "kulla",
+    "kurum",
+    "kötüy",
+    "mutla",
+    "payla",
+    "perso",
+    "sahte",
+    "söyle",
+    "tanıt",
+    "uyard",
+    "uyarı",
+    "vakit",
+    "verme",
+    "yapma",
+    "yapıl",
+    "yurtt",
+    "çalış",
+    "çağrı",
+    "ödeme"
+   ],
+   "at": "2026-12-02T07:23:57.692997+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1cd8151297",
-   "post_id": "529346797199852_1484111727161868",
-   "title": "Meteoroloji uzmanı açıkladı: Kar yağışı, İstanbul'un kapısına kadar geliyor",
-   "at": "2026-11-29T07:52:02.595396+00:00",
-   "yazim": "claude",
-   "metin": "Meteoroloji uzmanı Orhan Şen, İstanbul'daki kar yağışı için:\n\n“Kar yağışı, pazar gecesi ve pazartesi günü Trakya'dan başlayacak. Çatalca'ya, İstanbul'un kapısına kadar geliyor ancak bu sefer İstanbul'da görmeyeceğiz.”\n\n— Şen, yağışın Trakya'da başlayacağını ve pazar gecesiyle pazartesi gününü etkileyeceğini söyledi.\n— Kar Çatalca'ya kadar uzanacak, ancak bu seferki yağış İstanbul'da kar olarak görülmeyecek.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/meteoroloji-uzmani-acikladi-kar-yagisi-istanbul-un-kapisina-kadar-geliyor-749068"
-   ]
-  },
   {
    "id": "6f5b3e4279",
    "post_id": "529346797199852_1484120867160954",
@@ -15281,6 +15336,19 @@
     "Yeni Şafak: https://www.yenisafak.com/video/gundem/sariyerde-kargo-gemisi-karaya-oturdu-4878773",
     "Karar: https://www.karar.com/guncel-haberler/sariyerde-kargo-gemisi-karaya-oturdu-10-murettebat-icin-ekipler-sevk-2087495"
    ]
+  },
+  {
+   "id": "3104fbed63",
+   "post_id": "529346797199852_1487320683507639",
+   "title": "İSKİ'den dolandırıcılık uyarısı: Evinize almayın, ödeme yapmayın",
+   "at": "2026-12-02T07:23:57.692997+00:00",
+   "yazim": "claude",
+   "metin": "İSKİ personeli olduğunu söyleyen dolandırıcılara karşı uyarı: Kimlik kartı istenmeli, eve alınmamalı, ödeme yapılmamalı.\n\n— Dolandırıcılar kapıya gelip kendilerini İSKİ personeli olarak tanıtıyor ve kurumun adını kötüye kullanıyor.\n\n— İSKİ, kapıya gelen herkesten mutlaka kurumsal personel kimlik kartı istenmesini istiyor.\n\n— Kimlik kartını gösteremeyen ya da kimliğinden şüphe duyulan kişiler eve alınmamalı, kişisel bilgiler paylaşılmamalı ve hiçbir ödeme yapılmamalı.\n\n— Böyle bir durumla karşılaşan yurttaşların vakit kaybetmeden kolluk birimlerine haber vermesi gerekiyor.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/gundem/iskiden-sahte-personel-uyarisi-3931700",
+    "Evrensel: https://www.evrensel.net/haber/6012120/iski-den-dolandiricilik-uyarisi-evinize-almayin-odeme-yapmayin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "BirGün: https://www.birgun.net/haber/iskiden-sahte-personel-uyarisi-evinize-almayin-odeme-yapmayin-749631"
+   ]
   }
  ],
  "fails": {
@@ -15493,12 +15561,10 @@
   "4e332fb74d": 1,
   "a1e54ce650": 1,
   "e120d9bca0": 1,
-  "80cdfe76e6": 1
+  "80cdfe76e6": 1,
+  "d3cc5cf8e6": 1
  },
  "fail_log": [
-  "2026-12-02T03:14 Son bir haftada 7 kadın erkekler tarafından öldürüldü -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:14 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-02T03:18 S-400'ler Arabistan yolcusu mu? -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -15535,7 +15601,10 @@
   "2026-12-02T05:17 YENİ Parti vekilden 'hesaplama sitesi': Doğalgazda fatura oy -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T05:42 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T05:42 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T06:08 Meteoroloji açıkladı: 2 Aralık 2026 hava durumu raporu... Bu -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-02T06:08 Meteoroloji açıkladı: 2 Aralık 2026 hava durumu raporu... Bu -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T07:24 AKP teşkilatlarında fon rahatsızlığı: Tahliye kararını halka -> ValueError: yanıt okunamadı",
+  "2026-12-02T07:24 AKP teşkilatlarında fon rahatsızlığı: Tahliye kararını halka -> ValueError: yanıt okunamadı",
+  "2026-12-02T07:24 AKP teşkilatlarında fon rahatsızlığı: Tahliye kararını halka -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
