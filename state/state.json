@@ -11366,20 +11366,84 @@
     "öğret"
    ],
    "at": "2026-12-02T01:41:20.026096+00:00"
+  },
+  {
+   "fp": [
+    "maden",
+    "proje",
+    "samsu",
+    "tepki"
+   ],
+   "tok": [
+    "aland",
+    "arama",
+    "ataku",
+    "açtı",
+    "açıla",
+    "bakır",
+    "başla",
+    "bilgi",
+    "bin",
+    "bitki",
+    "böyle",
+    "derel",
+    "diyer",
+    "dosya",
+    "endiş",
+    "galer",
+    "geçti",
+    "göre",
+    "harek",
+    "ilçes",
+    "istem",
+    "istiy",
+    "kasna",
+    "kayna",
+    "köyle",
+    "maden",
+    "mahal",
+    "malze",
+    "manga",
+    "medya",
+    "metre",
+    "mücad",
+    "ndeki",
+    "olsun",
+    "orman",
+    "ortak",
+    "planl",
+    "proje",
+    "sahas",
+    "sakin",
+    "samsu",
+    "sosya",
+    "sürec",
+    "sürme",
+    "sıyrı",
+    "temiz",
+    "tepki",
+    "ton",
+    "topra",
+    "uzakl",
+    "yalnı",
+    "yeral",
+    "yol",
+    "yurtt",
+    "yürüt",
+    "yüzer",
+    "yıl",
+    "çalış",
+    "çed",
+    "çekti",
+    "çevre",
+    "çıkar",
+    "örtüs",
+    "üst"
+   ],
+   "at": "2026-12-02T01:54:06.449384+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "14b3c83478",
-   "post_id": "529346797199852_1483860887186952",
-   "title": "Ayder'de beton ısrarı: Üç otel için 789 milyon TL",
-   "at": "2026-11-29T01:58:49.920256+00:00",
-   "yazim": "claude",
-   "metin": "Rize'nin Ayder Yaylası'nda TOKİ, üç butik otel ve bir konferans salonu için 789,5 milyon TL'lik ihaleyi Gürtaş Yapı'ya verdi.\n\n— Çevre örgütleri ve yöre halkı projeye itiraz etti, ama ihale yine de tamamlandı.\n— Bölgedeki imar planları daha önce bir yargı kararıyla iptal edilmişti.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/ayder-de-beton-israri-uc-otel-icin-789-milyon-tl-749018"
-   ]
-  },
   {
    "id": "d358f92e9e",
    "post_id": "529346797199852_1483886147184426",
@@ -13993,6 +14057,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/acilan-sorusturma-sonrasi-gorev-yeri-degisti-gerici-ogretmene-iki-disiplin-cezasi-2561224"
    ]
+  },
+  {
+   "id": "b12b840e40",
+   "post_id": "529346797199852_1487079266865114",
+   "title": "Samsun’da maden projesine tepki",
+   "at": "2026-12-02T01:54:06.449384+00:00",
+   "yazim": "claude",
+   "metin": "Samsun'un Atakum ilçesinde ormanlık alanda bakır ve mangan aramak için başlatılan maden projesi mahalle sakinlerinin tepkisine yol açtı.\n\nKasnakçımermer Mahallesi'ndeki 18 bin metrekarelik alanda proje için ÇED süreci başladı.\n\n— İki yıl sürmesi planlanan çalışmada iki yüzer metrelik iki yeraltı galerisi açılacak ve 50 bin 400 ton malzeme çıkarılacak.\n— Maden sahası derelere yalnızca 80 metre uzaklıkta. Mahalle sakinleri su kaynakları ve ormanlar için endişeleniyor.\n— Proje dosyasına göre bitki örtüsü temizlenecek ve üst toprak sıyrılacak.\n— Sosyal medyada yurttaşlar \"Böyle olsun istemiyoruz\" diyerek harekete geçti. Çevre köylerin bilgilendirilmesini ve ortak mücadele yürütülmesini istiyorlar.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/samsun-da-maden-projesine-tepki-2561218"
+   ]
   }
  ],
  "fails": {
@@ -14195,12 +14270,10 @@
   "fc51035923": 1,
   "d086e0978c": 1,
   "859da9a5bf": 1,
-  "a4f98eec18": 1
+  "a4f98eec18": 1,
+  "8165384968": 1
  },
  "fail_log": [
-  "2026-12-02T00:28 Doktora gitmeden hastalığınızı yaşınıza göre önceden haber v -> ValueError: yanıt okunamadı",
-  "2026-12-02T00:41 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
-  "2026-12-02T00:41 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
   "2026-12-02T00:41 Şirketlerde sessiz tehlike büyüyor: Yöneticilerin yüzde 63'ü -> ValueError: yanıt okunamadı",
   "2026-12-02T00:41 Sofranın yükü öğrencinin maaşında -> ValueError: yanıt okunamadı",
   "2026-12-02T00:41 Sofranın yükü öğrencinin maaşında -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -14237,7 +14310,10 @@
   "2026-12-02T01:37 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
   "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-02T01:37 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-02T01:54 CHP kurultayı davasında 137 sayfalık gerekçeli kararın yalnı -> ValueError: yanıt okunamadı",
+  "2026-12-02T01:54 CHP kurultayı davasında 137 sayfalık gerekçeli kararın yalnı -> ValueError: yanıt okunamadı",
+  "2026-12-02T01:54 CHP kurultayı davasında 137 sayfalık gerekçeli kararın yalnı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
