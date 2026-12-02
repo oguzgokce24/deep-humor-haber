@@ -11597,20 +11597,136 @@
     "şiyar"
    ],
    "at": "2026-12-02T02:26:07.035278+00:00"
+  },
+  {
+   "fp": [
+    "basın",
+    "edile",
+    "işten",
+    "kabul",
+    "kıyım",
+    "sürüy",
+    "çıkar"
+   ],
+   "tok": [
+    "baskı",
+    "basın",
+    "bırak",
+    "devam",
+    "diğer",
+    "ederk",
+    "edile",
+    "emekç",
+    "gazet",
+    "göste",
+    "iktid",
+    "işine",
+    "işsiz",
+    "işten",
+    "kabul",
+    "kurul",
+    "kıyım",
+    "mensu",
+    "mesle",
+    "nefes",
+    "sürat",
+    "sürüy",
+    "tam",
+    "tepki",
+    "verdi",
+    "yanda",
+    "yönel",
+    "yüze",
+    "çıkar"
+   ],
+   "at": "2026-12-02T02:29:36.933830+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "biris",
+    "dışın",
+    "eğiti",
+    "göçme",
+    "izlem",
+    "rapor",
+    "çocuk"
+   ],
+   "tok": [
+    "almad",
+    "almıy",
+    "bin",
+    "biris",
+    "dışın",
+    "eğiti",
+    "giriş",
+    "göre",
+    "göçme",
+    "ise",
+    "izlem",
+    "içind",
+    "kabac",
+    "koyuy",
+    "nin",
+    "ortay",
+    "rapor",
+    "refor",
+    "siste",
+    "yer",
+    "çocuk"
+   ],
+   "at": "2026-12-02T02:29:43.201453+00:00"
+  },
+  {
+   "fp": [
+    "bitme",
+    "deniy",
+    "diye",
+    "düzen",
+    "soygu",
+    "yolu",
+    "özel",
+    "özgür"
+   ],
+   "tok": [
+    "akp",
+    "altın",
+    "bitec",
+    "bitme",
+    "bulun",
+    "dair",
+    "dened",
+    "deniy",
+    "diye",
+    "düzen",
+    "fon",
+    "gelec",
+    "genel",
+    "getir",
+    "grup",
+    "göre",
+    "günde",
+    "iktid",
+    "kara",
+    "kendi",
+    "konuş",
+    "nin",
+    "ona",
+    "parti",
+    "sandı",
+    "soygu",
+    "topla",
+    "vurgu",
+    "yolu",
+    "çağrı",
+    "çizer",
+    "özel",
+    "özgür"
+   ],
+   "at": "2026-12-02T02:30:01.151901+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d358f92e9e",
-   "post_id": "529346797199852_1483886147184426",
-   "title": "Beslenme çantası pahalandı: MEB ücretsiz yemek talebine sessiz",
-   "at": "2026-11-29T02:34:00.108119+00:00",
-   "yazim": "claude",
-   "metin": "Eğitim-İş'e göre, bir öğrencinin aylık beslenme gideri kasımda yüzde 4,81 arttı. İki çocuklu aileler için bu tutar 4 bin 502 TL'yi aştı.\n\n— Yoksulluk çocukların beslenmesini de etkiliyor.\n\n— Sendika, Milli Eğitim Bakanlığı'nın ücretsiz yemek talebine sessiz kalmasına tepki gösterdi.\n\n— Eğitim-İş, okullarda her öğrenciye bir öğün sağlıklı ve ücretsiz yemek verilmesi çağrısını yineledi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/beslenme-cantasi-pahalandi-meb-ucretsiz-yemek-talebine-sessiz-749029"
-   ]
-  },
   {
    "id": "dc65fcdce1",
    "post_id": "529346797199852_1483894847183556",
@@ -14224,6 +14340,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/samsun-da-maden-projesine-tepki-2561218"
    ]
+  },
+  {
+   "id": "f3aed1592e",
+   "post_id": "529346797199852_1487105083529199",
+   "title": "Özgür Özel: \"Soygun düzeni bitmesin diye, her yolu deniyorlar\"",
+   "at": "2026-12-02T02:30:01.151901+00:00",
+   "yazim": "claude",
+   "metin": "Özgür Özel, fon vurgunu için:\n\n“Sandık gelecek, AKP'nin kara düzeni bitecek.”\n\n— Özel, grup toplantısında fon vurgununu gündeme getirdi.\n— Ona göre iktidar, kendi düzeninin bitmemesi için her yolu deniyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/ozgur-ozel-soygun-duzeni-bitmesin-diye-her-yolu-deniyorlar-749588"
+   ]
   }
  ],
  "fails": {
@@ -14427,13 +14554,9 @@
   "d086e0978c": 1,
   "859da9a5bf": 1,
   "a4f98eec18": 1,
-  "8165384968": 1,
-  "1629151fbf": 3,
-  "1e92b8b715": 3
+  "8165384968": 1
  },
  "fail_log": [
-  "2026-12-02T01:32 Diyetisyenler için meslek yasası talebi: Diyetisyenlerin göz -> ValueError: yanıt okunamadı",
-  "2026-12-02T01:34 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
   "2026-12-02T01:34 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
   "2026-12-02T01:34 Netflix'in proje çağrısında ilk aşama tamamlandı: 80 çalışma -> ValueError: yanıt okunamadı",
   "2026-12-02T01:34 Eskişehir'de mevsimin ilk karı yağdı: Kent merkezi beyaza bü -> ValueError: yanıt okunamadı",
@@ -14471,7 +14594,9 @@
   "2026-12-02T02:25 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
   "2026-12-02T02:26 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
   "2026-12-02T02:26 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
-  "2026-12-02T02:26 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı"
+  "2026-12-02T02:26 Aileler eylemde: \"Hasta tutsaklar serbest bırakılsın\" -> ValueError: yanıt okunamadı",
+  "2026-12-02T02:30 Özgür Özel: \"Soygun düzeni bitmesin diye, her yolu deniyorla -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T02:30 Özgür Özel: \"Soygun düzeni bitmesin diye, her yolu deniyorla -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
