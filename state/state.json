@@ -2,89 +2,6 @@
  "seen": [
   {
    "fp": [
-    "000",
-    "232",
-    "bastı",
-    "bulan",
-    "erzin",
-    "mesai",
-    "tarla",
-    "ton",
-    "yağış",
-    "zorlu",
-    "çamur"
-   ],
-   "tok": [
-    "akşam",
-    "bastı",
-    "başla",
-    "bin",
-    "birli",
-    "bulan",
-    "bölge",
-    "daki",
-    "dekar",
-    "dirge",
-    "döndü",
-    "edile",
-    "elle",
-    "erken",
-    "erzin",
-    "erzur",
-    "etkil",
-    "fabri",
-    "geç",
-    "girem",
-    "gönde",
-    "gücüy",
-    "hasad",
-    "hasat",
-    "hava",
-    "ilerl",
-    "insan",
-    "kaldı",
-    "kalıy",
-    "kentt",
-    "kürek",
-    "kısmı",
-    "makin",
-    "mesai",
-    "panca",
-    "saatl",
-    "sabah",
-    "soğuk",
-    "söküm",
-    "sürdü",
-    "tarla",
-    "ton",
-    "tona",
-    "toplu",
-    "trakt",
-    "tırla",
-    "ulaşt",
-    "verim",
-    "yapma",
-    "yavaş",
-    "yağış",
-    "yerle",
-    "zar",
-    "zor",
-    "zorla",
-    "zorlu",
-    "zorun",
-    "çalış",
-    "çamur",
-    "çatal",
-    "çağla",
-    "çiftç",
-    "üreti",
-    "şartl",
-    "şeker"
-   ],
-   "at": "2026-12-01T03:48:36.521681+00:00"
-  },
-  {
-   "fp": [
     "asker",
     "biz",
     "isyan",
@@ -12922,25 +12839,73 @@
     "ünive"
    ],
    "at": "2026-12-02T15:40:16.456388+00:00"
+  },
+  {
+   "fp": [
+    "400",
+    "başla",
+    "düştü",
+    "harek",
+    "kömür",
+    "soba",
+    "sıcak",
+    "torba"
+   ],
+   "tok": [
+    "adana",
+    "akın",
+    "apart",
+    "azald",
+    "başla",
+    "belir",
+    "den",
+    "doğal",
+    "düşer",
+    "düştü",
+    "ederk",
+    "eskiy",
+    "fazla",
+    "fiyat",
+    "gaza",
+    "genel",
+    "geçen",
+    "gördü",
+    "göre",
+    "harek",
+    "hava",
+    "hazır",
+    "ihtiy",
+    "istey",
+    "karşı",
+    "kömür",
+    "kış",
+    "kışlı",
+    "neden",
+    "nokta",
+    "rağbe",
+    "satıc",
+    "satıl",
+    "satış",
+    "soba",
+    "soğuk",
+    "söylü",
+    "sıcak",
+    "torba",
+    "ucuz",
+    "var",
+    "vatan",
+    "yerli",
+    "yoğun",
+    "yurt",
+    "yönel",
+    "yıl",
+    "çuval",
+    "ısınm"
+   ],
+   "at": "2026-12-02T15:52:54.429435+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "50e0fd6f97",
-   "post_id": "529346797199852_1485741146998926",
-   "title": "Ceza İnfaz Kurumu'ndan 'İmamoğlu' açıklaması: Herhangi bir başvurusu yok",
-   "at": "2026-11-30T19:42:07.474374+00:00",
-   "yazim": "claude",
-   "metin": "Ceza ve Tevkifevleri Genel Müdürlüğü, Marmara Kapalı Ceza İnfaz Kurumu'nda tutuklu Ekrem İmamoğlu'nun cezaevinde hiçbir eğitim programına kayıt yaptırmadığını açıkladı.\n\n— İmamoğlu'nun Belçika'daki Brüksel Özgür Üniversitesi'nden diploma aldığı yönündeki haberlerin ardından yapılan açıklamada, sınavlara da katılmadığı belirtildi.\n— Kurum kayıtlarına göre İmamoğlu, eğitim ya da sınav için herhangi bir başvuruda bulunmadı.\n— Aynı kayıtlara göre cezaevine ders kitabı, ders notu ya da ödev de getirilmedi.\n— Özgür Özel ise İmamoğlu'nun 2 Temmuz 2026'da bu üniversiteden mezun olduğunu söylemişti. Özel, ders notlarını ve ödevleri cezaevine bizzat kendisinin götürdüğünü ve bunun kamera kayıtlarıyla ortaya konulabileceğini belirtmişti.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/gundem/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi-964936.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/ceza-ve-tevkifevleri-genel-mudurlugu-imamoglunun-egitim-kaydi-yok-43396672",
-    "Milliyet: https://www.milliyet.com.tr/gundem/ceza-ve-tevkifevleri-genel-mudurlugu-imamoglu-herhangi-bir-egitim-ve-ogretim-programina-kayit-yaptirmadi-7711321",
-    "CNN Türk: https://www.cnnturk.com/turkiye/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi-diploma-iddialarina-yanit-3499684",
-    "Sabah: https://www.sabah.com.tr/gundem/2026/11/30/cteden-imamoglunun-diploma-iddialarina-iliskin-aciklama-cezaevinde-egitim-faaliyetine-katilmadi",
-    "NTV: https://www.ntv.com.tr/turkiye/cezaevi-ve-tevkif-mudurlugu-imamogluna-ders-notu-getirilmedi-1753335"
-   ]
-  },
   {
    "id": "2a31b8b3d3",
    "post_id": "529346797199852_1485749996998041",
@@ -15559,6 +15524,17 @@
    "sources": [
     "Evrensel: https://www.evrensel.net/haber/6012234/6284-e-dayanarak-ogrencisi-hakkinda-tedbir-karari-aldirmisti-bogazici-nin-kayyim-rektoru-de-imamoglu-nun-diploma-aldigi-okulla-iliskiyi-kesti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    ]
+  },
+  {
+   "id": "8ab8a6a916",
+   "post_id": "529346797199852_1487737110132663",
+   "title": "Sıcaklık düştü, soba hareketliliği başladı: Kömürün torbası 400 TL oldu!",
+   "at": "2026-12-02T15:52:54.429435+00:00",
+   "yazim": "claude",
+   "metin": "Adana'da kömür satışları hareketlendi. Soba kömürünün çuvalı bu yıl 400 TL'den satılıyor.\n\n— Soğukların başlamasıyla vatandaşlar kış hazırlığına yöneldi, satış noktalarında yoğunluk var.\n\n— Satıcılar yerli kömürün daha ucuz olduğu için daha fazla rağbet gördüğünü söylüyor.\n\n— Doğal gaza geçen apartmanlar nedeniyle kömür satışlarının eskiye göre azaldığı belirtiliyor.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/sicaklik-dustu-soba-hareketliligi-basladi-komurun-torbasi-400-tl-oldu-2087651"
+   ]
   }
  ],
  "fails": {
@@ -15774,12 +15750,10 @@
   "80cdfe76e6": 1,
   "d3cc5cf8e6": 1,
   "917816dc3e": 1,
-  "0b080bd9c8": 1
+  "0b080bd9c8": 1,
+  "004239a70a": 1
  },
  "fail_log": [
-  "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
-  "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
-  "2026-12-02T04:47 Kavel Alpaslan: Podemos'un vedası -> ValueError: yanıt okunamadı",
   "2026-12-02T05:17 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T05:17 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-02T05:17 Senegal açıklarında göçmen teknesi battı: En az 50 kişi haya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -15816,7 +15790,10 @@
   "2026-12-02T13:08 Londra'da gümüş çorba kasesi 15,9 milyon dolara satılarak re -> ValueError: yanıt okunamadı",
   "2026-12-02T13:08 Londra'da gümüş çorba kasesi 15,9 milyon dolara satılarak re -> ValueError: yanıt okunamadı",
   "2026-12-02T14:49 Thomas Reis'tan Trabzonspor açıklaması: 'Bulunduğumuz noktay -> ValueError: yanıt okunamadı",
-  "2026-12-02T15:15 8.915 dekarda hasat heyecanı başladı: Gaziantep altınında 5. -> ValueError: yanıt okunamadı"
+  "2026-12-02T15:15 8.915 dekarda hasat heyecanı başladı: Gaziantep altınında 5. -> ValueError: yanıt okunamadı",
+  "2026-12-02T15:52 Bülent Somay yazdı | Diploma: İlk seferinde trajedi, ikincis -> ValueError: yanıt okunamadı",
+  "2026-12-02T15:52 Bülent Somay yazdı | Diploma: İlk seferinde trajedi, ikincis -> ValueError: yanıt okunamadı",
+  "2026-12-02T15:52 Bülent Somay yazdı | Diploma: İlk seferinde trajedi, ikincis -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
