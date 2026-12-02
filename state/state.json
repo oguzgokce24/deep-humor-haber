@@ -2,91 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bakan",
-    "duyur",
-    "düzen",
-    "nesil",
-    "suç",
-    "yönel",
-    "çalış",
-    "çiftç",
-    "örgüt",
-    "üzeri"
-   ],
-   "tok": [
-    "adım",
-    "alaca",
-    "artır",
-    "ağır",
-    "ağırl",
-    "bin",
-    "biri",
-    "biçim",
-    "caspe",
-    "caydı",
-    "ceza",
-    "cezae",
-    "cezan",
-    "dalto",
-    "devle",
-    "değiş",
-    "dijit",
-    "duyur",
-    "dörtt",
-    "düzen",
-    "eklem",
-    "geçec",
-    "hazır",
-    "hedef",
-    "hüküm",
-    "ikide",
-    "infaz",
-    "içişl",
-    "karan",
-    "karşı",
-    "kıska",
-    "kısmı",
-    "mecra",
-    "medya",
-    "musta",
-    "mücad",
-    "nesil",
-    "otomo",
-    "paket",
-    "planl",
-    "propa",
-    "sosya",
-    "suç",
-    "suçun",
-    "sınır",
-    "terör",
-    "uygul",
-    "yapan",
-    "yaptı",
-    "yapıl",
-    "yargı",
-    "yasal",
-    "yolda",
-    "yönel",
-    "yönet",
-    "yılın",
-    "çalış",
-    "çetel",
-    "çiftç",
-    "çirki",
-    "çıkar",
-    "önümü",
-    "örgüt",
-    "ötesi",
-    "öven",
-    "üzeri",
-    "üçe",
-    "üçte"
-   ],
-   "at": "2026-12-01T10:51:51.744889+00:00"
-  },
-  {
-   "fp": [
     "alına",
     "bilir",
     "davas",
@@ -13078,20 +12993,64 @@
     "şimdi"
    ],
    "at": "2026-12-02T22:48:54.179728+00:00"
+  },
+  {
+   "fp": [
+    "dikka",
+    "girse",
+    "imamo",
+    "kanal",
+    "kazan",
+    "seçim",
+    "tartı",
+    "yanda",
+    "çeken"
+   ],
+   "tok": [
+    "aday",
+    "adayl",
+    "adayı",
+    "arası",
+    "avuka",
+    "açtı",
+    "dikka",
+    "diğer",
+    "ekrem",
+    "ersan",
+    "gazet",
+    "girse",
+    "ibb",
+    "imamo",
+    "kanal",
+    "katıl",
+    "kazan",
+    "konuk",
+    "meyda",
+    "nedim",
+    "nun",
+    "olsun",
+    "prof",
+    "progr",
+    "seçil",
+    "seçim",
+    "stüdy",
+    "sözle",
+    "taksi",
+    "tartı",
+    "tgrt",
+    "yanda",
+    "yarat",
+    "yayın",
+    "yol",
+    "çeken",
+    "çıkış",
+    "şen",
+    "şener"
+   ],
+   "at": "2026-12-02T23:01:53.955104+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "e8ce093d7d",
-   "post_id": "529346797199852_1486013836971657",
-   "title": "Yurttaş kira ve fatura için gıdadan kısıyor: Yoksulluk sınırı 123 bin 856 liraya ulaştı",
-   "at": "2026-12-01T02:45:03.282753+00:00",
-   "yazim": "claude",
-   "metin": "Türk-İş'in Ekim 2026 verilerine göre yoksulluk sınırı bir yılda 31 bin 309 lira artarak 123 bin 856 lira 80 kuruşa yükseldi.\n\n— Aynı verilere göre açlık sınırı 38 bin 24 lira 3 kuruşa ulaştı.\n\n— Dar gelirli aileler kira, yakıt ve elektrik gibi zorunlu giderleri ödeyebilmek için gıda harcamalarından kısmak zorunda kalıyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/yurttas-kira-ve-fatura-icin-gidadan-kisiyor-yoksulluk-siniri-123-bin-856-liraya-ulasti-749333"
-   ]
-  },
   {
    "id": "96e13b3f17",
    "post_id": "529346797199852_1486022940304080",
@@ -15708,6 +15667,17 @@
     "Sözcü Son Dakika: https://www.sozcu.com.tr/cafer-mahiroglu-sorusturmasinda-hakan-kursad-oguz-gozaltina-alindi-p386271",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/cafer-mahirogluna-yonelik-sorusturmada-yeni-gelisme-hakan-kursad-oguz-gozaltina-alindi-7713085"
    ]
+  },
+  {
+   "id": "c6f40793ef",
+   "post_id": "529346797199852_1488050096768031",
+   "title": "Yandaş kanalda dikkat çeken \"Seçime girse İmamoğlu kazanır\" tartışması",
+   "at": "2026-12-02T23:01:53.955104+00:00",
+   "yazim": "claude",
+   "metin": "Avukat Ersan Şen, İmamoğlu için:\n\n“Aday olsun seçilebilir.”\n\n— TGRT Haber'in “Taksim Meydanı” programında, tutuklu İBB Başkanı Ekrem İmamoğlu'nun adaylığı tartışıldı.\n\n— Şen'in bu sözleri, gazeteci Nedim Şener ve stüdyodaki diğer konukların katılımıyla dikkat çeken bir tartışmaya yol açtı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/yandas-kanalda-dikkat-ceken-secime-girse-imamoglu-kazanir-tartismasi-749849"
+   ]
   }
  ],
  "fails": {
@@ -15935,8 +15905,6 @@
   "dacf77a22b": 1
  },
  "fail_log": [
-  "2026-12-02T18:12 Murat Aksoy ile Yeni Arayış (5): Çözüm sürecinde yeni aşama  -> ValueError: yanıt okunamadı",
-  "2026-12-02T18:12 Tezgahlarda yeni hareketlilik: Hamsi palamudun eşlikçisi old -> ValueError: yanıt okunamadı",
   "2026-12-02T18:12 Tezgahlarda yeni hareketlilik: Hamsi palamudun eşlikçisi old -> ValueError: yanıt okunamadı",
   "2026-12-02T18:12 Tezgahlarda yeni hareketlilik: Hamsi palamudun eşlikçisi old -> ValueError: yanıt okunamadı",
   "2026-12-02T18:29 Transatlantik: İspanya’da sol neden kaybetti? | F-35’ler gel -> ValueError: yanıt okunamadı",
@@ -15974,7 +15942,9 @@
   "2026-12-02T21:19 MasterChef dokunulmazlık oyunu kim kazandı? 2 Aralık Çarşamb -> ValueError: yanıt okunamadı",
   "2026-12-02T21:45 MasterChef dokunulmazlık oyunu kim kazandı? 2 Aralık Çarşamb -> ValueError: yanıt okunamadı",
   "2026-12-02T21:58 Yargıtay, Çorlu tren faciası kararını onadı... Mısra Öz: 'An -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T22:11 Suriye Maliye Bakanı: Rusya ve İran'a Esad döneminden kalan  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-02T22:11 Suriye Maliye Bakanı: Rusya ve İran'a Esad döneminden kalan  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-02T23:01 Yandaş kanalda dikkat çeken \"Seçime girse İmamoğlu kazanır\"  -> ValueError: yanıt okunamadı",
+  "2026-12-02T23:01 Yandaş kanalda dikkat çeken \"Seçime girse İmamoğlu kazanır\"  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
