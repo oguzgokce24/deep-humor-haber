@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "adale",
-    "açıkl",
-    "cumhu",
-    "dan",
-    "devle",
-    "erdoğ",
-    "güçlü",
-    "yerde"
-   ],
-   "tok": [
-    "adale",
-    "adayl",
-    "beşte",
-    "bulun",
-    "cella",
-    "dan",
-    "deki",
-    "devle",
-    "durma",
-    "eksik",
-    "erdoğ",
-    "etkin",
-    "etmez",
-    "eşit",
-    "gerek",
-    "geri",
-    "güçlü",
-    "hakim",
-    "herke",
-    "itiba",
-    "konus",
-    "konuş",
-    "kura",
-    "kurdu",
-    "medya",
-    "merci",
-    "mesaj",
-    "olaca",
-    "savcı",
-    "sağla",
-    "sosya",
-    "söyle",
-    "tecel",
-    "tören",
-    "uyarı",
-    "uzanm",
-    "verdi",
-    "vurgu",
-    "yalnı",
-    "yargı",
-    "yerde",
-    "yönel",
-    "çalış",
-    "öneml"
-   ],
-   "at": "2026-12-01T14:15:01.802498+00:00"
-  },
-  {
-   "fp": [
     "den",
     "değiş",
     "dmm",
@@ -13298,21 +13239,60 @@
     "önüne"
    ],
    "at": "2026-12-03T02:12:39.852188+00:00"
+  },
+  {
+   "fp": [
+    "buluş",
+    "emekl",
+    "iktid",
+    "karnı",
+    "tepki",
+    "tok",
+    "tüik",
+    "vaatl",
+    "önünd"
+   ],
+   "tok": [
+    "aktar",
+    "binas",
+    "buluş",
+    "bütçe",
+    "edile",
+    "emekl",
+    "enfla",
+    "ettiğ",
+    "eylem",
+    "gerçe",
+    "haber",
+    "iktid",
+    "isted",
+    "karnı",
+    "kayna",
+    "kurum",
+    "mahkû",
+    "müjde",
+    "prote",
+    "sahte",
+    "savun",
+    "sefal",
+    "sendi",
+    "talep",
+    "tepki",
+    "tok",
+    "topla",
+    "tüik",
+    "vaatl",
+    "vurgu",
+    "yoksu",
+    "önünd",
+    "örtül",
+    "üstün",
+    "üyele"
+   ],
+   "at": "2026-12-03T02:25:33.088257+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "82c9fbfc6f",
-   "post_id": "529346797199852_1486151290291245",
-   "title": "Casusluk skandalı: Nvidia CEO'su Jensen Huang, ABD Kongresinde sorgulanacak",
-   "at": "2026-12-01T05:59:39.844229+00:00",
-   "yazim": "claude",
-   "metin": "Casusluk skandalında sorgulanacak Nvidia CEO'su Jensen Huang:\n\n“Amerikan teknolojisini korumak için Kongre ve ABD yönetimiyle birlikte çalışırken mevzuata uyum programlarımızı ve koruma önlemlerimizi genişletiyoruz.”\n\n— Huang, salı günü ABD Kongresi'nde kapalı oturumda, perşembe günü ise Senato'nun açık oturumunda ifade verecek.\n— Evlilik dışı ilişkiler ve Çin bağlantılı casusluk iddiaları nedeniyle istifa eden Huang, 11 gün sonra göreve iade edilmişti.\n— Nvidia'nın gelişmiş yapay zekâ çiplerinin Singapur merkezli Megaspeed üzerinden Çin'e yönlendirildiği iddia ediliyor.\n— Megaspeed'i daha önce yöneten Alice Huang'ın Pekin adına çalıştığından şüphelenildiği bildiriliyor.\n— Nvidia, pazartesi günü yurt dışındaki bazı bulut müşterilerine çiplerin konumunu takip etme şartı getiren yeni ihracat politikasını açıkladı.",
-   "sources": [
-    "Euronews: https://tr.euronews.com/2026/12/01/casusluk-skandali-nvidia-ceosu-jensen-huang-abd-kongresinde-sorgulanacak",
-    "Habertürk: https://www.haberturk.com/ekonomi/nvidia-ve-jensen-huang-icin-kritik-hafta-ifade-verecek-3931377"
-   ]
-  },
   {
    "id": "af6ded89eb",
    "post_id": "529346797199852_1486160993623608",
@@ -15927,6 +15907,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/abd-de-nvidia-sorusturmasi-ticaret-bakani-senatoda-ifade-verecek-749858"
    ]
+  },
+  {
+   "id": "cbd5ff9a8f",
+   "post_id": "529346797199852_1488178646755176",
+   "title": "TÜİK önünde buluşan emeklilerden iktidara tepki: Vaatlerinize karnımız tok",
+   "at": "2026-12-03T02:25:33.088257+00:00",
+   "yazim": "claude",
+   "metin": "Ankara'da emekliler TÜİK binası önünde toplandı ve kurumdan gerçek enflasyonu açıklamasını istedi.\n\n— Eylemi emekli sendikasının üyeleri yaptı.\n— Protestocular, kaynak aktarımı ve vurgunun \"müjde\" haberleriyle örtülemeyeceğini söyledi.\n— Eylemciler, 2027 bütçesinin de emeklileri yoksulluğa mahkûm ettiğini savundu.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/tuik-onunde-bulusan-emeklilerden-iktidara-tepki-vaatlerinize-karnimiz-tok-749833"
+   ]
   }
  ],
  "fails": {
@@ -16152,12 +16143,10 @@
   "aa754e420e": 2,
   "dacf77a22b": 1,
   "2dc072a78d": 2,
-  "d798784f0f": 1
+  "d798784f0f": 1,
+  "5d639ac4ee": 1
  },
  "fail_log": [
-  "2026-12-03T00:44 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı",
-  "2026-12-03T00:44 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı",
-  "2026-12-03T00:44 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı",
   "2026-12-03T00:44 2001 anayasa krizinden fon skandalına: Sistem içi çıkış yoll -> ValueError: yanıt okunamadı",
   "2026-12-03T00:44 2001 anayasa krizinden fon skandalına: Sistem içi çıkış yoll -> ValueError: yanıt okunamadı",
   "2026-12-03T00:44 2001 anayasa krizinden fon skandalına: Sistem içi çıkış yoll -> ValueError: yanıt okunamadı",
@@ -16194,7 +16183,10 @@
   "2026-12-03T01:47 Engelli hakları mücadelesini sahneye taşıyor: ‘Sakata Gelme’ -> ValueError: yanıt okunamadı",
   "2026-12-03T01:47 Engelli hakları mücadelesini sahneye taşıyor: ‘Sakata Gelme’ -> ValueError: yanıt okunamadı",
   "2026-12-03T02:00 Engelli aylığı günlük 193 lira, 22 bin 698 kişilik engelli k -> ValueError: yanıt okunamadı",
-  "2026-12-03T02:00 Engelli aylığı günlük 193 lira, 22 bin 698 kişilik engelli k -> ValueError: yanıt okunamadı"
+  "2026-12-03T02:00 Engelli aylığı günlük 193 lira, 22 bin 698 kişilik engelli k -> ValueError: yanıt okunamadı",
+  "2026-12-03T02:25 Gazetecilerin güvencesi yok: Her 3 gazeteciden 2'si işsizlik -> ValueError: yanıt okunamadı",
+  "2026-12-03T02:25 Gazetecilerin güvencesi yok: Her 3 gazeteciden 2'si işsizlik -> ValueError: yanıt okunamadı",
+  "2026-12-03T02:25 Gazetecilerin güvencesi yok: Her 3 gazeteciden 2'si işsizlik -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
