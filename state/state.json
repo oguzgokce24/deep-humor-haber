@@ -2,63 +2,6 @@
  "seen": [
   {
    "fp": [
-    "alışv",
-    "bakan",
-    "ndan",
-    "senet",
-    "taksi",
-    "ticar",
-    "uyarı"
-   ],
-   "tok": [
-    "alışv",
-    "aykır",
-    "ayrı",
-    "belir",
-    "borcu",
-    "bulun",
-    "cezas",
-    "dikka",
-    "düzen",
-    "edebi",
-    "elden",
-    "gerek",
-    "getir",
-    "gün",
-    "günlü",
-    "hakla",
-    "hatır",
-    "idari",
-    "ilişk",
-    "istey",
-    "kalan",
-    "konus",
-    "koşul",
-    "mevzu",
-    "ndan",
-    "para",
-    "satıc",
-    "senet",
-    "sözle",
-    "süre",
-    "taksi",
-    "talep",
-    "tamam",
-    "tanım",
-    "ticar",
-    "tüket",
-    "uyarı",
-    "uygul",
-    "yasal",
-    "yerin",
-    "yoluy",
-    "zorun",
-    "ödeme"
-   ],
-   "at": "2026-12-02T08:01:46.718650+00:00"
-  },
-  {
-   "fp": [
     "125",
     "ağlar",
     "bin",
@@ -12571,20 +12514,66 @@
     "çorum"
    ],
    "at": "2026-12-03T19:54:34.630910+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "opera",
+    "sakar",
+    "tutuk"
+   ],
+   "tok": [
+    "adet",
+    "adliy",
+    "alına",
+    "arana",
+    "baskı",
+    "bin",
+    "buldu",
+    "cezae",
+    "cezas",
+    "derne",
+    "düzen",
+    "edile",
+    "ekipl",
+    "emniy",
+    "fişek",
+    "gönde",
+    "güven",
+    "herke",
+    "idari",
+    "ilgil",
+    "ilçes",
+    "kanun",
+    "kapsa",
+    "konul",
+    "kumar",
+    "kısmı",
+    "masad",
+    "nın",
+    "oynat",
+    "oynay",
+    "para",
+    "ruhsa",
+    "sakar",
+    "sapan",
+    "sevk",
+    "silah",
+    "sokak",
+    "suçun",
+    "taban",
+    "tehdi",
+    "tespi",
+    "veril",
+    "yasad",
+    "çerçe",
+    "çıktı",
+    "üzeri"
+   ],
+   "at": "2026-12-03T20:07:09.371422+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8fe7c6c09a",
-   "post_id": "529346797199852_1486996210206753",
-   "title": "İstanbul Havalimanı'nda TDT ülke vatandaşlarına ayrıcalık geliyor: Pasaport kuyruğunda beklemeyecekler",
-   "at": "2026-12-01T23:46:16.265088+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul Havalimanı'nda Türk Devletleri Teşkilatı (TDT) üyesi ülkelerin vatandaşları için ortak kontuar ve ayrı pasaport geçişi uygulanacak.\n\n— Check-in ve bagaj teslimi, terminalde TDT vatandaşlarına özel bir ortak kontuarda tek noktadan yapılacak.\n— Pasaport kontrolünde TDT vatandaşları yabancı yolcu sıraları yerine Türk vatandaşlarının kullandığı kontrol noktalarından geçecek.\n\nUygulama ilk olarak İstanbul Havalimanı'nda pilot bölge olarak başlayacak. Projenin temeli geçen ay Ankara'da yapılan TDT Devlet Başkanları Konseyi'nde atıldı ve üye ülke liderleri bu ortak uygulama üzerinde anlaştı.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/tdt-ortak-kontuar-uygulamasi-hangi-havalimanlarinda-var-tdt-2087454"
-   ]
-  },
   {
    "id": "9753326662",
    "post_id": "529346797199852_1487004776872563",
@@ -15141,6 +15130,18 @@
     "Milliyet: https://www.milliyet.com.tr/gundem/corum-valisi-mehmet-mut-duyurdu-depremin-oldugu-corum-iskilipte-egitime-bir-gun-ara-7713815",
     "BirGün: https://www.birgun.net/haber/deprem-olmustu-corum-iskilip-te-egitime-bir-gun-ara-verildi-750008",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/corum-valisi-mehmet-mut-duyurdu-depremin-oldugu-corum-iskilipte-egitime-bir-gun-ara-7713815"
+   ]
+  },
+  {
+   "id": "63ebe79971",
+   "post_id": "529346797199852_1488987276674313",
+   "title": "Sakarya'da yasadışı kumar operasyonu: 3 kişi tutuklandı",
+   "at": "2026-12-03T20:07:09.371422+00:00",
+   "yazim": "claude",
+   "metin": "Sakarya'nın Sapanca ilçesinde kumar oynatılan bir derneğe yapılan baskında 3 kişi tutuklandı.\n\n— Baskında kumar oynayan 5 kişi tespit edildi. Masadaki 179 bin lira el konuldu, herkese 58 bin 20 lira idari para cezası verildi.\n— Emniyet ekipleri 4 ruhsatsız tabanca ve 41 fişek buldu. Silahların bir kısmı tehdit suçundan aranan şüphelilerin üzerinden çıktı.\n— Gözaltına alınan şüphelilerden 3'ü, silahlarla ilgili kanun kapsamında tutuklanarak cezaevine gönderildi.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/sakarya/sakaryada-sokaklar-guvende-operasyonunda-3-supheli-tutuklandi-3501502",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sakarya-da-yasadisi-kumar-operasyonu-3-kisi-tutuklandi-2561758"
    ]
   }
  ],
