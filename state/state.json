@@ -2,54 +2,6 @@
  "seen": [
   {
    "fp": [
-    "den",
-    "ece",
-    "etmiy",
-    "gözal",
-    "hiçbi",
-    "ilişk",
-    "kabul",
-    "suçla",
-    "sürec",
-    "üner"
-   ],
-   "tok": [
-    "aldığ",
-    "ardın",
-    "belge",
-    "belir",
-    "bilgi",
-    "dair",
-    "den",
-    "ece",
-    "elden",
-    "etmed",
-    "etmiy",
-    "günlü",
-    "hiçbi",
-    "ifade",
-    "ilişk",
-    "kabul",
-    "kayna",
-    "kendi",
-    "maaşı",
-    "olmad",
-    "sunuc",
-    "suçla",
-    "söyle",
-    "sözle",
-    "sürec",
-    "telif",
-    "yapan",
-    "yer",
-    "yönel",
-    "ücret",
-    "üner"
-   ],
-   "at": "2026-12-01T20:46:05.490640+00:00"
-  },
-  {
-   "fp": [
     "amazo",
     "dev",
     "hizme",
@@ -13021,23 +12973,67 @@
     "ıspar"
    ],
    "at": "2026-12-03T08:38:36.819731+00:00"
+  },
+  {
+   "fp": [
+    "depre",
+    "mühen",
+    "rapor",
+    "sahte",
+    "tutuk",
+    "özel"
+   ],
+   "tok": [
+    "aldı",
+    "alınd",
+    "antal",
+    "ardın",
+    "atabi",
+    "açılı",
+    "başla",
+    "başsa",
+    "belir",
+    "beton",
+    "can",
+    "depre",
+    "değer",
+    "düzen",
+    "evrak",
+    "güven",
+    "hapsi",
+    "hazır",
+    "iddia",
+    "ihbar",
+    "ilişk",
+    "incel",
+    "inşaa",
+    "ise",
+    "karot",
+    "kulla",
+    "mühen",
+    "okul",
+    "okula",
+    "okulu",
+    "olası",
+    "perfo",
+    "rapor",
+    "riske",
+    "sahte",
+    "sonuç",
+    "tekni",
+    "tespi",
+    "testi",
+    "usuls",
+    "yapıl",
+    "zorun",
+    "çalış",
+    "özel",
+    "öğren"
+   ],
+   "at": "2026-12-03T08:51:08.788166+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ad3862e888",
-   "post_id": "529346797199852_1486423516930689",
-   "title": "Gökçeada ve Bozcaada'da fırtına: Feribot seferleri 3 gündür yapılamıyor",
-   "at": "2026-12-01T12:08:03.251218+00:00",
-   "yazim": "claude",
-   "metin": "Çanakkale'nin Gökçeada ve Bozcaada ilçelerinde kuvvetli fırtına nedeniyle 3 gündür feribot seferi yapılamıyor.\n\n— Rüzgarın hızı yer yer saatte 75-90 kilometreye ulaştı.\n\n— Fırtına deniz ulaşımında da aksamalara yol açtı.\n\n— Meteoroloji Genel Müdürlüğü'nün hava tahminlerine göre kentte kuvvetli fırtına etkili oluyor.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/gundem/gokceada-ve-bozcaada-ya-3-gundur-sefer-yapilamiyor-3931493",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/gokceada-ve-bozcaada-ya-3-gundur-feribot-seferi-yapilamiyor-2561053",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/gokceada-ve-bozcaadaya-feribot-seferleri-iptal-edildi-canakkale-gokceada-bozcaada-haberleri-4878481",
-    "BirGün: https://www.birgun.net/haber/gokceada-ve-bozcaada-da-firtina-feribot-seferleri-3-gundur-yapilamiyor-749503"
-   ]
-  },
   {
    "id": "cd19249adc",
    "post_id": "529346797199852_1486434453596262",
@@ -15593,6 +15589,19 @@
     "Sabah: https://www.sabah.com.tr/gundem/2026/12/03/5-ilde-uyusturucu-operasyonu-164-supheli-yakalandi",
     "Habertürk: https://www.haberturk.com/gundem/son-dakika-haberleri-5-ilde-duzenlenen-uyusturucu-saticilari-ve-kullanicilarina-operasyon-164-gozalti-3932039",
     "Sözcü: https://www.sozcu.com.tr/5-ilde-uyusturucu-operasyonu-164-supheli-yakalandi-p386400"
+   ]
+  },
+  {
+   "id": "de1a81ee6d",
+   "post_id": "529346797199852_1488440080062366",
+   "title": "Özel okul için sahte deprem raporu hazırlandı: İnşaat mühendisi tutuklandı",
+   "at": "2026-12-03T08:51:08.788166+00:00",
+   "yazim": "claude",
+   "metin": "Antalya'da 103 özel okulun deprem performans raporlarında sahtecilik tespit edildi. Bir inşaat mühendisi tutuklandı, bir inşaat teknikeri ev hapsine alındı.\n\n— Raporların, zorunlu teknik çalışmalar yapılmadan düzenlendiği belirlendi.\n— Evraklarda sahte beton karot testi sonuçlarının kullanıldığı tespit edildi.\n— Usulsüzlüklerin olası bir depremde öğrencilerin can güvenliğini riske atabileceği değerlendirildi.\n\nİhbar üzerine Antalya Cumhuriyet Başsavcılığı soruşturma başlattı. Ardından düzenlenen operasyonda iki şüpheli gözaltına alındı.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/deprem-raporlarinda-sahtecilik-iddiasi-muhendis-tutuklandi-43399655",
+    "Sözcü: https://www.sozcu.com.tr/103-ozel-okula-sahte-deprem-raporu-p386397",
+    "Evrensel: https://www.evrensel.net/haber/6012308/ozel-okul-icin-sahte-deprem-raporu-hazirlandi-insaat-muhendisi-tutuklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    ]
   }
  ],
