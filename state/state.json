@@ -15254,20 +15254,11 @@
   "a389e13abc": 1,
   "523454172e": 1,
   "cac58b9771": 1,
-  "c660505772": 1,
-  "148ba7a31e": 1,
-  "daffbf326b": 1
+  "c660505772": 2,
+  "148ba7a31e": 2,
+  "daffbf326b": 2
  },
  "fail_log": [
-  "2026-12-03T13:57 Sunucu Baki'nin ifadesi: İsmail Saymaz, Kılıçdaroğlu'nu övün -> ValueError: yanıt okunamadı",
-  "2026-12-03T15:26 Suudi Arabistan'daki tatbikatta kaza: 4 üst düzey komutan ya -> ValueError: yanıt okunamadı",
-  "2026-12-03T15:26 Suudi Arabistan'daki tatbikatta kaza: 4 üst düzey komutan ya -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-03T16:17 2 Aile Arasında ne zaman vizyona girecek? 2 Aile Arasında fi -> ValueError: yanıt okunamadı",
-  "2026-12-03T16:17 2 Aile Arasında ne zaman vizyona girecek? 2 Aile Arasında fi -> ValueError: yanıt okunamadı",
-  "2026-12-03T16:17 2 Aile Arasında ne zaman vizyona girecek? 2 Aile Arasında fi -> ValueError: yanıt okunamadı",
-  "2026-12-03T16:17 ABD İsrail'e para akıtıyor: Ne kadar, neden ve musluk kapana -> ValueError: yanıt okunamadı",
-  "2026-12-03T16:17 ABD İsrail'e para akıtıyor: Ne kadar, neden ve musluk kapana -> ValueError: yanıt okunamadı",
-  "2026-12-03T16:42 Şifreleme güvenliği endişesi: Bitcoin'de sert düşüş -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-03T17:33 Bakan Çiftçi, Diyarbakır'da kaymakamlara Terörsüz Türkiye'yi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-03T17:59 Brüksel'de bomba ihbarı: Alışveriş merkezi ve metro istasyon -> ValueError: yanıt okunamadı",
   "2026-12-03T17:59 Brüksel'de bomba ihbarı: Alışveriş merkezi ve metro istasyon -> ValueError: yanıt okunamadı",
@@ -15298,7 +15289,16 @@
   "2026-12-03T22:39 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
   "2026-12-03T22:39 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
   "2026-12-03T22:39 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı"
+  "2026-12-03T22:39 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
+  "2026-12-03T22:42 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
