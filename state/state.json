@@ -16019,17 +16019,11 @@
   "aa754e420e": 2,
   "dacf77a22b": 1,
   "2dc072a78d": 2,
-  "770784290c": 1,
-  "05275234bf": 1
+  "770784290c": 2,
+  "05275234bf": 2,
+  "d798784f0f": 1
  },
  "fail_log": [
-  "2026-12-02T21:19 2001 anayasa krizinden fon skandalına: Sistem içi çıkış yoll -> ValueError: yanıt okunamadı",
-  "2026-12-02T21:19 MasterChef dokunulmazlık oyunu kim kazandı? 2 Aralık Çarşamb -> ValueError: yanıt okunamadı",
-  "2026-12-02T21:19 MasterChef dokunulmazlık oyunu kim kazandı? 2 Aralık Çarşamb -> ValueError: yanıt okunamadı",
-  "2026-12-02T21:19 MasterChef dokunulmazlık oyunu kim kazandı? 2 Aralık Çarşamb -> ValueError: yanıt okunamadı",
-  "2026-12-02T21:45 MasterChef dokunulmazlık oyunu kim kazandı? 2 Aralık Çarşamb -> ValueError: yanıt okunamadı",
-  "2026-12-02T21:58 Yargıtay, Çorlu tren faciası kararını onadı... Mısra Öz: 'An -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-02T22:11 Suriye Maliye Bakanı: Rusya ve İran'a Esad döneminden kalan  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T23:01 Yandaş kanalda dikkat çeken \"Seçime girse İmamoğlu kazanır\"  -> ValueError: yanıt okunamadı",
   "2026-12-02T23:01 Yandaş kanalda dikkat çeken \"Seçime girse İmamoğlu kazanır\"  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T23:14 KYR & TABU Tekstil işçileri: Bakanlık görevini yapsın, alaca -> ValueError: cümle yarım kalmış: 'şten çıkarılırken bu işyerlerini denetl”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -16062,7 +16056,14 @@
   "2026-12-03T01:39 Engelli hakları mücadelesini sahneye taşıyor: ‘Sakata Gelme’ -> ValueError: yanıt okunamadı",
   "2026-12-03T01:39 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı",
   "2026-12-03T01:39 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı",
-  "2026-12-03T01:39 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı"
+  "2026-12-03T01:39 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı",
+  "2026-12-03T01:43 Hastane yemeğinden gıda zehirlenmeleri arttı: 'Sağlıkçının s -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-03T01:43 Hastane yemeğinden gıda zehirlenmeleri arttı: 'Sağlıkçının s -> ValueError: yanıt okunamadı",
+  "2026-12-03T01:43 Hastane yemeğinden gıda zehirlenmeleri arttı: 'Sağlıkçının s -> ValueError: yanıt okunamadı",
+  "2026-12-03T01:43 Engelli hakları mücadelesini sahneye taşıyor: ‘Sakata Gelme’ -> ValueError: yanıt okunamadı",
+  "2026-12-03T01:43 Engelli hakları mücadelesini sahneye taşıyor: ‘Sakata Gelme’ -> ValueError: yanıt okunamadı",
+  "2026-12-03T01:43 Engelli hakları mücadelesini sahneye taşıyor: ‘Sakata Gelme’ -> ValueError: yanıt okunamadı",
+  "2026-12-03T01:43 İmamoğlu'nun diploma almasının ardından Silivri'de kargo yas -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
  ],
  "x": {
   "bpthaber": {
