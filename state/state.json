@@ -2,53 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bakan",
-    "bilgi",
-    "iptal",
-    "istem",
-    "itira",
-    "işlem",
-    "mahke",
-    "saydı"
-   ],
-   "tok": [
-    "aydın",
-    "bilgi",
-    "dikka",
-    "enerj",
-    "erdir",
-    "geçer",
-    "halkı",
-    "hukuk",
-    "idare",
-    "iptal",
-    "istem",
-    "itira",
-    "işlem",
-    "jeote",
-    "kabul",
-    "katıl",
-    "kocae",
-    "kılıy",
-    "neden",
-    "nin",
-    "proje",
-    "santr",
-    "sayan",
-    "saydı",
-    "sona",
-    "sonla",
-    "topla",
-    "tutan",
-    "yapıl",
-    "yazıl",
-    "yönün",
-    "çekti"
-   ],
-   "at": "2026-12-01T13:24:04.260320+00:00"
-  },
-  {
-   "fp": [
     "geçid",
     "kadın",
     "otomo",
@@ -13137,20 +13090,87 @@
     "çıkar"
    ],
    "at": "2026-12-03T01:13:19.208897+00:00"
+  },
+  {
+   "fp": [
+    "arkad",
+    "ele",
+    "evini",
+    "geldi",
+    "gün",
+    "kuyum",
+    "soydu",
+    "verdi",
+    "yakay",
+    "yan",
+    "yana"
+   ],
+   "tok": [
+    "adli",
+    "akasy",
+    "almak",
+    "altın",
+    "alınd",
+    "anaht",
+    "antak",
+    "arkad",
+    "aynı",
+    "başla",
+    "birik",
+    "bozdu",
+    "değer",
+    "döviz",
+    "ekim",
+    "ekipl",
+    "emniy",
+    "evde",
+    "evden",
+    "evini",
+    "eşyal",
+    "geldi",
+    "girdi",
+    "gizli",
+    "görül",
+    "gün",
+    "güven",
+    "hatay",
+    "ilçes",
+    "incel",
+    "içeri",
+    "işlem",
+    "kadın",
+    "kamer",
+    "kopya",
+    "kuyum",
+    "mahal",
+    "nakit",
+    "nde",
+    "olay",
+    "paray",
+    "saatl",
+    "sattı",
+    "sevgi",
+    "sonuc",
+    "soydu",
+    "verdi",
+    "yaka",
+    "yakay",
+    "yakla",
+    "yan",
+    "yana",
+    "yaşan",
+    "yerin",
+    "yokke",
+    "yılla",
+    "ziyne",
+    "çaldı",
+    "çalış",
+    "çift"
+   ],
+   "at": "2026-12-03T01:26:01.784323+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "83ee8aa143",
-   "post_id": "529346797199852_1486113650295009",
-   "title": "Akaryakıtta yeni zam: Motorin 91 TL'yi, benzin 75 TL'yi aştı",
-   "at": "2026-12-01T05:04:30.246762+00:00",
-   "yazim": "claude",
-   "metin": "Akaryakıtta aralık ayının ilk gününde zam geldi; doğu illerinde motorinin litresi 91,10 TL'ye, benzinin litresi 75,30 TL'ye çıktı.\n\n— Benzinin litre fiyatı 4,15 TL arttı.\n— Motorinin litre fiyatı 3,60 TL arttı.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6011922/akaryakitta-yeni-zam-motorin-91-tl-yi-benzin-75-tl-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "6bdbd553b8",
    "post_id": "529346797199852_1486125823627125",
@@ -15770,6 +15790,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ibb-ihale-davasinda-sanik-ifadelerim-duyuma-dayali-2561524"
    ]
+  },
+  {
+   "id": "b13cea010d",
+   "post_id": "529346797199852_1488137396759301",
+   "title": "Her gün yan yana geldiği iş arkadaşının evini soydu: Kuyumcuda yakayı ele verdi",
+   "at": "2026-12-03T01:26:01.784323+00:00",
+   "yazim": "claude",
+   "metin": "Hatay'ın Antakya ilçesinde bir çift, aynı iş yerinde çalıştıkları kadının evini soydu. Polis, güvenlik kameralarını inceleyerek iki şüpheliyi yakaladı.\n\n— Olay 8 Ekim 2026'da Akasya Mahallesi'nde yaşandı.\n— Şüpheliler, kadın evde yokken daha önce kopyaladıkları anahtarla içeri girdi.\n— Evden yaklaşık 1,5 milyon TL değerinde altın ve nakit alındı. Kadın, ev almak için yıllardır biriktirdiği parayı kaybetti.\n— Yaklaşık 22 saatlik kamera incelemesinde, şüphelilerin altınları bir kuyumcuya sattığı görüldü.\n— N.N.H. ve M.A.P. gözaltına alındı. Hakkında adli işlem başlatıldı.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/arkadasa-ev-anahtari-teslim-edilir-mi-baskasinin-ev-anahtarini-2087699"
+   ]
   }
  ],
  "fails": {
@@ -15999,7 +16030,6 @@
  },
  "fail_log": [
   "2026-12-02T19:25 AK Parti’den istifa eden Ekrem Baki: 500 kişi aradı, sadece  -> ValueError: yanıt okunamadı",
-  "2026-12-02T19:25 AK Parti’den istifa eden Ekrem Baki: 500 kişi aradı, sadece  -> ValueError: yanıt okunamadı",
   "2026-12-02T19:25 Özel'den Erdoğan'a Fatma Betül Sayan Kaya'lı 'diploma' cevab -> ValueError: yanıt okunamadı",
   "2026-12-02T19:25 Özel'den Erdoğan'a Fatma Betül Sayan Kaya'lı 'diploma' cevab -> ValueError: cümle yarım kalmış: ' okutmayız. Ama siz, 2,2 milyar liralık”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-02T19:25 Özel'den Erdoğan'a Fatma Betül Sayan Kaya'lı 'diploma' cevab -> ValueError: yanıt okunamadı",
@@ -16037,7 +16067,8 @@
   "2026-12-03T00:47 Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir -> ValueError: yanıt okunamadı",
   "2026-12-03T00:47 Kurallara uymak sıkıcı gelince senaryoyu tamamen değiştirdil -> ValueError: yanıt okunamadı",
   "2026-12-03T00:47 Kurallara uymak sıkıcı gelince senaryoyu tamamen değiştirdil -> ValueError: yanıt okunamadı",
-  "2026-12-03T00:47 Kurallara uymak sıkıcı gelince senaryoyu tamamen değiştirdil -> ValueError: yanıt okunamadı"
+  "2026-12-03T00:47 Kurallara uymak sıkıcı gelince senaryoyu tamamen değiştirdil -> ValueError: yanıt okunamadı",
+  "2026-12-03T01:26 Her gün yan yana geldiği iş arkadaşının evini soydu: Kuyumcu -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
