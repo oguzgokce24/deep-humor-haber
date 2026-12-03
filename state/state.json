@@ -2,62 +2,6 @@
  "seen": [
   {
    "fp": [
-    "22",
-    "250",
-    "396",
-    "dolan",
-    "ilde",
-    "opera",
-    "tutuk",
-    "yakal",
-    "şüphe"
-   ],
-   "tok": [
-    "adli",
-    "alınd",
-    "ayrı",
-    "banka",
-    "batma",
-    "dolan",
-    "düzen",
-    "görev",
-    "görül",
-    "hacmi",
-    "hesap",
-    "ilan",
-    "ilanl",
-    "ildek",
-    "inter",
-    "içişl",
-    "işlem",
-    "kamu",
-    "kendi",
-    "kontr",
-    "kulla",
-    "liral",
-    "milya",
-    "nitel",
-    "ruhsa",
-    "sahte",
-    "senet",
-    "suçun",
-    "taban",
-    "tanıt",
-    "tefec",
-    "uygul",
-    "vatan",
-    "vurgu",
-    "yakla",
-    "yönel",
-    "zaman",
-    "zanlı",
-    "çalış",
-    "çek"
-   ],
-   "at": "2026-12-02T08:39:52.965239+00:00"
-  },
-  {
-   "fp": [
     "2",
     "2026",
     "altın",
@@ -12583,20 +12527,59 @@
     "şilan"
    ],
    "at": "2026-12-03T20:32:53.780611+00:00"
+  },
+  {
+   "fp": [
+    "intih",
+    "marma"
+   ],
+   "tok": [
+    "aksad",
+    "alter",
+    "ardın",
+    "başla",
+    "bildi",
+    "dendi",
+    "devam",
+    "değer",
+    "döndü",
+    "düzen",
+    "etmek",
+    "ettiğ",
+    "gecik",
+    "geldi",
+    "geri",
+    "hat",
+    "hatta",
+    "intih",
+    "istas",
+    "isted",
+    "işlet",
+    "karşı",
+    "marma",
+    "nda",
+    "neden",
+    "olay",
+    "olup",
+    "sefer",
+    "seçen",
+    "süre",
+    "tek",
+    "tersa",
+    "trafi",
+    "tren",
+    "trenl",
+    "ulaşı",
+    "yapıl",
+    "yolcu",
+    "çalış",
+    "çift",
+    "üzeri"
+   ],
+   "at": "2026-12-03T20:45:32.686615+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a21b9624e0",
-   "post_id": "529346797199852_1487022556870785",
-   "title": "Köprü, otoyol ve hızlı trene zam",
-   "at": "2026-12-02T00:28:47.701367+00:00",
-   "yazim": "claude",
-   "metin": "2027'de köprü, otoyol ve Yüksek Hızlı Tren biletlerine zam gelmesi bekleniyor.\n\n— Kamu hizmetlerine 2027 enflasyon hedefiyle uyumlu, yüzde 21 civarında bir zam gündemde.\n— Ankara-İstanbul YHT biletinin şu an 990 lira olan fiyatının yaklaşık 1.198 liraya çıkması hesaplanıyor.\n— Yeniden değerleme oranı yüzde 27,83 olarak belirlendi; vergi, harç ve idari para cezaları bu oranda güncellenecek.\n— 1 yıllık pasaport harcı 5 bin 245 liraya, B sınıfı ehliyet harcı 8 bin 635 liraya yükselmesi bekleniyor.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/kopru-otoyol-ve-hizli-trene-zam-2087430"
-   ]
-  },
   {
    "id": "ca5699d4fb",
    "post_id": "529346797199852_1487031190203255",
@@ -15156,6 +15139,18 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/smart-solar-direnisinde-jandarma-mudahalesi-iki-sendika-yoneticisi-gozaltinda-2561813",
     "Evrensel: https://www.evrensel.net/haber/6012402/smart-solar-da-catidaki-iscilere-su-ve-yiyecek-ulastirmak-isteyen-sendika-baskani-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    ]
+  },
+  {
+   "id": "6a061a1721",
+   "post_id": "529346797199852_1489011210005253",
+   "title": "Marmaray'da intihar: Açıklama geldi",
+   "at": "2026-12-03T20:45:32.686615+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'da Marmaray'ın Tersane istasyonunda bir kişinin intihar ettiği bildirildi, seferler aksadı.\n\n— Olay nedeniyle seferler bir süre tek hat üzerinden yapıldı ve yolcular gecikmelerle karşılaştı.\n\n— Marmaray, yolcuların alternatif ulaşım seçeneklerini değerlendirmesini istedi. Ardından trenlerin çift hatta geri döndüğü açıklandı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/marmaray-da-intihar-aciklama-geldi-2561779",
+    "Karar: https://www.karar.com/guncel-haberler/marmarayda-bir-intihar-daha-1-2087911"
+   ]
   }
  ],
  "fails": {
@@ -15396,7 +15391,6 @@
  "fail_log": [
   "2026-12-03T08:26 Uzmanından sosyal medya uyarısı: Gençlerin başarı algısı değ -> ValueError: yanıt okunamadı",
   "2026-12-03T08:26 Uzmanından sosyal medya uyarısı: Gençlerin başarı algısı değ -> ValueError: yanıt okunamadı",
-  "2026-12-03T08:26 Uzmanından sosyal medya uyarısı: Gençlerin başarı algısı değ -> ValueError: yanıt okunamadı",
   "2026-12-03T09:17 Bakırköy Cumhuriyet Başsavcılığı Marmara Cezaevi'ne kargo sı -> ValueError: yanıt okunamadı",
   "2026-12-03T09:17 Bakırköy Cumhuriyet Başsavcılığı Marmara Cezaevi'ne kargo sı -> ValueError: cümle yarım kalmış: 'tanbul çıkışlı kargoların kabulünün durd'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-03T09:31 MSB'den S-400 ve F-35 açıklaması: ABD ile temaslar sürecek -> ReadTimeout: HTTPSConnectionPool(host='api.anthropic.com', port=443): Read timed out. (read timeout=60)",
@@ -15433,7 +15427,8 @@
   "2026-12-03T18:51 İBB'nin ihale davasında tutuklu kalmadı: İddiaların kaynağı  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-03T19:42 TBMM Dışişleri Komisyonu'ndan 7 anlaşmaya onay: Ortadoğu sun -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-03T20:20 Ordu Üniversitesi el artırdı: VUB'ye 'akademik ciddiyet' çağ -> ValueError: cümle yarım kalmış: 'amoğlu'nun İstanbul Üniversitesi'ndeki l'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-03T20:32 Smart Solar direnişinde jandarma müdahalesi: İki sendika yön -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-03T20:32 Smart Solar direnişinde jandarma müdahalesi: İki sendika yön -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-03T20:45 Marmaray'da intihar: Açıklama geldi -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
