@@ -2,64 +2,6 @@
  "seen": [
   {
    "fp": [
-    "100",
-    "etkil",
-    "istan",
-    "olums",
-    "oluşt",
-    "tem",
-    "trafi",
-    "yağmu",
-    "yoğun"
-   ],
-   "tok": [
-    "anlar",
-    "bazı",
-    "bekle",
-    "beri",
-    "bugün",
-    "durdu",
-    "durma",
-    "etkil",
-    "evind",
-    "geldi",
-    "getir",
-    "gitme",
-    "hafta",
-    "işe",
-    "kaldı",
-    "karay",
-    "mevki",
-    "neden",
-    "nokta",
-    "olums",
-    "oluyo",
-    "oluşt",
-    "otomo",
-    "saatl",
-    "sabah",
-    "sağan",
-    "sonun",
-    "süre",
-    "sürüc",
-    "sürüy",
-    "tem",
-    "trafi",
-    "uzun",
-    "yağmu",
-    "yağış",
-    "yaşad",
-    "yaşan",
-    "yenib",
-    "yoğun",
-    "zor",
-    "zorun",
-    "çıkan"
-   ],
-   "at": "2026-12-02T07:49:15.758116+00:00"
-  },
-  {
-   "fp": [
     "alışv",
     "bakan",
     "ndan",
@@ -12587,21 +12529,51 @@
     "ırak"
    ],
    "at": "2026-12-03T19:41:55.277572+00:00"
+  },
+  {
+   "fp": [
+    "ara",
+    "depre",
+    "duyur",
+    "eğiti",
+    "gün",
+    "iskil",
+    "mehme",
+    "mut",
+    "valis",
+    "çorum"
+   ],
+   "tok": [
+    "ara",
+    "dahil",
+    "depre",
+    "duyur",
+    "ediyo",
+    "eğiti",
+    "gün",
+    "ifade",
+    "ilçed",
+    "ilçem",
+    "ilçes",
+    "iskil",
+    "kapsı",
+    "kulla",
+    "köyle",
+    "mehme",
+    "mut",
+    "okull",
+    "olmuş",
+    "tatil",
+    "teki",
+    "valis",
+    "veril",
+    "yaptı",
+    "çorum"
+   ],
+   "at": "2026-12-03T19:54:34.630910+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "74ec0495d6",
-   "post_id": "529346797199852_1486988396874201",
-   "title": "Beyrut'ta Hizbullah taraftarlarının protestoları büyüdü: Bir asker hayatını kaybetti",
-   "at": "2026-12-01T23:33:48.184940+00:00",
-   "yazim": "claude",
-   "metin": "Beyrut'ta Hizbullah taraftarlarının yol kapatma eylemleri sırasında bir asker araç altında kalarak hayatını kaybetti.\n\n— Eylemler, hükümetin Hizbullah'a ait patlayıcıların ele geçirilmesiyle ilgili dosyayı Adalet Konseyine sevk etme kararına tepki olarak başladı.\n\n— Taraftarlar akşam saatlerinde lastik yakarak Beyrut'un çeşitli bölgelerinde yolları trafiğe kapattı.\n\n— Lübnan Başbakanı Nevvaf Selam olayı kınadı: “Bu suç teşkil eden eylemi en sert ifadelerle kınıyor, faili kim olursa olsun hak ettiği cezayı alacağını taahhüt ediyorum.”\n\n— Aracın sürücüsü gözaltına alındı ve hakkında soruşturma başlatıldı.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/dunya/libyada-dusen-askeri-ucaktaki-murettebat-hayatini-kaybetti-965095.html",
-    "Evrensel: https://www.evrensel.net/haber/6012096/beyrut-ta-hizbullah-taraftarlarinin-protestolari-buyudu-bir-asker-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "8fe7c6c09a",
    "post_id": "529346797199852_1486996210206753",
@@ -15156,6 +15128,19 @@
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/ankara/disisleri-komisyonunda-7-uluslararasi-anlasma-kabul-edildi-3501457",
     "Sabah: https://www.sabah.com.tr/gundem/2026/12/03/disisleri-komisyonunda-7-uluslararasi-anlasma-kabul-edildi",
     "BirGün: https://www.birgun.net/haber/tbmm-disisleri-komisyonu-ndan-7-anlasmaya-onay-ortadogu-sunumu-basina-kapali-yapildi-749988"
+   ]
+  },
+  {
+   "id": "696b7c8923",
+   "post_id": "529346797199852_1488977926675248",
+   "title": "Deprem olmuştu: Çorum İskilip'te eğitime bir gün ara verildi",
+   "at": "2026-12-03T19:54:34.630910+00:00",
+   "yazim": "claude",
+   "metin": "Çorum Valisi Mehmet Mut, İskilip'teki okullar için:\n\n“İskilip ilçemizde köyler dahil bir gün okullarımızı tatil ediyoruz.”\n\n— Çorum'un İskilip ilçesinde deprem olmuştu ve eğitime bir gün ara verildi.\n— Karar, ilçedeki köyler dahil tüm okulları kapsıyor.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/corum-valisi-mehmet-mut-duyurdu-depremin-oldugu-corum-iskilipte-egitime-bir-gun-ara-7713815",
+    "BirGün: https://www.birgun.net/haber/deprem-olmustu-corum-iskilip-te-egitime-bir-gun-ara-verildi-750008",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/corum-valisi-mehmet-mut-duyurdu-depremin-oldugu-corum-iskilipte-egitime-bir-gun-ara-7713815"
    ]
   }
  ],
