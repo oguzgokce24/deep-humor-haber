@@ -2,46 +2,6 @@
  "seen": [
   {
    "fp": [
-    "arana",
-    "avcıl",
-    "firar",
-    "hüküm",
-    "yakal",
-    "şüphe"
-   ],
-   "tok": [
-    "adli",
-    "arana",
-    "aranı",
-    "ardın",
-    "avcıl",
-    "ayda",
-    "bırak",
-    "diğer",
-    "ekipl",
-    "firar",
-    "hüküm",
-    "işlem",
-    "kadın",
-    "kapsa",
-    "kişil",
-    "makam",
-    "serbe",
-    "sevk",
-    "suçla",
-    "suçun",
-    "tekir",
-    "uyuşt",
-    "yönel",
-    "yürüt",
-    "çalış",
-    "çeşit",
-    "şidde"
-   ],
-   "at": "2026-12-03T08:00:38.379703+00:00"
-  },
-  {
-   "fp": [
     "3",
     "4",
     "915",
@@ -12232,20 +12192,62 @@
     "öne"
    ],
    "at": "2026-12-04T19:57:19.418171+00:00"
+  },
+  {
+   "fp": [
+    "buruk",
+    "ciddi",
+    "okan"
+   ],
+   "tok": [
+    "ardın",
+    "benze",
+    "bitti",
+    "buruk",
+    "ciddi",
+    "direk",
+    "durum",
+    "galat",
+    "galib",
+    "gerek",
+    "geçti",
+    "gol",
+    "hafta",
+    "kazan",
+    "konuş",
+    "kırmı",
+    "lazım",
+    "lider",
+    "maç",
+    "maçta",
+    "maçın",
+    "okan",
+    "olmam",
+    "oynam",
+    "oyunc",
+    "park",
+    "rakib",
+    "rams",
+    "rizes",
+    "samsu",
+    "sarı",
+    "sonra",
+    "sonu",
+    "taki",
+    "tan",
+    "tekni",
+    "uyarı",
+    "yaptı",
+    "yaşan",
+    "yendi",
+    "zor",
+    "çayku",
+    "öne"
+   ],
+   "at": "2026-12-04T20:10:02.723533+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "417d06a30f",
-   "post_id": "529346797199852_1488102750096099",
-   "title": "Ödül buhar oldu yetkililer sessiz: GOA’da zafer kazanan Türk filmine Hindistan’da Gazze sansürü",
-   "at": "2026-12-03T00:30:53.313062+00:00",
-   "yazim": "claude",
-   "metin": "Türk filmi Rahma'nın Goa'daki ödülü, Gazze mesajı nedeniyle yayınlardan çıkarıldı.\n\nHindistan'ın Goa kentinde düzenlenen 57. Uluslararası Film Festivali'nde Faysal Soysal'ın yazıp yönettiği Rahma, ICFT-UNESCO Gandhi Barış Madalyası'na layık görüldü. Yönetmen ödülü Gazze'deki çocuklara adadığı mesajla dile getirdi, ardından ödül bölümü yayınlardan çıkarıldı.\n\n— İsrail'in Orta-Batı Hindistan Başkonsolosu Yaniv Revach, mesajdaki Gazze vurgusunun ardından törenden ayrıldı.\n— Revach, Türk sinemacılarını \"festival sahnesini gasbetmek\" ile suçladı.\n— Hindistan devlet televizyonunun kapanış kaydında ödülün verildiği bölüm tamamen çıkarıldı.\n— Festivalin resmi hesapları Rahma'nın ödülünü paylaşmadı, yönetmenin teslimle ilgili e-postasına da yanıt gelmedi.\n— Kültür ve Turizm ile Dışişleri bakanlıklarından henüz bir açıklama yapılmadı.",
-   "sources": [
-    "Karar: https://www.karar.com/kultur-sanat-haberleri/odul-buhar-oldu-yetkililer-sessiz-goada-zafer-kazanan-turk-2087675"
-   ]
-  },
   {
    "id": "25a0c377ec",
    "post_id": "529346797199852_1488113156761725",
@@ -14822,6 +14824,18 @@
     "Habertürk: https://www.haberturk.com/gundem/antalya-buyuksehir-belediyesine-yonelik-davada-savci-esasa-iliskin-mutalaasini-sundu-3932465",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/muhittin-bocek-hakkinda-4-suctan-hapis-ve-siyasi-yasak-talebi-2562073",
     "Karar: https://www.karar.com/guncel-haberler/son-dakika-muhittin-bocek-ve-oglu-icin-birden-fazla-suctan-ceza-talebi-2088126"
+   ]
+  },
+  {
+   "id": "79d7e385e4",
+   "post_id": "529346797199852_1490097719896602",
+   "title": "Okan Buruk'tan galibiyet sonrası oyuncularına uyarı: 'Daha ciddi olmamız gerekiyor'",
+   "at": "2026-12-04T20:10:02.723533+00:00",
+   "yazim": "claude",
+   "metin": "Okan Buruk, Rizespor galibiyeti sonrası:\n\n“Kazandık, lideriz ama daha ciddi olmamız gerekiyor.”\n\n— Galatasaray, RAMS Park'taki maçta Çaykur Rizespor'u 3-2 yendi.\n— Teknik direktör, 2 hafta önce Samsun maçında da benzer bir durum yaşandığını söyledi.\n— Sarı-kırmızılılar 3-1 öne geçtikten sonra rakibe gol yedi ve maç zor bitti.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/spor/futbol/okan-buruk-daha-ciddi-oynamamiz-lazim-3501991",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/okan-buruk-tan-galibiyet-sonrasi-oyuncularina-uyari-daha-ciddi-olmamiz-gerekiyor-2562091"
    ]
   }
  ],
