@@ -2,70 +2,6 @@
  "seen": [
   {
    "fp": [
-    "400",
-    "başla",
-    "düştü",
-    "harek",
-    "kömür",
-    "soba",
-    "sıcak",
-    "torba"
-   ],
-   "tok": [
-    "adana",
-    "akın",
-    "apart",
-    "azald",
-    "başla",
-    "belir",
-    "den",
-    "doğal",
-    "düşer",
-    "düştü",
-    "ederk",
-    "eskiy",
-    "fazla",
-    "fiyat",
-    "gaza",
-    "genel",
-    "geçen",
-    "gördü",
-    "göre",
-    "harek",
-    "hava",
-    "hazır",
-    "ihtiy",
-    "istey",
-    "karşı",
-    "kömür",
-    "kış",
-    "kışlı",
-    "neden",
-    "nokta",
-    "rağbe",
-    "satıc",
-    "satıl",
-    "satış",
-    "soba",
-    "soğuk",
-    "söylü",
-    "sıcak",
-    "torba",
-    "ucuz",
-    "var",
-    "vatan",
-    "yerli",
-    "yoğun",
-    "yurt",
-    "yönel",
-    "yıl",
-    "çuval",
-    "ısınm"
-   ],
-   "at": "2026-12-02T15:52:54.429435+00:00"
-  },
-  {
-   "fp": [
     "arnav",
     "dan",
     "libya",
@@ -12549,22 +12485,43 @@
     "şimşe"
    ],
    "at": "2026-12-04T03:51:22.747816+00:00"
+  },
+  {
+   "fp": [
+    "boğul",
+    "süreç",
+    "çeliş"
+   ],
+   "tok": [
+    "ahmet",
+    "avuka",
+    "açıkç",
+    "bağım",
+    "beled",
+    "birgü",
+    "boğul",
+    "cezas",
+    "değer",
+    "durum",
+    "eseny",
+    "göste",
+    "hapis",
+    "hukuk",
+    "iktid",
+    "ise",
+    "istin",
+    "kızı",
+    "onand",
+    "seraf",
+    "süreç",
+    "veril",
+    "çeliş",
+    "özer"
+   ],
+   "at": "2026-12-04T04:04:39.972146+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "18ab4f184e",
-   "post_id": "529346797199852_1487354476837593",
-   "title": "Kanada Başbakanı açıkladı: Hükümet ağlarına yapay zekâ destekli saldırı, bazı veriler ele geçirildi",
-   "at": "2026-12-02T08:14:28.734535+00:00",
-   "yazim": "claude",
-   "metin": "Kanada Başbakanı Mark Carney, yapay zekâ araçlarını kullanan siber tehdit unsurlarının hükümet ağlarına saldırdığını ve bazı verileri ele geçirdiğini açıkladı.\n\n— Carney, yapay zekâyla birlikte siber saldırıların artacağı konusunda uyardı.\n\n— Başbakan, bu tür tehditlerin önümüzdeki dönemde daha da büyüyeceğini söyledi.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/kanadada-hukumet-aglarina-yonelik-siber-saldirilarda-en-az-125-bin-belgenin-calindigi-bildirildi/4144897",
-    "TRT Haber: https://www.trthaber.com/haber/dunya/kanada-disisleri-bakanligi-sistemine-siber-saldiri-en-az-125-bin-dosya-calindi-965117.html",
-    "BirGün: https://www.birgun.net/haber/kanada-basbakani-acikladi-hukumet-aglarina-yapay-zeka-destekli-saldiri-bazi-veriler-ele-gecirildi-749620"
-   ]
-  },
   {
    "id": "fad8635753",
    "post_id": "529346797199852_1487364306836610",
@@ -15106,6 +15063,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/hivyle-yasayanlarin-hak-ihlali-basvurusu-sekiz-yilda-yuzde-864-artti/?utm_source=rss&utm_medium=rss&utm_campaign=hivyle-yasayanlarin-hak-ihlali-basvurusu-sekiz-yilda-yuzde-864-artti"
    ]
+  },
+  {
+   "id": "985203b40d",
+   "post_id": "529346797199852_1489297789976595",
+   "title": "Süreç çelişkilere boğuluyor",
+   "at": "2026-12-04T04:04:39.972146+00:00",
+   "yazim": "claude",
+   "metin": "Esenyurt Belediye Başkanı Ahmet Özer'e verilen hapis cezası istinafta onandı.\n\nÖzer'in kızı avukat Seraf Özer, karar hakkında:\n\n“Bu karar süreçten bağımsız olarak hukuksuz. Süreç ise iktidarın çelişkisini açıkça gösteriyor.”",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/surec-celiskilere-boguluyor-750022"
+   ]
   }
  ],
  "fails": {
@@ -15349,15 +15317,11 @@
   "fe0c2319b0": 1,
   "809d8db9bf": 1,
   "5b06fbeda8": 1,
-  "49a5e4a507": 1
+  "49a5e4a507": 1,
+  "12edebcbfe": 1,
+  "b476efc074": 1
  },
  "fail_log": [
-  "2026-12-04T02:02 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
-  "2026-12-04T02:02 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
-  "2026-12-04T02:14 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
-  "2026-12-04T02:14 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
-  "2026-12-04T02:14 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
-  "2026-12-04T02:28 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 CHP’de 'söz' tartışması: Bütçede konuşmayacağım -> ValueError: yanıt okunamadı",
@@ -15391,7 +15355,13 @@
   "2026-12-04T03:26 Yağmur sonrası deniz kıpkırmızı oldu: Bölge halkı kızıl topr -> ValueError: yanıt okunamadı",
   "2026-12-04T03:26 Yağmur sonrası deniz kıpkırmızı oldu: Bölge halkı kızıl topr -> ValueError: yanıt okunamadı",
   "2026-12-04T03:26 Yağmur sonrası deniz kıpkırmızı oldu: Bölge halkı kızıl topr -> ValueError: yanıt okunamadı",
-  "2026-12-04T03:51 HIV'yle yaşayanların hak ihlali başvurusu sekiz yılda yüzde  -> ValueError: yanıt okunamadı"
+  "2026-12-04T03:51 HIV'yle yaşayanların hak ihlali başvurusu sekiz yılda yüzde  -> ValueError: yanıt okunamadı",
+  "2026-12-04T04:04 Peru'da yüzlerce işçiden hak ve ücret eylemi -> ValueError: yanıt okunamadı",
+  "2026-12-04T04:04 Peru'da yüzlerce işçiden hak ve ücret eylemi -> ValueError: yanıt okunamadı",
+  "2026-12-04T04:04 Peru'da yüzlerce işçiden hak ve ücret eylemi -> ValueError: yanıt okunamadı",
+  "2026-12-04T04:04 1950’den beri bir ilk yaşandı! Uzmanlardan 2027 için uyarı g -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-04T04:04 1950’den beri bir ilk yaşandı! Uzmanlardan 2027 için uyarı g -> ValueError: cümle yarım kalmış: 'ısınmış bir dünyayı gezegen ölçeğinde b”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-04T04:04 1950’den beri bir ilk yaşandı! Uzmanlardan 2027 için uyarı g -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
