@@ -2,91 +2,6 @@
  "seen": [
   {
    "fp": [
-    "193",
-    "22",
-    "698",
-    "aylığ",
-    "bin",
-    "boş",
-    "engel",
-    "günlü",
-    "ise",
-    "ispat",
-    "kişil",
-    "konte",
-    "lira",
-    "yoksu"
-   ],
-   "tok": [
-    "altın",
-    "araya",
-    "artır",
-    "asgar",
-    "atama",
-    "ateşe",
-    "aylık",
-    "aylığ",
-    "bin",
-    "birey",
-    "birço",
-    "boş",
-    "deste",
-    "düzey",
-    "ekono",
-    "emekl",
-    "engel",
-    "erişi",
-    "eylül",
-    "gelir",
-    "genel",
-    "günlü",
-    "hak",
-    "hakla",
-    "hiçbi",
-    "hüsey",
-    "ise",
-    "ispat",
-    "istiy",
-    "işkur",
-    "kalan",
-    "kaldı",
-    "kalma",
-    "kalır",
-    "kalıy",
-    "karşı",
-    "kayna",
-    "kayıt",
-    "kişil",
-    "konfe",
-    "konte",
-    "krite",
-    "kriz",
-    "kuruş",
-    "neden",
-    "net",
-    "olanl",
-    "pahal",
-    "sayıs",
-    "sosya",
-    "ulaşa",
-    "ulaşt",
-    "yani",
-    "yapıl",
-    "yeter",
-    "yoksu",
-    "yurtt",
-    "yüzde",
-    "zorla",
-    "zorun",
-    "çıkar",
-    "ödeni",
-    "ücret",
-    "üzeri"
-   ],
-   "at": "2026-12-03T02:00:04.202244+00:00"
-  },
-  {
-   "fp": [
     "abd",
     "bakan",
     "ifade",
@@ -12202,20 +12117,39 @@
     "çıkab"
    ],
    "at": "2026-12-04T13:57:45.488370+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "bariy",
+    "kişi",
+    "köprü",
+    "otomo",
+    "yozga"
+   ],
+   "tok": [
+    "aynı",
+    "ağır",
+    "bariy",
+    "ciddi",
+    "durum",
+    "hasta",
+    "hâlâ",
+    "ise",
+    "kaldı",
+    "koruy",
+    "köprü",
+    "otomo",
+    "sağlı",
+    "sürüc",
+    "yozga",
+    "çarpa",
+    "çarpt"
+   ],
+   "at": "2026-12-04T14:10:31.999388+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "206307c83e",
-   "post_id": "529346797199852_1487873773452330",
-   "title": "Tanrıkulu: İnfaz hukuku intikam hukukuna dönüştü",
-   "at": "2026-12-02T18:32:56.196748+00:00",
-   "yazim": "claude",
-   "metin": "Sezgin Tanrıkulu, Meclis'te hasta mahpuslar için:\n\n“Adli Tıp Kurumunun siyasi kararlar verebildiğini, siyasetin işaretine bakabildiğini bu parlamento da biliyor. (...) Siyaset işaret verirse bu ölümlerin önüne geçilebilir.”\n\n— Tanrıkulu, Meclis Genel Kurulu'ndaki konuşmasında cezaevlerindeki ağır hak ihlallerine dikkat çekti.\n— Adalet Bakanlığı önünde 16 gündür süren hasta mahpus yakınlarının adalet nöbetine de değindi.\n— Ağır hasta mahpusların tahliyesinin Adli Tıp Kurumu raporlarıyla engellenmesine tepki gösterdi.\n— Tutuklu Çağdaş Hukukçular Derneği Genel Başkanı Selçuk Kozağaçlı'nın durumunu da Meclis gündemine taşıdı.\n— Birleşmiş Milletler Keyfi Tutuklamalar Çalışma Grubu geçen hafta Kozağaçlı hakkında “ağır ihlal ve keyfi tutulma” tespitinde bulundu.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6012243/tanrikulu-infaz-hukuku-intikam-hukukuna-donustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "a04750ebb9",
    "post_id": "529346797199852_1487883680118006",
@@ -14780,6 +14714,18 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kredi-karti-olanlar-dikkat-bankalara-verilen-sure-doluyor-750125",
     "Karar: https://www.karar.com/ekonomi-haberleri/kredi-karti-limitlerinde-yeni-donem-bankalar-icin-gecis-sureci-sona-2088082"
+   ]
+  },
+  {
+   "id": "763d24efa5",
+   "post_id": "529346797199852_1489795376593503",
+   "title": "Yozgat'ta otomobil köprü bariyerlerine çarptı: 2 kişi hayatını kaybetti, 1 kişi ağır yaralandı",
+   "at": "2026-12-04T14:10:31.999388+00:00",
+   "yazim": "claude",
+   "metin": "Yozgat'ta köprünün bariyerlerine çarpan otomobildeki 2 kişi hayatını kaybetti.\n\n— Aynı kazada 1 kişi ağır yaralandı.\n\n— Hastaneye kaldırılan sürücünün sağlık durumu hâlâ ciddi.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/yozgat/yozgatta-koprunun-bariyerlerine-carpan-otomobildeki-2-kisi-oldu-3501853",
+    "BirGün: https://www.birgun.net/haber/yozgat-ta-otomobil-kopru-bariyerlerine-carpti-2-kisi-hayatini-kaybetti-1-kisi-agir-yaralandi-750134"
    ]
   }
  ],
