@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "iett",
-    "mecid",
-    "otobü",
-    "otomo",
-    "sayıd",
-    "var",
-    "yaral",
-    "çarpı",
-    "şişli"
-   ],
-   "tok": [
-    "ambu",
-    "ambul",
-    "birbi",
-    "bölge",
-    "cadde",
-    "ekip",
-    "ekipl",
-    "göbeğ",
-    "halin",
-    "halk",
-    "hasta",
-    "hava",
-    "iett",
-    "ilçes",
-    "itfai",
-    "içind",
-    "kaldı",
-    "kayga",
-    "kişil",
-    "korku",
-    "kurta",
-    "mecid",
-    "neden",
-    "olay",
-    "oluşt",
-    "otobü",
-    "otomo",
-    "sayıd",
-    "seyir",
-    "sürdü",
-    "sıkış",
-    "trafi",
-    "var",
-    "yağış",
-    "yerin",
-    "yolda",
-    "yoğun",
-    "çalış",
-    "çarpt",
-    "çarpı",
-    "özel",
-    "öğren",
-    "şişli"
-   ],
-   "at": "2026-12-02T15:27:42.149966+00:00"
-  },
-  {
-   "fp": [
     "6284",
     "aldır",
     "aldığ",
@@ -12553,22 +12494,63 @@
     "ülked"
    ],
    "at": "2026-12-04T03:26:08.919590+00:00"
+  },
+  {
+   "fp": [
+    "detay",
+    "havuz",
+    "kalka",
+    "müşte",
+    "payla",
+    "rekla",
+    "sırrı"
+   ],
+   "tok": [
+    "atan",
+    "banka",
+    "birgü",
+    "detay",
+    "doğru",
+    "dönem",
+    "eylül",
+    "gazet",
+    "gelen",
+    "gerek",
+    "getir",
+    "gönde",
+    "göste",
+    "günde",
+    "harca",
+    "havuz",
+    "hazin",
+    "imza",
+    "isiml",
+    "kalka",
+    "kamu",
+    "kamuo",
+    "konu",
+    "kurum",
+    "lik",
+    "liral",
+    "maliy",
+    "milya",
+    "müşte",
+    "ocak",
+    "payla",
+    "rekla",
+    "soran",
+    "sorul",
+    "sorus",
+    "sırrı",
+    "taleb",
+    "var",
+    "veril",
+    "yanıt"
+   ],
+   "at": "2026-12-04T03:38:44.696347+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "06d5147674",
-   "post_id": "529346797199852_1487336753506032",
-   "title": "İstanbul'da yağış trafiği olumsuz etkiledi: D-100 ve TEM'de yoğunluk oluştu",
-   "at": "2026-12-02T07:49:15.758116+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da yağmur D-100 ve TEM'de trafiği durma noktasına getirdi.\n\nHafta sonundan beri etkili olan sağanak, bugün de sürüyor.\n\n— D-100 Karayolu Yenibosna mevkiinde araçlar durdu, sürücüler uzun süre beklemek zorunda kaldı.\n— İşe gitmek için evinden çıkan sürücüler trafikte zor anlar yaşadı.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/bahcelievler/istanbulda-yagmur-etkili-oluyor-trafik-yogunlugu-olustu-3500431",
-    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/istanbulda-yagmur-trafigi-olumsuz-etkiledi-4878797",
-    "Evrensel: https://www.evrensel.net/haber/6012126/istanbul-da-yagis-trafigi-olumsuz-etkiledi-d-100-ve-tem-de-yogunluk-olustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "51547b3f3f",
    "post_id": "529346797199852_1487345916838449",
@@ -15114,6 +15096,17 @@
    "metin": "Lübnan hükümetinin Hizbullah'a ait patlayıcı dosyasını temyiz yolu kapalı Adli Konsey'e devretme kararı siyasi krize yol açtı.\n\n— Hizbullah destekçileri başkent Beyrut'ta yolları kapatıp Cumhurbaşkanlığı Sarayı'na yürümek istedi.\n— Sokaklardaki gerginlik büyüyünce ordu sahaya indi.",
    "sources": [
     "BirGün: https://www.birgun.net/haber/abd-ve-suudi-arabistan-gudumlu-hukumetten-hizbullah-hamlesi-beyrut-sokaklari-karisti-750031"
+   ]
+  },
+  {
+   "id": "d19d62ad26",
+   "post_id": "529346797199852_1489280006645040",
+   "title": "Havuza \"müşteri sırrı\" kalkanı: Reklam detayları paylaşılmadı",
+   "at": "2026-12-04T03:38:44.696347+00:00",
+   "yazim": "claude",
+   "metin": "Üç kamu bankasının 7,1 milyar TL'lik reklam harcaması var, ama Hazine ve Maliye Bakanlığı reklam verilen kurumların isimlerini paylaşmadı.\n\n— Ocak-Eylül 2026 döneminde yapılan bu harcamalar BirGün'ün gündeme getirdiği konu.\n\n— Bakanlığa soran gazetenin sorusuna gelen yanıtta \"banka ve müşteri sırrı\" gerekçesi gösterildi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/havuza-musteri-sirri-kalkani-reklam-detaylari-paylasilmadi-750012"
    ]
   }
  ],
