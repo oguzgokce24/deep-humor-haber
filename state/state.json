@@ -2,76 +2,6 @@
  "seen": [
   {
    "fp": [
-    "15",
-    "2027",
-    "21",
-    "hesap",
-    "köprü",
-    "otoyo",
-    "tahmi",
-    "tarif",
-    "ten",
-    "tren",
-    "ulaşı",
-    "yansı",
-    "yüzde",
-    "çıkar"
-   ],
-   "tok": [
-    "artış",
-    "ayınd",
-    "banka",
-    "bekle",
-    "bilet",
-    "civar",
-    "daki",
-    "enfla",
-    "fiyat",
-    "günle",
-    "hedef",
-    "henüz",
-    "hesab",
-    "hesap",
-    "hızlı",
-    "kasım",
-    "köprü",
-    "lik",
-    "nda",
-    "olaca",
-    "olası",
-    "orta",
-    "otoyo",
-    "ovp",
-    "progr",
-    "rapor",
-    "resmi",
-    "sonu",
-    "tahmi",
-    "tarif",
-    "ten",
-    "tren",
-    "ulaşı",
-    "uygul",
-    "uyuml",
-    "vadel",
-    "yakla",
-    "yansı",
-    "yapıl",
-    "yht",
-    "yükse",
-    "yüzde",
-    "yıl",
-    "yılın",
-    "zam",
-    "zamla",
-    "zammı",
-    "çıkar",
-    "ücret"
-   ],
-   "at": "2026-12-02T16:19:14.259992+00:00"
-  },
-  {
-   "fp": [
     "arası",
     "den",
     "devam",
@@ -12524,25 +12454,69 @@
     "şartl"
    ],
    "at": "2026-12-04T04:17:12.462935+00:00"
+  },
+  {
+   "fp": [
+    "8",
+    "deniz",
+    "derin",
+    "değil",
+    "engel",
+    "hesab",
+    "irade",
+    "maliy",
+    "tekno",
+    "var",
+    "yok",
+    "çıkar"
+   ],
+   "tok": [
+    "ancak",
+    "arama",
+    "aranm",
+    "batan",
+    "bürok",
+    "deniz",
+    "derin",
+    "değil",
+    "durdu",
+    "engel",
+    "geldi",
+    "gemis",
+    "göre",
+    "göste",
+    "hesab",
+    "imamo",
+    "irade",
+    "işçil",
+    "kısıt",
+    "mali",
+    "maliy",
+    "metre",
+    "mümkü",
+    "naaşl",
+    "ndan",
+    "neden",
+    "nun",
+    "platf",
+    "rapor",
+    "sigor",
+    "siliv",
+    "sonla",
+    "süreç",
+    "tekni",
+    "tekno",
+    "tuğbe",
+    "var",
+    "yanıt",
+    "yok",
+    "çalış",
+    "çıkar"
+   ],
+   "at": "2026-12-04T04:29:53.915594+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a5bc8024cc",
-   "post_id": "529346797199852_1487373250169049",
-   "title": "22 ilde dolandırıcılık operasyonu: 396 şüpheli yakalandı, 250 kişi tutuklandı",
-   "at": "2026-12-02T08:39:52.965239+00:00",
-   "yazim": "claude",
-   "metin": "22 ilde düzenlenen dolandırıcılık operasyonlarında 396 şüpheli yakalandı, 250'si tutuklandı.\n\n— Şüpheliler sahte çek ve senet düzenleyip kendilerini kamu görevlisi ya da banka çalışanı gibi tanıtarak vatandaşları dolandırmış. İnternette sahte ilanlar da kullanmış.\n\n— Vatandaşlardan yaklaşık 300 milyon lira dolandırıcılıkla alındı. Şüphelilerin banka hesaplarında 13 milyar 906 milyon liralık işlem hacmi görüldü.\n\n— Yakalanan şüphelilerden 146'sı hakkında adli kontrol uygulandı.\n\n— Operasyonlarda 3 ruhsatsız tabanca da ele geçirildi.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/22-ildeki-dolandiricilik-operasyonlarinda-yakalanan-250-zanli-tutuklandi/4144960",
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/22-ilde-dolandiricilik-operasyonu-250-supheli-tutuklandi-965152.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/22-ilde-dolandiricilik-operasyonlari-396-gozalti-43398313",
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/batman/batmanda-tefecilik-operasyonunda-4-zanli-yakalandi-3500511",
-    "Habertürk: https://www.haberturk.com/gundem/son-dakika-haberler-22-ilde-nitelikli-dolandiricilik-operasyonu-396-gozalti-3931742",
-    "Sözcü: https://www.sozcu.com.tr/22-ilde-dolandiricilik-operasyonu-396-supheli-yakalandi-250-kisi-tutuklandi-p386108"
-   ]
-  },
   {
    "id": "a75719ae8d",
    "post_id": "529346797199852_1487381890168185",
@@ -15074,6 +15048,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/normalde-1-ay-surerdi-tam-3-aydir-bitmedi-trabzonda-tanesi-125-150-2087923"
    ]
+  },
+  {
+   "id": "b07a658165",
+   "post_id": "529346797199852_1489316416641399",
+   "title": "Teknoloji var, irade yok: 8 denizciyi çıkarmaya engel derinlik değil, maliyet hesabı",
+   "at": "2026-12-04T04:29:53.915594+00:00",
+   "yazim": "claude",
+   "metin": "Silivri açıklarında 720 metre derinliğe batan Tuğberk İmamoğlu gemisindeki 8 denizcinin aranması durduruldu.\n\n— Deniz İşçileri Platformu'nun raporuna göre denizcilerin naaşlarını çıkarmak teknik olarak mümkün.\n— Operasyon, mali kısıtlar ve sigorta süreçlerindeki bürokrasi nedeniyle sonlandırıldı.\n\nEngel olarak derinlik değil, maliyet hesabı gösteriliyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/teknoloji-var-irade-yok-8-denizciyi-cikarmaya-engel-derinlik-degil-maliyet-hesabi-750026"
+   ]
   }
  ],
  "fails": {
@@ -15322,8 +15307,6 @@
   "b476efc074": 1
  },
  "fail_log": [
-  "2026-12-04T02:28 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
-  "2026-12-04T02:28 Taleplerimizi haykıracağız: Özel'den 12 Aralık Mitingi'ne ça -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 CHP’de 'söz' tartışması: Bütçede konuşmayacağım -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 CHP’de 'söz' tartışması: Bütçede konuşmayacağım -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 CHP’de 'söz' tartışması: Bütçede konuşmayacağım -> ValueError: yanıt okunamadı",
@@ -15361,7 +15344,9 @@
   "2026-12-04T04:04 Peru'da yüzlerce işçiden hak ve ücret eylemi -> ValueError: yanıt okunamadı",
   "2026-12-04T04:04 1950’den beri bir ilk yaşandı! Uzmanlardan 2027 için uyarı g -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-04T04:04 1950’den beri bir ilk yaşandı! Uzmanlardan 2027 için uyarı g -> ValueError: cümle yarım kalmış: 'ısınmış bir dünyayı gezegen ölçeğinde b”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-04T04:04 1950’den beri bir ilk yaşandı! Uzmanlardan 2027 için uyarı g -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-04T04:04 1950’den beri bir ilk yaşandı! Uzmanlardan 2027 için uyarı g -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-04T04:29 Teknoloji var, irade yok: 8 denizciyi çıkarmaya engel derinl -> ValueError: yanıt okunamadı",
+  "2026-12-04T04:29 Teknoloji var, irade yok: 8 denizciyi çıkarmaya engel derinl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
