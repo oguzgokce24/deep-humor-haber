@@ -2,43 +2,6 @@
  "seen": [
   {
    "fp": [
-    "14",
-    "ankar",
-    "arada",
-    "başla",
-    "büyük",
-    "faali",
-    "nin",
-    "suriy",
-    "yıl"
-   ],
-   "tok": [
-    "arada",
-    "ardın",
-    "başko",
-    "başla",
-    "büyük",
-    "devam",
-    "dönem",
-    "elçil",
-    "etmiş",
-    "faali",
-    "kaldı",
-    "kapal",
-    "nin",
-    "suriy",
-    "sürdü",
-    "süre",
-    "uzun",
-    "yenid",
-    "yıl",
-    "yılın",
-    "çalış"
-   ],
-   "at": "2026-12-02T15:02:17.771414+00:00"
-  },
-  {
-   "fp": [
     "350",
     "5",
     "8",
@@ -12398,22 +12361,68 @@
     "çıktı"
    ],
    "at": "2026-12-04T02:52:55.656307+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "boyun",
+    "denil",
+    "duvar",
+    "facia",
+    "gelmi",
+    "göre",
+    "göz",
+    "yıkıl",
+    "yıl",
+    "çöktü"
+   ],
+   "tok": [
+    "anası",
+    "arası",
+    "bahçe",
+    "beled",
+    "binas",
+    "boyun",
+    "boşlu",
+    "deki",
+    "denil",
+    "duvar",
+    "eğiti",
+    "facia",
+    "gelmi",
+    "geçiş",
+    "göre",
+    "göz",
+    "ilkok",
+    "istin",
+    "kaldı",
+    "kapat",
+    "kayma",
+    "kez",
+    "milli",
+    "müdür",
+    "nda",
+    "okulu",
+    "ortay",
+    "resmi",
+    "taşıy",
+    "uyarı",
+    "vurgu",
+    "yapıl",
+    "yaşan",
+    "yol",
+    "yıkıl",
+    "yıl",
+    "yılda",
+    "zemin",
+    "çöken",
+    "çöktü",
+    "çıktı"
+   ],
+   "at": "2026-12-04T03:05:38.402809+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "3104fbed63",
-   "post_id": "529346797199852_1487320683507639",
-   "title": "İSKİ'den dolandırıcılık uyarısı: Evinize almayın, ödeme yapmayın",
-   "at": "2026-12-02T07:23:57.692997+00:00",
-   "yazim": "claude",
-   "metin": "İSKİ personeli olduğunu söyleyen dolandırıcılara karşı uyarı: Kimlik kartı istenmeli, eve alınmamalı, ödeme yapılmamalı.\n\n— Dolandırıcılar kapıya gelip kendilerini İSKİ personeli olarak tanıtıyor ve kurumun adını kötüye kullanıyor.\n\n— İSKİ, kapıya gelen herkesten mutlaka kurumsal personel kimlik kartı istenmesini istiyor.\n\n— Kimlik kartını gösteremeyen ya da kimliğinden şüphe duyulan kişiler eve alınmamalı, kişisel bilgiler paylaşılmamalı ve hiçbir ödeme yapılmamalı.\n\n— Böyle bir durumla karşılaşan yurttaşların vakit kaybetmeden kolluk birimlerine haber vermesi gerekiyor.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/gundem/iskiden-sahte-personel-uyarisi-3931700",
-    "Evrensel: https://www.evrensel.net/haber/6012120/iski-den-dolandiricilik-uyarisi-evinize-almayin-odeme-yapmayin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "BirGün: https://www.birgun.net/haber/iskiden-sahte-personel-uyarisi-evinize-almayin-odeme-yapmayin-749631"
-   ]
-  },
   {
    "id": "791de1c5ef",
    "post_id": "529346797199852_1487329290173445",
@@ -14967,6 +14976,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/ttkde-komur-karasi-tablo-faaliyet-zarari-19-8-milyar-tl-750018"
    ]
+  },
+  {
+   "id": "27e147494d",
+   "post_id": "529346797199852_1489256559980718",
+   "title": "5 yıl boyunca 'yıkılacak' denilen duvar çöktü: Facia göz göre göre gelmiş",
+   "at": "2026-12-04T03:05:38.402809+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul Bahçelievler'de bir okulun istinat duvarı çöktü.\n\n— Eğitim-İş'e göre son 5 yılda İlçe Milli Eğitim Müdürlüğü'ne en az 7 kez resmi uyarı yapılmıştı.\n— Duvarla yol arasındaki boşluk belediye tarafından kaldırım taşıyla kapatılarak geçiştirilmişti.\n— Okulun anasınıfı binasında da zemin kayması yaşandı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/5-yil-boyunca-yikilacak-denilen-duvar-coktu-facia-goz-gore-gore-gelmis-750009"
+   ]
   }
  ],
  "fails": {
@@ -15210,14 +15230,11 @@
   "fe0c2319b0": 1,
   "809d8db9bf": 1,
   "5b06fbeda8": 1,
-  "49a5e4a507": 1
+  "49a5e4a507": 1,
+  "b0b079776e": 1,
+  "e48f197b0f": 1
  },
  "fail_log": [
-  "2026-12-04T00:38 YENİ Parti Bursa’da fon soruşturması için sahaya çıktı: 'Mil -> ValueError: yanıt okunamadı",
-  "2026-12-04T00:38 YENİ Parti Bursa’da fon soruşturması için sahaya çıktı: 'Mil -> ValueError: yanıt okunamadı",
-  "2026-12-04T00:38 YENİ Parti Bursa’da fon soruşturması için sahaya çıktı: 'Mil -> ValueError: yanıt okunamadı",
-  "2026-12-04T00:38 İmamoğlu ve 'içeridekiler' hakkında… -> ValueError: yanıt okunamadı",
-  "2026-12-04T00:38 İmamoğlu ve 'içeridekiler' hakkında… -> ValueError: yanıt okunamadı",
   "2026-12-04T00:38 İmamoğlu ve 'içeridekiler' hakkında… -> ValueError: yanıt okunamadı",
   "2026-12-04T00:38 Sekiz üniversite 117 personel alacak -> ValueError: yanıt okunamadı",
   "2026-12-04T00:50 İmamoğlu ve 'içeridekiler' hakkında… -> ValueError: yanıt okunamadı",
@@ -15252,7 +15269,12 @@
   "2026-12-04T02:28 CHP’de 'söz' tartışması: Bütçede konuşmayacağım -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 CHP’de 'söz' tartışması: Bütçede konuşmayacağım -> ValueError: yanıt okunamadı",
   "2026-12-04T02:28 \"Engellemeleri aşacak adayımız var, gerekirse başka yollar d -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-04T02:28 \"Engellemeleri aşacak adayımız var, gerekirse başka yollar d -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-04T02:28 \"Engellemeleri aşacak adayımız var, gerekirse başka yollar d -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-04T03:05 Sömürü derinde: Madenlerde ölüm oranı AB ortalamasının 5 kat -> ValueError: yanıt okunamadı",
+  "2026-12-04T03:05 Sömürü derinde: Madenlerde ölüm oranı AB ortalamasının 5 kat -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-12-04T03:05 Sokakta büyüyen öfkeye karşı Modi’den yeni hamle: Vekil sayı -> ValueError: yanıt okunamadı",
+  "2026-12-04T03:05 Sokakta büyüyen öfkeye karşı Modi’den yeni hamle: Vekil sayı -> ValueError: yanıt okunamadı",
+  "2026-12-04T03:05 Sokakta büyüyen öfkeye karşı Modi’den yeni hamle: Vekil sayı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
