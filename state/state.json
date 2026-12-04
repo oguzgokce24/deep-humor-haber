@@ -12540,20 +12540,103 @@
     "sulh"
    ],
    "at": "2026-12-04T00:16:56.518074+00:00"
+  },
+  {
+   "fp": [
+    "buran",
+    "carmi",
+    "idso",
+    "sesle"
+   ],
+   "tok": [
+    "adlı",
+    "alman",
+    "aralı",
+    "atatü",
+    "beste",
+    "buran",
+    "carl",
+    "carmi",
+    "devle",
+    "eseri",
+    "idso",
+    "kültü",
+    "nde",
+    "orff",
+    "orkes",
+    "saat",
+    "senfo",
+    "sesle"
+   ],
+   "at": "2026-12-04T00:24:46.181018+00:00"
+  },
+  {
+   "fp": [
+    "brüks",
+    "kopya",
+    "mayıs",
+    "ondok",
+    "ordu",
+    "tepki",
+    "yapış",
+    "özgür",
+    "ünive"
+   ],
+   "tok": [
+    "adlar",
+    "akade",
+    "aldığ",
+    "anlam",
+    "anlaş",
+    "aynı",
+    "ayrıc",
+    "açılm",
+    "bağda",
+    "birli",
+    "boğaz",
+    "brüks",
+    "ciddi",
+    "değiş",
+    "diplo",
+    "ekrem",
+    "galat",
+    "gelme",
+    "hiçbi",
+    "imamo",
+    "kendi",
+    "kopya",
+    "koşul",
+    "mayıs",
+    "metin",
+    "mezun",
+    "misyo",
+    "nun",
+    "odtü",
+    "olmay",
+    "olup",
+    "ondok",
+    "ordu",
+    "savun",
+    "siyas",
+    "sonla",
+    "tartı",
+    "tepki",
+    "verdi",
+    "vub",
+    "vurgu",
+    "yalnı",
+    "yapış",
+    "yayım",
+    "yine",
+    "yla",
+    "yok",
+    "özgür",
+    "ünive"
+   ],
+   "at": "2026-12-04T00:25:07.799874+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "bb7d852217",
-   "post_id": "529346797199852_1487210366852004",
-   "title": "Koç Holding'den Alman Güntner hamlesi: Satın alıyor",
-   "at": "2026-12-02T04:51:16.184866+00:00",
-   "yazim": "claude",
-   "metin": "Koç Holding, Almanya merkezli Güntner Group'un çoğunluk hisselerini satın almak için münhasır müzakerelere başladı.\n\n— Satıcı taraf A-HEAT Allied Heat Exchange Technology AG oldu. Koç'un bağlayıcı teklifi bu şirkete iletildi.\n— Güntner, ticari ve endüstriyel tesislere ile veri merkezlerine soğutma, iklimlendirme ve ısı değiştirici çözümleri sunuyor.\n— Koç Holding, 18 Eylül 2026'da satıcıya bağlayıcı olmayan bir teklif sunmuştu. Satıcının ihale sürecindeki belirsizlik nedeniyle bu teklifin açıklanması SPK kurallarına göre ertelenmişti.\n— Devir, bağlayıcı sözleşmelerin imzalanmasına ve kapanış şartlarının yerine getirilmesine bağlı.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/koc-holdingden-alman-guntner-hamlesi-satin-aliyor-2087466"
-   ]
-  },
   {
    "id": "413f9bd61b",
    "post_id": "529346797199852_1487221190184255",
@@ -15135,6 +15218,17 @@
    "sources": [
     "Karar: https://www.karar.com/teknoloji-haberleri/yapay-zeka-kontrolden-cikar-mi-yapay-zeka-insani-gececek-mi-yapay-2087913"
    ]
+  },
+  {
+   "id": "d00cef8ea8",
+   "post_id": "529346797199852_1489146813325026",
+   "title": "Ordu Üniversitesi ve Ondokuz Mayıs Üniversitesinden Brüksel Özgür Üniversitesine kopyala-yapıştır tepki",
+   "at": "2026-12-04T00:25:07.799874+00:00",
+   "yazim": "claude",
+   "metin": "Ordu Üniversitesi ve Ondokuz Mayıs Üniversitesi, Brüksel Özgür Üniversitesi'ne (VUB) aynı metinle tepki verdi.\n\n— ODTÜ, Boğaziçi ve Galatasaray üniversiteleri, Ekrem İmamoğlu'nun diploma aldığı VUB ile iş birliğini sonlandırmıştı.\n\n— Ordu ve Ondokuz Mayıs üniversitelerinin VUB ile bir anlaşması yok. Yine de iki üniversite, yalnızca kendi adlarını değiştirdikleri aynı açıklamayı yayımladı.\n\n— Açıklamada diplomaların siyasi tartışmalara açılmasının üniversitelerin misyonuyla bağdaşmadığı savunuluyor: “Akademik özgürlük, hiçbir koşulda akademik ayrıcalık anlamına gelmemelidir.”",
+   "sources": [
+    "Evrensel: https://www.evrensel.net/haber/6012420/ordu-universitesi-ve-ondokuz-mayis-universitesinden-bruksel-ozgur-universitesine-kopyala-yapistir-tepki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   ]
   }
  ],
  "fails": {
@@ -15372,18 +15466,10 @@
   "a389e13abc": 1,
   "523454172e": 1,
   "cac58b9771": 1,
-  "e58b0a52a1": 2,
-  "bde0a84d40": 1,
+  "bde0a84d40": 2,
   "8070e55355": 1
  },
  "fail_log": [
-  "2026-12-03T22:42 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:43 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:43 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:43 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:43 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:43 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:43 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
   "2026-12-03T22:43 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
   "2026-12-03T22:43 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
   "2026-12-03T22:43 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
@@ -15416,7 +15502,14 @@
   "2026-12-04T00:21 YENİ Parti Bursa’da fon soruşturması için sahaya çıktı: 'Mil -> ValueError: yanıt okunamadı",
   "2026-12-04T00:21 Ordu Üniversitesi ve Ondokuz Mayıs Üniversitesinden Brüksel  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-04T00:21 Ordu Üniversitesi ve Ondokuz Mayıs Üniversitesinden Brüksel  -> ValueError: cümle yarım kalmış: ' anlaşması yoktu. İki üniversite de yaln'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-04T00:21 Ordu Üniversitesi ve Ondokuz Mayıs Üniversitesinden Brüksel  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-04T00:21 Ordu Üniversitesi ve Ondokuz Mayıs Üniversitesinden Brüksel  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-04T00:25 İDSO, “Carmina Burana”yı seslendirecek -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:25 İDSO, “Carmina Burana”yı seslendirecek -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:25 İDSO, “Carmina Burana”yı seslendirecek -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:25 YENİ Parti Bursa’da fon soruşturması için sahaya çıktı: 'Mil -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:25 YENİ Parti Bursa’da fon soruşturması için sahaya çıktı: 'Mil -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:25 YENİ Parti Bursa’da fon soruşturması için sahaya çıktı: 'Mil -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:25 Ordu Üniversitesi ve Ondokuz Mayıs Üniversitesinden Brüksel  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
