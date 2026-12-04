@@ -2,71 +2,6 @@
  "seen": [
   {
    "fp": [
-    "alınd",
-    "cafer",
-    "geliş",
-    "gözal",
-    "hakan",
-    "kürşa",
-    "mahir",
-    "oğuz",
-    "soruş",
-    "yönel"
-   ],
-   "tok": [
-    "aklam",
-    "alene",
-    "almak",
-    "alına",
-    "alınd",
-    "avrup",
-    "basın",
-    "bağlı",
-    "bilgi",
-    "birli",
-    "cafer",
-    "döner",
-    "dışın",
-    "emniy",
-    "eski",
-    "fesat",
-    "gazet",
-    "geliş",
-    "gitti",
-    "götür",
-    "hakan",
-    "halk",
-    "haval",
-    "ihale",
-    "işlem",
-    "kapsa",
-    "karış",
-    "konso",
-    "koord",
-    "kürşa",
-    "mahir",
-    "nda",
-    "nin",
-    "oğuz",
-    "progr",
-    "rüşve",
-    "suçla",
-    "verdi",
-    "yanıl",
-    "yayma",
-    "yurt",
-    "yönel",
-    "yürüt",
-    "ödülü",
-    "örgüt",
-    "özgür",
-    "üyeli",
-    "şimdi"
-   ],
-   "at": "2026-12-02T22:48:54.179728+00:00"
-  },
-  {
-   "fp": [
     "dikka",
     "girse",
     "imamo",
@@ -12420,23 +12355,35 @@
     "çalış"
    ],
    "at": "2026-12-04T10:46:40.921115+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "ağaç",
+    "beşik",
+    "devri",
+    "istan",
+    "kişi",
+    "yaral"
+   ],
+   "tok": [
+    "ağaç",
+    "beşik",
+    "devri",
+    "ilçes",
+    "mahal",
+    "nde",
+    "neden",
+    "olay",
+    "olayd",
+    "topla",
+    "vişne",
+    "yaşan"
+   ],
+   "at": "2026-12-04T10:59:32.810228+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "81fdba8631",
-   "post_id": "529346797199852_1487688863470821",
-   "title": "14 yılın ardından: Suriye'nin Ankara Büyükelçiliği faaliyetlerine başladı",
-   "at": "2026-12-02T15:02:17.771414+00:00",
-   "yazim": "claude",
-   "metin": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra yeniden faaliyete başladı.\n\n— Büyükelçilik uzun süre kapalı kaldı.\n— Elçilik kapalıyken Suriye'nin İstanbul Başkonsolosluğu çalışmalarını sürdürmüştü.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-faaliyetlerine-basladi/4145526",
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-faaliyetlerine-basladi-965226.html",
-    "Yeni Şafak: https://www.yenisafak.com/dunya/suriyenin-ankara-buyukelciligi-14-yil-sonra-yeniden-acildi-4879077",
-    "BirGün: https://www.birgun.net/haber/14-yilin-ardindan-suriye-nin-ankara-buyukelciligi-faaliyetlerine-basladi-749775"
-   ]
-  },
   {
    "id": "3e1ff16603",
    "post_id": "529346797199852_1487701143469593",
@@ -14969,6 +14916,22 @@
     "TRT Haber: https://www.trthaber.com/haber/gundem/dkmp-goruntulerde-yer-alan-hayvan-anadolu-parsi-965445.html",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/anadolu-parsi-sivas-ta-goruntulendi-dkmp-den-aciklama-geldi-2561926",
     "Evrensel: https://www.evrensel.net/haber/6012490/dkmp-anadolu-parsi-gorulen-bolgede-inceleme-baslatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   ]
+  },
+  {
+   "id": "9cf4c50be0",
+   "post_id": "529346797199852_1489605463279161",
+   "title": "İstanbul'da ağaç devrildi: 3 kişi yaralandı",
+   "at": "2026-12-04T10:59:32.810228+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Beşiktaş ilçesinde, Vişnezade Mahallesi'nde bir ağaç devrildi ve olayda 3 kişi yaralandı.\n\n— Olay, Beşiktaş'ın Vişnezade Mahallesi'nde yaşandı.\n— Devrilen ağaç nedeniyle toplam 3 kişi yaralandı.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/besiktasta-agac-devrildi-3-yarali-43401357",
+    "CNN Türk: https://www.cnnturk.com/turkiye/istanbul-besiktasta-agac-devrildi-3-yarali-3501710",
+    "Habertürk: https://www.haberturk.com/gundem/son-dakika-besiktas-ta-agac-devrildi-4-yarali-3932352",
+    "Sözcü: https://www.sozcu.com.tr/istanbul-da-agac-devrildi-3-kisi-yaralandi-p386733",
+    "Evrensel: https://www.evrensel.net/haber/6012487/besiktas-ta-agac-devrildi-3-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/gundem/besiktasta-agac-devrildi-3-yarali-43401357"
    ]
   }
  ],
