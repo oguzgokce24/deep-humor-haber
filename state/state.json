@@ -12563,6 +12563,51 @@
     "ötesi"
    ],
    "at": "2026-12-04T00:04:18.103931+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "3",
+    "akçaa",
+    "asliy",
+    "hakim",
+    "hukuk",
+    "küçük",
+    "mahke",
+    "tuzlu"
+   ],
+   "tok": [
+    "akçaa",
+    "antal",
+    "asliy",
+    "birec",
+    "ceza",
+    "edirn",
+    "hakim",
+    "hukuk",
+    "küçük",
+    "muğla",
+    "sulh",
+    "söke",
+    "tuzlu",
+    "çeşme"
+   ],
+   "at": "2026-12-04T00:16:51.863421+00:00"
+  },
+  {
+   "fp": [
+    "hukuk",
+    "mahke",
+    "sulh"
+   ],
+   "tok": [
+    "aralı",
+    "bozüy",
+    "hukuk",
+    "karam",
+    "sulh"
+   ],
+   "at": "2026-12-04T00:16:56.518074+00:00"
   }
  ],
  "posted": [
@@ -15395,19 +15440,9 @@
   "a389e13abc": 1,
   "523454172e": 1,
   "cac58b9771": 1,
-  "80552dcb08": 2,
-  "b3fe958aa1": 2
+  "e58b0a52a1": 1
  },
  "fail_log": [
-  "2026-12-03T22:14 Uçan domuzun 50'nci yılı: Pink Floyd'dan duyulmamış bir 'Dog -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 Siyaset Bilimci Cangül Örnek: Siyaset kişiler ve seçim üzeri -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
-  "2026-12-03T22:39 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
   "2026-12-03T22:39 İş Teftişi’nin çözülmesi: Emeğin korunmasından rehberliğe dö -> ValueError: yanıt okunamadı",
   "2026-12-03T22:42 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
   "2026-12-03T22:42 Sinemalarda 7 yeni film vizyonda: İki gişe rekortmeni perded -> ValueError: yanıt okunamadı",
@@ -15438,7 +15473,16 @@
   "2026-12-04T00:04 T.C. KARAMAN 1. SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-04T00:04 T.C. BİRECİK 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-04T00:04 T.C. BİRECİK 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-04T00:04 T.C. BİRECİK 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
+  "2026-12-04T00:04 T.C. BİRECİK 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 T.C. BİRECİK 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 T.C. BİRECİK 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 T.C. BİRECİK 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 T.C. KARAMAN 1. SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 T.C. KARAMAN 1. SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 T.C. KARAMAN 1. SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 İDSO, “Carmina Burana”yı seslendirecek -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 İDSO, “Carmina Burana”yı seslendirecek -> ValueError: yanıt okunamadı",
+  "2026-12-04T00:17 İDSO, “Carmina Burana”yı seslendirecek -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
