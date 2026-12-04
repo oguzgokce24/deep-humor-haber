@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "barış",
-    "görün",
-    "kalla",
-    "maale",
-    "rusya",
-    "savaş",
-    "temsi",
-    "ufukt",
-    "ukray",
-    "yükse"
-   ],
-   "tok": [
-    "abu",
-    "agit",
-    "arap",
-    "arası",
-    "barış",
-    "başke",
-    "belir",
-    "birle",
-    "dabi",
-    "daki",
-    "dış",
-    "emirl",
-    "gerek",
-    "görün",
-    "gün",
-    "güven",
-    "ilişk",
-    "isviç",
-    "kaja",
-    "kalla",
-    "kenti",
-    "lugan",
-    "maale",
-    "müzak",
-    "nin",
-    "nın",
-    "olabi",
-    "polit",
-    "rağme",
-    "rusya",
-    "savaş",
-    "savun",
-    "sivil",
-    "sürdü",
-    "taraf",
-    "temsi",
-    "topla",
-    "ufukt",
-    "ukray",
-    "uygun",
-    "yapıl",
-    "yerle",
-    "yetki",
-    "yükse",
-    "yürüt",
-    "zemin",
-    "öldüğ",
-    "öncek",
-    "önces"
-   ],
-   "at": "2026-12-03T11:12:39.803330+00:00"
-  },
-  {
-   "fp": [
     "başka",
     "esp",
     "genel",
@@ -12312,20 +12246,67 @@
     "şirke"
    ],
    "at": "2026-12-04T23:01:53.818608+00:00"
+  },
+  {
+   "fp": [
+    "10",
+    "derec",
+    "emek",
+    "geldi",
+    "koçla",
+    "tekir",
+    "verdi",
+    "yetiş",
+    "yıl",
+    "şampi"
+   ],
+   "tok": [
+    "aldı",
+    "birin",
+    "derec",
+    "emek",
+    "emekl",
+    "festi",
+    "franc",
+    "fuarı",
+    "geldi",
+    "gençl",
+    "hayra",
+    "hayva",
+    "ikinc",
+    "işe",
+    "karae",
+    "karşı",
+    "kateg",
+    "koç",
+    "koçla",
+    "küçük",
+    "malka",
+    "merin",
+    "ndaki",
+    "nde",
+    "okan",
+    "seçil",
+    "tarım",
+    "tekir",
+    "verdi",
+    "yakla",
+    "yapan",
+    "yarış",
+    "yavuz",
+    "yaşın",
+    "yetiş",
+    "yönel",
+    "yıl",
+    "yıldı",
+    "çağır",
+    "üçünc",
+    "şampi"
+   ],
+   "at": "2026-12-04T23:14:30.154010+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "eeab6b7442",
-   "post_id": "529346797199852_1488228700083504",
-   "title": "Enflasyondan kaçarken fonda kaybettiler: \"Sorunlusu bizzat hükümet\"",
-   "at": "2026-12-03T03:40:57.999003+00:00",
-   "yazim": "claude",
-   "metin": "Enflasyondan kaçmak için fonlara yatırdıkları paraya ulaşamayan yüz binlerce yurttaş mağdur oldu.\n\n— Ev ve araba hayaliyle yıllarca biriktirdikleri parayı fonlara yatırmışlardı.\n— Haklarını aramak isteyen fon yatırımcılarının hesapları kapatılıyor.\n— Mağdurlar, Tera Yatırım'ın iktidarla kurduğu ilişkilerin güvenlerini artırdığını anlatıyor.\n\nFon mağdurları: “Vurgundan hükümet sorumludur.”",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/enflasyondan-kacarken-fonda-kaybettiler-sorunlusu-bizzat-hukumet-749843"
-   ]
-  },
   {
    "id": "6fc3d6175e",
    "post_id": "529346797199852_1488236983416009",
@@ -14916,6 +14897,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/fonda-256-milyon-lira-kaybetmis-akpli-zeybekci-bu-isin-pesini-birakmayacak/?utm_source=rss&utm_medium=rss&utm_campaign=fonda-256-milyon-lira-kaybetmis-akpli-zeybekci-bu-isin-pesini-birakmayacak"
    ]
+  },
+  {
+   "id": "9a577adaca",
+   "post_id": "529346797199852_1490227546550286",
+   "title": "10 yıl emek verdi derecesi geldi: Tekirdağ’ın şampiyon koçlarını yetiştirdi!",
+   "at": "2026-12-04T23:14:30.154010+00:00",
+   "yazim": "claude",
+   "metin": "Tekirdağ Hayrabolu'da hayvan yetiştiricisi Okan Yavuz, küçükbaş hayvan yarışmalarında derece aldı.\n\n— Yavuz, Karaevli Tarım Fuarı'ndaki Merinos yarışmasında ikinci ve üçüncü oldu.\n— Malkara Küçükbaş Hayvan Festivali'nde France koç kategorisinde birinci seçildi.\n— Yaklaşık 10 yıldır hayvancılık yapan Yavuz, gençleri de bu işe yönelmeye çağırdı.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/10-yil-emek-verdi-derecesi-geldi-tekirdagin-sampiyon-koclarini-2088134"
+   ]
   }
  ],
  "fails": {
@@ -15173,8 +15165,6 @@
   "e684c1d9ad": 1
  },
  "fail_log": [
-  "2026-12-04T19:06 RAMS Park’ta gol düellosu: Galatasaray, Çaykur Rizespor’u 3  -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-04T19:32 Eskiden 200 kilo satılırdı şimdi 10 kilo bile gitmiyor: Ne e -> ValueError: yanıt okunamadı",
   "2026-12-04T19:44 Derince’de metro güzergahındaki kaldırım çöktü: EMEP ve TMMO -> ValueError: yanıt okunamadı",
   "2026-12-04T21:15 YENİ Partili Emir: ‘Tutukluluğun cezalandırma aracı olarak k -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-04T21:27 Sefa Mehmetoğlu yazdı: Dine ve siyasete ilgisizlik -> ValueError: yanıt okunamadı",
@@ -15212,7 +15202,9 @@
   "2026-12-04T22:36 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
   "2026-12-04T22:49 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
   "2026-12-04T22:49 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
-  "2026-12-04T22:49 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı"
+  "2026-12-04T22:49 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
+  "2026-12-04T23:14 10 yıl emek verdi derecesi geldi: Tekirdağ’ın şampiyon koçla -> ValueError: yanıt okunamadı",
+  "2026-12-04T23:14 10 yıl emek verdi derecesi geldi: Tekirdağ’ın şampiyon koçla -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
