@@ -2,101 +2,6 @@
  "seen": [
   {
    "fp": [
-    "24",
-    "başvu",
-    "bin",
-    "büyüy",
-    "istis",
-    "skand",
-    "vatik",
-    "yapıl",
-    "yılda"
-   ],
-   "tok": [
-    "aralı",
-    "arttı",
-    "artır",
-    "baskı",
-    "bağım",
-    "başvu",
-    "belir",
-    "bildi",
-    "bin",
-    "birim",
-    "boyut",
-    "büyüy",
-    "cinse",
-    "dikka",
-    "dini",
-    "ekono",
-    "geçen",
-    "grubu",
-    "gördü",
-    "göre",
-    "gözle",
-    "hazır",
-    "hukuk",
-    "ilişk",
-    "ise",
-    "istis",
-    "itaat",
-    "kabul",
-    "kaldı",
-    "karşı",
-    "katol",
-    "katı",
-    "kendi",
-    "kilis",
-    "komis",
-    "konud",
-    "korum",
-    "korun",
-    "küçük",
-    "leo",
-    "manev",
-    "mağdu",
-    "merle",
-    "misil",
-    "ndeki",
-    "papa",
-    "papal",
-    "psiko",
-    "rahib",
-    "rahip",
-    "rapor",
-    "riski",
-    "sayfa",
-    "sekre",
-    "serdi",
-    "skand",
-    "sorum",
-    "tanım",
-    "tarik",
-    "tizia",
-    "toplu",
-    "ulaşı",
-    "vakal",
-    "vatik",
-    "yakla",
-    "yalnı",
-    "yapıl",
-    "yaşan",
-    "yeter",
-    "yönet",
-    "yüküm",
-    "yıl",
-    "yılda",
-    "çalış",
-    "ölçüd",
-    "öneml",
-    "önüne",
-    "üstle",
-    "şikay"
-   ],
-   "at": "2026-12-04T06:37:31.053481+00:00"
-  },
-  {
-   "fp": [
     "demiş",
     "duruy",
     "fırtı",
@@ -12252,21 +12157,59 @@
     "şöyle"
    ],
    "at": "2026-12-05T18:33:16.198648+00:00"
+  },
+  {
+   "fp": [
+    "anthr",
+    "ettik",
+    "güven",
+    "inter",
+    "kript",
+    "opena",
+    "tespi"
+   ],
+   "tok": [
+    "acil",
+    "anthr",
+    "belir",
+    "bildi",
+    "buldu",
+    "bulgu",
+    "bulun",
+    "dan",
+    "duyur",
+    "ederk",
+    "ederl",
+    "ettik",
+    "güven",
+    "halk",
+    "henüz",
+    "inter",
+    "kamuo",
+    "konus",
+    "kript",
+    "krito",
+    "model",
+    "oluşt",
+    "opena",
+    "sağla",
+    "siste",
+    "söz",
+    "tehdi",
+    "tespi",
+    "test",
+    "yapay",
+    "yayım",
+    "zafiy",
+    "zayıf",
+    "zeka",
+    "şifre",
+    "şirke"
+   ],
+   "at": "2026-12-05T18:45:55.644400+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "5a41eaae38",
-   "post_id": "529346797199852_1489111306661910",
-   "title": "Nvidia CEO’su Huang'a Senato'da sorgu: \"Şirketin karmaşık ve geniş tedarik zinciri, çip kaçakçılığına zemin hazırladı\"",
-   "at": "2026-12-03T23:25:29.956353+00:00",
-   "yazim": "claude",
-   "metin": "Nvidia CEO'su Jensen Huang, ABD Senatosu'ndaki sorguda Nvidia çiplerinin Çin'e kaçırıldığına inandığını söyledi.\n\nHuang, tedarik zincirindeki sızıntılara dikkat çekerek “Ne yazık ki, çiplerimizin bulunduğu bilgisayarların kaçak yollarla taşındığına inanıyorum” dedi.\n\n— Huang, şirketin ihracat kısıtlamalarını bilerek ihlal ettiği suçlamasını reddetti.\n— Komitede hem Cumhuriyetçi hem Demokrat senatörler sert sorular sordu.\n— Singapur merkezli Megaspeed şirketi, milyarlarca dolarlık Nvidia çipinin Çin'e yasa dışı yollarla ulaştırıldığı şüphesiyle soruşturuluyor.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/dunya/cip-kacakciligindan-evlilik-disi-iliskiye-nvidia-ceosu-jensen-huang-sessizligini-bozdu-3501527",
-    "Evrensel: https://www.evrensel.net/haber/6012422/nvidia-ceo-su-huang-a-senato-da-sorgu-sirketin-karmasik-ve-genis-tedarik-zinciri-cip-kacakciligina-zemin-hazirladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "1e23e95a6e",
    "post_id": "529346797199852_1489118853327822",
@@ -14787,6 +14730,18 @@
     "Habertürk: https://www.haberturk.com/magazin/irem-derici-taburcu-oldu-3932643",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/entube-edildigi-iddia-edilmisti-irem-derici-taburcu-oldu-uzun-suredir-o-kadar-linc-ve-nefrete-maruz-kalmisim-ki-2562299"
    ]
+  },
+  {
+   "id": "97eae019bc",
+   "post_id": "529346797199852_1491196006453440",
+   "title": "Anthropic ve OpenAI'dan internet güvenliği açıklaması: Kriptografik sistemlerde zafiyetler tespit ettik",
+   "at": "2026-12-05T18:45:55.644400+00:00",
+   "yazim": "claude",
+   "metin": "Anthropic ve OpenAI, henüz yayımlanmamış yapay zeka modellerini test ederken internetin güvenliğini sağlayan şifreleme sistemlerinde açıklar bulduklarını duyurdu.\n\nŞirketler, bulunan bu açıkların halk için acil bir tehdit oluşturmadığını belirtti.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ve-openai-internetin-kriptografik-guvenliginde-zayifliklar-tespit-ettiklerini-bildirdi/4149124",
+    "BirGün: https://www.birgun.net/haber/anthropic-ve-openai-dan-internet-guvenligi-aciklamasi-kriptografik-sistemlerde-zafiyetler-tespit-ettik-750341"
+   ]
   }
  ],
  "fails": {
@@ -15056,12 +15011,10 @@
   "0015efeb4f": 2,
   "33db06998c": 1,
   "3a161ce521": 1,
-  "de9c63d1ae": 1
+  "de9c63d1ae": 1,
+  "2ab207b6f6": 1
  },
  "fail_log": [
-  "2026-12-05T07:59 Işıl Öykü Dinç davası: Jet tahliyeden 1,5 yıl sonra gelen be -> ValueError: cümle yarım kalmış: 'Anne Özlem Dinç, savcının bera'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-05T09:02 Savaş Buldan cinayetinde yeni gelişme: Adalet Bakanlığı'na b -> ValueError: cümle yarım kalmış: 'Buldan, paylaşımında şunları yazdı'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-05T09:02 Savaş Buldan cinayetinde yeni gelişme: Adalet Bakanlığı'na b -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-05T09:02 Savaş Buldan cinayetinde yeni gelişme: Adalet Bakanlığı'na b -> ValueError: yanıt okunamadı",
   "2026-12-05T09:28 Savaş Buldan cinayetinde yeni gelişme: Adalet Bakanlığı'na b -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-05T09:40 2’nci Palandöken Ekonomi Forumu Erzurum’da başladı: Erdoğan’ -> ValueError: yanıt okunamadı",
@@ -15098,7 +15051,10 @@
   "2026-12-05T17:55 Gönül Dağı dizisinin son bölümünde ne oldu? Gönül Dağı dizis -> ValueError: yanıt okunamadı",
   "2026-12-05T17:55 Tarım bakanlığı: Beş peynir markasından eritme tuzu çıktı -> ValueError: cümle yarım kalmış: 'TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-05T18:07 Ticaret Sicil Gazetesi'ne ‘fon vurgunu’ ayarı: Üye hesabıyla -> ValueError: cümle yarım kalmış: 'niz?” diye soran YENİ Parti Grup Başkanv'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-05T18:33 Entübe edildiği iddia edilmişti… İrem Derici taburcu oldu: ‘ -> ValueError: cümle yarım kalmış: 'imi hatırlamak en büyük ilaç oldu bana…”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-05T18:33 Entübe edildiği iddia edilmişti… İrem Derici taburcu oldu: ‘ -> ValueError: cümle yarım kalmış: 'imi hatırlamak en büyük ilaç oldu bana…”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-05T18:46 YENİ Partili Kaya: \"Fon skandalının gerçeklerini anlatacağız -> ValueError: yanıt okunamadı",
+  "2026-12-05T18:46 YENİ Partili Kaya: \"Fon skandalının gerçeklerini anlatacağız -> ValueError: yanıt okunamadı",
+  "2026-12-05T18:46 YENİ Partili Kaya: \"Fon skandalının gerçeklerini anlatacağız -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
