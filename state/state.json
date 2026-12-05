@@ -2,78 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1416",
-    "509",
-    "başla",
-    "başvu",
-    "bursl",
-    "dışın",
-    "gönde",
-    "meb",
-    "yurt",
-    "öğren"
-   ],
-   "tok": [
-    "adayl",
-    "alaca",
-    "ales",
-    "alma",
-    "almal",
-    "aralı",
-    "arand",
-    "ayrıl",
-    "açtı",
-    "başla",
-    "başvu",
-    "belir",
-    "bursl",
-    "dokto",
-    "duyur",
-    "dışın",
-    "eğiti",
-    "gerek",
-    "geçme",
-    "gönde",
-    "görec",
-    "hizme",
-    "isten",
-    "kamu",
-    "kapsa",
-    "karşı",
-    "konte",
-    "kurum",
-    "lisan",
-    "meb",
-    "mecbu",
-    "mezun",
-    "milli",
-    "not",
-    "olmak",
-    "olmas",
-    "ortal",
-    "progr",
-    "puan",
-    "rebus",
-    "resmî",
-    "siste",
-    "sınır",
-    "ten",
-    "yapab",
-    "yaş",
-    "yaşın",
-    "yurt",
-    "yükse",
-    "yılı",
-    "yılın",
-    "öğren",
-    "üze",
-    "üzeri",
-    "şartı"
-   ],
-   "at": "2026-12-03T14:35:37.724021+00:00"
-  },
-  {
-   "fp": [
     "alına",
     "görev",
     "hegse",
@@ -12415,21 +12343,55 @@
     "çıkar"
    ],
    "at": "2026-12-05T02:25:08.517632+00:00"
+  },
+  {
+   "fp": [
+    "19",
+    "bölüm",
+    "habaş",
+    "ihmal",
+    "işçin",
+    "ruhsa",
+    "zinci",
+    "çıktı",
+    "öldüğ"
+   ],
+   "tok": [
+    "beled",
+    "bilgi",
+    "bölüm",
+    "büyük",
+    "deki",
+    "demir",
+    "doğru",
+    "fabri",
+    "facia",
+    "gsm",
+    "gün",
+    "habaş",
+    "ihmal",
+    "ilişk",
+    "izmir",
+    "işçin",
+    "nda",
+    "ndaki",
+    "olmad",
+    "ortay",
+    "patla",
+    "ruhsa",
+    "yaşam",
+    "yaşan",
+    "yitir",
+    "yüzün",
+    "zinci",
+    "çelik",
+    "çıktı",
+    "öldüğ"
+   ],
+   "at": "2026-12-05T02:37:45.356100+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "641ef43dc8",
-   "post_id": "529346797199852_1488378836735157",
-   "title": "Sekiz teknoloji şirketinden çağrı: Kuantuma dayanıklı şifrelemeye geçiş hızlandırılsın",
-   "at": "2026-12-03T07:22:32.319398+00:00",
-   "yazim": "claude",
-   "metin": "Sekiz teknoloji şirketi, kuantum bilgisayarlara karşı dayanıklı şifrelemeye bir an önce geçilmesi çağrısına destek verdi.\n\n— ABD'nin Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) bu yeni standartları Ağustos 2024'te yayımlamıştı. Şirketler, standartların internet genelinde yaygınlaşması için kurumlara ve hükümetlere destek olacaklarını söyledi.\n\n— Yeterince güçlü kuantum bilgisayarları, bugün güvenli bağlantılarda kullanılan bazı yöntemleri kırabilecek. Şifreli veriler şimdiden ele geçirilip saklanabildiği için risk bugünden başlıyor.\n\n— ABD Ulusal Güvenlik Ajansı (NSA), 2 Aralık'ta önde gelen yapay zekâ şirketlerinin kullanımdaki bazı şifreleme sistemlerinin güvenliğini etkileyen bulguları hükümetle paylaştığını duyurdu. Bulguların hangi sistemleri etkilediği açıklanmadı.\n\n— Aynı gün NSA, Beyaz Saray Ulusal Siber Direktörlük Ofisi ve Siber Güvenlik ve Altyapı Güvenliği Ajansı'nın ortak açıklamasında, yapay zekâdaki bu gelişmelerin mevcut şifreleme sistemleri için şu an acil ve yaygın bir tehdit oluşturmadığı belirtildi.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/bilim-teknoloji/abdde-sifreleme-sistemlerinde-kuantum-sonrasi-kriptografiye-gecisi-hizlandirma-cagrisi-yapildi/4146133",
-    "Serbestiyet: https://serbestiyet.com/haberler/bilim-teknoloji/sekiz-teknoloji-sirketinden-cagri-kuantuma-dayanikli-sifrelemeye-gecis-hizlandirilsin-254891/"
-   ]
-  },
   {
    "id": "cb616f3d6b",
    "post_id": "529346797199852_1488389583400749",
@@ -15001,6 +14963,17 @@
    "metin": "Cezaevlerindeki doluluk oranı yüzde 145'e çıkarak yeni bir rekor kırdı.\n\n— Türkiye'deki 402 cezaevinin kapasitesi 304 bin 304 kişi.\n\n— 1 Aralık 2026'da cezaevlerinde kalan kişi sayısı 442 bin 327'ye ulaştı. Kapasite sorunu uzun süredir gündemde.",
    "sources": [
     "BirGün: https://www.birgun.net/haber/tika-basa-adalet-cezaevlerinde-yuzde-145-lik-doluluk-750185"
+   ]
+  },
+  {
+   "id": "57850684b0",
+   "post_id": "529346797199852_1490367069869667",
+   "title": "HABAŞ'ta ihmal zinciri: 19 işçinin öldüğü bölüm ruhsatsız çıktı!",
+   "at": "2026-12-05T02:37:45.356100+00:00",
+   "yazim": "claude",
+   "metin": "İzmir'deki HABAŞ Demir Çelik Fabrikası'nda 19 işçinin öldüğü faciada, patlamanın yaşandığı çelikhane bölümünün GSM ruhsatı olmadığı ortaya çıktı.\n\n— İzmir Büyükşehir Belediyesi bu bilgiyi doğruladı.\n— Faciaya ilişkin başka ihmaller de gün yüzüne çıktı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/habas-ta-ihmal-zinciri-19-iscinin-oldugu-bolum-ruhsatsiz-cikti-750174"
    ]
   }
  ],
