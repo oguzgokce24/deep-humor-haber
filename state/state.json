@@ -2,40 +2,6 @@
  "seen": [
   {
    "fp": [
-    "boğul",
-    "süreç",
-    "çeliş"
-   ],
-   "tok": [
-    "ahmet",
-    "avuka",
-    "açıkç",
-    "bağım",
-    "beled",
-    "birgü",
-    "boğul",
-    "cezas",
-    "değer",
-    "durum",
-    "eseny",
-    "göste",
-    "hapis",
-    "hukuk",
-    "iktid",
-    "ise",
-    "istin",
-    "kızı",
-    "onand",
-    "seraf",
-    "süreç",
-    "veril",
-    "çeliş",
-    "özer"
-   ],
-   "at": "2026-12-04T04:04:39.972146+00:00"
-  },
-  {
-   "fp": [
     "1",
     "125",
     "150",
@@ -12284,21 +12250,81 @@
     "şirke"
    ],
    "at": "2026-12-05T16:01:30.245849+00:00"
+  },
+  {
+   "fp": [
+    "000",
+    "3",
+    "cep",
+    "denil",
+    "fiyat",
+    "gördü",
+    "kalka",
+    "koruy",
+    "kışın",
+    "yakıy",
+    "ıhlam"
+   ],
+   "tok": [
+    "ahmet",
+    "aktar",
+    "algın",
+    "artıy",
+    "aylar",
+    "açtı",
+    "bin",
+    "biraz",
+    "bitki",
+    "büyük",
+    "cep",
+    "denil",
+    "diğer",
+    "ettiğ",
+    "fark",
+    "fiyat",
+    "fuat",
+    "geçen",
+    "grip",
+    "gördü",
+    "göre",
+    "görül",
+    "ilaç",
+    "kalka",
+    "keşkü",
+    "kilos",
+    "kimya",
+    "koruy",
+    "kış",
+    "kışın",
+    "lirad",
+    "liray",
+    "nezle",
+    "pahal",
+    "sezon",
+    "soğuk",
+    "talep",
+    "terci",
+    "tutar",
+    "vatan",
+    "yakıc",
+    "yakıy",
+    "yaşar",
+    "yerin",
+    "yine",
+    "yok",
+    "yolun",
+    "yıla",
+    "çıktı",
+    "öksür",
+    "ürünl",
+    "ürünü",
+    "ıhlam",
+    "şanlı"
+   ],
+   "at": "2026-12-05T16:14:01.640075+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "6a061a1721",
-   "post_id": "529346797199852_1489011210005253",
-   "title": "Marmaray'da intihar: Açıklama geldi",
-   "at": "2026-12-03T20:45:32.686615+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da Marmaray'ın Tersane istasyonunda bir kişinin intihar ettiği bildirildi, seferler aksadı.\n\n— Olay nedeniyle seferler bir süre tek hat üzerinden yapıldı ve yolcular gecikmelerle karşılaştı.\n\n— Marmaray, yolcuların alternatif ulaşım seçeneklerini değerlendirmesini istedi. Ardından trenlerin çift hatta geri döndüğü açıklandı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/marmaray-da-intihar-aciklama-geldi-2561779",
-    "Karar: https://www.karar.com/guncel-haberler/marmarayda-bir-intihar-daha-1-2087911"
-   ]
-  },
   {
    "id": "384796b4f1",
    "post_id": "529346797199852_1489019353337772",
@@ -14827,6 +14853,17 @@
     "Anadolu Ajansı: https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-insanligin-yok-olacagi-uyarisinda-bulundu/4149030",
     "Karar: https://www.karar.com/teknoloji-haberleri/anthropic-yatirimcisindan-korkutan-yapay-zeka-uyarisi-insanlik-2088300"
    ]
+  },
+  {
+   "id": "7331685d10",
+   "post_id": "529346797199852_1491059846467056",
+   "title": "Kışın koruyucu kalkanı deniliyor ama fiyatı cep yakıyor: Ihlamur 3.000 TL’yi gördü!",
+   "at": "2026-12-05T16:14:01.640075+00:00",
+   "yazim": "claude",
+   "metin": "Şanlıurfa'da ıhlamurun kilosu 2 bin 500 liradan 3 bin liraya çıktı.\n\n— Kış aylarında nezle, grip ve öksürük için bitkisel ürünlere talep artıyor.\n\n— Aktar Ahmet Yaşar'a göre ıhlamur, diğer bitkilere göre biraz daha pahalı. Yine de geçen yıla göre fiyatta çok büyük bir fark yok.\n\n— Vatandaş Fuat Keşküş, soğuk algınlıklarında kimyasal ilaç yerine bitkisel ürünü tercih ettiğini söyledi.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/kisin-koruyucu-kalkani-deniliyor-ama-fiyati-cep-yakiyor-ihlamur-3-000-2088301"
+   ]
   }
  ],
  "fails": {
@@ -15099,7 +15136,6 @@
  "fail_log": [
   "2026-12-05T06:26 Ahmet Hakan: İlle de Erdoğan'ın 'Ciddiye almayın kardeşim bu -> ValueError: yanıt okunamadı",
   "2026-12-05T06:26 Ahmet Hakan: İlle de Erdoğan'ın 'Ciddiye almayın kardeşim bu -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:26 Ahmet Hakan: İlle de Erdoğan'ın 'Ciddiye almayın kardeşim bu -> ValueError: yanıt okunamadı",
   "2026-12-05T06:26 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
   "2026-12-05T06:26 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
   "2026-12-05T06:26 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
@@ -15136,7 +15172,8 @@
   "2026-12-05T14:57 Avrupa'ya gidecek Türkler için yeni dönem: Pasaportta '36 sa -> ValueError: metin çok kısa, bağlam yok",
   "2026-12-05T15:36 1972'de kar fırtınasına siper için yapıldı: Sivas bozkırında -> ValueError: yanıt okunamadı",
   "2026-12-05T15:36 1972'de kar fırtınasına siper için yapıldı: Sivas bozkırında -> ValueError: yanıt okunamadı",
-  "2026-12-05T15:36 1972'de kar fırtınasına siper için yapıldı: Sivas bozkırında -> ValueError: yanıt okunamadı"
+  "2026-12-05T15:36 1972'de kar fırtınasına siper için yapıldı: Sivas bozkırında -> ValueError: yanıt okunamadı",
+  "2026-12-05T16:14 Kışın koruyucu kalkanı deniliyor ama fiyatı cep yakıyor: Ihl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
