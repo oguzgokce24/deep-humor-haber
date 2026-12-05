@@ -2,105 +2,6 @@
  "seen": [
   {
    "fp": [
-    "5",
-    "aştı",
-    "derin",
-    "katın",
-    "maden",
-    "oranı",
-    "ortal",
-    "sömür",
-    "ölüm"
-   ],
-   "tok": [
-    "aştı",
-    "bırak",
-    "derin",
-    "devri",
-    "değer",
-    "göre",
-    "güven",
-    "isig",
-    "işçil",
-    "kamun",
-    "katın",
-    "kayna",
-    "maden",
-    "oranı",
-    "ortal",
-    "ruhsa",
-    "rödov",
-    "sendi",
-    "sömür",
-    "terk",
-    "veril",
-    "yaşam",
-    "yeral",
-    "yitir",
-    "yılda",
-    "ölüm",
-    "şirke"
-   ],
-   "at": "2026-12-04T03:22:25.699656+00:00"
-  },
-  {
-   "fp": [
-    "artır",
-    "büyüy",
-    "den",
-    "hamle",
-    "harit",
-    "karşı",
-    "modi",
-    "sayıs",
-    "seçim",
-    "sokak",
-    "vekil",
-    "yenid",
-    "çizil",
-    "öfkey"
-   ],
-   "tok": [
-    "ardın",
-    "artır",
-    "azın",
-    "bölge",
-    "büyüy",
-    "den",
-    "düzen",
-    "hamle",
-    "harit",
-    "hindi",
-    "iktid",
-    "kadın",
-    "karşı",
-    "kotas",
-    "kütük",
-    "kılıf",
-    "mille",
-    "modi",
-    "muhal",
-    "sayıs",
-    "seçim",
-    "seçme",
-    "silme",
-    "sokak",
-    "sunul",
-    "toplu",
-    "uzatm",
-    "vekil",
-    "yenid",
-    "yönet",
-    "yüzde",
-    "çalış",
-    "çizil",
-    "öfkey",
-    "şekil"
-   ],
-   "at": "2026-12-04T03:22:35.744050+00:00"
-  },
-  {
-   "fp": [
     "bahar",
     "bölge",
     "deniz",
@@ -12370,22 +12271,44 @@
     "örnek"
    ],
    "at": "2026-12-05T15:10:30.236882+00:00"
+  },
+  {
+   "fp": [
+    "naz",
+    "rabia",
+    "vatan"
+   ],
+   "tok": [
+    "adale",
+    "akın",
+    "açıld",
+    "açılm",
+    "baba",
+    "babas",
+    "başmü",
+    "dan",
+    "dosya",
+    "görev",
+    "gürle",
+    "hsk",
+    "ifade",
+    "ilgil",
+    "ilişk",
+    "naz",
+    "rabia",
+    "saat",
+    "talim",
+    "vatan",
+    "verdi",
+    "yaşın",
+    "yenid",
+    "ölümü",
+    "şaban"
+   ],
+   "at": "2026-12-05T15:23:08.991372+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "696b7c8923",
-   "post_id": "529346797199852_1488977926675248",
-   "title": "Deprem olmuştu: Çorum İskilip'te eğitime bir gün ara verildi",
-   "at": "2026-12-03T19:54:34.630910+00:00",
-   "yazim": "claude",
-   "metin": "Çorum Valisi Mehmet Mut, İskilip'teki okullar için:\n\n“İskilip ilçemizde köyler dahil bir gün okullarımızı tatil ediyoruz.”\n\n— Çorum'un İskilip ilçesinde deprem olmuştu ve eğitime bir gün ara verildi.\n— Karar, ilçedeki köyler dahil tüm okulları kapsıyor.",
-   "sources": [
-    "Milliyet: https://www.milliyet.com.tr/gundem/corum-valisi-mehmet-mut-duyurdu-depremin-oldugu-corum-iskilipte-egitime-bir-gun-ara-7713815",
-    "BirGün: https://www.birgun.net/haber/deprem-olmustu-corum-iskilip-te-egitime-bir-gun-ara-verildi-750008",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/corum-valisi-mehmet-mut-duyurdu-depremin-oldugu-corum-iskilipte-egitime-bir-gun-ara-7713815"
-   ]
-  },
   {
    "id": "63ebe79971",
    "post_id": "529346797199852_1488987276674313",
@@ -14914,6 +14837,18 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/yeni-parti-mersin-il-baskanligi-acildi-basarir-korku-imparatorlugunu-hep-beraber-yikacagiz-2562249",
     "ANKA: https://ankahaber.net/haber/yeni-parti-mersin-il-baskanligi-acildi-ali-mahir-basarir-korku-imparatorlugunu-hep-beraber-yikacagiz-14a256ad"
+   ]
+  },
+  {
+   "id": "f5242644fe",
+   "post_id": "529346797199852_1491005669805807",
+   "title": "Rabia Naz dosyası yeniden açıldı: Baba Şaban Vatan’dan açıklama",
+   "at": "2026-12-05T15:23:08.991372+00:00",
+   "yazim": "claude",
+   "metin": "Adalet Bakanı Akın Gürlek'in talimatıyla Rabia Naz soruşturmasına HSK Başmüfettişi görevlendirildi.\n\n— Soruşturma, 2018'de 11 yaşında hayatını kaybeden Rabia Naz'ın ölümüne ilişkin dosyayla ilgili.\n— Dosya yeniden açılmıştı. Rabia Naz'ın babası altı saat ifade verdiğini açıkladı.",
+   "sources": [
+    "Medyascope: https://medyascope.tv/2026/12/05/rabia-naz-vatan-sorusturmasi-hsk-basmufettisi-gorevlendirildi/",
+    "BirGün: https://www.birgun.net/haber/rabia-naz-dosyasi-yeniden-acildi-baba-saban-vatandan-aciklama-750318"
    ]
   }
  ],
