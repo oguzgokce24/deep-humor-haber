@@ -2,76 +2,6 @@
  "seen": [
   {
    "fp": [
-    "11",
-    "açıkl",
-    "biri",
-    "hatay",
-    "hortu",
-    "karay",
-    "oluşt",
-    "peş",
-    "peşe",
-    "ulaşt"
-   ],
-   "tok": [
-    "adeta",
-    "ardın",
-    "açark",
-    "bahçe",
-    "balık",
-    "başla",
-    "biri",
-    "birle",
-    "cep",
-    "deniz",
-    "ekmek",
-    "etkil",
-    "gökyü",
-    "görün",
-    "hatay",
-    "havay",
-    "hortu",
-    "ilçes",
-    "karay",
-    "korku",
-    "kuvve",
-    "mahal",
-    "masa",
-    "nde",
-    "neden",
-    "oluşt",
-    "paniğ",
-    "peş",
-    "peşe",
-    "rüzga",
-    "saatl",
-    "sabah",
-    "sahil",
-    "saman",
-    "sanda",
-    "savru",
-    "sağan",
-    "sele",
-    "sundu",
-    "telef",
-    "tezga",
-    "ulaşa",
-    "ulaşt",
-    "uzunb",
-    "uçurd",
-    "vatan",
-    "verdi",
-    "yağış",
-    "yol",
-    "zarar",
-    "çatıs",
-    "çevre",
-    "öğret"
-   ],
-   "at": "2026-12-03T15:00:52.277862+00:00"
-  },
-  {
-   "fp": [
     "15",
     "3",
     "depla",
@@ -12389,20 +12319,65 @@
     "üyeli"
    ],
    "at": "2026-12-05T02:50:25.668420+00:00"
+  },
+  {
+   "fp": [
+    "200",
+    "acıkl",
+    "bankn",
+    "büyük",
+    "hikây",
+    "nin",
+    "pul"
+   ],
+   "tok": [
+    "acıkl",
+    "adett",
+    "almak",
+    "alım",
+    "alına",
+    "aynı",
+    "bankn",
+    "bedel",
+    "bin",
+    "bugün",
+    "büyük",
+    "den",
+    "dolaş",
+    "enfla",
+    "fazla",
+    "gerek",
+    "gücün",
+    "hikây",
+    "itiba",
+    "içind",
+    "kasım",
+    "kupür",
+    "kısmı",
+    "lik",
+    "liral",
+    "liray",
+    "mal",
+    "nin",
+    "ocak",
+    "payı",
+    "pul",
+    "sepet",
+    "tedav",
+    "tek",
+    "topla",
+    "tutar",
+    "ulaşt",
+    "yani",
+    "yitir",
+    "yükse",
+    "yüzde",
+    "yüzün"
+   ],
+   "at": "2026-12-05T03:03:34.174083+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7f63e573e7",
-   "post_id": "529346797199852_1488398853399822",
-   "title": "Emekli maaşlarına 15 Ocak ayarı: Prim günü ve yaş kriteri masada, 65 yaş üstüne ek destek geliyor",
-   "at": "2026-12-03T07:48:11.932770+00:00",
-   "yazim": "claude",
-   "metin": "Emekli maaşlarına yapılacak refah payında 15 Ocak'tan itibaren uygulama bekleniyor; prim gün sayısı ve yaş kriteri üzerinde çalışılıyor.\n\nCumhurbaşkanı Yardımcısı Cevdet Yılmaz, prim gün sayısı ve yaş kriterlerini dikkate alan farklı alternatifler üzerinde çalışıldığını kaydetti.\n\n— Düzenlemenin, geçmiş yıllarda olduğu gibi emekli maaşlarına fark ödemesi olarak yansıtılması bekleniyor.\n— 65 yaş üstü ve ileri yaştaki emekliler için ayrı bir gelir desteği modeli gündemde.\n— Teknik çalışma ilgili makamlara sunulduktan sonra Hazine ve Maliye Bakanı ile bir görüşme yapılacak.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/emekli-maaslarina-15-ocak-ayari-prim-gunu-ve-yas-kriteri-masada-65-2087756"
-   ]
-  },
   {
    "id": "55fdede09f",
    "post_id": "529346797199852_1488406666732374",
@@ -14971,6 +14946,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/mehmet-ucum-parlamenter-sistemi-hedef-aldi-karsi-devrimi-devrim-diye-yutturma-pesinde-750181"
    ]
+  },
+  {
+   "id": "d4b0ead75f",
+   "post_id": "529346797199852_1490387533200954",
+   "title": "200 TL'nin acıklı hikâyesi: En büyük banknot pul oldu",
+   "at": "2026-12-05T03:03:34.174083+00:00",
+   "yazim": "claude",
+   "metin": "Ocak 2009'da tek bir 200 liralık banknotla alınabilen sepet, Kasım 2026'da 5 bin 632 liraya yükseldi.\n\nAynı sepeti bugün almak için 28'den fazla 200 liralık banknot gerekiyor.\n\n— Dolaşımdaki banknotların toplam tutarı içinde 200 liralık kupürün payı yüzde 90,49'a ulaştı.\n\n— Yani Türkiye'nin en büyük banknotu, enflasyon yüzünden alım gücünün büyük kısmını yitirdi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/200-tl-nin-acikli-hikayesi-en-buyuk-banknot-pul-oldu-750171"
+   ]
   }
  ],
  "fails": {
@@ -15227,16 +15213,11 @@
   "4bcd04a4db": 1,
   "e684c1d9ad": 1,
   "c4b02cb936": 1,
-  "9a66df6d8e": 2
+  "9a66df6d8e": 2,
+  "1381ce7d20": 1,
+  "1635edc023": 1
  },
  "fail_log": [
-  "2026-12-04T22:23 Sefa Mehmetoğlu yazdı: Dine ve siyasete ilgisizlik -> ValueError: yanıt okunamadı",
-  "2026-12-04T22:23 Sefa Mehmetoğlu yazdı: Dine ve siyasete ilgisizlik -> ValueError: yanıt okunamadı",
-  "2026-12-04T22:23 Sefa Mehmetoğlu yazdı: Dine ve siyasete ilgisizlik -> ValueError: yanıt okunamadı",
-  "2026-12-04T22:23 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
-  "2026-12-04T22:23 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
-  "2026-12-04T22:23 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
-  "2026-12-04T22:36 MasterChef eleme adayı kim oldu? 4 Aralık 2026 MasterChef'te -> ValueError: yanıt okunamadı",
   "2026-12-04T22:36 MasterChef eleme adayı kim oldu? 4 Aralık 2026 MasterChef'te -> ValueError: yanıt okunamadı",
   "2026-12-04T22:36 MasterChef eleme adayı kim oldu? 4 Aralık 2026 MasterChef'te -> ValueError: yanıt okunamadı",
   "2026-12-04T22:36 1 kilosu için 150.000 çiçek dikiyor: Emet’te 1 tonluk üretim -> ValueError: yanıt okunamadı",
@@ -15269,7 +15250,14 @@
   "2026-12-05T01:59 24 saat mesai, yetersiz personel: Yaşam kurtaran tüketiliyor -> ValueError: yanıt okunamadı",
   "2026-12-05T01:59 24 saat mesai, yetersiz personel: Yaşam kurtaran tüketiliyor -> ValueError: yanıt okunamadı",
   "2026-12-05T01:59 24 saat mesai, yetersiz personel: Yaşam kurtaran tüketiliyor -> ValueError: yanıt okunamadı",
-  "2026-12-05T02:50 Mehmet Uçum parlamenter sistemi hedef aldı: Karşı devrimi 'd -> ValueError: yanıt okunamadı"
+  "2026-12-05T02:50 Mehmet Uçum parlamenter sistemi hedef aldı: Karşı devrimi 'd -> ValueError: yanıt okunamadı",
+  "2026-12-05T03:03 Sermayeyi tırmandıran enerji: EÜAŞ eridi, şirketler semirdi -> ValueError: yanıt okunamadı",
+  "2026-12-05T03:03 Sermayeyi tırmandıran enerji: EÜAŞ eridi, şirketler semirdi -> ValueError: yanıt okunamadı",
+  "2026-12-05T03:03 Sermayeyi tırmandıran enerji: EÜAŞ eridi, şirketler semirdi -> ValueError: yanıt okunamadı",
+  "2026-12-05T03:03 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-05T03:03 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-05T03:03 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-05T03:03 200 TL'nin acıklı hikâyesi: En büyük banknot pul oldu -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
