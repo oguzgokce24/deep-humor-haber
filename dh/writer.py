@@ -146,7 +146,7 @@ def _article_text(url: str, limit: int = 3500) -> str:
                          r"ilgili haberler|diğer haberler|bunlar da ilginizi|okumaya devam|sonraki haber|"
                          r"app store'dan indir|abone olun|haberin devamı için", t) and out:
                 break
-            if len(t) > 40 and not re.search(r"(?i)çerez|cookie|abone ol|tüm hakları|kvkk", t):
+            if len(t) > 40 and not re.search(r"(?i)çerez|cookie|abone ol|tüm hakları|kvkk|bizi takip edin", t):
                 out.append(t)
         return "\n".join(out)[:limit]
     except Exception:

@@ -112,6 +112,32 @@ def parse_feed(xml_bytes: bytes, src: dict) -> list[Item]:
     return out
 
 
+def parse_anka(html_text: str, src: dict) -> list[Item]:
+    """ANKA Haber Ajansı'nın RSS'i yok: ana sayfadaki gömülü haber verisinden (Next.js) başlık, özet, görsel, tarih."""
+    import json as _json
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', html_text)
+    s = "".join(_json.loads(c) for c in chunks)
+    starts = list(re.finditer(r'\{"id":"[0-9a-f\-]+"', s))
+    out, seen = [], set()
+    for a, b in zip(starts, starts[1:] + [None]):
+        obj = s[a.start(): b.start() if b else a.start() + 5000]
+
+        def g(k):
+            m = re.search(r'"%s":("(?:[^"\\]|\\.)*")' % k, obj)
+            return _json.loads(m.group(1)) if m else None
+        slug, title = g("slug"), g("title")
+        if not slug or not title or slug in seen or g("contentType") not in (None, "news"):
+            continue
+        seen.add(slug)
+        top = (g("topHeader") or "").strip()
+        full = f"{top} {title}" if top and not title.startswith(top) else title
+        out.append(Item(src["name"], src["group"], bool(src.get("anchor")), clean_html(full),
+                        f"https://ankahaber.net/haber/{slug}", clean_html(g("summary") or "")[:600],
+                        g("imageUrl"), _parse_date(g("publishedAt") or ""),
+                        independent=bool(src.get("independent")), verify_only=bool(src.get("verify_only"))))
+    return out
+
+
 def fetch_all(sources: list[dict], max_age_hours: float, log=print, exclude_url: list[str] | None = None) -> list[Item]:
     now = datetime.now(timezone.utc)
     items: list[Item] = []
@@ -119,9 +145,12 @@ def fetch_all(sources: list[dict], max_age_hours: float, log=print, exclude_url:
         try:
             r = requests.get(s["url"], headers={"User-Agent": UA}, timeout=20)
             r.raise_for_status()
-            try:
+            if s.get("type") == "anka":
+                got = parse_anka(r.text, s)
+            else:
+              try:
                 got = parse_feed(r.content, s)
-            except ET.ParseError:
+              except ET.ParseError:
                 # Kaçışsız & ve kontrol karakterlerini düzeltip yeniden dene
                 txt = r.content.decode(r.encoding or "utf-8", errors="replace")
                 txt = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)", "&amp;", txt)
