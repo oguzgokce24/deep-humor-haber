@@ -2,62 +2,6 @@
  "seen": [
   {
    "fp": [
-    "eseny",
-    "isabe",
-    "kavga",
-    "kurşu",
-    "otomo",
-    "silah",
-    "yerin"
-   ],
-   "tok": [
-    "arası",
-    "ateş",
-    "açtığ",
-    "başla",
-    "bilin",
-    "birbi",
-    "cadde",
-    "camın",
-    "dönüş",
-    "ekipl",
-    "esen",
-    "eseny",
-    "halin",
-    "henüz",
-    "isabe",
-    "işyer",
-    "kavga",
-    "kaçan",
-    "kurşu",
-    "mahal",
-    "nde",
-    "neden",
-    "olay",
-    "olayd",
-    "olmad",
-    "ortas",
-    "osman",
-    "otomo",
-    "park",
-    "saat",
-    "silah",
-    "sokak",
-    "sıral",
-    "taraf",
-    "tartı",
-    "vurdu",
-    "yaşan",
-    "yerin",
-    "çalış",
-    "çatış",
-    "çıkan",
-    "ölen"
-   ],
-   "at": "2026-12-03T22:01:34.271566+00:00"
-  },
-  {
-   "fp": [
     "50",
     "dan",
     "dogs",
@@ -12506,23 +12450,57 @@
     "üreti"
    ],
    "at": "2026-12-05T09:53:09.512331+00:00"
+  },
+  {
+   "fp": [
+    "akp",
+    "başka",
+    "davay",
+    "demiş",
+    "fon",
+    "genel",
+    "hazır",
+    "mağdu",
+    "nihat",
+    "yardı",
+    "zeybe"
+   ],
+   "tok": [
+    "ailes",
+    "akp",
+    "başla",
+    "belir",
+    "bırak",
+    "davay",
+    "demiş",
+    "fon",
+    "fonun",
+    "genel",
+    "geri",
+    "hazır",
+    "hukuk",
+    "işin",
+    "kayıp",
+    "liran",
+    "mağdu",
+    "mücad",
+    "nihat",
+    "nin",
+    "ortak",
+    "peşin",
+    "portf",
+    "tera",
+    "tp2",
+    "yalnı",
+    "yardı",
+    "zeybe",
+    "ödend",
+    "şirke"
+   ],
+   "at": "2026-12-05T10:05:57.997640+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b07930610f",
-   "post_id": "529346797199852_1488720930034281",
-   "title": "MEB duyurdu: 1416 Bursları için başvurular başladı",
-   "at": "2026-12-03T14:35:37.724021+00:00",
-   "yazim": "claude",
-   "metin": "MEB, 1416 Bursları için yurt dışında lisansüstü eğitim başvurularını açtı. Adaylar başvurularını 22 Aralık'a kadar REBUS sistemi üzerinden yapabilecek.\n\n— 2026 yılında 509 öğrenci resmî burslu olarak yurt dışında lisansüstü eğitim görecek.\n— Kontenjanların 103'ü 25 kamu kurumuna, 406'sı yükseköğretim kurumlarına ayrıldı.\n— Mezunlar, mecburi hizmet karşılığında burslu eğitim alacak.\n— Adaylardan ALES'te en az 75 puan almaları ve lisans not ortalamasının 4 üzerinden en az 2,50 ya da 100 üzerinden 65 olması isteniyor.\n— Yüksek lisans için 30, doktora için 33 yaşını geçmemiş olmak gerekiyor.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/mebin-2026-yili-1416-burslari-kapsaminda-509-ogrenci-yurt-disina-gonderilecek/4146821",
-    "TRT Haber: https://www.trthaber.com/haber/egitim/meb-509-ogrenciyi-yurt-disina-gonderecek-965354.html",
-    "Habertürk: https://www.haberturk.com/gundem/meb-basvurulari-basladi-509-ogrenci-yurt-disina-gonderilecek-haberler-3932163",
-    "Karar: https://www.karar.com/guncel-haberler/meb-duyurdu-1416-burslari-icin-basvurular-basladi-2087848"
-   ]
-  },
   {
    "id": "14d05c8113",
    "post_id": "529346797199852_1488731666699874",
@@ -15037,6 +15015,17 @@
     "CNN Türk: https://www.cnnturk.com/video/turkiye/cumhurbaskani-erdogandan-ekonomi-mesaji-turkiye-icin-hangi-hedefi-acikladi-3502057",
     "Sabah: https://www.sabah.com.tr/gundem/2026/12/05/son-dakika-baskan-erdogan-ulkemizi-kuresel-ekonominin-guclu-aktorlerinden-biri-haline-getirmek-icin-calisiyoruz",
     "Habertürk: https://www.haberturk.com/ekonomi/cumhurbaskani-erdogan-ulkemizi-kuresel-ekonominin-guclu-aktorlerinden-biri-haline-getirmek-icin-3932553"
+   ]
+  },
+  {
+   "id": "928736ba58",
+   "post_id": "529346797199852_1490705393169168",
+   "title": "\"Fon mağduruyum\" demişti: AKP Genel Başkan Yardımcısı Nihat Zeybekci davaya hazırlanıyor",
+   "at": "2026-12-05T10:05:57.997640+00:00",
+   "yazim": "claude",
+   "metin": "Genel Başkan Yardımcısı Nihat Zeybekci'nin ailesinin ortak olduğu dört şirket, Tera Portföy'ün TP2 fonunda 260 milyon lira kaybetti.\n\n“Şirketlerimiz bu işin peşini bırakmaz.”\n\n— Zeybekci, bu kayıptan yalnızca 4 milyon liranın geri ödendiğini söyledi.\n— Şirketler hukuki mücadele başlatacak.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/fon-magduruyum-demisti-akp-genel-baskan-yardimcisi-nihat-zeybekci-davaya-hazirlaniyor-750250"
    ]
   }
  ],
