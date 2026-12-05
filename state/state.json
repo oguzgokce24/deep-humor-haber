@@ -2,51 +2,6 @@
  "seen": [
   {
    "fp": [
-    "11",
-    "alınd",
-    "gözal",
-    "kişi",
-    "sarıg",
-    "soruş"
-   ],
-   "tok": [
-    "ailes",
-    "aklam",
-    "alman",
-    "alınd",
-    "arand",
-    "başla",
-    "bildi",
-    "erzin",
-    "geliş",
-    "gerçe",
-    "insan",
-    "kara",
-    "konus",
-    "mille",
-    "musta",
-    "odakl",
-    "olma",
-    "para",
-    "redde",
-    "rüşve",
-    "sarıg",
-    "suçla",
-    "söyle",
-    "söz",
-    "trans",
-    "veril",
-    "yaşan",
-    "yönel",
-    "çıkar",
-    "örgüt",
-    "üye",
-    "şikay"
-   ],
-   "at": "2026-12-04T05:46:45.644956+00:00"
-  },
-  {
-   "fp": [
     "alınd",
     "bilin",
     "elden",
@@ -12272,21 +12227,62 @@
     "öğren"
    ],
    "at": "2026-12-05T17:42:15.607909+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "bakan",
+    "eritm",
+    "marka",
+    "peyni",
+    "tarım",
+    "tuzu",
+    "çıktı"
+   ],
+   "tok": [
+    "appea",
+    "aralı",
+    "bilgi",
+    "bilin",
+    "buldu",
+    "bulun",
+    "denet",
+    "diken",
+    "düşük",
+    "ekled",
+    "eklen",
+    "eritm",
+    "first",
+    "fosfa",
+    "günce",
+    "kamuo",
+    "kulla",
+    "linka",
+    "liste",
+    "marka",
+    "oranı",
+    "orman",
+    "payla",
+    "peyni",
+    "post",
+    "site",
+    "sitra",
+    "takli",
+    "tarih",
+    "tarım",
+    "tağşi",
+    "the",
+    "tuzla",
+    "tuzu",
+    "var",
+    "yasak",
+    "yağ",
+    "çıktı"
+   ],
+   "at": "2026-12-05T17:55:07.577194+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "acceb5ce39",
-   "post_id": "529346797199852_1489076599998714",
-   "title": "SPK’den Metro Menkul Değerler kararı: Faaliyetleri 2 yıl durduruldu",
-   "at": "2026-12-03T22:26:41.068472+00:00",
-   "yazim": "claude",
-   "metin": "Sermaye Piyasası Kurulu (SPK), Metro Menkul Değerler AŞ'nin faaliyetlerini 2 yıl süreyle durdurdu.\n\nKarar, şirketin kendi talebi üzerine 4 Aralık 2026 saat 00.01 itibarıyla geçerli. Şirket bu süre boyunca faaliyet gösteremeyecek.\n\n— Aynı kararda pay piyasasındaki işlemler nedeniyle 3 kişi ve 1 şirkete 6 ay süreyle işlem yasağı getirildi.\n— Yasaklar, Hidropar (HKTM) ve Egeplast (EPLAS) paylarıyla ilgili işlemleri kapsıyor.\n— Halk GYO'nun sermayesi 2 milyar 160 milyon liralık bedelsiz artışla 6 milyar liraya çıkacak.\n— İş Bankası 380 milyon liralık, Enerjisa 80 milyon liralık borçlanma aracı ihracı yapabilecek.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/spk-den-metro-menkul-degerler-karari-faaliyetleri-2-yil-durduruldu-2561840",
-    "Karar: https://www.karar.com/ekonomi-haberleri/spk-metro-menkul-degerlerin-faaliyetlerini-2-yil-sureyle-durdurma-2087921"
-   ]
-  },
   {
    "id": "9eddde6a4a",
    "post_id": "529346797199852_1489088036664237",
@@ -14806,6 +14802,17 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/kiziltepede-motosiklet-bisiklete-carpti-1-olu-4880212",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/motosikletle-bisiklet-carpisti-73-yasindaki-bisikletli-oldu-motosiklet-surucusu-agir-yarali-7714971"
    ]
+  },
+  {
+   "id": "f7036357fa",
+   "post_id": "529346797199852_1491149503124757",
+   "title": "Tarım bakanlığı: Beş peynir markasından eritme tuzu çıktı",
+   "at": "2026-12-05T17:55:07.577194+00:00",
+   "yazim": "claude",
+   "metin": "Tarım ve Orman Bakanlığı, 10 peynir markasını taklit ve tağşiş listesine ekledi.\n\n— Beş markanın peynirinde eritme tuzu bulundu. Eritme tuzu olarak bilinen fosfat ve sitrat tuzlarının kullanımı yasak.\n\n— Listeye bir de yağ oranı düşük olduğu için eklenen peynirler var.\n\n— Liste 4 Aralık 2026 tarihinde güncellendi. Bakanlık, denetimlerde bulduğu bu bilgileri kamuoyuyla paylaşabiliyor.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/tarim-bakanligi-bes-peynir-markasindan-eritme-tuzu-cikti/?utm_source=rss&utm_medium=rss&utm_campaign=tarim-bakanligi-bes-peynir-markasindan-eritme-tuzu-cikti"
+   ]
   }
  ],
  "fails": {
@@ -15073,16 +15080,11 @@
   "611cfb6289": 1,
   "9e29a69aa0": 2,
   "0015efeb4f": 2,
-  "33db06998c": 1
+  "33db06998c": 1,
+  "3a161ce521": 1,
+  "de9c63d1ae": 1
  },
  "fail_log": [
-  "2026-12-05T06:26 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:26 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:26 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:26 Mahmut Aydoğmuş: İmamoğlu meselesi bugün diploma tartışmasın -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:26 Mahmut Aydoğmuş: İmamoğlu meselesi bugün diploma tartışmasın -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:26 Mahmut Aydoğmuş: İmamoğlu meselesi bugün diploma tartışmasın -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:30 Recep Uçar: Galatasaray arkada ciddi boşluklar veriyor -> ValueError: yanıt okunamadı",
   "2026-12-05T06:30 Recep Uçar: Galatasaray arkada ciddi boşluklar veriyor -> ValueError: yanıt okunamadı",
   "2026-12-05T06:30 Recep Uçar: Galatasaray arkada ciddi boşluklar veriyor -> ValueError: yanıt okunamadı",
   "2026-12-05T07:59 Işıl Öykü Dinç davası: Jet tahliyeden 1,5 yıl sonra gelen be -> ValueError: cümle yarım kalmış: 'Anne Özlem Dinç, savcının bera'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15115,7 +15117,14 @@
   "2026-12-05T15:36 1972'de kar fırtınasına siper için yapıldı: Sivas bozkırında -> ValueError: yanıt okunamadı",
   "2026-12-05T16:14 Kışın koruyucu kalkanı deniliyor ama fiyatı cep yakıyor: Ihl -> ValueError: yanıt okunamadı",
   "2026-12-05T17:04 Yeni yıla 1 ay kala satışlar başladı: Hindi fiyatları %50 za -> ValueError: cümle yarım kalmış: '— Dişi hindi'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-05T17:17 İngiltere'ye botla geçmeye çalışırken ölen kız çocuğunun Tür -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-12-05T17:17 İngiltere'ye botla geçmeye çalışırken ölen kız çocuğunun Tür -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-05T17:55 Armağan Çağlayan’dan yıllar sonra gelen Recep İvedik itirafı -> ValueError: yanıt okunamadı",
+  "2026-12-05T17:55 Armağan Çağlayan’dan yıllar sonra gelen Recep İvedik itirafı -> ValueError: yanıt okunamadı",
+  "2026-12-05T17:55 Armağan Çağlayan’dan yıllar sonra gelen Recep İvedik itirafı -> ValueError: yanıt okunamadı",
+  "2026-12-05T17:55 Gönül Dağı dizisinin son bölümünde ne oldu? Gönül Dağı dizis -> ValueError: yanıt okunamadı",
+  "2026-12-05T17:55 Gönül Dağı dizisinin son bölümünde ne oldu? Gönül Dağı dizis -> ValueError: yanıt okunamadı",
+  "2026-12-05T17:55 Gönül Dağı dizisinin son bölümünde ne oldu? Gönül Dağı dizis -> ValueError: yanıt okunamadı",
+  "2026-12-05T17:55 Tarım bakanlığı: Beş peynir markasından eritme tuzu çıktı -> ValueError: cümle yarım kalmış: 'TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
