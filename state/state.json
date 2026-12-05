@@ -2,57 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "elazı",
-    "otomo"
-   ],
-   "tok": [
-    "alama",
-    "alınd",
-    "atmas",
-    "attı",
-    "başla",
-    "bingö",
-    "cenaz",
-    "devle",
-    "devri",
-    "direk",
-    "elazı",
-    "gelen",
-    "giden",
-    "hasta",
-    "ilgil",
-    "ilçes",
-    "incel",
-    "kaldı",
-    "kara",
-    "karak",
-    "kazas",
-    "kazay",
-    "kontr",
-    "kulun",
-    "köyü",
-    "meyda",
-    "morga",
-    "nde",
-    "otomo",
-    "otops",
-    "sonuc",
-    "sürüc",
-    "takla",
-    "tedav",
-    "trafi",
-    "viraj",
-    "yakın",
-    "yaşan",
-    "yolun",
-    "yönün",
-    "ölenl"
-   ],
-   "at": "2026-12-04T07:15:32.798256+00:00"
-  },
-  {
-   "fp": [
     "cumhu",
     "dan",
     "erdoğ",
@@ -12203,20 +12152,65 @@
     "çıktı"
    ],
    "at": "2026-12-05T19:11:41.518034+00:00"
+  },
+  {
+   "fp": [
+    "den",
+    "gül",
+    "haber",
+    "istan",
+    "kar",
+    "okul",
+    "okull",
+    "olaca",
+    "tatil",
+    "vali"
+   ],
+   "tok": [
+    "aksam",
+    "alarm",
+    "alınm",
+    "artır",
+    "başla",
+    "bekle",
+    "bile",
+    "davut",
+    "den",
+    "düşün",
+    "edilm",
+    "etkil",
+    "etkis",
+    "geces",
+    "geleb",
+    "göre",
+    "gül",
+    "günde",
+    "haber",
+    "ihtim",
+    "itiba",
+    "kar",
+    "kentt",
+    "okul",
+    "okull",
+    "olaca",
+    "olduğ",
+    "olmad",
+    "oluyo",
+    "pazar",
+    "sabah",
+    "santi",
+    "sebep",
+    "tatil",
+    "trafi",
+    "vali",
+    "valis",
+    "yağma",
+    "yağış"
+   ],
+   "at": "2026-12-05T19:24:25.553881+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7662220ba9",
-   "post_id": "529346797199852_1489133826659658",
-   "title": "Yapay zekanın patronundan korkutan itiraf: Kontrolden çıkabilir",
-   "at": "2026-12-04T00:04:18.103931+00:00",
-   "yazim": "claude",
-   "metin": "OpenAI CEO'su Sam Altman, süper yapay zekaya sınır konulması çağrısı yaptı:\n\n“Süper zekanın insanlara kıyasla ne kadar akıllı olabileceğine sınırlar koymamız gerekiyor.”\n\n— Altman, güvenlik önlemlerine duyulan güven arttıkça bu sınırların zamanla yükseltilebileceğini söyledi.\n— Altman, insan kavrayışının çok ötesine geçen sistemlerin kontrolden çıkabileceği konusunda uyardı.\n— OpenAI Başkanı Greg Brockman ise güvenlik, siber güvenlik ve uyum konularında ortak standartlara ihtiyaç olduğunu savundu.",
-   "sources": [
-    "Karar: https://www.karar.com/teknoloji-haberleri/yapay-zeka-kontrolden-cikar-mi-yapay-zeka-insani-gececek-mi-yapay-2087913"
-   ]
-  },
   {
    "id": "d00cef8ea8",
    "post_id": "529346797199852_1489146813325026",
@@ -14739,6 +14733,21 @@
     "Hürriyet: https://www.hurriyet.com.tr/gundem/dalamanda-silahli-saldiri-bbp-ilce-baskani-ile-1-kisi-yaralandi-43403054",
     "ANKA: https://ankahaber.net/haber/bbp-dalaman-ilce-baskani-cetin-kubilay-ve-tarik-gezen-bir-kavgada-silahla-yaralandi-3c47976c",
     "BirGün: https://www.birgun.net/haber/bbp-dalaman-ilce-baskani-cetin-kubilay-ve-tarik-gezen-kavgada-silahla-yaralandi-750339"
+   ]
+  },
+  {
+   "id": "c5b0a30c96",
+   "post_id": "529346797199852_1491224253117282",
+   "title": "İstanbul'da okullar için kar tatili olacak mı? Vali Gül'den açıklama",
+   "at": "2026-12-05T19:24:25.553881+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul Valisi Davut Gül, kar tatili için:\n\n“Kar yağma ihtimali olduğunda tatili de düşüneceğiz.\n\nİstanbul'da 5 santim kar bile trafiğin aksamasına sebep oluyor.”\n\n— Vali Gül, şu an okullar için alınmış bir tatil kararı olmadığını söyledi.\n— Pazar gecesi başlaması beklenen kar yağışı, pazartesi sabahı etkisini artıracak.\n— Gül'e göre kar trafiği etkilerse tatil gündeme gelebilir.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/istanbulda-kar-alarmi-okullar-tatil-olacak-mi-vali-gulden-aciklama-7714989",
+    "CNN Türk: https://www.cnnturk.com/turkiye/istanbulda-kar-alarmi-okullar-tatil-olacak-mi-vali-gul-acikladi-3502203",
+    "NTV: https://www.ntv.com.tr/turkiye/galeri-istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-tatili-aciklamasi-1754033",
+    "Sözcü: https://www.sozcu.com.tr/istanbul-da-okullar-icin-kar-tatili-olacak-mi-vali-gul-den-aciklama-p386930",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/istanbulda-kar-alarmi-okullar-tatil-olacak-mi-vali-gulden-aciklama-7714989"
    ]
   }
  ],
