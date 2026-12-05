@@ -2,73 +2,6 @@
  "seen": [
   {
    "fp": [
-    "enerj",
-    "hızla",
-    "imzal",
-    "izin",
-    "proje",
-    "süreç",
-    "trump",
-    "yasay"
-   ],
-   "tok": [
-    "abd",
-    "ailey",
-    "altya",
-    "amaçl",
-    "ameri",
-    "açabi",
-    "açıla",
-    "daval",
-    "donal",
-    "düzen",
-    "düşür",
-    "ekono",
-    "elekt",
-    "enerj",
-    "feder",
-    "girdi",
-    "hızla",
-    "imzal",
-    "istih",
-    "izin",
-    "içişl",
-    "karşı",
-    "kişil",
-    "korum",
-    "kısal",
-    "maliy",
-    "mevzu",
-    "proje",
-    "savun",
-    "sağla",
-    "süre",
-    "süreç",
-    "sınır",
-    "tanın",
-    "tasar",
-    "temel",
-    "trump",
-    "tören",
-    "uygun",
-    "veri",
-    "yakla",
-    "yasa",
-    "yasan",
-    "yasas",
-    "yasay",
-    "yürür",
-    "yılda",
-    "zayıf",
-    "çevre",
-    "öngör",
-    "örgüt",
-    "üstle"
-   ],
-   "at": "2026-12-03T23:12:56.110542+00:00"
-  },
-  {
-   "fp": [
     "ceo",
     "huang",
     "kaçak",
@@ -12370,23 +12303,54 @@
     "yılın"
    ],
    "at": "2026-12-05T11:09:25.063953+00:00"
+  },
+  {
+   "fp": [
+    "10",
+    "13",
+    "gözal",
+    "ilde",
+    "istan",
+    "merke",
+    "opera",
+    "suç",
+    "örgüt"
+   ],
+   "tok": [
+    "adres",
+    "alına",
+    "alınd",
+    "arası",
+    "ayrı",
+    "bakır",
+    "bayra",
+    "başsa",
+    "büros",
+    "düzel",
+    "düzen",
+    "firar",
+    "güngö",
+    "karış",
+    "kurşu",
+    "olayı",
+    "suç",
+    "suçla",
+    "sürüy",
+    "var",
+    "yapıl",
+    "yönel",
+    "yürüt",
+    "zaman",
+    "zeyti",
+    "çalış",
+    "çocuk",
+    "örgüt",
+    "üsküd"
+   ],
+   "at": "2026-12-05T11:22:08.203783+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a5e9e95453",
-   "post_id": "529346797199852_1488784773361230",
-   "title": "Milli yüzücü Emre Sakçı’dan dünya şampiyonasında gümüş madalya",
-   "at": "2026-12-03T15:52:00.169545+00:00",
-   "yazim": "claude",
-   "metin": "Milli yüzücü Emre Sakçı, Çin'in başkenti Pekin'de düzenlenen Dünya Kısa Kulvar Yüzme Şampiyonası'nda erkekler 100 metre kurbağalamada gümüş madalya kazandı.\n\n— Sakçı, 55,78 saniyelik derecesiyle yarışı ikinci sırada tamamladı.\n\n— Kısa kulvar Avrupa şampiyonalarında daha önce 4 gümüş ve 1 bronz madalya kazanmıştı. Bu sonuçla dünya şampiyonalarındaki ikinci gümüş madalyasını aldı.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/spor/emre-sakci-dunya-ikincisi-3932174",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/milli-yuzucu-emre-sakci-dunya-ikincisi-2561707",
-    "Evrensel: https://www.evrensel.net/haber/6012379/milli-yuzucu-emre-sakci-dunya-ikincisi-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "Karar: https://www.karar.com/spor-haberleri/milli-yuzucu-emre-sakcidan-dunya-sampiyonasinda-gumus-madalya-2087877"
-   ]
-  },
   {
    "id": "87987ca949",
    "post_id": "529346797199852_1488797200026654",
@@ -14905,6 +14869,18 @@
     "Karar: https://www.karar.com/guncel-haberler/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-2088224",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-7714818"
    ]
+  },
+  {
+   "id": "1e0520cab8",
+   "post_id": "529346797199852_1490765946496446",
+   "title": "İstanbul merkezli 10 ilde suç örgütlerine operasyon: 13 gözaltı",
+   "at": "2026-12-05T11:22:08.203783+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul merkezli 10 ilde suç örgütlerine yönelik operasyonda 13 kişi gözaltına alındı.\n\nOperasyon 26 adreste eş zamanlı yapıldı ve gözaltına alınanlar arasında 4 çocuk var.\n\n— Zeytinburnu, Üsküdar, Bayrampaşa ve Güngören'de yapılan 12 ayrı kurşunlama olayına karışan 18 şüpheliyi yakalamak için operasyon düzenlendi.\n— Soruşturmayı Bakırköy Cumhuriyet Başsavcılığı Örgütlü Suçlar Soruşturma Bürosu yürütüyor.\n— Firari şüphelilerin yakalanması için çalışmalar sürüyor.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/istanbul-merkezli-10-ilde-suc-orgutlerine-operasyon-13-gozalti-2562191",
+    "BirGün: https://www.birgun.net/haber/istanbul-merkezli-10-ilde-suc-orgutlerine-operasyon-13-gozalti-750279"
+   ]
   }
  ],
  "fails": {
@@ -15170,12 +15146,9 @@
   "b3267659d1": 1,
   "7f649cc1ad": 1,
   "611cfb6289": 1,
-  "9e29a69aa0": 1
+  "9e29a69aa0": 2
  },
  "fail_log": [
-  "2026-12-05T06:19 Ahmet Hakan: İlle de Erdoğan'ın 'Ciddiye almayın kardeşim bu -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:19 Osman Sert: Herkes diplomanın İmamoğlu'nu aday yapmayacağını -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:19 Osman Sert: Herkes diplomanın İmamoğlu'nu aday yapmayacağını -> ValueError: yanıt okunamadı",
   "2026-12-05T06:19 Osman Sert: Herkes diplomanın İmamoğlu'nu aday yapmayacağını -> ValueError: yanıt okunamadı",
   "2026-12-05T06:19 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
   "2026-12-05T06:19 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
@@ -15212,7 +15185,10 @@
   "2026-12-05T11:09 Başakşehir - Fenerbahçe maçının VAR’ı belli oldu -> ValueError: yanıt okunamadı",
   "2026-12-05T11:09 Başakşehir - Fenerbahçe maçının VAR’ı belli oldu -> ValueError: yanıt okunamadı",
   "2026-12-05T11:09 Başakşehir - Fenerbahçe maçının VAR’ı belli oldu -> ValueError: yanıt okunamadı",
-  "2026-12-05T11:09 Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-05T11:09 Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-05T11:22 Başakşehir - Fenerbahçe maçının VAR’ı belli oldu -> ValueError: yanıt okunamadı",
+  "2026-12-05T11:22 Başakşehir - Fenerbahçe maçının VAR’ı belli oldu -> ValueError: yanıt okunamadı",
+  "2026-12-05T11:22 Başakşehir - Fenerbahçe maçının VAR’ı belli oldu -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
