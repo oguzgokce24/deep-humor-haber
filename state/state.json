@@ -12281,6 +12281,48 @@
     "ülken"
    ],
    "at": "2026-12-05T06:06:25.273685+00:00"
+  },
+  {
+   "fp": [
+    "aday",
+    "biliy",
+    "diplo",
+    "herke",
+    "imamo",
+    "osman",
+    "sert",
+    "yapma"
+   ],
+   "tok": [
+    "aday",
+    "appea",
+    "bekle",
+    "biliy",
+    "demes",
+    "diken",
+    "diplo",
+    "first",
+    "girme",
+    "herha",
+    "herke",
+    "iktid",
+    "imamo",
+    "kimse",
+    "linka",
+    "madem",
+    "osman",
+    "post",
+    "sert",
+    "seçim",
+    "site",
+    "sorun",
+    "the",
+    "var",
+    "yapma",
+    "yok",
+    "zaman"
+   ],
+   "at": "2026-12-05T06:22:31.058325+00:00"
   }
  ],
  "posted": [
@@ -15088,20 +15130,10 @@
   "fb459feb2b": 2,
   "4fb7879fde": 1,
   "a9b503e96e": 1,
-  "003c27cda7": 2,
-  "79c10a280b": 1,
-  "42041fdf84": 1
+  "79c10a280b": 2,
+  "42041fdf84": 2
  },
  "fail_log": [
-  "2026-12-05T03:29 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: yanıt okunamadı",
-  "2026-12-05T03:29 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-05T03:29 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-05T03:29 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
-  "2026-12-05T03:29 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
-  "2026-12-05T03:29 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
-  "2026-12-05T03:33 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-05T03:58 1 dönümden 750 kilo alınıyor: Türkiye’nin yeni gözdesi kilos -> ValueError: yanıt okunamadı",
-  "2026-12-05T03:58 1 dönümden 750 kilo alınıyor: Türkiye’nin yeni gözdesi kilos -> ValueError: yanıt okunamadı",
   "2026-12-05T03:58 1 dönümden 750 kilo alınıyor: Türkiye’nin yeni gözdesi kilos -> ValueError: yanıt okunamadı",
   "2026-12-05T03:58 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
   "2026-12-05T03:58 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
@@ -15132,7 +15164,16 @@
   "2026-12-05T06:19 Osman Sert: Herkes diplomanın İmamoğlu'nu aday yapmayacağını -> ValueError: yanıt okunamadı",
   "2026-12-05T06:19 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
   "2026-12-05T06:19 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:19 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı"
+  "2026-12-05T06:19 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Ahmet Hakan: İlle de Erdoğan'ın 'Ciddiye almayın kardeşim bu -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Ahmet Hakan: İlle de Erdoğan'ın 'Ciddiye almayın kardeşim bu -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Ahmet Hakan: İlle de Erdoğan'ın 'Ciddiye almayın kardeşim bu -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Osman Sert: Herkes diplomanın İmamoğlu'nu aday yapmayacağını -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Osman Sert: Herkes diplomanın İmamoğlu'nu aday yapmayacağını -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Osman Sert: Herkes diplomanın İmamoğlu'nu aday yapmayacağını -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:22 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
