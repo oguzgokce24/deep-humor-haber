@@ -130,9 +130,9 @@ spor_onemli:
 
 # X (Twitter) erken uyarı hesapları — X_BEARER_TOKEN gizli anahtarı gerekir.
 # Bu hesaplardan yalnızca olay/bilgi alınır; metin yeniden yazılır, fotoğrafları kullanılmaz.
-x_accounts:
-  - {username: "bpthaber", name: "BPT"}
-  - {username: "ajansmuhbir1923", name: "Muhbir"}
+# Kapatıldı (5 Aralık 2026): X kredisi bitti, haberlerin neredeyse hepsi zaten haber sitelerinden geliyordu.
+# Yeniden açmak için hesapları buraya ekle ve X kredisi yükle.
+x_accounts: []
 
 # Doğrulama kuralları
 verify:
