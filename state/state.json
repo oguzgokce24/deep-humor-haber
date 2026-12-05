@@ -12297,21 +12297,66 @@
     "öneml"
    ],
    "at": "2026-12-05T06:26:05.994787+00:00"
+  },
+  {
+   "fp": [
+    "2026",
+    "5",
+    "aralı",
+    "baraj",
+    "dolul",
+    "durum",
+    "iski",
+    "istan",
+    "kaç",
+    "oranl",
+    "yüzde"
+   ],
+   "tok": [
+    "ana",
+    "aralı",
+    "ardın",
+    "aynı",
+    "baraj",
+    "daki",
+    "darlı",
+    "diğer",
+    "dolul",
+    "durum",
+    "dönem",
+    "genel",
+    "geçen",
+    "göre",
+    "ihtiy",
+    "iski",
+    "iyi",
+    "karşı",
+    "kayde",
+    "kaç",
+    "kenti",
+    "nin",
+    "oran",
+    "oranl",
+    "oranı",
+    "ortal",
+    "resmi",
+    "seviy",
+    "sites",
+    "tablo",
+    "tarih",
+    "terko",
+    "veril",
+    "yayım",
+    "yağış",
+    "yüzde",
+    "yılın",
+    "çiziy",
+    "ömerl"
+   ],
+   "at": "2026-12-05T06:30:11.950289+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a9c6fc8b82",
-   "post_id": "529346797199852_1488537240052650",
-   "title": "Başak Gürkan cinayeti davasında karar duruşması yarın",
-   "at": "2026-12-03T11:00:03.026843+00:00",
-   "yazim": "claude",
-   "metin": "Ankara'nın Yenimahalle ilçesinde 5 yaşındaki çocuğunun gözü önünde öldürülen kadının davasında karar yarın açıklanacak.\n\n— Olay 9 Eylül 2025'te, boşanma protokolü görüşmesi sırasında yaşandı. İddianameye göre kadın, eşinin babası tarafından bıçakla öldürüldü.\n— Savcılık, babanın \"kadına karşı kasten öldürme\" suçundan ağırlaştırılmış müebbet hapsini istedi.\n— Savcılık, eşin beraatini ve tahliyesini talep etti. Bu talep kadınların tepkisine yol açtı.\n— Karar duruşması yarın Ankara 12'nci Ağır Ceza Mahkemesinde görülecek.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/spor/galatasaray-baskani-dursun-ozbek-filistin-davasiyla-ilgili-duruslarini-surdurmeye-kararli/4146537",
-    "Evrensel: https://www.evrensel.net/haber/6012341/basak-gurkan-cinayeti-davasinda-karar-durusmasi-yarin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "1f193da284",
    "post_id": "529346797199852_1488547206718320",
@@ -14843,6 +14888,17 @@
     "Evrensel: https://www.evrensel.net/haber/6012582/trump-tan-emperyalist-haydutluk-mesajlari-iran-a-girebiliriz-venezuela-yi-biz-yonetiyoruz-kuba-yakinda-ozgurlesecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
     "BirGün: https://www.birgun.net/haber/trump-tan-guc-gosterisi-iran-a-tehdit-venezuela-yi-biz-yonetiyoruz-cikisi-750200"
    ]
+  },
+  {
+   "id": "82c31ade7d",
+   "post_id": "529346797199852_1490537399852634",
+   "title": "İSKİ açıkladı: 5 Aralık 2026 İstanbul baraj doluluk oranları yüzde kaç oldu? Barajlarda son durum!",
+   "at": "2026-12-05T06:30:11.950289+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'daki on ana barajın ortalama doluluk oranı yüzde 72,5 oldu.\n\n— İSKİ'nin 5 Aralık 2026 tarihli verilerine göre kentin su ihtiyacını karşılayan barajlar bu seviyede.\n— Yağışların ardından kaydedilen bu oran, geçen yılın aynı dönemine göre daha iyi bir tablo çiziyor.\n— Ömerli, Darlık ve Terkos barajlarının oranları da İSKİ'nin resmi sitesinde yayımlandı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-5-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2562138"
+   ]
   }
  ],
  "fails": {
@@ -15104,12 +15160,10 @@
   "fb459feb2b": 2,
   "4fb7879fde": 1,
   "a9b503e96e": 1,
-  "b9e467e914": 1
+  "b9e467e914": 1,
+  "b3267659d1": 1
  },
  "fail_log": [
-  "2026-12-05T04:12 Başak Gürkan Arslan davasında çıkan karara kadınlar isyan et -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-05T04:37 Taliban kadın isimlerini yasakladı mı? -> ValueError: yanıt okunamadı",
-  "2026-12-05T05:03 Türkiye’nin kahve haritası çıktı: 27 binden fazla mekan var, -> ValueError: yanıt okunamadı",
   "2026-12-05T05:16 1 dönümden 750 kilo alınıyor: Türkiye’nin yeni gözdesi kilos -> ValueError: yanıt okunamadı",
   "2026-12-05T05:16 1 dönümden 750 kilo alınıyor: Türkiye’nin yeni gözdesi kilos -> ValueError: yanıt okunamadı",
   "2026-12-05T05:16 1 dönümden 750 kilo alınıyor: Türkiye’nin yeni gözdesi kilos -> ValueError: yanıt okunamadı",
@@ -15146,7 +15200,10 @@
   "2026-12-05T06:26 Çisil Sohodol: Gelişmeleri teknik bir güvenlik tartışması ol -> ValueError: yanıt okunamadı",
   "2026-12-05T06:26 Mahmut Aydoğmuş: İmamoğlu meselesi bugün diploma tartışmasın -> ValueError: yanıt okunamadı",
   "2026-12-05T06:26 Mahmut Aydoğmuş: İmamoğlu meselesi bugün diploma tartışmasın -> ValueError: yanıt okunamadı",
-  "2026-12-05T06:26 Mahmut Aydoğmuş: İmamoğlu meselesi bugün diploma tartışmasın -> ValueError: yanıt okunamadı"
+  "2026-12-05T06:26 Mahmut Aydoğmuş: İmamoğlu meselesi bugün diploma tartışmasın -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:30 Recep Uçar: Galatasaray arkada ciddi boşluklar veriyor -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:30 Recep Uçar: Galatasaray arkada ciddi boşluklar veriyor -> ValueError: yanıt okunamadı",
+  "2026-12-05T06:30 Recep Uçar: Galatasaray arkada ciddi boşluklar veriyor -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
