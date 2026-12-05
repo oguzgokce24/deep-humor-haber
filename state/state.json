@@ -12317,25 +12317,65 @@
     "şirke"
    ],
    "at": "2026-12-05T03:29:05.434269+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "7",
+    "birey",
+    "borç",
+    "dayan",
+    "dönüy",
+    "kredi",
+    "liray",
+    "trily",
+    "yaşam"
+   ],
+   "tok": [
+    "araşt",
+    "avm",
+    "aşark",
+    "aştı",
+    "birey",
+    "birin",
+    "borcu",
+    "borç",
+    "borçl",
+    "bulun",
+    "dayan",
+    "devre",
+    "dönüy",
+    "düzen",
+    "gelir",
+    "geçti",
+    "girer",
+    "giriy",
+    "göre",
+    "hanes",
+    "harca",
+    "ise",
+    "kartl",
+    "kartı",
+    "kişid",
+    "konda",
+    "kredi",
+    "kulla",
+    "lerde",
+    "liray",
+    "marke",
+    "takip",
+    "toplu",
+    "trily",
+    "var",
+    "yalnı",
+    "yaşam",
+    "yüzde",
+    "ünün"
+   ],
+   "at": "2026-12-05T03:32:59.905976+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a735ab705a",
-   "post_id": "529346797199852_1488414800064894",
-   "title": "Nepal’de sel felaketinde kaybolan 3 bin 915 kişi ölü ilan edildi",
-   "at": "2026-12-03T08:13:15.075303+00:00",
-   "yazim": "claude",
-   "metin": "Nepal'de ağustos ayındaki sel felaketinde kaybolan 3 bin 915 kişi resmen ölü ilan edildi.\n\n— Ülkedeki can kaybı beş binin üzerine çıktı.\n— Sel 26 Ağustos'ta Rasuwa bölgesinde, buzul ve kaya kütlesinin kopmasıyla oluştu. Buz ve kaya çığı bir nehrin akışını engelleyince biriken su taştı ve çok sayıda köprü yıkıldı.\n— Ölenler arasında 19 ülkeden gelen 623 yabancı uyruklu kişi de var.\n— Hükümet ekimde kuralı değiştirerek kayıp kişilerin ölü ilan edilmesi için gereken bekleme süresini 12 yıldan 45 güne indirdi.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/nepalde-agustostaki-sel-felaketinde-kaybolan-yaklasik-4-bin-kisi-resmen-olu-sayildi/4146229",
-    "TRT Haber: https://www.trthaber.com/haber/dunya/nepalde-agustostaki-sel-felaketinde-kaybolan-yaklasik-4-bin-kisi-resmen-olu-sayildi-965301.html",
-    "Milliyet: https://www.milliyet.com.tr/dunya/son-dakika-nepaldeki-selde-3-bin-915-kisi-kaybolmustu-ulkede-flas-gelisme-7713213",
-    "Evrensel: https://www.evrensel.net/haber/6012303/kayip-yaklasik-4-bin-kisi-resmen-olu-sayildi-nepal-deki-sel-felaketinde-hayatini-kaybedenlerin-sayisi-5-bin-379-a-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "Karar: https://www.karar.com/dunya-haberleri/nepalde-sel-felaketinde-kaybolan-3-bin-915-kisi-olu-ilan-edildi-2087753",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/dunya/son-dakika-nepaldeki-selde-3-bin-915-kisi-kaybolmustu-ulkede-flas-gelisme-7713213"
-   ]
-  },
   {
    "id": "94e291af32",
    "post_id": "529346797199852_1488423803397327",
@@ -14896,6 +14936,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/savas-plani-sizintisi-moskova-yi-ofkelendirdi-rusya-fransa-ve-ingiltere-ile-diyaloga-kapiyi-kapatti-750190"
    ]
+  },
+  {
+   "id": "ff43ae4e39",
+   "post_id": "529346797199852_1490408573198850",
+   "title": "Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya dayandı",
+   "at": "2026-12-05T03:32:59.905976+00:00",
+   "yazim": "claude",
+   "metin": "Türkiye'de bireysel kredi ve kredi kartı borçları 7,2 trilyon lirayı aştı.\n\n— Takipteki borçlar da 1 trilyon lirayı geçti.\n— Kartlar en çok market ve AVM harcamalarında kullanılıyor.\n— KONDA araştırmasına göre her 3 kişiden yalnızca birinin hanesine düzenli gelir giriyor.\n— Toplumun yüzde 44'ünün devreden kredi kartı borcu var.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/yasam-krediyle-donuyor-bireysel-borc-7-2-trilyon-liraya-dayandi-750170"
+   ]
   }
  ],
  "fails": {
@@ -15158,7 +15209,6 @@
  },
  "fail_log": [
   "2026-12-05T00:30 Torreira: Hayallerimi yaşadığım bir dönemden geçiyorum -> ValueError: yanıt okunamadı",
-  "2026-12-05T00:30 Torreira: Hayallerimi yaşadığım bir dönemden geçiyorum -> ValueError: yanıt okunamadı",
   "2026-12-05T00:43 Torreira: Hayallerimi yaşadığım bir dönemden geçiyorum -> ValueError: yanıt okunamadı",
   "2026-12-05T00:43 Torreira: Hayallerimi yaşadığım bir dönemden geçiyorum -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-05T01:08 2017-2023 arasında 4 bin tutuklu diploma aldı: Belçika’daki  -> ValueError: yanıt okunamadı",
@@ -15196,7 +15246,8 @@
   "2026-12-05T03:29 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-05T03:29 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
   "2026-12-05T03:29 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
-  "2026-12-05T03:29 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı"
+  "2026-12-05T03:29 Doğanın içinden: Minik canlılardan sıradışı keşiflere -> ValueError: yanıt okunamadı",
+  "2026-12-05T03:33 Yaşam krediyle dönüyor: Bireysel borç 7,2 trilyon liraya day -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
