@@ -2,62 +2,6 @@
  "seen": [
   {
    "fp": [
-    "anado",
-    "dkmp",
-    "görün",
-    "parsı"
-   ],
-   "tok": [
-    "alan",
-    "anado",
-    "aralı",
-    "artır",
-    "başla",
-    "birli",
-    "bölge",
-    "den",
-    "değer",
-    "divri",
-    "dkmp",
-    "düşün",
-    "faali",
-    "firma",
-    "fotok",
-    "geldi",
-    "görev",
-    "görül",
-    "görün",
-    "güven",
-    "hayva",
-    "ihbar",
-    "ileti",
-    "incel",
-    "kamer",
-    "kollu",
-    "kontr",
-    "korum",
-    "kurul",
-    "kurum",
-    "kuvve",
-    "nesli",
-    "parsı",
-    "perso",
-    "sayıs",
-    "sivas",
-    "sürdü",
-    "sürüy",
-    "tüken",
-    "türe",
-    "uzman",
-    "yansı",
-    "yer",
-    "yönel",
-    "çalış"
-   ],
-   "at": "2026-12-04T10:46:40.921115+00:00"
-  },
-  {
-   "fp": [
     "3",
     "ağaç",
     "beşik",
@@ -12279,20 +12223,64 @@
     "ıspar"
    ],
    "at": "2026-12-05T22:37:03.332822+00:00"
+  },
+  {
+   "fp": [
+    "ağır",
+    "damad",
+    "damat",
+    "izmir",
+    "kayın",
+    "tüfek",
+    "vurdu",
+    "yaral"
+   ],
+   "tok": [
+    "adres",
+    "alınd",
+    "ambul",
+    "ameli",
+    "arası",
+    "araşt",
+    "atatü",
+    "ateş",
+    "ağır",
+    "bildi",
+    "damad",
+    "damat",
+    "dehşe",
+    "edere",
+    "ekipl",
+    "eğiti",
+    "genç",
+    "hast",
+    "hasta",
+    "ihbar",
+    "ilgil",
+    "ilçes",
+    "izmir",
+    "kaldı",
+    "karab",
+    "kayın",
+    "kurşu",
+    "kâtip",
+    "nin",
+    "olayd",
+    "olayl",
+    "sevk",
+    "sürüy",
+    "tüfek",
+    "vurdu",
+    "yaşan",
+    "yaşın",
+    "çeleb",
+    "çenes",
+    "ünive"
+   ],
+   "at": "2026-12-05T22:49:57.343595+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d19d62ad26",
-   "post_id": "529346797199852_1489280006645040",
-   "title": "Havuza \"müşteri sırrı\" kalkanı: Reklam detayları paylaşılmadı",
-   "at": "2026-12-04T03:38:44.696347+00:00",
-   "yazim": "claude",
-   "metin": "Üç kamu bankasının 7,1 milyar TL'lik reklam harcaması var, ama Hazine ve Maliye Bakanlığı reklam verilen kurumların isimlerini paylaşmadı.\n\n— Ocak-Eylül 2026 döneminde yapılan bu harcamalar BirGün'ün gündeme getirdiği konu.\n\n— Bakanlığa soran gazetenin sorusuna gelen yanıtta \"banka ve müşteri sırrı\" gerekçesi gösterildi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/havuza-musteri-sirri-kalkani-reklam-detaylari-paylasilmadi-750012"
-   ]
-  },
   {
    "id": "8165328871",
    "post_id": "529346797199852_1489288473310860",
@@ -14835,6 +14823,20 @@
    "sources": [
     "Karar: https://www.karar.com/sehir-haberleri/halkali-ispartakule-banliyo-marmaray-hatti-ne-zaman-acilacak-marmaray-2088329"
    ]
+  },
+  {
+   "id": "69b50d98a1",
+   "post_id": "529346797199852_1491363869769987",
+   "title": "İzmir'de kayınpeder dehşeti: Damadı ağır yaralı",
+   "at": "2026-12-05T22:49:57.343595+00:00",
+   "yazim": "claude",
+   "metin": "İzmir'de kayınpeder ile damadı arasında yaşanan olayda damat ağır yaralandı.\n\nİhbar üzerine adrese polis ve 112 ekipleri sevk edildi.\n\n— Ağır yaralanan E.T., ambulansla İzmir Kâtip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi'ne kaldırıldı.\n\n— Yaralının ameliyata alındığı bildirildi.\n\n— Olayla ilgili soruşturma sürüyor.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/izmirde-kayinpederin-tufekle-vurdugu-damat-agir-yaralandi-7715062",
+    "Sözcü: https://www.sozcu.com.tr/izmirde-kayinpeder-dehseti-damadi-agir-yarali-p387064",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/karabaglarda-kayinpeder-damadini-tufekle-yaraladi-4880240",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/izmirde-kayinpederin-tufekle-vurdugu-damat-agir-yaralandi-7715062"
+   ]
   }
  ],
  "fails": {
@@ -15106,12 +15108,10 @@
   "3a161ce521": 1,
   "de9c63d1ae": 1,
   "16415a7e77": 1,
-  "5a9fa24c13": 2
+  "5a9fa24c13": 2,
+  "b26fadaac6": 1
  },
  "fail_log": [
-  "2026-12-05T21:22 Nur Mehmet Güler yazdı | Esad sonrası Suriye: Entegrasyon ve -> ValueError: yanıt okunamadı",
-  "2026-12-05T21:22 Nur Mehmet Güler yazdı | Esad sonrası Suriye: Entegrasyon ve -> ValueError: yanıt okunamadı",
-  "2026-12-05T21:22 Nur Mehmet Güler yazdı | Esad sonrası Suriye: Entegrasyon ve -> ValueError: yanıt okunamadı",
   "2026-12-05T21:22 Edebiyattan doğan bir zümre: Entelijensiya -> ValueError: yanıt okunamadı",
   "2026-12-05T21:22 Edebiyattan doğan bir zümre: Entelijensiya -> ValueError: yanıt okunamadı",
   "2026-12-05T21:22 Edebiyattan doğan bir zümre: Entelijensiya -> ValueError: yanıt okunamadı",
@@ -15148,7 +15148,10 @@
   "2026-12-05T22:37 Palandöken’de kayak sezonu meşaleli inişle başadı -> ValueError: yanıt okunamadı",
   "2026-12-05T22:37 Palandöken’de kayak sezonu meşaleli inişle başadı -> ValueError: yanıt okunamadı",
   "2026-12-05T22:37 Palandöken’de kayak sezonu meşaleli inişle başadı -> ValueError: yanıt okunamadı",
-  "2026-12-05T22:37 İstanbul'a 76 kilometrelik yeni raylı sistem hattı müjdesi:  -> ValueError: cümle yarım kalmış: 'milyon vatandaşımız Marmaray üzerinden,”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-05T22:37 İstanbul'a 76 kilometrelik yeni raylı sistem hattı müjdesi:  -> ValueError: cümle yarım kalmış: 'milyon vatandaşımız Marmaray üzerinden,”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-05T22:50 Herkes kendi memleketindeki ismi arıyor: 81 ilin en ünlü isi -> ValueError: yanıt okunamadı",
+  "2026-12-05T22:50 Herkes kendi memleketindeki ismi arıyor: 81 ilin en ünlü isi -> ValueError: yanıt okunamadı",
+  "2026-12-05T22:50 Herkes kendi memleketindeki ismi arıyor: 81 ilin en ünlü isi -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
