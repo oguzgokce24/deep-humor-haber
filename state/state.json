@@ -2,59 +2,6 @@
  "seen": [
   {
    "fp": [
-    "abd",
-    "basın",
-    "beyaz",
-    "daimi",
-    "nin",
-    "saray",
-    "seçti",
-    "sözcü",
-    "temsi",
-    "trump",
-    "waltz"
-   ],
-   "tok": [
-    "abd",
-    "alaca",
-    "atadı",
-    "basın",
-    "başla",
-    "beyaz",
-    "boşlu",
-    "daimi",
-    "danış",
-    "doldu",
-    "donal",
-    "duyur",
-    "görev",
-    "güven",
-    "ise",
-    "isim",
-    "karol",
-    "kongr",
-    "leavi",
-    "mike",
-    "ndeki",
-    "nin",
-    "ocak",
-    "saray",
-    "seçti",
-    "sözcü",
-    "temsi",
-    "trump",
-    "ulusa",
-    "waltz",
-    "yapmı",
-    "yerin",
-    "öncek",
-    "ülkes",
-    "üyeli"
-   ],
-   "at": "2026-12-05T08:37:01.109778+00:00"
-  },
-  {
-   "fp": [
     "dusan",
     "ten",
     "vlaho"
@@ -12311,20 +12258,89 @@
     "şirke"
    ],
    "at": "2026-12-06T20:32:10.475711+00:00"
+  },
+  {
+   "fp": [
+    "alarm",
+    "evler",
+    "harit",
+    "robot",
+    "sensö",
+    "süpür",
+    "verdi",
+    "yasak",
+    "çin",
+    "üreti"
+   ],
+   "tok": [
+    "abd",
+    "akıll",
+    "alaca",
+    "alarm",
+    "almış",
+    "arası",
+    "ayrın",
+    "aşama",
+    "bile",
+    "bunda",
+    "casus",
+    "cihaz",
+    "dair",
+    "dikka",
+    "durdu",
+    "evler",
+    "eyale",
+    "fcc",
+    "getir",
+    "geçti",
+    "güven",
+    "harit",
+    "hırsı",
+    "insan",
+    "ise",
+    "ithal",
+    "kapsı",
+    "kriti",
+    "kulla",
+    "küres",
+    "kısıt",
+    "mekân",
+    "menşe",
+    "model",
+    "new",
+    "onay",
+    "oyunc",
+    "pazar",
+    "pekin",
+    "riski",
+    "robot",
+    "satış",
+    "sensö",
+    "siber",
+    "süpür",
+    "sürec",
+    "topla",
+    "verdi",
+    "veri",
+    "washi",
+    "yaban",
+    "yalnı",
+    "yapay",
+    "yasak",
+    "yazıl",
+    "york",
+    "yönet",
+    "yıl",
+    "zeka",
+    "zekal",
+    "çekti",
+    "çin",
+    "üreti"
+   ],
+   "at": "2026-12-06T20:44:35.191233+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7f8ad1f8eb",
-   "post_id": "529346797199852_1490303966542644",
-   "title": "Nüfusun yarısı Meclis'in beşte biri kadar: 17 ilde kadın milletvekili yok",
-   "at": "2026-12-05T01:08:35.867087+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'de 17 ilden hiçbirinden bugüne kadar kadın milletvekili çıkmadı.\n\n— TBMM'de kadın temsil oranı yüzde 19.9'da kaldı. Avrupa ortalaması ise yüzde 33.3.\n— Yerel yönetimlerde 1402 belediye başkanından yalnızca 78'i kadın.\n— DAKAHDER'in araştırmasına göre 28 büyükşehir belediyesinin meclisinde 2 bin 639 üyeden yalnızca 337'si kadın.\n— Ankara, Hatay, Sakarya ve Tekirdağ'ın imar komisyonlarında hiç kadın üye yok.\n\nKA.DER İzmir Şube Başkanı Banu Önkol:\n\n“Eşitlik bir lütuf değil, hukuki ve toplumsal bir gerekliliktir.”",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/nufusun-yarisi-meclis-in-beste-biri-kadar-17-ilde-kadin-milletvekili-yok-2562106"
-   ]
-  },
   {
    "id": "a675e08690",
    "post_id": "529346797199852_1490313406541700",
@@ -14830,6 +14846,17 @@
    "metin": "Anthropic CEO'su Dario Amodei, canlı yayında işe almayacakları kişileri açıkladı:\n\n“Rol çalmaya çalışan ve başkalarıyla uyumlu çalışamayan kişileri istemiyoruz.\n\nKamu yararına odaklanmayan insanları istemiyoruz.”\n\n— Amodei, JPMorgan CEO'su Jamie Dimon ile yaptığı canlı yayında bunu halka arz öncesinde söyledi.\n— Teknik olarak çok yetenekli adaylar bile şirket kültürüne uymazsa geri çevriliyor.\n— Şirketin çalışan sayısı 2024 sonunda yaklaşık 940 kişiyken eylül sonunda 5 bin 300'e çıktı.\n— Halka arz dosyasına göre şirket son 12 ayda yalnızca yüzde 1 oranında istenmeyen çalışan kaybetti.",
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/yoneticiler-hangi-adaylari-ise-almiyor-sirketten-ayrilan-isimler-2088466"
+   ]
+  },
+  {
+   "id": "8abf84fc51",
+   "post_id": "529346797199852_1492435796329461",
+   "title": "Evlerdeki haritalama sensörleri alarm verdi: Çin üretimi robot süpürgeler yasaklandı",
+   "at": "2026-12-06T20:44:35.191233+00:00",
+   "yazim": "claude",
+   "metin": "ABD, yabancı menşeli yeni akıllı robot süpürgeleri ve insansı robotların ithalatını durdurdu.\n\n— FCC, bu cihazların siber saldırı, casusluk ve veri hırsızlığında kullanılabileceği riskine dikkat çekti.\n\n— Robot süpürgelerdeki haritalama sensörleri ve yapay zeka yazılımları, evlerin iç mekânına dair ayrıntılı veri toplayabiliyor.\n\n— Yasak yalnızca bundan sonra onay alacak yeni cihazları kapsıyor. Daha önce onay almış modellerin satışı ve kullanımı sürecek.",
+   "sources": [
+    "Karar: https://www.karar.com/dunya-haberleri/abd-robot-supurgeleri-neden-yasakladi-mevcut-cihazlar-calismaya-devam-2088468"
    ]
   }
  ],
