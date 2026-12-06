@@ -2,52 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "edirn",
-    "gözal",
-    "işlem",
-    "saldı",
-    "silah",
-    "vize",
-    "yerin"
-   ],
-   "tok": [
-    "alınd",
-    "ateş",
-    "ateşi",
-    "açmış",
-    "açıld",
-    "belir",
-    "durdu",
-    "edere",
-    "edirn",
-    "göre",
-    "ihbar",
-    "incel",
-    "ise",
-    "işlem",
-    "kapal",
-    "kulla",
-    "olay",
-    "olmad",
-    "otomo",
-    "plaka",
-    "silah",
-    "sürüc",
-    "sürüy",
-    "takip",
-    "vize",
-    "yanın",
-    "yapıl",
-    "yaşın",
-    "yerin",
-    "çocuk",
-    "ölen"
-   ],
-   "at": "2026-12-05T01:21:04.788982+00:00"
-  },
-  {
-   "fp": [
     "giriş",
     "ifade",
     "kürşa",
@@ -12543,24 +12497,50 @@
     "önünd"
    ],
    "at": "2026-12-06T13:12:27.094741+00:00"
+  },
+  {
+   "fp": [
+    "başla",
+    "den",
+    "frans",
+    "iddia",
+    "ingil",
+    "karşı",
+    "kreml",
+    "nükle",
+    "planl",
+    "rusya",
+    "sarsı",
+    "savaş"
+   ],
+   "tok": [
+    "başla",
+    "belir",
+    "bulun",
+    "dan",
+    "den",
+    "dmitr",
+    "frans",
+    "iddia",
+    "ingil",
+    "karşı",
+    "kreml",
+    "nükle",
+    "nın",
+    "pesko",
+    "planl",
+    "rusya",
+    "sarsı",
+    "savaş",
+    "sözcü",
+    "yönel",
+    "çarpı",
+    "ülken"
+   ],
+   "at": "2026-12-06T13:25:08.916588+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ee21194f4e",
-   "post_id": "529346797199852_1489995903240117",
-   "title": "Kırıkkale'de işçi minibüsüyle yolcu minibüsü çarpıştı: 15 yaralı",
-   "at": "2026-12-04T17:51:05.387563+00:00",
-   "yazim": "claude",
-   "metin": "Kırıkkale'de işçi servisi ile yolcu minibüsü kavşakta çarpıştı, 17 kişi yaralandı.\n\n— Kavşaktan Kırıkkale yönüne dönüş yapan işçi servisi, karşıdan gelen yolcu minibüsüyle çarpıştı. Çarpışmanın etkisiyle iki araç da orta refüje çıktı.\n\n— Olay yerine polis, jandarma, sağlık, itfaiye ve AFAD ekipleri sevk edildi. Toplam 33 kişiden 17'si yaralandı.\n\n— Yaralılara kaza yerinde ilk müdahale yapıldı. Hastanelere kaldırılan yaralıların sağlık durumlarının iyi olduğu, hayati tehlikelerinin bulunmadığı bildirildi.",
-   "sources": [
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/kirikkalede-yolcu-minibusu-ile-isci-servisi-carpisti-17-yarali-43401989",
-    "Habertürk: https://www.haberturk.com/gundem/aksaray-da-6-ogrenci-yaralandi-servis-otobille-carpisti-3932450",
-    "Sözcü: https://www.sozcu.com.tr/kirikkale-de-iki-minibus-carpisti-17-kisi-yaralandi-p386831",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/kirikkalede-minibus-ile-isci-servisi-carpisti-17-yarali-4879972",
-    "Evrensel: https://www.evrensel.net/haber/6012552/kirikkale-de-isci-minibusuyle-yolcu-minibusu-carpisti-15-yarali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "ef03bbbdc8",
    "post_id": "529346797199852_1490006546572386",
@@ -15014,6 +14994,21 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/cezaevinden-izinli-cikmisti-rize-valiligi-acikladi-cinayetin-ardindan-emniyet-muduru-ve-jandarma-komutani-gorevden-alindi-2562433",
     "Diken: https://www.diken.com.tr/guneysu-emniyet-muduru-ve-jandarma-komutani-gorevden-alindi/?utm_source=rss&utm_medium=rss&utm_campaign=guneysu-emniyet-muduru-ve-jandarma-komutani-gorevden-alindi",
     "Hürriyet Anasayfa: https://www.hurriyet.com.tr/gundem/bir-kenti-karistiran-cinayet-emniyet-muduru-ve-jandarma-komutani-gorevden-alindi-43403584"
+   ]
+  },
+  {
+   "id": "1274d19465",
+   "post_id": "529346797199852_1492050176368023",
+   "title": "Kremlin: İngiltere ile Fransa, Rusya'ya karşı nükleer savaş başlatmayı planlıyor",
+   "at": "2026-12-06T13:25:08.916588+00:00",
+   "yazim": "claude",
+   "metin": "Kremlin Sözcüsü Dmitriy Peskov, İngiltere ve Fransa'nın Rusya'ya karşı nükleer savaş başlatmayı planladığını söyledi.\n\n— Peskov, iki ülkenin Rusya'ya yönelik saldırgan planları bulunduğunu da belirtti.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/kremlin-ingiltere-ile-fransa-rusyaya-karsi-nukleer-savas-baslatmayi-planliyor/4149483",
+    "Milliyet: https://www.milliyet.com.tr/dunya/kremlinden-sarsici-iddia-ingiltere-ve-fransa-nukleer-savas-baslatmayi-planliyor-7715412",
+    "BirGün: https://www.birgun.net/haber/kremlin-ingiltere-ile-fransa-rusya-ya-karsi-nukleer-savas-baslatmayi-planliyor-750435",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/dunya/kremlinden-sarsici-iddia-ingiltere-ve-fransa-nukleer-savas-baslatmayi-planliyor-7715412",
+    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/dunya/rusyadan-carpici-iddia-nukleer-savas-planliyorlar-43403672"
    ]
   }
  ],
