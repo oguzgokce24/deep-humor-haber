@@ -2,75 +2,6 @@
  "seen": [
   {
    "fp": [
-    "banka",
-    "kartı",
-    "kredi"
-   ],
-   "tok": [
-    "aktif",
-    "alına",
-    "arası",
-    "azalt",
-    "aşan",
-    "aşanl",
-    "banka",
-    "bddk",
-    "belge",
-    "bin",
-    "dikka",
-    "doluy",
-    "durum",
-    "dönem",
-    "düzen",
-    "eriyo",
-    "esas",
-    "gelir",
-    "gerçe",
-    "getir",
-    "geçiş",
-    "göre",
-    "günce",
-    "harca",
-    "hedef",
-    "hesap",
-    "hâle",
-    "ise",
-    "kapsa",
-    "kart",
-    "kartl",
-    "kartı",
-    "kesim",
-    "kredi",
-    "kulla",
-    "limit",
-    "liray",
-    "müşte",
-    "nin",
-    "ocak",
-    "olanl",
-    "oranı",
-    "sahib",
-    "sona",
-    "süre",
-    "sürec",
-    "tanıd",
-    "tanın",
-    "tarih",
-    "topla",
-    "tutar",
-    "uygun",
-    "veril",
-    "yakla",
-    "yapıl",
-    "yükse",
-    "yüzde",
-    "yılda",
-    "çıkab"
-   ],
-   "at": "2026-12-04T13:57:45.488370+00:00"
-  },
-  {
-   "fp": [
     "2",
     "bariy",
     "kişi",
@@ -12358,20 +12289,67 @@
     "şekli"
    ],
    "at": "2026-12-06T01:50:19.202874+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "alan",
+    "dekan",
+    "dışı",
+    "fakül",
+    "görev",
+    "kafka",
+    "nde",
+    "rektö",
+    "ünive"
+   ],
+   "tok": [
+    "akade",
+    "alan",
+    "alanl",
+    "alanı",
+    "bağla",
+    "bilim",
+    "buna",
+    "dekan",
+    "dikka",
+    "diş",
+    "dışı",
+    "dışın",
+    "eğiti",
+    "fakül",
+    "görev",
+    "haber",
+    "hekim",
+    "hüsnü",
+    "ilahi",
+    "ise",
+    "işlet",
+    "kafka",
+    "kapu",
+    "kars",
+    "nde",
+    "olmad",
+    "ortay",
+    "rağme",
+    "rektö",
+    "spor",
+    "taki",
+    "uzman",
+    "vekil",
+    "yapar",
+    "yapıy",
+    "yardı",
+    "yönet",
+    "çekil",
+    "çıktı",
+    "ünive",
+    "üstle"
+   ],
+   "at": "2026-12-06T02:02:55.160899+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "6bc841ad70",
-   "post_id": "529346797199852_1489409769965397",
-   "title": "Vatikan'da istismar skandalı büyüyor: Bir yılda 24 bin başvuru yapıldı",
-   "at": "2026-12-04T06:37:31.053481+00:00",
-   "yazim": "claude",
-   "metin": "Vatikan'da Katolik Kilisesi'ndeki istismar skandalı büyüyor; yalnızca geçen yıl yaklaşık 24 bin bildirim yapıldı.\n\n— Küçüklerin Korunması Papalık Komisyonu, 3 Aralık'ta açıkladığı 192 sayfalık raporda rahibe ve rahiplerin kendi üstlerinden istismar gördüğünü belirtti.\n— Vatikan'ın dini tarikatlardan sorumlu biriminde sekreter olan Rahibe Tiziana Merletti, bildirimlerin önemli ölçüde arttığını söyledi.\n— Rapora göre katı yönetim, itaat yükümlülüğü ve ekonomik bağımlılık istismar riskini artırıyor. Şikayetçiler ise baskı ve misillemeyle karşılaşabiliyor.\n— Papa 14. Leo, kilise hukukunda manevi istismarın yeterince tanımlanmadığını kabul etti. Vatikan'da bu konuda bir çalışma grubunun çalıştığı bildirildi.",
-   "sources": [
-    "Karar: https://www.karar.com/dunya-haberleri/vatikanda-istismar-skandali-buyuyor-bir-yilda-24-bin-basvuru-yapildi-2087939"
-   ]
-  },
   {
    "id": "5cdd98f8ef",
    "post_id": "529346797199852_1489418136631227",
@@ -14901,6 +14879,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/yeni-partiden-komisyon-karari-iktidara-mesruiyet-kazandirmayacagiz-750363"
    ]
+  },
+  {
+   "id": "c60c261522",
+   "post_id": "529346797199852_1491496069756767",
+   "title": "Kafkas Üniversitesi'nde alan dışı dekanlık: Rektör iki fakültede görevli",
+   "at": "2026-12-06T02:02:55.160899+00:00",
+   "yazim": "claude",
+   "metin": "Kars'taki Kafkas Üniversitesi'nde rektör ve iki yardımcısı, uzmanlık alanları dışındaki fakültelerde dekanlık görevi yapıyor.\n\n— Rektör Hüsnü Kapu, işletme alanında akademisyen. Buna rağmen Eğitim ve Diş Hekimliği fakültelerinde dekan vekilliği yapıyor.\n\n— İki rektör yardımcısı ise Spor Bilimleri ve İlahiyat fakültelerini yönetiyor.\n\n— Haberde, bu görevlerin yöneticilerin uzmanlık alanlarıyla bağlantısı olmadığına dikkat çekiliyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/kafkas-universitesi-nde-alan-disi-dekanlik-rektor-iki-fakultede-gorevli-750364"
+   ]
   }
  ],
  "fails": {
@@ -15173,12 +15162,10 @@
   "de9c63d1ae": 1,
   "b0ec5cc605": 2,
   "1d5458e959": 1,
-  "67d71bb9f2": 1
+  "67d71bb9f2": 1,
+  "70cfcfc231": 1
  },
  "fail_log": [
-  "2026-12-05T23:28 Ne traktör girebildi ne hasat makinesi: Kar bastırmadan 100  -> ValueError: cümle yarım kalmış: 'dından traktör kepçeleriyle römorklara y'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-05T23:41 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
-  "2026-12-05T23:41 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
   "2026-12-05T23:41 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
   "2026-12-05T23:41 Naomi Klein: Teknoloji balonu patladığında 2008 krizini aray -> ValueError: yanıt okunamadı",
   "2026-12-05T23:41 Naomi Klein: Teknoloji balonu patladığında 2008 krizini aray -> ValueError: yanıt okunamadı",
@@ -15215,7 +15202,10 @@
   "2026-12-06T00:06 Yeni nesil kahveler yaygınlaştı ancak gençlerin yüzde 76'sın -> ValueError: yanıt okunamadı",
   "2026-12-06T00:09 30 yıla kadar susuz kalabiliyorlar: Tardigradların bazı sırl -> ValueError: yanıt okunamadı",
   "2026-12-06T00:35 İstimlak edilen tarladaki asırlık ağacı korudular: Yolu iki  -> ValueError: yanıt okunamadı",
-  "2026-12-06T00:35 İstimlak edilen tarladaki asırlık ağacı korudular: Yolu iki  -> ValueError: cümle yarım kalmış: '— İshak Çatalbaş'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-06T00:35 İstimlak edilen tarladaki asırlık ağacı korudular: Yolu iki  -> ValueError: cümle yarım kalmış: '— İshak Çatalbaş'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-06T02:03 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:03 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:03 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
