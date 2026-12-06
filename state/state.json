@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "alına",
-    "baros",
-    "bırak",
-    "dilov",
-    "diyar",
-    "gözal",
-    "hak",
-    "ihlal",
-    "maruz",
-    "ndan",
-    "tem",
-    "tepki",
-    "çocuk"
-   ],
-   "tok": [
-    "altın",
-    "alına",
-    "ardın",
-    "ayrım",
-    "açısı",
-    "baro",
-    "baros",
-    "bile",
-    "birim",
-    "bırak",
-    "ceza",
-    "ciddi",
-    "dahi",
-    "dil",
-    "dilov",
-    "diyar",
-    "gerek",
-    "göre",
-    "hak",
-    "hakla",
-    "hukuk",
-    "ifade",
-    "ihlal",
-    "ilçes",
-    "kaldı",
-    "kasım",
-    "kocae",
-    "maruz",
-    "muhak",
-    "mücad",
-    "ndan",
-    "nin",
-    "okul",
-    "ortao",
-    "savcı",
-    "serbe",
-    "sıral",
-    "tem",
-    "temel",
-    "tepki",
-    "terör",
-    "uğrad",
-    "uğram",
-    "çizdi",
-    "çocuk",
-    "öğren"
-   ],
-   "at": "2026-12-05T02:12:20.473490+00:00"
-  },
-  {
-   "fp": [
     "145",
     "adale",
     "basa",
@@ -12452,20 +12386,80 @@
     "özgür"
    ],
    "at": "2026-12-06T14:03:26.813632+00:00"
+  },
+  {
+   "fp": [
+    "aziz",
+    "dan",
+    "futbo",
+    "hepin",
+    "kovar",
+    "yıldı"
+   ],
+   "tok": [
+    "akade",
+    "aktar",
+    "arası",
+    "ardın",
+    "aziz",
+    "ağırl",
+    "başak",
+    "berab",
+    "dan",
+    "dediğ",
+    "deki",
+    "fark",
+    "fener",
+    "futbo",
+    "galat",
+    "gazet",
+    "gelin",
+    "göre",
+    "göste",
+    "hafta",
+    "hamza",
+    "hepin",
+    "iddia",
+    "inen",
+    "inip",
+    "kalar",
+    "kendi",
+    "konuş",
+    "kovar",
+    "laciv",
+    "lider",
+    "lig",
+    "ligi",
+    "maç",
+    "maçı",
+    "maçın",
+    "nun",
+    "odası",
+    "oynar",
+    "oyunc",
+    "puana",
+    "puanı",
+    "sahas",
+    "sahay",
+    "sarı",
+    "serca",
+    "sert",
+    "sonra",
+    "sonu",
+    "soyun",
+    "süper",
+    "tepki",
+    "trabz",
+    "yükse",
+    "yıldı",
+    "çocuk",
+    "çıkar",
+    "çıldı"
+   ],
+   "at": "2026-12-06T14:16:23.558976+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "190178cdd0",
-   "post_id": "529346797199852_1490034093236298",
-   "title": "Karacabey’de çiftçinin zor günleri: Karadere taştı, ekili tarlalar su altında kaldı!",
-   "at": "2026-12-04T18:41:20.086910+00:00",
-   "yazim": "claude",
-   "metin": "Bursa'nın Karacabey ilçesinde Karadere taştı, çok sayıda tarla sular altında kaldı.\n\nEtkili olan son yağışların ardından Şahinköy Mahallesi'nde dere taşarak tarım arazilerini kapladı.\n\n— Mısır, kışlık karnabahar, kelem, buğday ve soğan ekili tarlalar taşkından etkilendi.\n— Tarlaları su altında kalan çiftçiler, ürünlerinin zarar görmesinden endişe ediyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/karacabeyde-ciftcinin-zor-gunleri-karadere-tasti-ekili-tarlalar-su-2088124"
-   ]
-  },
   {
    "id": "e472adde32",
    "post_id": "529346797199852_1490042569902117",
@@ -14924,6 +14918,19 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/kasim-ayi-basin-ozgurlugu-raporu-aciklandi-gazeteciler-60-kez-hakim-karsisina-cikti-2-bin-810-x-hesabina-erisim-engeli-getirildi-2562486",
     "Medyascope: https://medyascope.tv/2026/12/06/kasim-ayi-basin-ozgurlugu-raporu-aciklandi/"
    ]
+  },
+  {
+   "id": "2cd395ba18",
+   "post_id": "529346797199852_1492100133029694",
+   "title": "Aziz Yıldırım'dan futbolculara: \"Hepinizi kovarım\"",
+   "at": "2026-12-06T14:16:23.558976+00:00",
+   "yazim": "claude",
+   "metin": "Fenerbahçe Başkanı Aziz Yıldırım, İstanbul Başakşehir beraberliğinin ardından futbolculara:\n\n“Hepinizi kovarım, Akademi'deki çocuklarla oynarım bu ligi. Kendinize gelin!”\n\n— Gazeteci Sercan Hamzaoğlu'nun aktardığına göre Yıldırım, maçın ardından soyunma odasına inip oyuncularla konuştu.\n\n— Fenerbahçe 2-2 berabere kalarak puanını 24'e çıkardı. Lider Galatasaray ile arasındaki fark 11 puana yükseldi.\n\n— Sarı-lacivertliler Süper Lig'in 15. haftasında sahasında Trabzonspor'u ağırlayacak.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/aziz-yildirim-dan-futbolculara-hepinizi-kovarim-750433",
+    "Karar: https://www.karar.com/spor-haberleri/basaksehir-beraberligi-sonrasi-aziz-yildirimdan-futbolculara-sert-tepki-2088426",
+    "Sözcü Spor: https://www.sozcu.com.tr/aziz-yildirim-mac-sonu-cildirdi-hepinizi-kovarim-p387240"
+   ]
   }
  ],
  "fails": {
@@ -15205,12 +15212,10 @@
   "85aea3db2b": 1,
   "c904f568a6": 2,
   "acfeec8822": 1,
-  "e8d8d1202d": 1
+  "e8d8d1202d": 1,
+  "575b503a8d": 1
  },
  "fail_log": [
-  "2026-12-06T05:37 Hal çetesinin kirli tezgahı ortaya çıktı! Fiyatları böyle şi -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-06T05:40 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
-  "2026-12-06T05:40 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
   "2026-12-06T05:40 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
   "2026-12-06T05:40 Hal çetesinin kirli tezgahı ortaya çıktı! Fiyatları böyle şi -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-06T05:53 Yusuf Tekin'den İmamoğlu'nun diplomasına 30 yıl itirazı: \"Bu -> ValueError: metinde kaynak/teyit yorumu var; bu cümleyi tamamen çıkar, sadece olayı anlat",
@@ -15247,7 +15252,10 @@
   "2026-12-06T10:40 Sahilde koşturulan at bir anda durunca binicisi denize uçtu! -> ValueError: yanıt okunamadı",
   "2026-12-06T12:59 Menfez giderine çarpan otomobil takla attı: 1 ölü, 3 yaralı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-06T12:59 Menfez giderine çarpan otomobil takla attı: 1 ölü, 3 yaralı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-06T13:50 \"Hâkim ve savcılar tüm sağlık verilerine erişebilecek\" iddia -> ValueError: yanıt okunamadı"
+  "2026-12-06T13:50 \"Hâkim ve savcılar tüm sağlık verilerine erişebilecek\" iddia -> ValueError: yanıt okunamadı",
+  "2026-12-06T14:16 Fenerbahçe’de gözler Avrupa’ya çevrildi: LASK mesaisi başlad -> ValueError: yanıt okunamadı",
+  "2026-12-06T14:16 Fenerbahçe’de gözler Avrupa’ya çevrildi: LASK mesaisi başlad -> ValueError: yanıt okunamadı",
+  "2026-12-06T14:16 Fenerbahçe’de gözler Avrupa’ya çevrildi: LASK mesaisi başlad -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
