@@ -12553,6 +12553,46 @@
     "önley"
    ],
    "at": "2026-12-06T05:32:42.699036+00:00"
+  },
+  {
+   "fp": [
+    "beyin",
+    "büyük",
+    "kafad",
+    "sırrı",
+    "çözül"
+   ],
+   "tok": [
+    "arası",
+    "araşt",
+    "beyin",
+    "beyni",
+    "bilim",
+    "bulun",
+    "bölüm",
+    "büyüd",
+    "büyük",
+    "değil",
+    "diken",
+    "dokud",
+    "doğum",
+    "göre",
+    "gözle",
+    "hücre",
+    "hızlı",
+    "insan",
+    "içind",
+    "kafad",
+    "kalam",
+    "nasıl",
+    "ortay",
+    "sinir",
+    "sırrı",
+    "çözül",
+    "çıkar",
+    "özel"
+   ],
+   "at": "2026-12-06T05:36:43.418404+00:00"
   }
  ],
  "posted": [
@@ -15321,19 +15361,10 @@
   "1d5458e959": 1,
   "67d71bb9f2": 1,
   "1f45ce140d": 1,
-  "845d735609": 2,
-  "d7abbda443": 1
+  "d7abbda443": 2,
+  "55dc0a6377": 1
  },
  "fail_log": [
-  "2026-12-06T03:33 ‘İdeal Koca’, ‘Vahşi Gece 2’ gösterime girdi: Gerçek aşkın s -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:33 ‘İdeal Koca’, ‘Vahşi Gece 2’ gösterime girdi: Gerçek aşkın s -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:33 Koruma ve uzaklaştırma kararına karşın bu yıl en az 22 kadın -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:33 Koruma ve uzaklaştırma kararına karşın bu yıl en az 22 kadın -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:33 Koruma ve uzaklaştırma kararına karşın bu yıl en az 22 kadın -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:37 Alkışın faturası -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:37 Alkışın faturası -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:37 Alkışın faturası -> ValueError: yanıt okunamadı",
-  "2026-12-06T03:37 Koruma ve uzaklaştırma kararına karşın bu yıl en az 22 kadın -> ValueError: yanıt okunamadı",
   "2026-12-06T03:37 Koruma ve uzaklaştırma kararına karşın bu yıl en az 22 kadın -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-06T03:37 Koruma ve uzaklaştırma kararına karşın bu yıl en az 22 kadın -> ValueError: yanıt okunamadı",
   "2026-12-06T03:50 Alkışın faturası -> ValueError: yanıt okunamadı",
@@ -15364,7 +15395,16 @@
   "2026-12-06T05:33 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
   "2026-12-06T05:33 Kafadanbacaklıların büyük beyinlerinin sırrı çözüldü -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-06T05:33 Kafadanbacaklıların büyük beyinlerinin sırrı çözüldü -> ValueError: yanıt okunamadı",
-  "2026-12-06T05:33 Kafadanbacaklıların büyük beyinlerinin sırrı çözüldü -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-06T05:33 Kafadanbacaklıların büyük beyinlerinin sırrı çözüldü -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-06T05:37 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
+  "2026-12-06T05:37 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
+  "2026-12-06T05:37 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
+  "2026-12-06T05:37 Kafadanbacaklıların büyük beyinlerinin sırrı çözüldü -> ValueError: yanıt okunamadı",
+  "2026-12-06T05:37 Kafadanbacaklıların büyük beyinlerinin sırrı çözüldü -> ValueError: yanıt okunamadı",
+  "2026-12-06T05:37 Kafadanbacaklıların büyük beyinlerinin sırrı çözüldü -> ValueError: yanıt okunamadı",
+  "2026-12-06T05:37 Hal çetesinin kirli tezgahı ortaya çıktı! Fiyatları böyle şi -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-06T05:37 Hal çetesinin kirli tezgahı ortaya çıktı! Fiyatları böyle şi -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-06T05:37 Hal çetesinin kirli tezgahı ortaya çıktı! Fiyatları böyle şi -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
