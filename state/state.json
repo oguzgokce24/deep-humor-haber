@@ -2,70 +2,6 @@
  "seen": [
   {
    "fp": [
-    "biz",
-    "iran",
-    "tan",
-    "trump",
-    "venez",
-    "yönet"
-   ],
-   "tok": [
-    "abd",
-    "abluk",
-    "adını",
-    "ait",
-    "başar",
-    "biz",
-    "deniz",
-    "değiş",
-    "donal",
-    "emper",
-    "emri",
-    "gireb",
-    "göste",
-    "güç",
-    "haval",
-    "haydu",
-    "hoşla",
-    "imzal",
-    "iran",
-    "isted",
-    "john",
-    "kavu",
-    "küba",
-    "mesaj",
-    "milya",
-    "nitel",
-    "nın",
-    "olaca",
-    "olduk",
-    "petro",
-    "sahad",
-    "sahip",
-    "savun",
-    "söyle",
-    "sürdü",
-    "tahra",
-    "tan",
-    "tarih",
-    "tehdi",
-    "trump",
-    "varil",
-    "venez",
-    "wayne",
-    "yakın",
-    "yönel",
-    "yönet",
-    "zaman",
-    "çıkış",
-    "öne",
-    "özgür",
-    "ülken"
-   ],
-   "at": "2026-12-05T06:06:25.273685+00:00"
-  },
-  {
-   "fp": [
     "aday",
     "biliy",
     "diplo",
@@ -12516,21 +12452,38 @@
     "üste"
    ],
    "at": "2026-12-06T17:56:32.702893+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "otomo",
+    "çankı",
+    "çarpı"
+   ],
+   "tok": [
+    "bilgi",
+    "dair",
+    "geldi",
+    "gelen",
+    "henüz",
+    "kazan",
+    "köyü",
+    "mağar",
+    "mevki",
+    "meyda",
+    "neden",
+    "otomo",
+    "payla",
+    "tuz",
+    "yolun",
+    "çankı",
+    "çarpı",
+    "çivi"
+   ],
+   "at": "2026-12-06T18:09:09.014030+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "96c63552c9",
-   "post_id": "529346797199852_1490203939885980",
-   "title": "Zeytinburnu’nda tekstil atölyesinin duvarı çöktü: 1 yaralı",
-   "at": "2026-12-04T22:36:19.731673+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul Zeytinburnu'nda 6 katlı binanın bodrum katındaki tekstil atölyesinin duvarı çöktü, bir işçi hafif yaralandı.\n\nOlay, saat 22.10 sıralarında Çırpıcı Mahallesi Modabağ 8 Sokak'ta yaşandı. Duvarın bilinmeyen bir nedenle devrildiği belirtiliyor.\n\n— Atölyedeki diğer işçiler kendilerini dışarı attı, yaralı işçiye ambulansta müdahale edildi.\n— Bina sakinleri, birkaç gün önce arkalarındaki binanın yıkımı sırasında duvarlarının hasar aldığını öne sürdü.\n— Ekipler olay yerinde inceleme yapıyor.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/zeytinburnu-nda-tekstil-atolyesinin-duvari-coktu-1-yarali-2562115",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/zeytinburnunda-tekstil-atolyesinin-duvari-coktu-4880015"
-   ]
-  },
   {
    "id": "40cc5d63e7",
    "post_id": "529346797199852_1490211189885255",
@@ -15012,6 +14965,18 @@
     "CNN Türk: https://www.cnnturk.com/spor/futbol/live-trabzonspor-corum-fk-maci-canli-anlatim-karadenizde-3-puan-mucadelesi-3502468",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/canli-anlatim-trabzonspor-corum-fk-super-lig-14-hafta-mucadelesi-2562499"
    ]
+  },
+  {
+   "id": "1b6692f93b",
+   "post_id": "529346797199852_1492317363007971",
+   "title": "Çankırı'da iki otomobilin çarpıştığı kazada 2 kişi öldü, 4 kişi yaralandı",
+   "at": "2026-12-06T18:09:09.014030+00:00",
+   "yazim": "claude",
+   "metin": "Çankırı'da iki otomobil çarpıştı, 2 kişi hayatını kaybetti, 4 kişi yaralandı.\n\nKaza, Tuz Mağarası yolunun Çivi köyü mevkisinde meydana geldi. Kazanın nedenine dair bir bilgi henüz paylaşılmadı.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/cankirida-iki-otomobil-carpisti-2-olu-965633.html",
+    "BirGün: https://www.birgun.net/haber/cankiri-da-iki-otomobilin-carpistigi-kazada-2-kisi-oldu-4-kisi-yaralandi-750463"
+   ]
   }
  ],
  "fails": {
@@ -15297,7 +15262,7 @@
   "575b503a8d": 1,
   "4590dd83d6": 2,
   "2dbc01facf": 1,
-  "a3b4999bef": 1
+  "a3b4999bef": 2
  },
  "fail_log": [
   "2026-12-06T06:06 Afrika dışı safari: 2027 vahşi yaşam tatili için önerilen al -> ValueError: yanıt okunamadı",
