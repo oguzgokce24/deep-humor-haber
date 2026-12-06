@@ -12300,6 +12300,52 @@
     "çocuğ"
    ],
    "at": "2026-12-06T23:03:02.388884+00:00"
+  },
+  {
+   "fp": [
+    "13",
+    "baba",
+    "bin",
+    "büyük",
+    "dash",
+    "ingil",
+    "koştu",
+    "koşus",
+    "liver",
+    "nin",
+    "noel",
+    "santa",
+    "yılba"
+   ],
+   "tok": [
+    "ailel",
+    "aralı",
+    "arkad",
+    "baba",
+    "bin",
+    "büyük",
+    "dan",
+    "dash",
+    "deniz",
+    "günü",
+    "hatta",
+    "ingil",
+    "kapla",
+    "katıl",
+    "koştu",
+    "koşus",
+    "koşuy",
+    "köpek",
+    "lik",
+    "liver",
+    "nin",
+    "noel",
+    "oluşa",
+    "pazar",
+    "santa",
+    "yılba"
+   ],
+   "at": "2026-12-06T23:19:33.137746+00:00"
   }
  ],
  "posted": [
@@ -15120,20 +15166,10 @@
   "fc381989ea": 1,
   "68223b903e": 1,
   "ead352fb45": 1,
-  "2acd453d84": 2,
-  "89998876f1": 1,
-  "520a2a54b2": 1
+  "89998876f1": 2,
+  "520a2a54b2": 2
  },
  "fail_log": [
-  "2026-12-06T21:48 T.C. ALAPLI 1. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:48 T.C. ALAPLI 1. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:52 Diyarbakır'da 25 metrelik baz istasyonu direğinde patlama -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:52 Diyarbakır'da 25 metrelik baz istasyonu direğinde patlama -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:52 Diyarbakır'da 25 metrelik baz istasyonu direğinde patlama -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:52 Sel ve dolu hasarlı araçlarda 5 iş günü ihbar kuralı: Marşa  -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:52 Sel ve dolu hasarlı araçlarda 5 iş günü ihbar kuralı: Marşa  -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:52 Sel ve dolu hasarlı araçlarda 5 iş günü ihbar kuralı: Marşa  -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-06T21:52 T.C. ALAPLI 1. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-06T21:52 T.C. ALAPLI 1. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-06T21:52 T.C. ALAPLI 1. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-06T21:56 ABD ordusu: Hürmüz yakınlarında düşen F-16, başka bir ABD uç -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -15164,7 +15200,16 @@
   "2026-12-06T23:15 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
   "2026-12-06T23:15 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
   "2026-12-06T23:15 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:15 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı"
+  "2026-12-06T23:15 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Başkent semalarının gerçek sahipleri saksağan: Ankara'nın en -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Başkent semalarının gerçek sahipleri saksağan: Ankara'nın en -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Başkent semalarının gerçek sahipleri saksağan: Ankara'nın en -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
+  "2026-12-06T23:19 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
