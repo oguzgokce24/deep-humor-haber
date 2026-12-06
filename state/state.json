@@ -2,40 +2,6 @@
  "seen": [
   {
    "fp": [
-    "abd",
-    "davet",
-    "iran"
-   ],
-   "tok": [
-    "abd",
-    "arabu",
-    "arası",
-    "başba",
-    "başke",
-    "davet",
-    "geliy",
-    "görüş",
-    "göste",
-    "günde",
-    "iran",
-    "islam",
-    "isteğ",
-    "masay",
-    "olma",
-    "oturm",
-    "pakis",
-    "ten",
-    "yenid",
-    "çağrı",
-    "ülke",
-    "ülkes",
-    "şahba",
-    "şerif"
-   ],
-   "at": "2026-12-04T18:16:06.275851+00:00"
-  },
-  {
-   "fp": [
     "13",
     "3",
     "366",
@@ -12637,22 +12603,72 @@
     "ıfade"
    ],
    "at": "2026-12-06T06:13:41.074030+00:00"
+  },
+  {
+   "fp": [
+    "cinay",
+    "daki",
+    "gasp",
+    "görül",
+    "güney",
+    "pazar",
+    "zanlı"
+   ],
+   "tok": [
+    "arama",
+    "aynur",
+    "ayrıl",
+    "baktı",
+    "balko",
+    "bana",
+    "bağlı",
+    "başkö",
+    "başto",
+    "ben",
+    "bölge",
+    "bıçak",
+    "camın",
+    "cinay",
+    "daki",
+    "ekipl",
+    "evden",
+    "evin",
+    "firar",
+    "gasbe",
+    "gasp",
+    "girdi",
+    "gören",
+    "görül",
+    "güney",
+    "ihbar",
+    "ilçes",
+    "kamer",
+    "kaçan",
+    "köy",
+    "köyün",
+    "kırar",
+    "nin",
+    "olay",
+    "ona",
+    "onun",
+    "otomo",
+    "pazar",
+    "rize",
+    "sabah",
+    "suçat",
+    "sürdü",
+    "uzakl",
+    "yansı",
+    "yerin",
+    "yoğun",
+    "zanlı",
+    "çalış",
+    "çevre"
+   ],
+   "at": "2026-12-06T06:26:28.893215+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d17b881e0a",
-   "post_id": "529346797199852_1489593749946999",
-   "title": "'Anadolu Parsı' Sivas'ta görüntülendi: DKMP'den açıklama geldi",
-   "at": "2026-12-04T10:46:40.921115+00:00",
-   "yazim": "claude",
-   "metin": "Sivas Divriği'de bir firmanın güvenlik kamerasına, nesli tükendiği düşünülen Anadolu parsı yansıdı.\n\n— DKMP, görüntülerdeki hayvanın ilk incelemede Anadolu parsı olduğunu değerlendirdi.\n\n— Görüntüler 1 Aralık'ta kuruma ihbar olarak iletildi.\n\n— Bölgeye uzman personel görevlendirildi ve fotokapan sayısı artırıldı.\n\n— Türe yönelik koruma ve kontrol çalışmaları personel ve kolluk kuvvetleriyle birlikte sürüyor.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/gundem/dkmp-goruntulerde-yer-alan-hayvan-anadolu-parsi-965445.html",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/anadolu-parsi-sivas-ta-goruntulendi-dkmp-den-aciklama-geldi-2561926",
-    "Evrensel: https://www.evrensel.net/haber/6012490/dkmp-anadolu-parsi-gorulen-bolgede-inceleme-baslatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "9cf4c50be0",
    "post_id": "529346797199852_1489605463279161",
@@ -15118,6 +15134,18 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sosyal-medyada-basladi-parkta-silahli-kavgaya-donustu-1-yarali-1-gozalti-2562360",
     "Yeni Şafak: https://www.yenisafak.com/gundem/arnavutkoyde-silahli-kavga-bacagindan-yaralanan-1-kisi-4880299"
+   ]
+  },
+  {
+   "id": "9cb30c6d22",
+   "post_id": "529346797199852_1491698036403237",
+   "title": "Güneysu'daki cinayet ve gasp zanlısı Pazar'da görüldü: 'O bana baktı, ben ona baktım...'",
+   "at": "2026-12-06T06:26:28.893215+00:00",
+   "yazim": "claude",
+   "metin": "Rize'nin Güneysu ilçesinde bir kişiyi bıçaklayıp aracını gasbederek kaçan zanlı, Pazar ilçesinin Suçatı köyünde görüldü.\n\n— Bıçaklanan kişi hayatını kaybetti. Zanlı, olay yerinden onun aracıyla uzaklaşmıştı.\n— Zanlının, Pazar'ın Başköy köyünde bir evin camını kırarak girdiği ve sabah evden ayrıldığı kameralara yansıdı.\n— Balkonundan zanlıyı gören Aynur Baştopçu, \"O bana baktı, ben ona baktım.\" dedi.\n— Jandarma ve polis ekipleri köy ve çevresinde arama çalışmalarını sürdürüyor.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/guneysu-daki-cinayet-ve-gasp-zanlisi-pazar-da-goruldu-o-bana-bakti-ben-ona-baktim-2562362",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/guneysudaki-cinayet-zanlisi-pazarda-goruldu-rize-haberleri-4880293"
    ]
   }
  ],
