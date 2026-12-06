@@ -12396,22 +12396,78 @@
     "zirve"
    ],
    "at": "2026-12-06T00:06:01.843003+00:00"
+  },
+  {
+   "fp": [
+    "30",
+    "bazı",
+    "kalab",
+    "ortay",
+    "susuz",
+    "sırla",
+    "tardi",
+    "yıla",
+    "çıktı"
+   ],
+   "tok": [
+    "alwin",
+    "araşt",
+    "atoml",
+    "ayısı",
+    "aşırı",
+    "bazı",
+    "belir",
+    "bile",
+    "bilim",
+    "bilin",
+    "camsı",
+    "canla",
+    "canlı",
+    "diken",
+    "döneb",
+    "dönüş",
+    "geldi",
+    "geliy",
+    "göreb",
+    "göste",
+    "hale",
+    "halin",
+    "hazır",
+    "hücre",
+    "incel",
+    "insan",
+    "içini",
+    "kalab",
+    "kaldı",
+    "kurak",
+    "kurum",
+    "kuruy",
+    "köhle",
+    "küçül",
+    "ortay",
+    "post",
+    "susuz",
+    "sırla",
+    "tardi",
+    "the",
+    "top",
+    "vücut",
+    "yapıy",
+    "yaşay",
+    "yenid",
+    "yoğun",
+    "yükse",
+    "yıla",
+    "yılla",
+    "çözün",
+    "çıktı",
+    "önced",
+    "özell"
+   ],
+   "at": "2026-12-06T00:09:32.481789+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "97feacdbef",
-   "post_id": "529346797199852_1489325336640507",
-   "title": "İspanya’ya sığınmıştı: Venezuela muhalefet lideri Gonzalez ülkesine döndü",
-   "at": "2026-12-04T04:42:25.566421+00:00",
-   "yazim": "claude",
-   "metin": "Venezuela'nın eski devlet başkanı adayı Edmundo Gonzalez, 2 yılı aşkın süren İspanya sürgününün ardından ülkesine döndü.\n\n— Gonzalez, ticari uçuşla Maiquetía Simón Bolívar Uluslararası Havalimanı'na indi.\n\n— Havalimanında Nobel Barış Ödülü sahibi muhalif lider Maria Corina Machado ve muhalefet koalisyonu üyeleri onu karşıladı.\n\n— Gonzalez, Madrid'den ayrılmadan önce ülkesine \"büyük bir sevinçle\" döndüğünü söyledi.\n\n— 2024 seçimlerini kazandığını öne süren Gonzalez hakkında 3 Eylül 2024'te tutuklama kararı çıkarılmıştı. Mahkeme onu komplo, belgede sahtecilik ve yetki gasbı suçlarıyla itham etmişti.\n\n— Venezuela İçişleri ve Adalet Bakanı Diosdado Cabello, Ocak 2025'te Gonzalez ülkeye gelirse gözaltına alınacağını açıklamıştı. Aralık ayında ise dönüşüne \"Gelsin\" yanıtını vermiş ve hakkındaki kararla yargı önünde hesap vermesi gerektiğini savunmuştu.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6012426/edmundo-gonzalez-2-yili-askin-surgunun-ardindan-venezuela-ya-dondu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "BirGün: https://www.birgun.net/haber/ispanyaya-siginmisti-venezuela-muhalefet-lideri-gonzalez-ulkesine-dondu-750041",
-    "Karar: https://www.karar.com/dunya-haberleri/surgundeki-muhalif-lider-edmundo-gonzalez-venezuelaya-dondu-2087925"
-   ]
-  },
   {
    "id": "fa0748f7a9",
    "post_id": "529346797199852_1489334969972877",
@@ -14955,6 +15011,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/bmden-iran-abd-savasina-cozum-formulu-uranyuma-karsilik-hurmuz/?utm_source=rss&utm_medium=rss&utm_campaign=bmden-iran-abd-savasina-cozum-formulu-uranyuma-karsilik-hurmuz"
    ]
+  },
+  {
+   "id": "1237100614",
+   "post_id": "529346797199852_1491415056431535",
+   "title": "30 yıla kadar susuz kalabiliyorlar: Tardigradların bazı sırları ortaya çıktı",
+   "at": "2026-12-06T00:09:32.481789+00:00",
+   "yazim": "claude",
+   "metin": "Su ayısı olarak bilinen tardigradlar, hücrelerini camsı bir yapıya dönüştürerek yıllarca susuz kalabiliyor ve su geldiğinde yeniden canlanıyor.\n\n— Bilim insanları, yeni bir araştırmada tardigrad hücrelerini atomları görebilecek kadar yüksek çözünürlükle inceledi.\n— Kuruyan hücrelerin daha yoğun hale geldiği ve camsı özellikler gösterdiği belirlendi.\n— Bu canlılar 30 yıla kadar susuz yaşayabiliyor. Vücutlarını küçültüp kurumuş bir top haline geliyorlar.\n— Araştırmacılardan Alwin Köhler, hücrelerin aşırı kuraklığa önceden hazırlandığını söyledi.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/30-yila-kadar-susuz-kalabiliyorlar-tardigradlarin-bazi-sirlari-ortaya-cikti/?utm_source=rss&utm_medium=rss&utm_campaign=30-yila-kadar-susuz-kalabiliyorlar-tardigradlarin-bazi-sirlari-ortaya-cikti"
+   ]
   }
  ],
  "fails": {
@@ -15232,7 +15299,6 @@
  "fail_log": [
   "2026-12-05T23:28 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
   "2026-12-05T23:28 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
-  "2026-12-05T23:28 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
   "2026-12-05T23:28 Ne traktör girebildi ne hasat makinesi: Kar bastırmadan 100  -> ValueError: cümle yarım kalmış: 'dından traktör kepçeleriyle römorklara y'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-05T23:41 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
   "2026-12-05T23:41 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
@@ -15269,7 +15335,8 @@
   "2026-12-06T00:06 İstimlak edilen tarladaki asırlık ağacı korudular: Yolu iki  -> ValueError: yanıt okunamadı",
   "2026-12-06T00:06 Yeni nesil kahveler yaygınlaştı ancak gençlerin yüzde 76'sın -> ValueError: yanıt okunamadı",
   "2026-12-06T00:06 Yeni nesil kahveler yaygınlaştı ancak gençlerin yüzde 76'sın -> ValueError: yanıt okunamadı",
-  "2026-12-06T00:06 Yeni nesil kahveler yaygınlaştı ancak gençlerin yüzde 76'sın -> ValueError: yanıt okunamadı"
+  "2026-12-06T00:06 Yeni nesil kahveler yaygınlaştı ancak gençlerin yüzde 76'sın -> ValueError: yanıt okunamadı",
+  "2026-12-06T00:09 30 yıla kadar susuz kalabiliyorlar: Tardigradların bazı sırl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
