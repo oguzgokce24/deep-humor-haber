@@ -2,36 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "bariy",
-    "kişi",
-    "köprü",
-    "otomo",
-    "yozga"
-   ],
-   "tok": [
-    "aynı",
-    "ağır",
-    "bariy",
-    "ciddi",
-    "durum",
-    "hasta",
-    "hâlâ",
-    "ise",
-    "kaldı",
-    "koruy",
-    "köprü",
-    "otomo",
-    "sağlı",
-    "sürüc",
-    "yozga",
-    "çarpa",
-    "çarpt"
-   ],
-   "at": "2026-12-04T14:10:31.999388+00:00"
-  },
-  {
-   "fp": [
     "bulun",
     "diyar",
     "evind",
@@ -12347,20 +12317,74 @@
     "üstle"
    ],
    "at": "2026-12-06T02:02:55.160899+00:00"
+  },
+  {
+   "fp": [
+    "bunu",
+    "etmiy",
+    "hak",
+    "konuş",
+    "memle",
+    "sonra",
+    "soyer",
+    "tahli"
+   ],
+   "tok": [
+    "arala",
+    "aslan",
+    "aydır",
+    "beled",
+    "buca",
+    "bulun",
+    "bunu",
+    "büyük",
+    "cezae",
+    "davad",
+    "davas",
+    "düşme",
+    "edile",
+    "eski",
+    "etmiy",
+    "gazie",
+    "hak",
+    "ilişk",
+    "inanı",
+    "ise",
+    "iyisi",
+    "izbet",
+    "izmir",
+    "iştir",
+    "konuş",
+    "koope",
+    "kutup",
+    "kırık",
+    "layığ",
+    "lazım",
+    "memle",
+    "nde",
+    "sanık",
+    "sanığ",
+    "sonra",
+    "soyer",
+    "tahli",
+    "tunç",
+    "tutul",
+    "tuzağ",
+    "usuls",
+    "veril",
+    "yakla",
+    "yapı",
+    "yaşıy",
+    "çünkü",
+    "çıkam",
+    "ülke",
+    "üzeri",
+    "şenol"
+   ],
+   "at": "2026-12-06T02:15:56.155817+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "5cdd98f8ef",
-   "post_id": "529346797199852_1489418136631227",
-   "title": "Gözde Şeker Fırtına'nın ifadesi: Mahiroğlu sunucuya 'Sopa gibi duruyor' demiş",
-   "at": "2026-12-04T06:50:11.821173+00:00",
-   "yazim": "claude",
-   "metin": "Halk TV sunucusu Gözde Şeker Fırtına, Cafer Mahiroğlu soruşturmasında tanık olarak ifade verdi:\n\n“Cafer Mahiroğlu’nun üslubundan kaynaklı ben kendisiyle iletişimimi kesmiştim.”\n\n— Fırtına, Mahiroğlu'nun kendisine \"Gündem bu mu?\" diye mesaj attığını ve sunumlarının saatlerinin azaltıldığını anlattı.\n\n— Fırtına, Mayıs 2023 ile Mayıs 2026 arasında Halk TV'de çalıştığını ve basın sigortasının kaldırılmasıyla sekiz ay hak kaybı yaşadığını söyledi.\n\n— Ebru Baki ve Seda Selek de 3 Aralık'ta bilgi sahibi sıfatıyla ifadeye çağrıldı.",
-   "sources": [
-    "Diken: https://www.diken.com.tr/gozde-seker-firtinanin-ifadesi-mahiroglu-sunucuya-sopa-gibi-duruyor-demis/?utm_source=rss&utm_medium=rss&utm_campaign=gozde-seker-firtinanin-ifadesi-mahiroglu-sunucuya-sopa-gibi-duruyor-demis"
-   ]
-  },
   {
    "id": "3e285cfb1d",
    "post_id": "529346797199852_1489427299963644",
@@ -14890,6 +14914,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kafkas-universitesi-nde-alan-disi-dekanlik-rektor-iki-fakultede-gorevli-750364"
    ]
+  },
+  {
+   "id": "a7c828c07d",
+   "post_id": "529346797199852_1491505159755858",
+   "title": "Soyer tahliye sonrası konuştu: ‘Bu memleket bunu hak etmiyor’",
+   "at": "2026-12-06T02:15:56.155817+00:00",
+   "yazim": "claude",
+   "metin": "Tahliye edilen eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer:\n\n“Bu ülke inanılmaz bir kutuplaşma yaşıyor. Bu kutuplaşmanın tuzağına düşmemek lazım. (...) Çünkü bu memleket bunu hak etmiyor. Çok daha iyisine layığız.”\n\n— Gaziemir Yapı Kooperatifi davasında 14 tutuklu sanık tahliye edildi.\n— Soyer, 17 aydır Buca Kırıklar Cezaevi'nde tutuluyordu.\n— Şenol Aslanoğlu ise başka bir davadan tutuklu olduğu için cezaevinden çıkamayacak.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/soyer-tahliye-sonrasi-konustu-bu-memleket-bunu-hak-etmiyor-2562337"
+   ]
   }
  ],
  "fails": {
@@ -15163,15 +15198,10 @@
   "b0ec5cc605": 2,
   "1d5458e959": 1,
   "67d71bb9f2": 1,
-  "70cfcfc231": 1
+  "70cfcfc231": 2,
+  "913ca7b3e6": 1
  },
  "fail_log": [
-  "2026-12-05T23:41 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
-  "2026-12-05T23:41 Naomi Klein: Teknoloji balonu patladığında 2008 krizini aray -> ValueError: yanıt okunamadı",
-  "2026-12-05T23:41 Naomi Klein: Teknoloji balonu patladığında 2008 krizini aray -> ValueError: yanıt okunamadı",
-  "2026-12-05T23:41 Naomi Klein: Teknoloji balonu patladığında 2008 krizini aray -> ValueError: yanıt okunamadı",
-  "2026-12-05T23:41 Palandöken’de kayak sezonu meşaleli inişle başadı -> ValueError: yanıt okunamadı",
-  "2026-12-05T23:41 Palandöken’de kayak sezonu meşaleli inişle başadı -> ValueError: yanıt okunamadı",
   "2026-12-05T23:41 Palandöken’de kayak sezonu meşaleli inişle başadı -> ValueError: yanıt okunamadı",
   "2026-12-05T23:45 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
   "2026-12-05T23:45 Mutfak dolabı değişir ama mahalle değişmez: Ev alırken hayat -> ValueError: yanıt okunamadı",
@@ -15205,7 +15235,13 @@
   "2026-12-06T00:35 İstimlak edilen tarladaki asırlık ağacı korudular: Yolu iki  -> ValueError: cümle yarım kalmış: '— İshak Çatalbaş'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-06T02:03 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
   "2026-12-06T02:03 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
-  "2026-12-06T02:03 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı"
+  "2026-12-06T02:03 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:16 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:16 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:16 Dışarıdan içeriye mektuplar | Limitli hayat: Mahpusluğun kıs -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:16 Fon vurgununun artçıları: Kriz reel sektörü de sarstı -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:16 Fon vurgununun artçıları: Kriz reel sektörü de sarstı -> ValueError: yanıt okunamadı",
+  "2026-12-06T02:16 Fon vurgununun artçıları: Kriz reel sektörü de sarstı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
