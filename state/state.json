@@ -2,48 +2,6 @@
  "seen": [
   {
    "fp": [
-    "aday",
-    "biliy",
-    "diplo",
-    "herke",
-    "imamo",
-    "osman",
-    "sert",
-    "yapma"
-   ],
-   "tok": [
-    "aday",
-    "appea",
-    "bekle",
-    "biliy",
-    "demes",
-    "diken",
-    "diplo",
-    "first",
-    "girme",
-    "herha",
-    "herke",
-    "iktid",
-    "imamo",
-    "kimse",
-    "linka",
-    "madem",
-    "osman",
-    "post",
-    "sert",
-    "seçim",
-    "site",
-    "sorun",
-    "the",
-    "var",
-    "yapma",
-    "yok",
-    "zaman"
-   ],
-   "at": "2026-12-05T06:22:31.058325+00:00"
-  },
-  {
-   "fp": [
     "ahmet",
     "diplo",
     "erdoğ",
@@ -12481,21 +12439,63 @@
     "çivi"
    ],
    "at": "2026-12-06T18:09:09.014030+00:00"
+  },
+  {
+   "fp": [
+    "ctp",
+    "kktc",
+    "sonuç"
+   ],
+   "tok": [
+    "aday",
+    "adayı",
+    "aldı",
+    "ana",
+    "aynı",
+    "açıld",
+    "bağım",
+    "beled",
+    "belir",
+    "bin",
+    "ctp",
+    "göre",
+    "göste",
+    "gün",
+    "ikinc",
+    "ise",
+    "kktc",
+    "kulla",
+    "kuzey",
+    "kıbrı",
+    "mecli",
+    "mille",
+    "muhal",
+    "nde",
+    "nin",
+    "oylar",
+    "parti",
+    "sandı",
+    "seçim",
+    "seçme",
+    "siyas",
+    "sonuç",
+    "sırad",
+    "tamam",
+    "tdp",
+    "ubp",
+    "yakla",
+    "yarış",
+    "ydp",
+    "yer",
+    "yüzde",
+    "önde",
+    "ünü",
+    "üstün"
+   ],
+   "at": "2026-12-06T18:25:45.333576+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "40cc5d63e7",
-   "post_id": "529346797199852_1490211189885255",
-   "title": "Özgür Çelik: 'İsrafa son verdik, kaynakları İstanbul’a harcıyoruz'",
-   "at": "2026-12-04T22:49:07.040706+00:00",
-   "yazim": "claude",
-   "metin": "Özgür Çelik, İBB'nin metrobüs alımı için:\n\n“Arızalar nedeniyle kullanılamayan ve seferlerden çekilen metrobüsler iade edilmedi, İstanbulluların parası çöpe gitti.”\n\n— Çelik'e göre 2008'de Hollanda'dan alınan 50 metrobüs İstanbullulara 65 milyon 397 bin 500 euroya mal oldu.\n— Araçlar 2015'te topluca seferden çekildi. Hollandalı firma iflasını ilan etmişti, bu yüzden ne para geri alındı ne de metrobüsler iade edildi.\n— Çelik, İBB'nin bugün filosuna yeni araç kattığını ve yerli tramvay ürettiğini söyledi.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ozgur-celik-israfa-son-verdik-kaynaklari-istanbul-a-harciyoruz-2562088",
-    "BirGün: https://www.birgun.net/haber/yeni-parti-istanbul-il-baskani-ozgur-celik-israfa-son-verdik-kaynaklari-istanbula-harciyoruz-750173"
-   ]
-  },
   {
    "id": "277832d4d8",
    "post_id": "529346797199852_1490219783217729",
@@ -14976,6 +14976,18 @@
    "sources": [
     "TRT Haber: https://www.trthaber.com/haber/turkiye/cankirida-iki-otomobil-carpisti-2-olu-965633.html",
     "BirGün: https://www.birgun.net/haber/cankiri-da-iki-otomobilin-carpistigi-kazada-2-kisi-oldu-4-kisi-yaralandi-750463"
+   ]
+  },
+  {
+   "id": "f0c6a94e2e",
+   "post_id": "529346797199852_1492331626339878",
+   "title": "KKTC’de ilk sonuçlar CTP’yi gösteriyor: 407 milletvekili adayı yarıştı",
+   "at": "2026-12-06T18:25:45.333576+00:00",
+   "yazim": "claude",
+   "metin": "KKTC'de seçimlerin ilk sonuçlarına göre ana muhalefet CTP önde. Sandıkların yüzde 5'i açıldığında CTP oyların yüzde 41,3'ünü aldı.\n\n— UBP yüzde 30,3 ile ikinci sırada yer aldı. YDP yüzde 8,7, TDP yüzde 7, DP ise yüzde 6 oy aldı.\n\n— Yaklaşık 145 bin seçmen 50 milletvekilini belirlemek için oy kullandı. Meclis için 8 siyasi partiden 400 aday ve 7 bağımsız yarıştı.\n\n— Aynı gün 17 belediye başkanlığı için de oy kullanıldı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/kktc-de-ilk-sonuclar-ctp-yi-gosteriyor-407-milletvekili-adayi-yaristi-2562548",
+    "Diken: https://www.diken.com.tr/kktcde-secim-ilk-sonuclara-gore-ana-muhalefet-ctp-onde/?utm_source=rss&utm_medium=rss&utm_campaign=kktcde-secim-ilk-sonuclara-gore-ana-muhalefet-ctp-onde"
    ]
   }
  ],
