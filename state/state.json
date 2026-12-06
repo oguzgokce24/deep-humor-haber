@@ -12281,20 +12281,64 @@
     "pazar"
    ],
    "at": "2026-12-06T21:56:07.975026+00:00"
+  },
+  {
+   "fp": [
+    "16",
+    "abd",
+    "başka",
+    "boğaz",
+    "düşen",
+    "düştü",
+    "hedef",
+    "hürmü",
+    "ordus",
+    "sonuc",
+    "uçağı",
+    "yakın",
+    "yanlı"
+   ],
+   "tok": [
+    "abd",
+    "ait",
+    "ameri",
+    "boğaz",
+    "centc",
+    "duyur",
+    "düşen",
+    "düşmü",
+    "düştü",
+    "düşür",
+    "düşüş",
+    "f16",
+    "göre",
+    "hatal",
+    "hava",
+    "hedef",
+    "hürmü",
+    "ifade",
+    "komut",
+    "kuvve",
+    "ndaki",
+    "neden",
+    "ordus",
+    "otomo",
+    "payla",
+    "savaş",
+    "sonuc",
+    "sının",
+    "uçağı",
+    "yakın",
+    "yanlı",
+    "yapar",
+    "yapma",
+    "yazıl",
+    "yüzde"
+   ],
+   "at": "2026-12-06T21:59:43.679752+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "fa7380346f",
-   "post_id": "529346797199852_1490348773204830",
-   "title": "Diyarbakır Barosu'ndan Dilovası tepkisi: TEM tarafından gözaltına alınan çocuklar hak ihlaline maruz bırakıldı",
-   "at": "2026-12-05T02:12:20.473490+00:00",
-   "yazim": "claude",
-   "metin": "Kocaeli'nin Dilovası ilçesinde TEM tarafından gözaltına alınan ortaokul öğrencileri, Diyarbakır Barosu'na göre hak ihlaline uğradı.\n\n— Baro, çocukların çocuk hakları ve ceza muhakemesi hukuku açısından ciddi ihlallere maruz kaldığını açıkladı.\n— Çocuklar 27 Kasım'da savcılık ifadelerinin ardından serbest bırakıldı.\n— Baro, öğrencilerin okul sıralarında bile dil temelli ayrımcılığa uğramaması gerektiğinin altını çizdi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/diyarbakir-barosu-ndan-dilovasi-tepkisi-tem-tarafindan-gozaltina-alinan-cocuklar-hak-ihlaline-maruz-birakildi-750186"
-   ]
-  },
   {
    "id": "cf9c323336",
    "post_id": "529346797199852_1490357719870602",
@@ -14802,6 +14846,20 @@
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/aydin/aydinda-iki-otomobilin-carpistigi-kazada-1-kisi-yaralandi-3502784",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/cankiri-da-feci-kaza-iki-otomobil-kafa-kafaya-carpti-2-kisi-hayatini-kaybetti-4-kisi-yaralandi-2562562"
    ]
+  },
+  {
+   "id": "5a4f50269c",
+   "post_id": "529346797199852_1492491439657230",
+   "title": "ABD ordusu: Hürmüz yakınlarında düşen F-16, başka bir ABD uçağının yanlış hedeflemesi sonucu düştü",
+   "at": "2026-12-06T21:59:43.679752+00:00",
+   "yazim": "claude",
+   "metin": "Hürmüz Boğazı yakınlarında düşen Amerikan F-16 savaş uçağı, başka bir ABD hava aracının yanlış hedefleme yapması sonucu düşmüş.\n\nABD Merkez Kuvvetler Komutanlığı (CENTCOM) bu düşüşün nedenini yazılı bir açıklamayla duyurdu.\n\n— Açıklamaya göre başka bir Amerikan hava aracı \"yanlış hedefleme\" yaptı ve F-16 bu yüzden düştü.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucaginin-yanlis-hedeflemesi-sonucu-dustu/4149934",
+    "TRT Haber: https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-dusen-abdye-ait-f-16-baska-bir-abd-ucagi-tarafindan-dusuruldu-965647.html",
+    "Habertürk: https://www.haberturk.com/dunya/abd-hatali-hedefleme-sonucu-dustu-3932822",
+    "BirGün: https://www.birgun.net/haber/abd-ordusu-hurmuz-yakinlarinda-dusen-f-16-baska-bir-abd-ucaginin-yanlis-hedeflemesi-sonucu-dustu-750487"
+   ]
   }
  ],
  "fails": {
@@ -15095,7 +15153,6 @@
  },
  "fail_log": [
   "2026-12-06T18:22 YENİ Parti’den Avrupa’da muhafazakâr kesime açılım: Seçim ça -> ValueError: yanıt okunamadı",
-  "2026-12-06T18:22 YENİ Parti’den Avrupa’da muhafazakâr kesime açılım: Seçim ça -> ValueError: yanıt okunamadı",
   "2026-12-06T18:22 Toplum Çalışmaları Enstitüsü'nden İspanya seçimleri analizi: -> ValueError: yanıt okunamadı",
   "2026-12-06T18:22 Toplum Çalışmaları Enstitüsü'nden İspanya seçimleri analizi: -> ValueError: yanıt okunamadı",
   "2026-12-06T18:22 Toplum Çalışmaları Enstitüsü'nden İspanya seçimleri analizi: -> ValueError: yanıt okunamadı",
@@ -15133,7 +15190,8 @@
   "2026-12-06T21:56 T.C. ALAPLI 1. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-06T21:56 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-06T21:56 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-06T21:56 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı"
+  "2026-12-06T21:56 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-06T21:59 ABD ordusu: Hürmüz yakınlarında düşen F-16, başka bir ABD uç -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
