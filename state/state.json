@@ -12602,20 +12602,84 @@
     "yök"
    ],
    "at": "2026-12-07T05:59:49.013854+00:00"
+  },
+  {
+   "fp": [
+    "15",
+    "2",
+    "4",
+    "bağla",
+    "birbi",
+    "dakik",
+    "düşec",
+    "geliy",
+    "hızlı",
+    "saat",
+    "saatl",
+    "tren",
+    "yol",
+    "şehri"
+   ],
+   "tok": [
+    "abdul",
+    "altya",
+    "aylar",
+    "ağına",
+    "ağını",
+    "aşıyo",
+    "baka",
+    "bağla",
+    "başla",
+    "birbi",
+    "bugün",
+    "bursa",
+    "büyük",
+    "dakik",
+    "demir",
+    "düşec",
+    "elekt",
+    "geliy",
+    "geniş",
+    "geri",
+    "hamle",
+    "hızlı",
+    "karay",
+    "kilom",
+    "kısal",
+    "milli",
+    "nin",
+    "olaca",
+    "ortal",
+    "saat",
+    "saati",
+    "saatl",
+    "saatt",
+    "sayım",
+    "sefer",
+    "seti",
+    "sürdü",
+    "süre",
+    "süreç",
+    "sürüy",
+    "test",
+    "tren",
+    "treni",
+    "trenl",
+    "ulaşt",
+    "uralo",
+    "yerli",
+    "yol",
+    "yolcu",
+    "yolu",
+    "çıkab",
+    "önümü",
+    "üreti",
+    "şehri"
+   ],
+   "at": "2026-12-07T06:03:46.379158+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "928736ba58",
-   "post_id": "529346797199852_1490705393169168",
-   "title": "\"Fon mağduruyum\" demişti: AKP Genel Başkan Yardımcısı Nihat Zeybekci davaya hazırlanıyor",
-   "at": "2026-12-05T10:05:57.997640+00:00",
-   "yazim": "claude",
-   "metin": "Genel Başkan Yardımcısı Nihat Zeybekci'nin ailesinin ortak olduğu dört şirket, Tera Portföy'ün TP2 fonunda 260 milyon lira kaybetti.\n\n“Şirketlerimiz bu işin peşini bırakmaz.”\n\n— Zeybekci, bu kayıptan yalnızca 4 milyon liranın geri ödendiğini söyledi.\n— Şirketler hukuki mücadele başlatacak.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/fon-magduruyum-demisti-akp-genel-baskan-yardimcisi-nihat-zeybekci-davaya-hazirlaniyor-750250"
-   ]
-  },
   {
    "id": "3eb7041671",
    "post_id": "529346797199852_1490714923168215",
@@ -15096,6 +15160,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/meclis-te-butce-mesaisi-basliyor-14-gun-surecek-750499"
    ]
+  },
+  {
+   "id": "6c9cc2dac2",
+   "post_id": "529346797199852_1492840069622367",
+   "title": "4 saatlik yol 2 saat 15 dakikaya düşecek: 2 şehri birbirine bağlayacak yeni hızlı tren geliyor",
+   "at": "2026-12-07T06:03:46.379158+00:00",
+   "yazim": "claude",
+   "metin": "Bursa, 2027'de hızlı tren ağına bağlanacak 15. il olacak.\n\n— Bursa-Ankara yolculuğu bugün karayoluyla 4 saati aşıyor. Hızlı trenle bu süre 2 saat 15 dakikaya kadar düşecek.\n— İstanbul'a karayoluyla ortalama 3-3,5 saat sürüyor. Hızlı tren bu yolu da kısaltacak.\n\nBakan Abdulkadir Uraloğlu, yerli üretim milli elektrikli hızlı trenin test süreçlerinin sürdüğünü açıkladı. Saatte 225 kilometreye çıkabilen trenin ilk milli seti önümüzdeki aylarda yolcu seferlerine başlayacak.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/4-saatlik-yol-2-saat-15-dakikaya-dusecek-2-sehri-birbirine-baglayacak-yeni-hizli-tren-geliyor-p387366"
+   ]
   }
  ],
  "fails": {
@@ -15388,15 +15463,12 @@
   "b795031fd2": 1,
   "d9e87892e3": 1,
   "a6aa42d39e": 1,
-  "747f038f1b": 1,
+  "747f038f1b": 2,
   "39872d88aa": 2,
   "6710bf8ed6": 1,
   "31783503ca": 1
  },
  "fail_log": [
-  "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
-  "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
-  "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
   "2026-12-07T03:58 Çorum’u yenip ligde 9’da 9 yaptı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-07T03:58 Çorum’u yenip ligde 9’da 9 yaptı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-07T04:37 Ruşen Çakır yorumladı: Fon vurgunu yeniden gündemi belirley -> ValueError: yanıt okunamadı",
@@ -15433,7 +15505,10 @@
   "2026-12-07T06:00 İlay Aksoy: Muhalefete muhalefet yapanlar hatalı değildir -> ValueError: yanıt okunamadı",
   "2026-12-07T06:00 Ruhi Sanyer: Finlandiya'da Hata Günü -> ValueError: yanıt okunamadı",
   "2026-12-07T06:00 Ruhi Sanyer: Finlandiya'da Hata Günü -> ValueError: yanıt okunamadı",
-  "2026-12-07T06:00 Ruhi Sanyer: Finlandiya'da Hata Günü -> ValueError: yanıt okunamadı"
+  "2026-12-07T06:00 Ruhi Sanyer: Finlandiya'da Hata Günü -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:03 Ruşen Çakır yorumladı: Fon vurgunu yeniden gündemi belirley -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:03 Ruşen Çakır yorumladı: Fon vurgunu yeniden gündemi belirley -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:03 Ruşen Çakır yorumladı: Fon vurgunu yeniden gündemi belirley -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
