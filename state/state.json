@@ -12636,20 +12636,103 @@
     "öfke"
    ],
    "at": "2026-12-07T02:26:01.469774+00:00"
+  },
+  {
+   "fp": [
+    "80",
+    "fon",
+    "geçti",
+    "gizle",
+    "gün",
+    "liste",
+    "sorul",
+    "vurgu",
+    "yanıt"
+   ],
+   "tok": [
+    "algıs",
+    "araşt",
+    "ayakl",
+    "bekli",
+    "bürok",
+    "fazla",
+    "fon",
+    "geçme",
+    "geçti",
+    "gidil",
+    "gizle",
+    "gün",
+    "günde",
+    "haksı",
+    "ikna",
+    "iktid",
+    "ilişk",
+    "inin",
+    "kazan",
+    "liste",
+    "olmaz",
+    "onlar",
+    "ortay",
+    "rağme",
+    "sağla",
+    "siyas",
+    "soru",
+    "sorul",
+    "süre",
+    "toplu",
+    "vurgu",
+    "yanıt",
+    "yarat",
+    "yurtt",
+    "yüzde",
+    "çalış",
+    "çıkış",
+    "üzeri"
+   ],
+   "at": "2026-12-07T02:29:31.664040+00:00"
+  },
+  {
+   "fp": [
+    "73",
+    "dergi",
+    "diyan",
+    "dökül",
+    "milyo",
+    "mürek",
+    "tasar"
+   ],
+   "tok": [
+    "anlaş",
+    "aylık",
+    "bastı",
+    "basım",
+    "bin",
+    "dergi",
+    "diyan",
+    "dökül",
+    "fazla",
+    "göre",
+    "ihale",
+    "işler",
+    "lik",
+    "mürek",
+    "nın",
+    "satış",
+    "tamam",
+    "tasar",
+    "yakla",
+    "yayım",
+    "yıla",
+    "yılı",
+    "yılın",
+    "çıkar",
+    "ödenm",
+    "öncek"
+   ],
+   "at": "2026-12-07T02:29:37.654444+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "83b034b135",
-   "post_id": "529346797199852_1490546286518412",
-   "title": "ABD Ticaret Bakanlığı kesin kararı yayımladı: Türk kimya ürününe yüzde 40,88 vergi geldi",
-   "at": "2026-12-05T06:42:59.452324+00:00",
-   "yazim": "claude",
-   "metin": "ABD, Türkiye'den ithal edilen krom trioksite yüzde 40,88 anti-damping vergisi koydu.\n\n— ABD Ticaret Bakanlığı kararı 4 Aralık'ta Federal Register'da yayımladı ve karar aynı gün yürürlüğe girdi.\n— Vergi, Türkiye Şişe ve Cam Fabrikaları AŞ ile diğer tüm Türk üretici ve ihracatçılar için geçerli.\n— Krom trioksit, metal kaplama başta olmak üzere endüstriyel yüzey işlemede kullanılıyor. Verginin Türk ihracatçıların ABD'deki fiyat rekabetini zorlaştırabileceği belirtiliyor.\n— Türkiye'nin 2022'de ABD'ye yaptığı ihracat yaklaşık 6,9 milyon kilogramdı.\n— ABD Uluslararası Ticaret Komisyonu, bu ithalatın yerli sanayiye zarar verdiği sonucuna varmıştı.\n— 18-26 Kasım arasındaki ithalatlar vergiden muaf tutulacak.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/abd-ticaret-bakanligi-kesin-karari-yayimladi-turk-kimya-urunune-yuzde-2088163"
-   ]
-  },
   {
    "id": "a66de702b4",
    "post_id": "529346797199852_1490556156517425",
@@ -15158,6 +15241,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/egitimde-asrin-harcamasi-fatih-e-14-4-milyar-tl-750482"
    ]
+  },
+  {
+   "id": "3070608278",
+   "post_id": "529346797199852_1492678476305193",
+   "title": "Tasarrufa mürekkep döküldü: Diyanet dergilerine 73 milyon TL",
+   "at": "2026-12-07T02:29:37.654444+00:00",
+   "yazim": "claude",
+   "metin": "Diyanet İşleri Başkanlığı, 2027'de satışa çıkaracağı aylık beş dergisinin basımını 73 milyon 92 bin TL'ye ihale etti.\n\n— 2026 yılı dergileri için 49,6 milyon TL ödenmişti.\n\n— Yeni anlaşma, bir önceki yıla göre yaklaşık 23,5 milyon TL fazla.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/tasarrufa-murekkep-dokuldu-diyanet-dergilerine-73-milyon-tl-750483"
+   ]
   }
  ],
  "fails": {
@@ -15448,13 +15542,9 @@
   "68223b903e": 1,
   "ead352fb45": 1,
   "b795031fd2": 1,
-  "d9e87892e3": 1,
-  "d49461dac8": 2
+  "d9e87892e3": 1
  },
  "fail_log": [
-  "2026-12-07T00:40 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
-  "2026-12-07T00:40 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
-  "2026-12-07T00:40 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
   "2026-12-07T00:53 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
   "2026-12-07T00:53 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
   "2026-12-07T00:53 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
@@ -15491,7 +15581,10 @@
   "2026-12-07T02:26 ABD talimatlı tasfiye operasyonuna öfke sokakta: İç savaş tu -> ValueError: yanıt okunamadı",
   "2026-12-07T02:26 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
   "2026-12-07T02:26 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:26 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı"
+  "2026-12-07T02:26 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:29 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:29 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:29 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
