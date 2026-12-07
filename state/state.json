@@ -2,60 +2,6 @@
  "seen": [
   {
    "fp": [
-    "43",
-    "bağla",
-    "ilin",
-    "kaza",
-    "nokta",
-    "otomo",
-    "zinci"
-   ],
-   "tok": [
-    "aksam",
-    "bağla",
-    "birbi",
-    "bulun",
-    "d200",
-    "döndü",
-    "ekipl",
-    "geçiş",
-    "girdi",
-    "güzer",
-    "hasar",
-    "ilin",
-    "ilçes",
-    "incel",
-    "kaldı",
-    "kara",
-    "karış",
-    "kazas",
-    "kazay",
-    "kuyru",
-    "kırık",
-    "kısa",
-    "maddi",
-    "neden",
-    "nin",
-    "nokta",
-    "norma",
-    "oluşt",
-    "otomo",
-    "sürel",
-    "tamam",
-    "trafi",
-    "ulaşı",
-    "uzun",
-    "yahşi",
-    "yaşan",
-    "yol",
-    "yolun",
-    "zinci",
-    "üzeri"
-   ],
-   "at": "2026-12-05T14:06:47.455578+00:00"
-  },
-  {
-   "fp": [
     "akp",
     "beled",
     "bodru",
@@ -12619,20 +12565,51 @@
     "üçte"
    ],
    "at": "2026-12-07T01:56:55.312293+00:00"
+  },
+  {
+   "fp": [
+    "14",
+    "4",
+    "asrın",
+    "eğiti",
+    "fatih",
+    "harca",
+    "milya"
+   ],
+   "tok": [
+    "akp",
+    "asrın",
+    "atıl",
+    "açığa",
+    "bin",
+    "dağıt",
+    "durum",
+    "eğiti",
+    "fatih",
+    "harca",
+    "ise",
+    "itiba",
+    "kaldı",
+    "kapsa",
+    "kasım",
+    "milya",
+    "nin",
+    "ortay",
+    "paran",
+    "proje",
+    "table",
+    "tamam",
+    "tanım",
+    "tekno",
+    "çıktı",
+    "ömrün",
+    "öğren",
+    "öğret"
+   ],
+   "at": "2026-12-07T02:09:51.529312+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "82c31ade7d",
-   "post_id": "529346797199852_1490537399852634",
-   "title": "İSKİ açıkladı: 5 Aralık 2026 İstanbul baraj doluluk oranları yüzde kaç oldu? Barajlarda son durum!",
-   "at": "2026-12-05T06:30:11.950289+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'daki on ana barajın ortalama doluluk oranı yüzde 72,5 oldu.\n\n— İSKİ'nin 5 Aralık 2026 tarihli verilerine göre kentin su ihtiyacını karşılayan barajlar bu seviyede.\n— Yağışların ardından kaydedilen bu oran, geçen yılın aynı dönemine göre daha iyi bir tablo çiziyor.\n— Ömerli, Darlık ve Terkos barajlarının oranları da İSKİ'nin resmi sitesinde yayımlandı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-5-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2562138"
-   ]
-  },
   {
    "id": "83b034b135",
    "post_id": "529346797199852_1490546286518412",
@@ -15141,6 +15118,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/tarimsal-kredi-bakiyesi-1-trilyon-650-milyar-liraya-ulasti-uretim-arazileri-satista-2562584"
    ]
+  },
+  {
+   "id": "ff920c8c6e",
+   "post_id": "529346797199852_1492661822973525",
+   "title": "Eğitimde 'asrın harcaması': FATİH'e 14,4 milyar TL",
+   "at": "2026-12-07T02:09:51.529312+00:00",
+   "yazim": "claude",
+   "metin": "FATİH Projesi kapsamında dağıtılan 2 milyon 208 bin tabletin, teknolojik ömrünü tamamladığı için atıl kaldığı ortaya çıktı.\n\n— AKP'nin \"asrın projesi\" olarak tanımladığı FATİH'e 12 Kasım 2026'ya kadar 14,4 milyar TL harcandı.\n— Tabletler öğrencilere ve öğretmenlere dağıtılmıştı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/egitimde-asrin-harcamasi-fatih-e-14-4-milyar-tl-750482"
+   ]
   }
  ],
  "fails": {
@@ -15431,15 +15419,11 @@
   "68223b903e": 1,
   "ead352fb45": 1,
   "b795031fd2": 1,
-  "d9e87892e3": 1
+  "d9e87892e3": 1,
+  "eccbb93ab9": 1,
+  "2fa4962979": 1
  },
  "fail_log": [
-  "2026-12-06T23:19 Başkent semalarının gerçek sahipleri saksağan: Ankara'nın en -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:19 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:19 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:19 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:19 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:19 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
   "2026-12-06T23:19 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
   "2026-12-06T23:36 Başkent semalarının gerçek sahipleri saksağan: Ankara'nın en -> ValueError: yanıt okunamadı",
   "2026-12-06T23:36 Başkent semalarının gerçek sahipleri saksağan: Ankara'nın en -> ValueError: yanıt okunamadı",
@@ -15473,7 +15457,13 @@
   "2026-12-07T01:31 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
   "2026-12-07T01:57 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
   "2026-12-07T01:57 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
-  "2026-12-07T01:57 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı"
+  "2026-12-07T01:57 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:09 Emek ve meslek örgütlerinden 12 Aralık çağrısı: Yan yana gel -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:09 Emek ve meslek örgütlerinden 12 Aralık çağrısı: Yan yana gel -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:09 Emek ve meslek örgütlerinden 12 Aralık çağrısı: Yan yana gel -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:09 ABD talimatlı tasfiye operasyonuna öfke sokakta: İç savaş tu -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:09 ABD talimatlı tasfiye operasyonuna öfke sokakta: İç savaş tu -> ValueError: yanıt okunamadı",
+  "2026-12-07T02:09 ABD talimatlı tasfiye operasyonuna öfke sokakta: İç savaş tu -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
