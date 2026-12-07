@@ -2,59 +2,6 @@
  "seen": [
   {
    "fp": [
-    "ağır",
-    "yaral",
-    "çocuk"
-   ],
-   "tok": [
-    "araşt",
-    "atatü",
-    "ağır",
-    "beyşe",
-    "cadde",
-    "dalya",
-    "derec",
-    "değil",
-    "edile",
-    "ekipl",
-    "gelen",
-    "gitti",
-    "hanın",
-    "hasta",
-    "henüz",
-    "ikisi",
-    "ilçes",
-    "incel",
-    "itfai",
-    "kayna",
-    "konya",
-    "köpeğ",
-    "mahal",
-    "meyda",
-    "ndeki",
-    "neden",
-    "nın",
-    "olay",
-    "patla",
-    "sevk",
-    "tespi",
-    "tuval",
-    "var",
-    "vücud",
-    "vücut",
-    "yanık",
-    "yaşan",
-    "yaşla",
-    "yeri",
-    "yerin",
-    "çocuk",
-    "üncü",
-    "şehir"
-   ],
-   "at": "2026-12-05T16:26:25.620213+00:00"
-  },
-  {
-   "fp": [
     "7",
     "düşük",
     "enfla",
@@ -12664,22 +12611,70 @@
     "şehir"
    ],
    "at": "2026-12-07T04:24:14.092593+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "324",
+    "bin",
+    "gündü",
+    "hapis",
+    "kaval",
+    "osman"
+   ],
+   "tok": [
+    "aktiv",
+    "aldı",
+    "aleyh",
+    "alını",
+    "appea",
+    "aralı",
+    "ardın",
+    "avrup",
+    "başla",
+    "beraa",
+    "bin",
+    "bırak",
+    "cezae",
+    "derha",
+    "diken",
+    "edip",
+    "first",
+    "gazia",
+    "gönde",
+    "götür",
+    "gündü",
+    "hakla",
+    "hapis",
+    "ihlal",
+    "insan",
+    "itiba",
+    "kaldı",
+    "kapsa",
+    "kasım",
+    "kaval",
+    "konse",
+    "linka",
+    "nın",
+    "osman",
+    "post",
+    "prose",
+    "serbe",
+    "siliv",
+    "site",
+    "sivil",
+    "tahli",
+    "the",
+    "toplu",
+    "verdi",
+    "yenid",
+    "yönün",
+    "çıkma"
+   ],
+   "at": "2026-12-07T04:37:06.731773+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ee032f29ff",
-   "post_id": "529346797199852_1490644349841939",
-   "title": "Dusan Vlahovic’ten 11 maçta 12 gol: Sıradaki hedef Ali Gültiken",
-   "at": "2026-12-05T08:49:32.652465+00:00",
-   "yazim": "claude",
-   "metin": "Beşiktaş'ın Sırp santrforu Dusan Vlahovic, ilk 13 haftada 12 gole ulaştı.\n\n— İki maç kaçırmasına rağmen bu golleri 11 maçta attı.\n— Bu dönemde Beşiktaş'ın dört gol kralının performansını geçti.\n— Samsunspor karşısında üç gol atarsa Ali Gültiken'in 14 haftalık başlangıcını yakalayacak.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/spor/futbol/dusan-vlahovicten-tarihi-baslangic-3502046",
-    "Habertürk: https://www.haberturk.com/spor/foto/besiktas-ta-dusan-vlahovic-bambaska-ne-gomez-ne-aboubakar-ne-de-demba-ba-3932538",
-    "BirGün: https://www.birgun.net/haber/dusan-vlahovicten-11-macta-12-gol-siradaki-hedef-ali-gultiken-750251"
-   ]
-  },
   {
    "id": "6eac378efb",
    "post_id": "529346797199852_1490655723174135",
@@ -15173,6 +15168,17 @@
    "sources": [
     "Sözcü: https://www.sozcu.com.tr/islak-mendiller-icin-yeni-karar-yillardir-uygulanan-sistem-kaldiriliyor-p387336"
    ]
+  },
+  {
+   "id": "7a35bc8fa3",
+   "post_id": "529346797199852_1492775382962169",
+   "title": "Osman Kavala 3 bin 324 gündür hapiste",
+   "at": "2026-12-07T04:37:06.731773+00:00",
+   "yazim": "claude",
+   "metin": "Osman Kavala, 7 Aralık 2026'da 3 bin 324 gündür cezaevinde.\n\n— Kavala, 2017'de Gaziantep'te gözaltına alınıp İstanbul'a götürüldü ve 1 Kasım'da tutuklanarak Silivri Cezaevi'ne gönderildi.\n— Avrupa İnsan Hakları Mahkemesi 2019'da derhal serbest bırakılması yönünde karar verdi, ama Kavala tutuklu kaldı.\n— 2020'de beraat edip tahliye kararı çıkmasının ardından yeni bir gözaltı kararı açıklandı ve Kavala yeniden tutuklandı.\n— Avrupa Konseyi, Kavala'nın serbest bırakılmamasını Türkiye aleyhine başlattığı ihlal prosedürü kapsamında ele aldı.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/osman-kavala-3-bin-324-gundur-hapiste/?utm_source=rss&utm_medium=rss&utm_campaign=osman-kavala-3-bin-324-gundur-hapiste"
+   ]
   }
  ],
  "fails": {
@@ -15464,12 +15470,10 @@
   "ead352fb45": 1,
   "b795031fd2": 1,
   "d9e87892e3": 1,
-  "a6aa42d39e": 1
+  "a6aa42d39e": 1,
+  "747f038f1b": 1
  },
  "fail_log": [
-  "2026-12-07T00:53 Teksas ve Arkansas'ı vuran hortumlar: Evler ve binalar yıkıl -> ValueError: yanıt okunamadı",
-  "2026-12-07T01:05 Ali Babacan: Ekonomide güven sağlanamazsa kriz derinleşir, b -> ValueError: yanıt okunamadı",
-  "2026-12-07T01:31 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
   "2026-12-07T01:31 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
   "2026-12-07T01:31 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
   "2026-12-07T01:57 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
@@ -15506,7 +15510,10 @@
   "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
   "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
   "2026-12-07T03:58 Çorum’u yenip ligde 9’da 9 yaptı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-07T03:58 Çorum’u yenip ligde 9’da 9 yaptı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-07T03:58 Çorum’u yenip ligde 9’da 9 yaptı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-07T04:37 Ruşen Çakır yorumladı: Fon vurgunu yeniden gündemi belirley -> ValueError: yanıt okunamadı",
+  "2026-12-07T04:37 Ruşen Çakır yorumladı: Fon vurgunu yeniden gündemi belirley -> ValueError: yanıt okunamadı",
+  "2026-12-07T04:37 Ruşen Çakır yorumladı: Fon vurgunu yeniden gündemi belirley -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
