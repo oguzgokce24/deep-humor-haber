@@ -2,48 +2,6 @@
  "seen": [
   {
    "fp": [
-    "7",
-    "manis",
-    "minib",
-    "yaral"
-   ],
-   "tok": [
-    "ailed",
-    "ambul",
-    "ardın",
-    "aynı",
-    "devri",
-    "direk",
-    "ekipl",
-    "gönde",
-    "hakim",
-    "hasta",
-    "ihbar",
-    "ilçes",
-    "itfai",
-    "kaldı",
-    "kazas",
-    "kenar",
-    "manis",
-    "minib",
-    "müdah",
-    "nın",
-    "olay",
-    "sağlı",
-    "sonuc",
-    "sürüc",
-    "sürül",
-    "yerin",
-    "yolun",
-    "çevre",
-    "öne",
-    "şaram",
-    "şehza"
-   ],
-   "at": "2026-12-06T00:22:06.236901+00:00"
-  },
-  {
-   "fp": [
     "2",
     "asırl",
     "ağacı",
@@ -12513,21 +12471,75 @@
     "çığlı"
    ],
    "at": "2026-12-07T12:13:54.408059+00:00"
+  },
+  {
+   "fp": [
+    "6",
+    "binad",
+    "ekipl",
+    "katlı",
+    "küçük",
+    "olay",
+    "paniğ",
+    "sevk",
+    "tahli",
+    "yangı",
+    "yerin"
+   ],
+   "tok": [
+    "altın",
+    "alına",
+    "ardın",
+    "atatü",
+    "belir",
+    "binad",
+    "binan",
+    "bulun",
+    "depod",
+    "depos",
+    "edenl",
+    "ekipl",
+    "fark",
+    "giriş",
+    "gözte",
+    "güven",
+    "hasar",
+    "henüz",
+    "ihbar",
+    "itfai",
+    "kapat",
+    "katlı",
+    "katın",
+    "kontr",
+    "küçük",
+    "mahal",
+    "müdah",
+    "neden",
+    "olay",
+    "oluşt",
+    "otomo",
+    "paniğ",
+    "sağlı",
+    "sevk",
+    "sokak",
+    "sokağ",
+    "soğut",
+    "söndü",
+    "tahli",
+    "trafi",
+    "vatan",
+    "yangı",
+    "yapıl",
+    "yerin",
+    "yönle",
+    "çalış",
+    "çıkan",
+    "çıktı"
+   ],
+   "at": "2026-12-07T12:26:54.054253+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c69e8cf545",
-   "post_id": "529346797199852_1491071079799266",
-   "title": "Konya’da iş hanının tuvaletinde patlama: 2 çocuk ağır yaralandı",
-   "at": "2026-12-05T16:26:25.620213+00:00",
-   "yazim": "claude",
-   "metin": "Konya'nın Beyşehir ilçesinde bir iş hanının tuvaletinde patlama oldu, 15 ve 17 yaşlarındaki 2 çocuk yaralandı.\n\n— Çocukların vücudunda 3. ve 4. derece yanıklar var. İkisi de Konya Şehir Hastanesi'ne sevk edildi.\n— Patlama Dalyan Mahallesi Atatürk Caddesi'ndeki iş hanında yaşandı. Polis, itfaiye ve 112 ekipleri olay yerine gitti.\n— Patlamanın kaynağı henüz belli değil. Olay yeri inceleme ekipleri nedenini araştırıyor.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/kopegin-saldirdigi-cocuk-agir-yaralandi-3932610",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/konya-da-is-haninin-tuvaletinde-patlama-2-cocuk-agir-yaralandi-2562280"
-   ]
-  },
   {
    "id": "f19fa1ef9b",
    "post_id": "529346797199852_1491083043131403",
@@ -14996,6 +15008,20 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/kiz-cocugu-kameradan-el-isaretiyle-yardim-istedi-sorusturma-baslatildi-2562780",
     "Yeni Şafak: https://www.yenisafak.com/video/gundem/antalyada-bir-kadinla-birlikte-dilenen-kucuk-kizdan-kameraya-yardim-isareti-4880769",
     "Hürriyet Anasayfa: https://www.hurriyet.com.tr/gundem/antalyada-dilenen-kucuk-kiz-cocugu-kameraya-evrensel-yardim-isareti-yapti-43404810"
+   ]
+  },
+  {
+   "id": "35fe3e2f74",
+   "post_id": "529346797199852_1493140569592317",
+   "title": "Küçükçekmece'de depoda yangın: Vatandaşlar tahliye edildi",
+   "at": "2026-12-07T12:26:54.054253+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul Küçükçekmece'de bir iş yerinin deposunda yangın çıktı, binadaki vatandaşlar tahliye edildi.\n\nYangının nedeni henüz belirlenemedi. Yangını fark edenlerin ihbarı üzerine itfaiye, polis ve sağlık ekipleri Atatürk Mahallesi Göztepe Sokak'a yönlendirildi.\n\n— Polis sokağı güvenlik için araç trafiğine kapattı.\n— İtfaiye yangını söndürdü, ardından iş yerinde soğutma çalışması yapıldı.\n— Yangın nedeniyle iş yerinde hasar oluştu.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/son-dakika-kucukcekmecede-6-katli-binada-yangin-panigi-ekipler-olay-yerine-sevk-edildi-7716209",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/kucukcekmecede-is-yerinin-deposunda-yangin-cikti-4880821",
+    "Karar: https://www.karar.com/guncel-haberler/son-dakika-kucukcekmecede-6-katli-binada-yangin-ekipler-mudahale-ediyor-2088616",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/son-dakika-kucukcekmecede-6-katli-binada-yangin-panigi-ekipler-olay-yerine-sevk-edildi-7716209"
    ]
   }
  ],
