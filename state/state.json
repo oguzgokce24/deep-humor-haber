@@ -12205,20 +12205,65 @@
     "üzeri"
    ],
    "at": "2026-12-07T22:04:51.574675+00:00"
+  },
+  {
+   "fp": [
+    "2027",
+    "beşe",
+    "giren",
+    "hatip",
+    "hediy",
+    "imam",
+    "müjde",
+    "togg",
+    "yks"
+   ],
+   "tok": [
+    "abdul",
+    "appea",
+    "beşe",
+    "bilal",
+    "ceyla",
+    "daki",
+    "derne",
+    "diken",
+    "duyur",
+    "düzen",
+    "edece",
+    "erdoğ",
+    "genel",
+    "girdi",
+    "giren",
+    "hatip",
+    "hediy",
+    "hisse",
+    "imam",
+    "ise",
+    "istiy",
+    "mezun",
+    "müjde",
+    "ndaki",
+    "omuzl",
+    "post",
+    "progr",
+    "puanı",
+    "sesle",
+    "sorum",
+    "the",
+    "togg",
+    "verdi",
+    "yerle",
+    "yks",
+    "yılda",
+    "zeyti",
+    "önder",
+    "öğren",
+    "ünive"
+   ],
+   "at": "2026-12-07T22:08:55.254118+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "188dc63d55",
-   "post_id": "529346797199852_1491514289754945",
-   "title": "YENİ Parti, bütçe şerhinde TMSF’ye ayrı bir bölüm ayırdı: ‘Bir mevduat sigortacısından kayyım holdingine’",
-   "at": "2026-12-06T02:28:43.728203+00:00",
-   "yazim": "claude",
-   "metin": "YENİ Parti, TMSF için:\n\n“Bu holdingin şirket bazında mali tabloları yayımlanmamakta, yöneticileri ve ücretleri açıklanmamaktadır; şirketleri Sayıştay ve KİT Komisyonu denetimine de girmemektedir.”\n\nTMSF, 23 Kasım 2026 itibarıyla 51 ilde 1.394 şirkette kayyım olarak görev yapıyor. Bu şirketlerin aktif büyüklüğü 30 Haziran 2026 itibarıyla 691,4 milyar TL olarak kaydedildi.\n\nParti, şerhte TMSF'nin asıl görevi olan mevduat sigortasının bu genişleme nedeniyle zayıfladığını savunuyor.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/yeni-parti-butce-serhinde-tmsf-ye-ayri-bir-bolum-ayirdi-bir-mevduat-sigortacisindan-kayyim-holdingine-2562253"
-   ]
-  },
   {
    "id": "8267a231e2",
    "post_id": "529346797199852_1491523783087329",
@@ -14749,6 +14794,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/aile-sagligi-merkezi-calisanlari-tukendik/?utm_source=rss&utm_medium=rss&utm_campaign=aile-sagligi-merkezi-calisanlari-tukendik"
    ]
+  },
+  {
+   "id": "9d946b2e29",
+   "post_id": "529346797199852_1493651139541260",
+   "title": "'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG hediyesi",
+   "at": "2026-12-07T22:08:55.254118+00:00",
+   "yazim": "claude",
+   "metin": "ÖNDER İmam Hatipliler Derneği, 2027 YKS'de yerleştirme puanıyla ilk beşe giren imam hatipli öğrencilere TOGG hediye edeceğini açıkladı.\n\n— Dernek Genel Başkanı Abdullah Ceylan müjdeyi Zeytinburnu'ndaki bir programda verdi.\n— Program, son iki yılda İstanbul'daki üniversitelere yerleşen 400 imam hatip mezunu öğrenci için düzenlendi.\n— Ceylan, YKS'de ilk 100'e 55, ilk 1000'e 485 imam hatip mezununun girdiğini söyledi.\n— Bilal Erdoğan ise öğrencilere seslendi: “Omuzlarınızdaki sorumluluğu hissedin istiyorum.”",
+   "sources": [
+    "Diken: https://www.diken.com.tr/mujde-2027-yksde-ilk-bese-giren-imam-hatiplilere-togg-hediyesi/?utm_source=rss&utm_medium=rss&utm_campaign=mujde-2027-yksde-ilk-bese-giren-imam-hatiplilere-togg-hediyesi"
+   ]
   }
  ],
  "fails": {
@@ -14903,13 +14959,9 @@
   "1b587c9e9f": 1,
   "f8a91161b9": 2,
   "e82d6aaffa": 2,
-  "da0a686f44": 1
+  "da0a686f44": 2
  },
  "fail_log": [
-  "2026-12-07T15:13 'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odys -> ValueError: yanıt okunamadı",
-  "2026-12-07T15:13 'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odys -> ValueError: yanıt okunamadı",
-  "2026-12-07T16:16 Kırklareli'nde işçi servisi devrildi: 3 yaralı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-07T17:33 'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odys -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-07T17:33 'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odys -> ValueError: yanıt okunamadı",
   "2026-12-07T17:33 'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odys -> ValueError: yanıt okunamadı",
   "2026-12-07T17:58 Yağış açık kurutmayı vurdu çare teknolojiden geldi: Adana’da -> ValueError: yanıt okunamadı",
@@ -14945,7 +14997,11 @@
   "2026-12-07T22:04 'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG he -> ValueError: cümle yarım kalmış: 'ampiyonlar Buluşuyor\" programında yapıld'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-07T22:04 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
   "2026-12-07T22:04 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:04 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı"
+  "2026-12-07T22:04 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
+  "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
+  "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
+  "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
+  "2026-12-07T22:09 'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG he -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
