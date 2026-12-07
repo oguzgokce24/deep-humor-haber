@@ -2,69 +2,6 @@
  "seen": [
   {
    "fp": [
-    "5",
-    "başla",
-    "binad",
-    "incel",
-    "karta",
-    "katlı",
-    "kaydı",
-    "kayma",
-    "sağan",
-    "sonra",
-    "topra"
-   ],
-   "tok": [
-    "alanı",
-    "aldı",
-    "alev",
-    "alırk",
-    "ardın",
-    "başla",
-    "bina",
-    "binad",
-    "binan",
-    "bölge",
-    "edili",
-    "edilm",
-    "ekipl",
-    "etraf",
-    "geldi",
-    "güven",
-    "hürri",
-    "ihbar",
-    "incel",
-    "itfai",
-    "karta",
-    "katlı",
-    "kaydı",
-    "kayma",
-    "mahal",
-    "olaca",
-    "olay",
-    "saat",
-    "sağan",
-    "sokak",
-    "sonra",
-    "sıral",
-    "tahli",
-    "topra",
-    "veril",
-    "yapıl",
-    "yağmu",
-    "yağış",
-    "yaşan",
-    "yerin",
-    "zabıt",
-    "çeker",
-    "önlem",
-    "önünd",
-    "şerit"
-   ],
-   "at": "2026-12-05T12:37:51.599680+00:00"
-  },
-  {
-   "fp": [
     "başvu",
     "diato",
     "geliş",
@@ -12524,22 +12461,83 @@
     "zirve"
    ],
    "at": "2026-12-07T00:27:26.362613+00:00"
+  },
+  {
+   "fp": [
+    "13",
+    "avm",
+    "nin",
+    "tek",
+    "türki",
+    "yok",
+    "şehri"
+   ],
+   "tok": [
+    "ahmet",
+    "alan",
+    "alana",
+    "almad",
+    "alıyo",
+    "alışv",
+    "anado",
+    "avm",
+    "bilgi",
+    "bin",
+    "bulun",
+    "bölge",
+    "coğra",
+    "dağıl",
+    "deki",
+    "doğu",
+    "ege",
+    "gayri",
+    "göre",
+    "göste",
+    "günce",
+    "harit",
+    "hazır",
+    "hiçbi",
+    "ilden",
+    "ilin",
+    "iller",
+    "inde",
+    "karad",
+    "kargı",
+    "karşı",
+    "kiral",
+    "lerin",
+    "liste",
+    "marma",
+    "metre",
+    "nin",
+    "nın",
+    "piyas",
+    "rapor",
+    "sahip",
+    "sağla",
+    "siste",
+    "stand",
+    "tablo",
+    "tamam",
+    "tek",
+    "ticar",
+    "uyan",
+    "uzman",
+    "var",
+    "veril",
+    "yer",
+    "yok",
+    "ölçüt",
+    "ünde",
+    "şartl",
+    "şartı",
+    "şehir",
+    "şehri"
+   ],
+   "at": "2026-12-07T00:40:20.171850+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "25f5d455eb",
-   "post_id": "529346797199852_1490465153193192",
-   "title": "Tek kullanımlık plastiklere yasak kapıda! Yeni kurallar belli oldu",
-   "at": "2026-12-05T04:50:19.121351+00:00",
-   "yazim": "claude",
-   "metin": "Tek kullanımlık plastiklere yasak geliyor: Çevre, Şehircilik ve İklim Değişikliği Bakanlığının hazırladığı yönetmelik Resmi Gazete'de yayımlandı. Pipet, çatal-bıçak ve köpük kaplar 2028 ve 2029'da satıştan kalkacak.\n\n— 1 Haziran 2028'den itibaren tıbbi amaçlı olmayan pamuklu çubuklar, içecek karıştırıcıları ve yemek çubukları satılamayacak.\n\n— 1 Temmuz 2029'dan itibaren plastik çatal, bıçak, kaşık, tabak ve pipetler ile genleştirilmiş polistirenden (EPS) yapılan gıda ve içecek kapları yasaklanacak.\n\n— Islak mendil ve tamponlarda plastik içeriğine ve çevreye etkisine dair uyarı işareti zorunlu olacak.\n\n— Kafe ve restoranlar öncelikle yeniden kullanılabilir bardak ve kap sunacak. Islak mendil ise yalnızca istenirse verilecek.\n\n— Kargo şirketleri, ürünün güvenliği için gerekenden büyük poşet kullanamayacak.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/ekonomi/tek-kullanimlik-plastik-urunler-yasaklaniyor-takvim-belli-oldu-965507.html",
-    "Sözcü: https://www.sozcu.com.tr/tek-kullanimlik-plastiklere-yasak-kapida-yeni-kurallar-belli-oldu-p386868",
-    "Karar: https://www.karar.com/guncel-haberler/tek-kullanimlik-plastiklere-kademeli-yasak-geliyor-pipet-islak-mendil-2088147"
-   ]
-  },
   {
    "id": "338efbb89f",
    "post_id": "529346797199852_1490474966525544",
@@ -15052,6 +15050,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/istanbul-havalimani-dunyada-kacinci-sirada-avrupanin-en-yogun-2088484"
    ]
+  },
+  {
+   "id": "8acb256c1c",
+   "post_id": "529346797199852_1492596286313412",
+   "title": "Türkiye'nin 13 şehrinde tek bir AVM yok",
+   "at": "2026-12-07T00:40:20.171850+00:00",
+   "yazim": "claude",
+   "metin": "Türkiye'de 13 ilde, Ticaret Bakanlığı'nın şartlarını karşılayan tek bir AVM yok.\n\n— 2026 Gayrimenkul Piyasası Raporu'na göre 81 ilin 68'inde, en az 10 bin metrekare kiralanabilir alana sahip en az bir AVM bulunuyor.\n— Bu 13 ilin 10'u Doğu Anadolu ve Karadeniz bölgelerinde yer alıyor.\n— Marmara ve Ege'deki illerin tamamında bu ölçüte uyan AVM var.\n— Coğrafi bilgi sistemleri uzmanı Ahmet Kargın, verilere göre hazırladığı haritayla illerin dağılımını gösterdi.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/hangi-illerde-avm-yok-turkiyede-avm-bulunmayan-iller-hangileri-hangi-2088478"
+   ]
   }
  ],
  "fails": {
@@ -15342,15 +15351,10 @@
   "68223b903e": 1,
   "ead352fb45": 1,
   "b795031fd2": 1,
-  "94169cbe93": 1
+  "94169cbe93": 2,
+  "f8881fc5b3": 1
  },
  "fail_log": [
-  "2026-12-06T22:50 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-06T22:50 Tek depoyla 1.570 kilometre yol gidiyor: Dacia'nın Türkiye'd -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:03 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:03 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:03 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:03 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-06T23:03 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-06T23:03 T.C. BOĞAZLIYAN SULH HUKUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-06T23:15 Başkent semalarının gerçek sahipleri saksağan: Ankara'nın en -> ValueError: yanıt okunamadı",
@@ -15384,7 +15388,13 @@
   "2026-12-07T00:14 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
   "2026-12-07T00:14 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
   "2026-12-07T00:27 Küresel havacılık liginde yarış kızışıyor: Türkiye'den üç ha -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-07T00:27 Küresel havacılık liginde yarış kızışıyor: Türkiye'den üç ha -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-07T00:27 Küresel havacılık liginde yarış kızışıyor: Türkiye'den üç ha -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-07T00:40 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
+  "2026-12-07T00:40 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
+  "2026-12-07T00:40 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
+  "2026-12-07T00:40 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
+  "2026-12-07T00:40 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı",
+  "2026-12-07T00:40 Tek bir şehirde 258 bin bina ve milli hasılanın neredeyse üç -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
