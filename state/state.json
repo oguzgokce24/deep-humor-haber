@@ -2,66 +2,6 @@
  "seen": [
   {
    "fp": [
-    "deniz",
-    "ege",
-    "engel",
-    "fırtı",
-    "kuzey",
-    "meteo",
-    "ulaşı",
-    "uyarı"
-   ],
-   "tok": [
-    "akden",
-    "batı",
-    "bazı",
-    "bekle",
-    "bildi",
-    "bozca",
-    "dan",
-    "den",
-    "deniz",
-    "diğer",
-    "ege",
-    "engel",
-    "etkil",
-    "ferib",
-    "fırtı",
-    "gerçe",
-    "geyik",
-    "gökçe",
-    "göre",
-    "günün",
-    "hatla",
-    "hattı",
-    "hava",
-    "iptal",
-    "itiba",
-    "kabat",
-    "karad",
-    "koşul",
-    "kuzey",
-    "marma",
-    "meteo",
-    "neden",
-    "nin",
-    "olaca",
-    "olums",
-    "planl",
-    "saatl",
-    "sefer",
-    "sürec",
-    "tarif",
-    "ulaşı",
-    "uyarı",
-    "yapıl",
-    "yarın",
-    "çanak"
-   ],
-   "at": "2026-12-05T13:03:13.658517+00:00"
-  },
-  {
-   "fp": [
     "4",
     "bakış",
     "nefes",
@@ -12584,20 +12524,71 @@
     "şirke"
    ],
    "at": "2026-12-07T00:53:09.797454+00:00"
+  },
+  {
+   "fp": [
+    "ali",
+    "ağır",
+    "babac",
+    "bedel",
+    "derin",
+    "ekono",
+    "güven",
+    "kriz",
+    "olur",
+    "sağla"
+   ],
+   "tok": [
+    "ali",
+    "artış",
+    "ayınd",
+    "ağır",
+    "babac",
+    "baskı",
+    "bağlı",
+    "bedel",
+    "beka",
+    "belir",
+    "bulun",
+    "buçuk",
+    "dayan",
+    "derin",
+    "deva",
+    "ekono",
+    "faiz",
+    "fon",
+    "genel",
+    "göre",
+    "güven",
+    "hüküm",
+    "imzal",
+    "kriz",
+    "krizi",
+    "mayıs",
+    "neden",
+    "olur",
+    "parti",
+    "polit",
+    "refor",
+    "sanay",
+    "sağla",
+    "seçim",
+    "siste",
+    "sorun",
+    "tarım",
+    "tek",
+    "vergi",
+    "yalnı",
+    "yapıl",
+    "yapıs",
+    "yok",
+    "yıldı",
+    "ülken"
+   ],
+   "at": "2026-12-07T01:05:47.151011+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "cd2a3c1696",
-   "post_id": "529346797199852_1490484306524610",
-   "title": "Gazze'de yerinden edilmiş 4 bin Filistinlinin yaşadığı 12 çadır kampı sular altında kaldı",
-   "at": "2026-12-05T05:15:53.985483+00:00",
-   "yazim": "claude",
-   "metin": "Gazze'de yağmur, yerinden edilmiş 4 binden fazla Filistinlinin kaldığı 12 çadır kampını sular altında bıraktı.\n\nGazze hükümetinin Medya Ofisi yaptığı açıklamada, şiddetli yağışların kampları vurduğunu bildirdi.\n\n— Kamplarda kalanların çoğunluğunu çocuklar, kadınlar ve yaşlılar oluşturuyor.\n— Açıklamaya göre İsrail'in ablukayı sürdürmesi, sınır kapılarını kapalı tutması ve yardım girişini engellemesi insani koşulları ağırlaştırdı.\n— Gazze'de yaklaşık 2,2 milyon kişi yaşıyor ve 1,5 milyondan fazla kişi çadırlarda kalmaya çalışıyor.\n— Açıklamada, uluslararası toplum, BM ve insani yardım kuruluşlarından harekete geçmeleri istendi.",
-   "sources": [
-    "Evrensel: https://www.evrensel.net/haber/6012581/gazze-de-yerinden-edilmis-4-bin-filistinlinin-yasadigi-12-cadir-kampi-sular-altinda-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   ]
-  },
   {
    "id": "116368aa7b",
    "post_id": "529346797199852_1490492876523753",
@@ -15110,6 +15101,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/bilim-teknoloji/kriptografik-sistemlerdeki-zafiyetler-icin-oldukca-riskli-uyarisi-2562599"
    ]
+  },
+  {
+   "id": "066033297c",
+   "post_id": "529346797199852_1492614879644886",
+   "title": "Ali Babacan: Ekonomide güven sağlanamazsa kriz derinleşir, bedeli çok ağır olur",
+   "at": "2026-12-07T01:05:47.151011+00:00",
+   "yazim": "claude",
+   "metin": "DEVA Partisi Genel Başkanı Ali Babacan, ekonomi için:\n\n“Ekonomi ülkenin beka sorunu oldu.”\n\n— Babacan'a göre hükümet üç buçuk yıldır yalnızca faiz ve vergi artışına dayanıyor, yapısal reform ile tarım ve sanayi politikası yok.\n\n— Ekonomideki sorunlar nedeniyle mayıs ayında baskın seçim yapılabileceğini de söyledi.\n\n— Fon krizini de tek imzalı cumhurbaşkanlığı sistemine bağlıyor.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/ali-babacan-ekonomide-guven-saglanamazsa-kriz-derinlesir-bedeli-cok-agir-olur-2562585"
+   ]
   }
  ],
  "fails": {
@@ -15405,7 +15407,6 @@
  },
  "fail_log": [
   "2026-12-06T23:15 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
-  "2026-12-06T23:15 Liverpool Santa Dash'te 13 bin Noel Baba koştu: İngiltere'ni -> ValueError: yanıt okunamadı",
   "2026-12-06T23:15 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
   "2026-12-06T23:15 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
   "2026-12-06T23:15 Eğitim Sen Artvin Şubesi Genel Kurulu... Köksal Gümüş: “Ülke -> ValueError: yanıt okunamadı",
@@ -15443,7 +15444,8 @@
   "2026-12-07T00:53 İngiltere'de askeri kışlaya bombalı paket: Askerlere \"İrland -> ValueError: yanıt okunamadı",
   "2026-12-07T00:53 Teksas ve Arkansas'ı vuran hortumlar: Evler ve binalar yıkıl -> ValueError: yanıt okunamadı",
   "2026-12-07T00:53 Teksas ve Arkansas'ı vuran hortumlar: Evler ve binalar yıkıl -> ValueError: yanıt okunamadı",
-  "2026-12-07T00:53 Teksas ve Arkansas'ı vuran hortumlar: Evler ve binalar yıkıl -> ValueError: yanıt okunamadı"
+  "2026-12-07T00:53 Teksas ve Arkansas'ı vuran hortumlar: Evler ve binalar yıkıl -> ValueError: yanıt okunamadı",
+  "2026-12-07T01:05 Ali Babacan: Ekonomide güven sağlanamazsa kriz derinleşir, b -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
