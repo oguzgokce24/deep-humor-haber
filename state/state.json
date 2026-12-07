@@ -2,79 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bedel",
-    "bütçe",
-    "bırak",
-    "edile",
-    "gerid",
-    "hasta",
-    "hizme",
-    "pek",
-    "progr",
-    "tekli",
-    "yılla",
-    "şehir"
-   ],
-   "tok": [
-    "altın",
-    "aralı",
-    "ayda",
-    "aylık",
-    "ayrıl",
-    "aştı",
-    "bağım",
-    "başla",
-    "bedel",
-    "birli",
-    "bütçe",
-    "büyük",
-    "bırak",
-    "edile",
-    "genel",
-    "gençl",
-    "gerid",
-    "geçti",
-    "göre",
-    "görüş",
-    "güçle",
-    "hasta",
-    "hizme",
-    "iktid",
-    "itiba",
-    "kadın",
-    "kalıy",
-    "kamu",
-    "kayna",
-    "korun",
-    "kurul",
-    "liray",
-    "milya",
-    "model",
-    "mücad",
-    "nda",
-    "nın",
-    "pek",
-    "progr",
-    "sağlı",
-    "sürec",
-    "tbmm",
-    "tekli",
-    "topla",
-    "tutar",
-    "veril",
-    "yarın",
-    "yılla",
-    "yıllı",
-    "çocuk",
-    "ödeme",
-    "ödene",
-    "özel",
-    "şehir"
-   ],
-   "at": "2026-12-06T04:15:32.584994+00:00"
-  },
-  {
-   "fp": [
     "10",
     "arana",
     "atık",
@@ -12316,22 +12243,40 @@
     "özalp"
    ],
    "at": "2026-12-07T16:04:09.607037+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "devri",
+    "işçi",
+    "kırkl",
+    "nde",
+    "servi",
+    "yaral"
+   ],
+   "tok": [
+    "aynı",
+    "bildi",
+    "devri",
+    "gerçe",
+    "ilçes",
+    "işçi",
+    "işçil",
+    "kulla",
+    "kırkl",
+    "lüleb",
+    "nde",
+    "nin",
+    "otomo",
+    "servi",
+    "sonuc",
+    "sürüc",
+    "şaram"
+   ],
+   "at": "2026-12-07T16:16:49.386661+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "9edc1ad02a",
-   "post_id": "529346797199852_1491261119780262",
-   "title": "Bahçeli’den Özel’e cumhurbaşkanı seçilme şartları için teklif çağrısı",
-   "at": "2026-12-05T20:15:30.985488+00:00",
-   "yazim": "claude",
-   "metin": "Bahçeli, İmamoğlu'nun diploması tartışması sürerken Özel'e seslendi:\n\n“Sayın Özel ve partisi şayet samimilerse, parti olarak 20 Aralık 2026 günü nihayetlendirilecek bütçe görüşmelerinin hemen akabinde (...) Cumhurbaşkanı seçilme şartlarını içeren (...) bir kanun teklifini Meclis'e sunsunlar.”\n\n— Bahçeli, Yeni Parti Genel Başkanı Özgür Özel'in açıklamasını erkene aldığını söyleyerek bu tartışmayı eleştirdi.\n— Yeni Parti'nin TBMM'de 90 milletvekili olduğunu hatırlattı.\n— Bahçeli, teklifin Anayasa'nın 101. maddesindeki cumhurbaşkanı seçilme şartlarına ilişkin olmasını istedi.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/bahceli-den-ozel-e-cagri-cumhurbaskani-secilme-sartlari-icin-teklif-verin-2562325",
-    "BirGün: https://www.birgun.net/haber/bahceliden-ozele-cumhurbaskani-secilme-sartlari-icin-teklif-cagrisi-750344",
-    "Serbestiyet: https://serbestiyet.com/haberler/politika/bahceliden-ozele-imamoglunun-diplomasi-icin-cagri-samimilerse-anayasa-degisikligi-icin-teklif-versinler-255044/"
-   ]
-  },
   {
    "id": "eea8d36b8e",
    "post_id": "529346797199852_1491270046446036",
@@ -14830,6 +14775,18 @@
     "BirGün: https://www.birgun.net/haber/iran-da-4-3-buyuklugunde-deprem-van-da-da-hissedildi-750665",
     "Karar: https://www.karar.com/guncel-haberler/vanda-korkutan-deprem-1-2088670"
    ]
+  },
+  {
+   "id": "884a852396",
+   "post_id": "529346797199852_1493350916237949",
+   "title": "Kırklareli'nde işçi servisi devrildi: 3 yaralı",
+   "at": "2026-12-07T16:16:49.386661+00:00",
+   "yazim": "claude",
+   "metin": "Kırklareli'nin Lüleburgaz ilçesinde işçi servisi şarampole devrildi; sürücü ile 2 işçi yaralandı.\n\nKaza, servis aracının şarampole devrilmesiyle gerçekleşti. Yaralanan işçilerin de aynı servisi kullandığı bildirildi.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/kirklareli/kirklarelinde-isci-servisinin-sarampole-devrildi-3-kisi-yaralandi-3503268",
+    "BirGün: https://www.birgun.net/haber/kirklareli-nde-isci-servisi-devrildi-3-yarali-750666"
+   ]
   }
  ],
  "fails": {
@@ -15135,7 +15092,6 @@
  },
  "fail_log": [
   "2026-12-07T06:41 Piyasalarda son durum: Dolar yükselişte, euro düşüşte -> ValueError: yanıt okunamadı",
-  "2026-12-07T06:41 Piyasalarda son durum: Dolar yükselişte, euro düşüşte -> ValueError: yanıt okunamadı",
   "2026-12-07T06:54 Piyasalarda son durum: Dolar yükselişte, euro düşüşte -> ValueError: yanıt okunamadı",
   "2026-12-07T06:54 Piyasalarda son durum: Dolar yükselişte, euro düşüşte -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-12-07T07:58 Aç kalan kurt kebap salonuna girdi! İşletmeci şoke oldu -> ValueError: yanıt okunamadı",
@@ -15173,7 +15129,8 @@
   "2026-12-07T15:13 Ahmet Şık, yeni bilgileri paylaştı: Fatma Betül Sayan Kaya'd -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-07T15:13 'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odys -> ValueError: yanıt okunamadı",
   "2026-12-07T15:13 'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odys -> ValueError: yanıt okunamadı",
-  "2026-12-07T15:13 'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odys -> ValueError: yanıt okunamadı"
+  "2026-12-07T15:13 'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odys -> ValueError: yanıt okunamadı",
+  "2026-12-07T16:16 Kırklareli'nde işçi servisi devrildi: 3 yaralı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
