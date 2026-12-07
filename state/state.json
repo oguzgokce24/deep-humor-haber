@@ -2,59 +2,6 @@
  "seen": [
   {
    "fp": [
-    "5",
-    "bakan",
-    "eritm",
-    "marka",
-    "peyni",
-    "tarım",
-    "tuzu",
-    "çıktı"
-   ],
-   "tok": [
-    "appea",
-    "aralı",
-    "bilgi",
-    "bilin",
-    "buldu",
-    "bulun",
-    "denet",
-    "diken",
-    "düşük",
-    "ekled",
-    "eklen",
-    "eritm",
-    "first",
-    "fosfa",
-    "günce",
-    "kamuo",
-    "kulla",
-    "linka",
-    "liste",
-    "marka",
-    "oranı",
-    "orman",
-    "payla",
-    "peyni",
-    "post",
-    "site",
-    "sitra",
-    "takli",
-    "tarih",
-    "tarım",
-    "tağşi",
-    "the",
-    "tuzla",
-    "tuzu",
-    "var",
-    "yasak",
-    "yağ",
-    "çıktı"
-   ],
-   "at": "2026-12-05T17:55:07.577194+00:00"
-  },
-  {
-   "fp": [
     "fon",
     "gazet",
     "giriş",
@@ -12623,6 +12570,38 @@
     "üzere"
    ],
    "at": "2026-12-07T05:47:21.607307+00:00"
+  },
+  {
+   "fp": [
+    "abdul",
+    "başvu",
+    "denkl",
+    "diplo",
+    "imamo",
+    "nun",
+    "selvi",
+    "yök"
+   ],
+   "tok": [
+    "abdul",
+    "appea",
+    "başvu",
+    "denkl",
+    "diken",
+    "diplo",
+    "first",
+    "imamo",
+    "kuruy",
+    "linka",
+    "nun",
+    "post",
+    "selvi",
+    "site",
+    "the",
+    "tuzak",
+    "yök"
+   ],
+   "at": "2026-12-07T05:59:49.013854+00:00"
   }
  ],
  "posted": [
@@ -15411,18 +15390,10 @@
   "a6aa42d39e": 1,
   "747f038f1b": 1,
   "39872d88aa": 2,
-  "29d8826622": 2
+  "6710bf8ed6": 1,
+  "31783503ca": 1
  },
  "fail_log": [
-  "2026-12-07T02:26 ABD talimatlı tasfiye operasyonuna öfke sokakta: İç savaş tu -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:26 ABD talimatlı tasfiye operasyonuna öfke sokakta: İç savaş tu -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:26 ABD talimatlı tasfiye operasyonuna öfke sokakta: İç savaş tu -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:26 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:26 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:26 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:29 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:29 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:29 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
   "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
   "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
   "2026-12-07T03:58 Borusan Sanat Müdürü Aydın Dorsay, gelenekle geleceği buluşt -> ValueError: yanıt okunamadı",
@@ -15453,7 +15424,16 @@
   "2026-12-07T05:34 Bir çuval yem için neredeyse 49 litre süt gerekiyor: 11 aydı -> ValueError: cümle yarım kalmış: 'Ocak'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-07T05:47 Ahmet Hakan: Erdoğan neden önde partisi neden geride? -> ValueError: yanıt okunamadı",
   "2026-12-07T05:47 Ahmet Hakan: Erdoğan neden önde partisi neden geride? -> ValueError: yanıt okunamadı",
-  "2026-12-07T05:47 Ahmet Hakan: Erdoğan neden önde partisi neden geride? -> ValueError: yanıt okunamadı"
+  "2026-12-07T05:47 Ahmet Hakan: Erdoğan neden önde partisi neden geride? -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 Abdulkadir Selvi: İmamoğlu'nun diplomasının denkliği için YÖ -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 Abdulkadir Selvi: İmamoğlu'nun diplomasının denkliği için YÖ -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 Abdulkadir Selvi: İmamoğlu'nun diplomasının denkliği için YÖ -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 İlay Aksoy: Muhalefete muhalefet yapanlar hatalı değildir -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 İlay Aksoy: Muhalefete muhalefet yapanlar hatalı değildir -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 İlay Aksoy: Muhalefete muhalefet yapanlar hatalı değildir -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 Ruhi Sanyer: Finlandiya'da Hata Günü -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 Ruhi Sanyer: Finlandiya'da Hata Günü -> ValueError: yanıt okunamadı",
+  "2026-12-07T06:00 Ruhi Sanyer: Finlandiya'da Hata Günü -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
