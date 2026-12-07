@@ -123,7 +123,8 @@ Yanıtı YALNIZCA şu biçimde ver (JSON KULLANMA):
 KATEGORİ: TÜRKİYE | DÜNYA | EKONOMİ | SPOR
 KİŞİ: (haberin merkezindeki tanınmış kişi(ler)in tam adı; en fazla 2 kişi, ";" ile ayır.
   Örnek: "Recep Tayyip Erdoğan; İlham Aliyev". Haber iki tanınmış kişi/lider arasındaysa İKİSİNİ de yaz. Yoksa boş bırak.)
-SKOR: (SADECE haber oynanıp BİTMİŞ bir futbol maçının sonucuysa doldur, aksi halde boş bırak. Biçim:
+SKOR: (SADECE haberin ASIL konusu oynanıp BİTMİŞ bir futbol maçının sonucuysa doldur; sezon değerlendirmesi, puan durumu,
+  transfer, açıklama ya da maç sonrası tepki haberlerinde BOŞ bırak ve metne eski maçın skoruyla başlama, aksi halde boş bırak. Biçim:
   Ev sahibi takım | ev golü | Deplasman takımı | deplasman golü | Lig · Hafta | goller
   Örnek: Çorum FK | 0 | Fenerbahçe | 5 | Trendyol Süper Lig · 11. Hafta | 12' 63' Greenwood · 21' 56' İ. Kahveci · 74' O. Aydın
   Lig/hafta ya da goller bilinmiyorsa o alanı boş bırak; skoru kaynakta açıkça yoksa SKOR satırını boş bırak.)

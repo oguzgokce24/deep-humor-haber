@@ -413,6 +413,16 @@ def main():
                 fails.pop(fkey, None)
             log("  Uygun fotoğraf yok; bu haber bu tur paylaşılmıyor.")
             continue
+        sc = w.get("score")
+        if sc:
+            # Skor bandı yalnızca haberin ASIL konusu maç sonucuysa: başlıklardan birinde skor ya da iki takımın adı geçmeli
+            heads = [_tr_low(i.title) for i in c.items]
+            hs, as_ = sc["home_score"], sc["away_score"]
+            pat = re.compile(rf"\b{hs}\s*[-–]\s*{as_}\b|\b{as_}\s*[-–]\s*{hs}\b")
+            names = [_tr_low(sc["home"]).split()[0][:5], _tr_low(sc["away"]).split()[0][:5]]
+            if not any(pat.search(h) or all(n in h for n in names) for h in heads):
+                log("  Skor bandı kaldırıldı (haber maç sonucu değil).")
+                w["score"] = None
         label = w["category"] or label_for(c)
         render_card(title, img, body=w["text"], label=label, brand=cfg["brand"], theme=cfg["theme"], score=w.get("score"),
                     out_path=path, footer="FOTO: WIKIMEDIA COMMONS" if credit == "Wikimedia Commons" else "")
