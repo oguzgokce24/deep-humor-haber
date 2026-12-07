@@ -2,52 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bahçe",
-    "başka",
-    "beled"
-   ],
-   "tok": [
-    "adli",
-    "aktaş",
-    "ayrıl",
-    "aziz",
-    "bahçe",
-    "beled",
-    "büyük",
-    "cezae",
-    "cezas",
-    "davas",
-    "dosya",
-    "edile",
-    "edilm",
-    "gazio",
-    "hakan",
-    "hakkı",
-    "hapis",
-    "hapsi",
-    "hazir",
-    "hiç",
-    "iftir",
-    "ihsan",
-    "kapsa",
-    "kontr",
-    "redde",
-    "suçla",
-    "sürec",
-    "tahli",
-    "trt",
-    "umudu",
-    "uğrad",
-    "veril",
-    "yargı",
-    "yayım",
-    "yıl",
-    "şekli"
-   ],
-   "at": "2026-12-06T01:12:36.489143+00:00"
-  },
-  {
-   "fp": [
     "açıla",
     "basma",
     "davas",
@@ -12537,24 +12491,75 @@
     "öncek"
    ],
    "at": "2026-12-07T13:05:06.606349+00:00"
+  },
+  {
+   "fp": [
+    "beşik",
+    "durum",
+    "muril",
+    "nun",
+    "sakat",
+    "vlaho"
+   ],
+   "tok": [
+    "adale",
+    "akşam",
+    "amir",
+    "avrup",
+    "ağrı",
+    "bayer",
+    "başla",
+    "beşik",
+    "depla",
+    "derec",
+    "durum",
+    "dusan",
+    "duyur",
+    "dönüş",
+    "edild",
+    "ekibi",
+    "forma",
+    "futbo",
+    "geril",
+    "giyem",
+    "hafta",
+    "hisse",
+    "ikisi",
+    "ilişk",
+    "kaç",
+    "kulüp",
+    "kısmı",
+    "lever",
+    "ligi",
+    "maçın",
+    "muril",
+    "nde",
+    "nun",
+    "oynan",
+    "oyunc",
+    "perşe",
+    "sakat",
+    "samsu",
+    "sağlı",
+    "sol",
+    "sonuç",
+    "sürel",
+    "tan",
+    "tedav",
+    "tespi",
+    "uefa",
+    "uyluk",
+    "veril",
+    "vlaho",
+    "yer",
+    "yok",
+    "çekti",
+    "ödem"
+   ],
+   "at": "2026-12-07T13:17:52.778623+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "e36f36d45e",
-   "post_id": "529346797199852_1491118343127873",
-   "title": "İngiltere'ye botla geçmeye çalışırken ölen kız çocuğunun Türk olduğu açıklandı",
-   "at": "2026-12-05T17:17:02.365913+00:00",
-   "yazim": "claude",
-   "metin": "Manş Denizi'nde İngiltere'ye botla geçmeye çalışan 11 yaşındaki Türk bir kız çocuğu hayatını kaybetti.\n\nOlay cuma günü saat 09.15 sıralarında yaşandı. Çocuğa teknede tıbbi müdahalede bulunuldu, ardından hava yoluyla hastaneye kaldırıldı ve burada hayatını kaybettiği açıklandı.\n\nOlayın nasıl gerçekleştiğine dair soruşturma sürüyor. Çocuğun annesi ve küçük kardeşiyle birlikte yolculuk ettiği düşünülüyor.\n\n— Cuma günü Manş Denizi'ni dört tekneyle toplam 303 kişi geçti. Bu, 14 Kasım'dan bu yana yapılan ilk geçişlerdi.\n\n— İngiliz hükümet sözcüsü şöyle konuştu: \"Bu trajedi, küçük teknelerle yapılan geçişlerin korkunç tehlikelerini bir kez daha hatırlatıyor.\"",
-   "sources": [
-    "BBC Türkçe: https://www.bbc.com/turkce/articles/c6x29rq4pnl1o?at_medium=RSS&at_campaign=rss",
-    "Euronews: https://tr.euronews.com/2026/12/05/mans-denizini-gecmeye-calisan-gocmen-teknesinde-11-yasinda-bir-turk-kiz-hayatini-kaybetti",
-    "Medyascope: https://medyascope.tv/2026/12/05/mans-denizini-gecmeye-calisan-turk-kiz-cocugu-hayatini-kaybetti/",
-    "Diken: https://www.diken.com.tr/gocmen-botunda-olen-kiz-cocugu-11-yasinda-turk-cikti/?utm_source=rss&utm_medium=rss&utm_campaign=gocmen-botunda-olen-kiz-cocugu-11-yasinda-turk-cikti",
-    "Serbestiyet: https://serbestiyet.com/dis-haber/mans-denizini-gecmeye-calisan-gocmen-teknenesindeki-11-yasindaki-turk-kiz-cocugu-hayatini-kaybetti-255034/"
-   ]
-  },
   {
    "id": "15b88f4c54",
    "post_id": "529346797199852_1491128953126812",
@@ -15029,6 +15034,20 @@
    "metin": "Ankara'daki rüşvet ve yolsuzluk davasında mahkeme, eski DHMİ Daire Başkanı Mehmet Cemil Acar için ek bilirkişi raporu alınmasına karar verdi.\n\n— Duruşmaya Acar ve diğer sanık katılmadı.\n— Savcı, Acar'ın mal varlığına konan tedbirin kaldırılması talebinin reddedilmesini istedi.\n— Evinde 26 kilogram külçe altın, 1 milyon 320 bin dolar ve 121 bin avro bulunan Acar, önceki duruşmada tahliye edildi.\n— Hâkim, adli kontrol kararlarının sürmesine ve tedbirin kaldırılması talebinin reddedilmesine karar verdi.\n— Dava 22 Mart 2027'ye ertelendi.",
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/eski-dhmi-daire-baskani-nin-rusvet-ve-yolsuzluk-davasi-ek-bilirkisi-raporu-alinacak-2562808"
+   ]
+  },
+  {
+   "id": "a6e48e2309",
+   "post_id": "529346797199852_1493190442920663",
+   "title": "Dusan Vlahovic'in sakatlık durumu belli oldu: Kaç hafta yok?",
+   "at": "2026-12-07T13:17:52.778623+00:00",
+   "yazim": "claude",
+   "metin": "Beşiktaş'ın iki futbolcusu Dusan Vlahovic ile Amir Murillo'nun sol uyluk iç adalesinde gerilme ve ödem tespit edildi.\n\n— Samsunspor maçında sol uyluk iç kısmında ağrı hisseden iki oyuncu MR çektirdi.\n— İkisi de UEFA Avrupa Ligi'nde perşembe akşamı oynanacak Bayer Leverkusen deplasmanında forma giyemeyecek.\n— Kulüp sakatlıkların derecesini ve dönüş sürelerini açıklamadı; tedavi sağlık ekibi tarafından başlatıldı.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/spor/besiktastan-vlahovic-ve-murillonun-saglik-durumuna-iliskin-aciklama/4150527",
+    "CNN Türk: https://www.cnnturk.com/spor/futbol/besiktasta-vlahovicin-sakatligi-belli-oldu-3503149",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/mr-sonuclarini-acikladi-besiktas-vlahovic-ve-murillo-nun-son-durumunu-duyurdu-2562797",
+    "BirGün: https://www.birgun.net/haber/dusan-vlahovic-in-sakatlik-durumu-belli-oldu-kac-hafta-yok-750640"
    ]
   }
  ],
