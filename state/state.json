@@ -12515,21 +12515,94 @@
     "şirke"
    ],
    "at": "2026-12-07T05:14:39.488158+00:00"
+  },
+  {
+   "fp": [
+    "11",
+    "49",
+    "55",
+    "aydır",
+    "fiyat",
+    "gerek",
+    "karşı",
+    "litre",
+    "nered",
+    "sayan",
+    "süt",
+    "yem",
+    "yerin",
+    "yüzde",
+    "zamla",
+    "çuval"
+   ],
+   "tok": [
+    "aralı",
+    "arttı",
+    "artık",
+    "artış",
+    "ayda",
+    "aydır",
+    "ayı",
+    "ayınd",
+    "belir",
+    "besi",
+    "bin",
+    "birli",
+    "bursa",
+    "bülte",
+    "damız",
+    "dana",
+    "düve",
+    "eti",
+    "etin",
+    "fiyat",
+    "gebe",
+    "gerek",
+    "göre",
+    "göste",
+    "gübre",
+    "günce",
+    "hayva",
+    "iken",
+    "ise",
+    "kalem",
+    "karka",
+    "karşı",
+    "kayde",
+    "kilog",
+    "liste",
+    "litre",
+    "maliy",
+    "nered",
+    "nin",
+    "ocak",
+    "ortal",
+    "sayan",
+    "sayıy",
+    "sert",
+    "soğut",
+    "süred",
+    "süt",
+    "sütün",
+    "sığır",
+    "tam",
+    "uzun",
+    "yakla",
+    "yem",
+    "yemi",
+    "yerin",
+    "yetiş",
+    "yüzde",
+    "zamla",
+    "çiğ",
+    "çuval",
+    "üre",
+    "üzeri"
+   ],
+   "at": "2026-12-07T05:34:49.669698+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "03d5f60974",
-   "post_id": "529346797199852_1490685533171154",
-   "title": "520 gün sonra özgürlüğüne kavuştu: Hayata yeniden başlıyor gibiyim",
-   "at": "2026-12-05T09:40:42.251390+00:00",
-   "yazim": "claude",
-   "metin": "İzmir'de eski Büyükşehir Belediye Başkanı Tunç Soyer, 520 gün sonra cezaevinden çıktı.\n\nTunç Soyer:\n\n“Hayata yeniden başlıyor gibi hissediyorum. 520 gün sonra özgürlüğe kavuşmanın heyecanını yaşıyorum.”\n\n— İzmir 11. Ağır Ceza Mahkemesi, Gaziemir Konut Yapı Kooperatifi davasında Soyer dahil 14 sanığın tutuksuz yargılanmasına karar verdi.\n— Soyer, Temmuz 2025'ten beri tutuklu olduğu Buca Kırıklar Cezaevi'nden çıktı. Ailesi ve yüzlerce İzmirli onu karşıladı.\n— CHP İzmir İl Başkanı Şenol Aslanoğlu ise başka bir dosyadan tutuklu olduğu için cezaevinden çıkamayacak.",
-   "sources": [
-    "DW Türkçe: https://www.dw.com/tr/520-gün-sonra-özgürlüğüne-kavuştu-hayata-yeniden-başlıyor-gibiyim/a-80146520?maca=tur-rss-tur-all-1495-xml-mrss",
-    "BirGün: https://www.birgun.net/haber/tahliye-edilen-tunc-soyer-den-aciklama-hayata-yeniden-basliyor-gibi-hissediyorum-750242"
-   ]
-  },
   {
    "id": "b152d6e240",
    "post_id": "529346797199852_1490694853170222",
@@ -15015,6 +15088,17 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/otomobil-devi-tarih-verdi-benzinli-arac-uretimini-durduruyor-2088495"
    ]
+  },
+  {
+   "id": "12c2b4e807",
+   "post_id": "529346797199852_1492818729624501",
+   "title": "Bir çuval yem için neredeyse 49 litre süt gerekiyor: 11 aydır yerinde sayan et fiyatına karşılık yem yüzde 55 zamlandı",
+   "at": "2026-12-07T05:34:49.669698+00:00",
+   "yazim": "claude",
+   "metin": "50 kilogramlık besi yemi 11 ayda yüzde 55'in üzerinde zamlandı. Bir çuval süt yemi için artık neredeyse 49 litre çiğ süt gerekiyor.\n\nBursa Damızlık Sığır Yetiştiricileri Birliği'nin aralık ayı fiyat bültenine göre yem maliyetleri sert arttı, dana eti fiyatları ise uzun süredir neredeyse yerinde sayıyor.\n\n— 50 kilogramlık besi yemi Ocak'ta 730 TL iken Aralık'ta 1.135 TL oldu.\n— Türkiye ortalamasında dana karkas fiyatları yaklaşık 11 aydır belirgin bir artış göstermedi.\n— Aralık ayında dana karkas etin kilogramı 608 TL, soğutulmuş çiğ sütün litresi 25,70 TL olarak kaydedildi.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/bir-cuval-yem-icin-neredeyse-49-litre-sut-gerekiyor-11-aydir-yerinde-2088497"
+   ]
   }
  ],
  "fails": {
@@ -15313,8 +15397,6 @@
   "29d8826622": 2
  },
  "fail_log": [
-  "2026-12-07T02:22 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
-  "2026-12-07T02:22 Fon vurgununda 80 gün geçti: Liste gizleniyor, sorular yanıt -> ValueError: yanıt okunamadı",
   "2026-12-07T02:26 Emek ve meslek örgütlerinden 12 Aralık çağrısı: Yan yana gel -> ValueError: yanıt okunamadı",
   "2026-12-07T02:26 Emek ve meslek örgütlerinden 12 Aralık çağrısı: Yan yana gel -> ValueError: yanıt okunamadı",
   "2026-12-07T02:26 Emek ve meslek örgütlerinden 12 Aralık çağrısı: Yan yana gel -> ValueError: yanıt okunamadı",
@@ -15352,7 +15434,9 @@
   "2026-12-07T05:31 Ahmet Hakan: Erdoğan neden önde partisi neden geride? -> ValueError: yanıt okunamadı",
   "2026-12-07T05:31 Abdulkadir Selvi: İmamoğlu'nun diplomasının denkliği için YÖ -> ValueError: yanıt okunamadı",
   "2026-12-07T05:31 Abdulkadir Selvi: İmamoğlu'nun diplomasının denkliği için YÖ -> ValueError: yanıt okunamadı",
-  "2026-12-07T05:31 Abdulkadir Selvi: İmamoğlu'nun diplomasının denkliği için YÖ -> ValueError: yanıt okunamadı"
+  "2026-12-07T05:31 Abdulkadir Selvi: İmamoğlu'nun diplomasının denkliği için YÖ -> ValueError: yanıt okunamadı",
+  "2026-12-07T05:34 Bir çuval yem için neredeyse 49 litre süt gerekiyor: 11 aydı -> ValueError: yanıt okunamadı",
+  "2026-12-07T05:34 Bir çuval yem için neredeyse 49 litre süt gerekiyor: 11 aydı -> ValueError: cümle yarım kalmış: 'Ocak'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
