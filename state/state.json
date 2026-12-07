@@ -2,59 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bindi",
-    "darbe",
-    "darp",
-    "edile",
-    "hasta",
-    "ihbar",
-    "kadın",
-    "kaldı",
-    "taksi",
-    "şoför"
-   ],
-   "tok": [
-    "ali",
-    "altın",
-    "altıp",
-    "alınd",
-    "başla",
-    "belir",
-    "bildi",
-    "bilme",
-    "bindi",
-    "bursa",
-    "cadde",
-    "darbe",
-    "darp",
-    "devle",
-    "durum",
-    "edile",
-    "ekipl",
-    "fark",
-    "geçti",
-    "harek",
-    "hasta",
-    "ihbar",
-    "ilgil",
-    "ilçes",
-    "kadın",
-    "kaldı",
-    "neden",
-    "nın",
-    "olayl",
-    "olayı",
-    "osman",
-    "sevk",
-    "sönme",
-    "taksi",
-    "tedav",
-    "şoför"
-   ],
-   "at": "2026-12-06T04:54:05.831721+00:00"
-  },
-  {
-   "fp": [
     "ayakk",
     "başta",
     "bekçi",
@@ -12265,22 +12212,62 @@
     "üzeri"
    ],
    "at": "2026-12-07T16:42:14.645563+00:00"
+  },
+  {
+   "fp": [
+    "geçid",
+    "kapat",
+    "kar",
+    "neden",
+    "serta",
+    "tipi",
+    "ulaşı"
+   ],
+   "tok": [
+    "akden",
+    "anado",
+    "açmak",
+    "bağla",
+    "birbi",
+    "bölge",
+    "devam",
+    "durdu",
+    "ediyo",
+    "ekipl",
+    "etmes",
+    "geçid",
+    "ilçes",
+    "izin",
+    "kalma",
+    "kapan",
+    "kapat",
+    "kar",
+    "karay",
+    "kazal",
+    "mahal",
+    "mahsu",
+    "mut",
+    "neden",
+    "olası",
+    "otomo",
+    "serta",
+    "tipi",
+    "trafi",
+    "ulaşı",
+    "veril",
+    "yapın",
+    "yenid",
+    "yola",
+    "yolda",
+    "yolu",
+    "çalış",
+    "çıkış",
+    "önlem"
+   ],
+   "at": "2026-12-07T16:54:47.224870+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7d9e51aaf6",
-   "post_id": "529346797199852_1491287336444307",
-   "title": "Çalışır durumdaki uçak pervanesine çarpan yurttaş hayatını kaybetti",
-   "at": "2026-12-05T20:53:24.487462+00:00",
-   "yazim": "claude",
-   "metin": "Adana'da tek motorlu uçaktan inen 41 yaşındaki bir adam, çalışan pervaneye çarpıp hayatını kaybetti.\n\nPistte yaşanan kazada ağır yaralanan adam olay yerinde öldü. Kazanın nedeni henüz netleşmedi.\n\n— İhbar üzerine piste gelen ekipler incelemelerini tamamladı.\n— Cenaze, otopsi için Adana Adli Tıp Kurumu morguna kaldırıldı.\n— Olayın nedenine ilişkin soruşturma başlatıldı.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/adanada-ucagin-pervanesine-carpan-kisi-hayatini-kaybetti-965572.html",
-    "Sözcü: https://www.sozcu.com.tr/adana-da-pistte-feci-kaza-41-yasindaki-adam-hayatini-kaybetti-p387036",
-    "BirGün: https://www.birgun.net/haber/calisir-durumdaki-ucak-pervanesine-carpan-yurttas-hayatini-kaybetti-750333"
-   ]
-  },
   {
    "id": "93c230624d",
    "post_id": "529346797199852_1491296789776695",
@@ -14783,6 +14770,19 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/cumhurbaskani-recep-tayyip-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar-4880905",
     "Karar: https://www.karar.com/guncel-haberler/erdogan-cehaletlerini-ortaya-koyan-ayri-bir-facia-2088674",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-muhalefetin-s-400-ve-f-35-satasmalari-cehaletlerini-ortaya-koyan-bir-facia-7716451"
+   ]
+  },
+  {
+   "id": "52c3b651f1",
+   "post_id": "529346797199852_1493390289567345",
+   "title": "Kar ve tipi ulaşımı durdurdu: Sertavul Geçidi kapatıldı",
+   "at": "2026-12-07T16:54:47.224870+00:00",
+   "yazim": "claude",
+   "metin": "Mut ilçesindeki Sertavul Geçidi, kar ve tipi nedeniyle trafiğe kapatıldı.\n\nKarayolları ekipleri, olası kazaları ve yolda mahsur kalmaları önlemek için yolu kapattı.\n\n— Yapıntı Mahallesi çıkışında araçların yola devam etmesine izin verilmiyor.\n— Ekipler geçidi yeniden trafiğe açmak için çalışmaya devam ediyor.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/mersin/sertavul-gecidi-kar-ve-tipi-nedeniyle-trafige-kapatildi-3503273",
+    "Sözcü: https://www.sozcu.com.tr/sertavul-gecidi-kapatildi-p387575",
+    "Yeni Şafak: https://www.yenisafak.com/video/gundem/sertavul-gecidi-kar-ve-tipi-nedeniyle-trafige-kapatildi-4880901"
    ]
   }
  ],
