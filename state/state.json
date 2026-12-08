@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "9",
-    "adliy",
-    "geliş",
-    "kişi",
-    "sarıg",
-    "sevk",
-    "soruş",
-    "şüphe"
-   ],
-   "tok": [
-    "adliy",
-    "ailes",
-    "aklam",
-    "alına",
-    "anıl",
-    "aralı",
-    "arası",
-    "ağıre",
-    "bağım",
-    "ben",
-    "bulut",
-    "değil",
-    "dokun",
-    "dosya",
-    "dışın",
-    "edile",
-    "erzin",
-    "fezle",
-    "gazet",
-    "geliş",
-    "gönde",
-    "hakla",
-    "hazır",
-    "insan",
-    "kaldı",
-    "kara",
-    "kişil",
-    "mecli",
-    "mille",
-    "murat",
-    "musta",
-    "olabi",
-    "olma",
-    "olsa",
-    "para",
-    "redde",
-    "rüşve",
-    "sarıg",
-    "sevk",
-    "suç",
-    "suçla",
-    "taki",
-    "tanığ",
-    "var",
-    "yurt",
-    "yönel",
-    "yürüt",
-    "çıkan",
-    "örgüt",
-    "üye",
-    "şevki"
-   ],
-   "at": "2026-12-07T07:20:03.843953+00:00"
-  },
-  {
-   "fp": [
     "açıkl",
     "dan",
     "isiml",
@@ -12345,20 +12279,84 @@
     "üssü"
    ],
    "at": "2026-12-08T19:10:22.923913+00:00"
+  },
+  {
+   "fp": [
+    "400",
+    "aldık",
+    "ceyla",
+    "dan",
+    "niye",
+    "parti",
+    "satın",
+    "tepki",
+    "vazge"
+   ],
+   "tok": [
+    "aldık",
+    "alımı",
+    "biril",
+    "bugün",
+    "böyle",
+    "bütçe",
+    "caats",
+    "ceyla",
+    "dan",
+    "devle",
+    "diy",
+    "durum",
+    "genel",
+    "görüş",
+    "güler",
+    "hatır",
+    "hazır",
+    "iptal",
+    "kaldı",
+    "karşı",
+    "konus",
+    "kulla",
+    "kurul",
+    "leri",
+    "madem",
+    "mille",
+    "milli",
+    "nda",
+    "neden",
+    "nin",
+    "niye",
+    "oyunc",
+    "parti",
+    "progr",
+    "sanay",
+    "satın",
+    "savun",
+    "sesle",
+    "siste",
+    "söyle",
+    "sözle",
+    "sıras",
+    "tbmm",
+    "tedar",
+    "tepki",
+    "vazge",
+    "verme",
+    "yaptı",
+    "yaşar",
+    "yönet",
+    "yılı",
+    "çalış",
+    "çanak",
+    "çocuk",
+    "çıkar",
+    "özgür",
+    "ülke",
+    "üreti",
+    "şirke"
+   ],
+   "at": "2026-12-08T19:23:11.858519+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1f2a802312",
-   "post_id": "529346797199852_1492562599650114",
-   "title": "İşten çıkarılıp 5 dakikada 50 sayfalık evrak imzalatılan işçilerin davasında çarpıcı karar",
-   "at": "2026-12-06T23:48:47.955869+00:00",
-   "yazim": "claude",
-   "metin": "Yargıtay, işten çıkarılırken imzalatılan önceden hazırlanmış belgenin geçerli bir arabuluculuk tutanağı sayılamayacağına hükmetti.\n\n— Karar, 24 Haziran 2026 tarihli emsal nitelikte bir karar.\n— Dava açan işçi, topluca işten çıkarılan 29 işçiden biri. İşçilerin bir hafta sonra tek tek arabuluculuğa alındığını ve 50 sayfalık metni imzalamadıkları takdirde hiçbir hak alamayacakları söylendiğini anlatıyor.\n— İş mahkemesi tutanağı iptal etmişti, istinaf mahkemesi ise bu kararı bozmuştu. Yargıtay'ın kararı bu süreçte işçi lehine bir yön çiziyor.\n— 2018'den beri iş davalarında arabuluculuk zorunlu. Sendikasız iş yerlerinde kötüye kullanım şikayetleri artıyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/is-yerinde-zorla-imzalatilan-belge-gecerli-mi-arabulucu-tutanagi-nasil-2088483"
-   ]
-  },
   {
    "id": "a4aec00a28",
    "post_id": "529346797199852_1492570606315980",
@@ -14898,6 +14896,18 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/turasas-lokomotif-montaj-fabrikasi-nereye-yapiliyor-eskisehir-yerli-2088937"
    ]
+  },
+  {
+   "id": "dd62db2422",
+   "post_id": "529346797199852_1494673979438976",
+   "title": "YENİ Partili Ceylan’dan Bakan Güler'e S-400 tepkisi: \"Niye satın aldık, niye vazgeçiyoruz?\"",
+   "at": "2026-12-08T19:23:11.858519+00:00",
+   "yazim": "claude",
+   "metin": "YENİ Parti Milletvekili Özgür Ceylan, S-400 konusunda Milli Savunma Bakanı Yaşar Güler'e seslendi:\n\n“Madem sistem hazır ve kullanılabilir durumda, neden kullanmadınız? Neden bugün S-400'leri birilerine vermeye çalışıyorsunuz? Niye satın aldık, niye vazgeçiyoruz?”\n\n— Ceylan, S-400 alımı nedeniyle Türkiye'nin F-35 programından çıkarıldığını hatırlattı.\n\n— Savunma sanayi şirketlerinin üretim ve tedarik sözleşmeleri iptal edildi, ülke CAATSA yaptırımlarıyla karşı karşıya kaldı.\n\n— Sözler, TBMM Genel Kurulu'nda 2027 yılı Milli Savunma Bakanlığı bütçesi görüşmeleri sırasında söylendi.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/tbmm-de-2027-butcesi-gorusuluyor-yeni-partili-ceylan-dan-s-400-tepkisi-niye-satin-aldik-niye-vazgeciyoruz-2563208",
+    "ANKA: https://ankahaber.net/haber/2027-butcesi-tbmm-genel-kurulu-nda-yeni-partili-ceylan-dan-bakan-guler-e-s-400-tepkisi-niye-satin-aldik-niye-vazgeciyoruz-05c6c3e4"
+   ]
   }
  ],
  "fails": {
@@ -15076,7 +15086,6 @@
  "fail_log": [
   "2026-12-08T10:35 Yapay zeka fotoğrafları köyü karıştırdı: İki grup birbirine  -> ValueError: yanıt okunamadı",
   "2026-12-08T10:35 Yapay zeka fotoğrafları köyü karıştırdı: İki grup birbirine  -> ValueError: yanıt okunamadı",
-  "2026-12-08T10:35 Yapay zeka fotoğrafları köyü karıştırdı: İki grup birbirine  -> ValueError: yanıt okunamadı",
   "2026-12-08T11:01 Yapay zeka fotoğrafları köyü karıştırdı: İki grup birbirine  -> ValueError: yanıt okunamadı",
   "2026-12-08T11:01 Yapay zeka fotoğrafları köyü karıştırdı: İki grup birbirine  -> ValueError: yanıt okunamadı",
   "2026-12-08T11:01 Yapay zeka fotoğrafları köyü karıştırdı: İki grup birbirine  -> ValueError: yanıt okunamadı",
@@ -15113,7 +15122,8 @@
   "2026-12-08T18:32 Aracı devre dışı bırakıldı, fiyatlar düştü: Tufanbeyli ürünl -> ValueError: yanıt okunamadı",
   "2026-12-08T18:32 Aracı devre dışı bırakıldı, fiyatlar düştü: Tufanbeyli ürünl -> ValueError: yanıt okunamadı",
   "2026-12-08T18:32 Aracı devre dışı bırakıldı, fiyatlar düştü: Tufanbeyli ürünl -> ValueError: yanıt okunamadı",
-  "2026-12-08T18:44 Megaspeed bağlantılı CEO'ya Nvidia çipli sunucuları Çin'e ka -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-08T18:44 Megaspeed bağlantılı CEO'ya Nvidia çipli sunucuları Çin'e ka -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-08T19:23 YENİ Partili Ceylan’dan Bakan Güler'e S-400 tepkisi: \"Niye s -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
