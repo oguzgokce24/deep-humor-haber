@@ -2,56 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "kişi",
-    "otomo",
-    "yaral"
-   ],
-   "tok": [
-    "aydın",
-    "başla",
-    "ekipl",
-    "feci",
-    "gelen",
-    "genç",
-    "gitti",
-    "halde",
-    "hasta",
-    "ihbar",
-    "ilgil",
-    "ilçes",
-    "incel",
-    "itfai",
-    "kafa",
-    "kafay",
-    "kaldı",
-    "karşı",
-    "kazay",
-    "kulla",
-    "kurta",
-    "köyü",
-    "mevki",
-    "nın",
-    "olay",
-    "olayl",
-    "otomo",
-    "sağlı",
-    "sürüc",
-    "sıkış",
-    "tesli",
-    "yaşın",
-    "yerin",
-    "yönde",
-    "çankı",
-    "çarpt",
-    "çarpı",
-    "çivi",
-    "çıkar"
-   ],
-   "at": "2026-12-06T21:35:36.355184+00:00"
-  },
-  {
-   "fp": [
     "25",
     "baz",
     "direğ",
@@ -12567,25 +12517,60 @@
     "önünd"
    ],
    "at": "2026-12-08T09:31:25.607166+00:00"
+  },
+  {
+   "fp": [
+    "kamyo",
+    "otomo",
+    "yaral",
+    "çarpı"
+   ],
+   "tok": [
+    "arası",
+    "ardın",
+    "başla",
+    "bursa",
+    "devle",
+    "ekipl",
+    "gazia",
+    "gitti",
+    "gören",
+    "hasta",
+    "ihbar",
+    "ilgil",
+    "ilçes",
+    "incel",
+    "islah",
+    "ismi",
+    "itfai",
+    "kaldı",
+    "kamyo",
+    "kara",
+    "kazay",
+    "kilom",
+    "korku",
+    "müdah",
+    "nurda",
+    "olay",
+    "olayl",
+    "otomo",
+    "saat",
+    "sağlı",
+    "sürüc",
+    "sürüy",
+    "sıral",
+    "var",
+    "yaşın",
+    "yerin",
+    "yolun",
+    "çarpı",
+    "çatal",
+    "öğren"
+   ],
+   "at": "2026-12-08T09:44:26.058426+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1384806d16",
-   "post_id": "529346797199852_1492074596365581",
-   "title": "\"Hâkim ve savcılar tüm sağlık verilerine erişebilecek\" iddiasına açıklama",
-   "at": "2026-12-06T13:50:30.465190+00:00",
-   "yazim": "claude",
-   "metin": "İletişim Başkanlığı, UYAP ile e-Nabız'ın birleştirilmesiyle hâkim ve savcıların vatandaşların tüm sağlık verilerine erişebildiği iddialarını yalanladı.\n\n— Açıklamaya göre entegrasyon kimseye e-Nabız hesaplarına girme ya da tüm sağlık geçmişini görme yetkisi vermiyor. Mahkemelerin ve savcılıkların zaten fiziki yazışmayla istediği belgeler artık elektronik ortamda taşınıyor.\n\n— Veri paylaşımı Adalet Bakanlığı ile Sağlık Bakanlığı arasındaki protokole göre sıkı denetimde. Yalnızca dosyanın taraflarına ait ve davanın seyri için zorunlu veriler talep edilebiliyor.\n\n— Tartışma, YENİ Parti Ankara Milletvekili Murat Emir'in \"İktidar 'Yargıyı hızlandırıyoruz' diyerek 86 milyon yurttaşın en mahrem sırlarının tutulduğu e-Nabız'ı bir protokolle UYAP'a bağladı!\" paylaşımıyla başladı.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/gundem/hakim-ve-savcilarin-e-nabiz-hesaplarina-erisebilecegi-iddiasina-yalanlama-965616.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/hakim-ve-savcilarla-ilgili-iddiaya-dmmden-yalanlama-43403723",
-    "Milliyet: https://www.milliyet.com.tr/gundem/hakim-ve-savcilarin-uyap-uzerinden-saglik-verilerine-erisebilecek-iddiasi-dmmden-aciklama-geldi-7715548",
-    "Sabah: https://www.sabah.com.tr/gundem/2026/12/06/dmm-hakim-ve-savcilarin-vatandaslarin-saglik-verilerine-erisebilecegi-iddialari-asilsiz",
-    "Sözcü: https://www.sozcu.com.tr/hakim-ve-savcilar-tum-saglik-verilerine-erisebilecek-iddiasina-aciklama-p387228",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/uyap-ve-e-nabiz-entegrasyonu-iddialarina-dmm-yalanlamasi-4880475"
-   ]
-  },
   {
    "id": "c1be5454fe",
    "post_id": "529346797199852_1492087339697640",
@@ -15098,6 +15083,19 @@
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/ankara/ankarada-hastane-onunde-silahli-kavga-4-yarali-3503732",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ankara-da-hastane-onunde-silahli-kavga-yaralilar-var-2563009"
    ]
+  },
+  {
+   "id": "82d56d6637",
+   "post_id": "529346797199852_1494145296158511",
+   "title": "Gaziantep'te korkunç kaza! Otomobiller çarpıştı: Yaralılar var",
+   "at": "2026-12-08T09:44:26.058426+00:00",
+   "yazim": "claude",
+   "metin": "Gaziantep'in İslahiye ilçesinde iki otomobil çarpıştı, 3 kişi yaralandı.\n\n— Kaza saat 10.40 sıralarında İslahiye-Nurdağı kara yolunun 18. kilometresinde oldu.\n\n— Kazayı görenlerin ihbarıyla polis, jandarma, sağlık ve itfaiye ekipleri olay yerine gitti.\n\n— Çarpışan otomobillerin sürücüleri 21 ve 30 yaşındaki iki kişi. Yaralılar arasında ismi öğrenilemeyen bir kişi de var.\n\n— Yaralılar ilk müdahalenin ardından İslahiye Devlet Hastanesi'ne kaldırıldı.\n\n— Olayla ilgili soruşturma başlatıldı.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/catalcada-kamyonet-ile-otomobil-carpisti-5-yarali-3503738",
+    "Sözcü: https://www.sozcu.com.tr/bursa-da-otomobil-ile-kamyonet-carpisti-2-yarali-p387700",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/gaziantep-te-korkunc-kaza-otomobiller-carpisti-yaralilar-var-2563034"
+   ]
   }
  ],
  "fails": {
@@ -15268,7 +15266,6 @@
   "e4f2380d68": 1
  },
  "fail_log": [
-  "2026-12-08T05:29 Cemre Baysel ve Emirhan Topçu ayrılık iddialarını güçlendi:  -> ValueError: yanıt okunamadı",
   "2026-12-08T05:45 Yere düşeni bedava toplanıyor, tepesinden indirene günlük 7  -> ValueError: yanıt okunamadı",
   "2026-12-08T05:45 Yere düşeni bedava toplanıyor, tepesinden indirene günlük 7  -> ValueError: yanıt okunamadı",
   "2026-12-08T05:45 Yere düşeni bedava toplanıyor, tepesinden indirene günlük 7  -> ValueError: yanıt okunamadı",
@@ -15307,7 +15304,8 @@
   "2026-12-08T08:14 Konya'da bakımevinde ölüm | Bakan Göktaş: Hesap vermeleri iç -> ValueError: yanıt okunamadı",
   "2026-12-08T08:53 WhatsApp yeni özelliğini kullanıma sundu: Şüpheli sohbetler  -> ValueError: yanıt okunamadı",
   "2026-12-08T09:18 Forbes listesi belli oldu: İşte dünyanın en güçlü ilk 5 kadı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-08T09:18 Forbes listesi belli oldu: İşte dünyanın en güçlü ilk 5 kadı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-08T09:18 Forbes listesi belli oldu: İşte dünyanın en güçlü ilk 5 kadı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-08T09:44 Gaziantep'te korkunç kaza! Otomobiller çarpıştı: Yaralılar v -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
