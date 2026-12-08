@@ -12211,6 +12211,49 @@
     "şartl"
    ],
    "at": "2026-12-08T03:27:46.008612+00:00"
+  },
+  {
+   "fp": [
+    "ankar",
+    "balığ",
+    "başla",
+    "deniz",
+    "devri",
+    "doydu",
+    "dönem",
+    "kapan",
+    "olmay",
+    "palam",
+    "tezga",
+    "vatan"
+   ],
+   "tok": [
+    "akbaş",
+    "aktar",
+    "artık",
+    "balık",
+    "balığ",
+    "başla",
+    "belir",
+    "deniz",
+    "devri",
+    "doydu",
+    "dönem",
+    "esnaf",
+    "geldi",
+    "kapan",
+    "olmay",
+    "palam",
+    "sahne",
+    "sezon",
+    "taze",
+    "tezga",
+    "vatan",
+    "çinek",
+    "çıktı",
+    "şaban"
+   ],
+   "at": "2026-12-08T03:44:26.006490+00:00"
   }
  ],
  "posted": [
@@ -14908,20 +14951,10 @@
   "683eae572a": 2,
   "e4d820e2cc": 2,
   "4f4c9065c4": 1,
-  "855e56e2f9": 2,
-  "ba18f382f7": 1,
-  "feca2de182": 1
+  "ba18f382f7": 2,
+  "feca2de182": 2
  },
  "fail_log": [
-  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:29 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:29 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:29 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:29 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:29 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:29 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
   "2026-12-08T01:45 Ankara eksi 6'yı gördü: Kuğulu Park'taki havuz buz tuttu -> ValueError: yanıt okunamadı",
   "2026-12-08T01:45 Ankara eksi 6'yı gördü: Kuğulu Park'taki havuz buz tuttu -> ValueError: yanıt okunamadı",
   "2026-12-08T01:45 Ankara eksi 6'yı gördü: Kuğulu Park'taki havuz buz tuttu -> ValueError: yanıt okunamadı",
@@ -14952,7 +14985,16 @@
   "2026-12-08T03:40 Uzaylılar gelmedi, program halkı vurdu: Faturayı emekçi öded -> ValueError: yanıt okunamadı",
   "2026-12-08T03:40 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
   "2026-12-08T03:40 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
-  "2026-12-08T03:40 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı"
+  "2026-12-08T03:40 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Uzaylılar gelmedi, program halkı vurdu: Faturayı emekçi öded -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Uzaylılar gelmedi, program halkı vurdu: Faturayı emekçi öded -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Uzaylılar gelmedi, program halkı vurdu: Faturayı emekçi öded -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:44 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
