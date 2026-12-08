@@ -2,61 +2,6 @@
  "seen": [
   {
    "fp": [
-    "16",
-    "abd",
-    "başka",
-    "boğaz",
-    "düşen",
-    "düştü",
-    "hedef",
-    "hürmü",
-    "ordus",
-    "sonuc",
-    "uçağı",
-    "yakın",
-    "yanlı"
-   ],
-   "tok": [
-    "abd",
-    "ait",
-    "ameri",
-    "boğaz",
-    "centc",
-    "duyur",
-    "düşen",
-    "düşmü",
-    "düştü",
-    "düşür",
-    "düşüş",
-    "f16",
-    "göre",
-    "hatal",
-    "hava",
-    "hedef",
-    "hürmü",
-    "ifade",
-    "komut",
-    "kuvve",
-    "ndaki",
-    "neden",
-    "ordus",
-    "otomo",
-    "payla",
-    "savaş",
-    "sonuc",
-    "sının",
-    "uçağı",
-    "yakın",
-    "yanlı",
-    "yapar",
-    "yapma",
-    "yazıl",
-    "yüzde"
-   ],
-   "at": "2026-12-06T21:59:43.679752+00:00"
-  },
-  {
-   "fp": [
     "10",
     "bağla",
     "heyel",
@@ -12525,22 +12470,58 @@
     "özgür"
    ],
    "at": "2026-12-08T09:57:03.038171+00:00"
+  },
+  {
+   "fp": [
+    "14",
+    "alman",
+    "birli",
+    "hava",
+    "hazır",
+    "kara",
+    "kurul",
+    "ordus",
+    "savaş",
+    "savun",
+    "yenid",
+    "yıl"
+   ],
+   "tok": [
+    "alman",
+    "azalt",
+    "birli",
+    "bütçe",
+    "dönem",
+    "dışı",
+    "fazla",
+    "görev",
+    "hava",
+    "hazır",
+    "kapat",
+    "kara",
+    "kesin",
+    "kurdu",
+    "kurul",
+    "kuvve",
+    "lağve",
+    "mart",
+    "neden",
+    "odakl",
+    "ordu",
+    "ordun",
+    "ordus",
+    "perso",
+    "savaş",
+    "savun",
+    "silah",
+    "yenid",
+    "yurt",
+    "yıl"
+   ],
+   "at": "2026-12-08T10:09:44.967902+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2cd395ba18",
-   "post_id": "529346797199852_1492100133029694",
-   "title": "Aziz Yıldırım'dan futbolculara: \"Hepinizi kovarım\"",
-   "at": "2026-12-06T14:16:23.558976+00:00",
-   "yazim": "claude",
-   "metin": "Fenerbahçe Başkanı Aziz Yıldırım, İstanbul Başakşehir beraberliğinin ardından futbolculara:\n\n“Hepinizi kovarım, Akademi'deki çocuklarla oynarım bu ligi. Kendinize gelin!”\n\n— Gazeteci Sercan Hamzaoğlu'nun aktardığına göre Yıldırım, maçın ardından soyunma odasına inip oyuncularla konuştu.\n\n— Fenerbahçe 2-2 berabere kalarak puanını 24'e çıkardı. Lider Galatasaray ile arasındaki fark 11 puana yükseldi.\n\n— Sarı-lacivertliler Süper Lig'in 15. haftasında sahasında Trabzonspor'u ağırlayacak.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/aziz-yildirim-dan-futbolculara-hepinizi-kovarim-750433",
-    "Karar: https://www.karar.com/spor-haberleri/basaksehir-beraberligi-sonrasi-aziz-yildirimdan-futbolculara-sert-tepki-2088426",
-    "Sözcü Spor: https://www.sozcu.com.tr/aziz-yildirim-mac-sonu-cildirdi-hepinizi-kovarim-p387240"
-   ]
-  },
   {
    "id": "c8f735d09e",
    "post_id": "529346797199852_1492112749695099",
@@ -15055,6 +15036,21 @@
     "BirGün: https://www.birgun.net/haber/ozgur-ozel-konusurken-salondan-ayrildilar-iddiasina-dem-parti-den-yanit-750734",
     "Karar: https://www.karar.com/guncel-haberler/dem-partiden-ozgur-ozeli-protesto-ettikleri-iddiasina-yalanlama-2088790"
    ]
+  },
+  {
+   "id": "1585f50c22",
+   "post_id": "529346797199852_1494163982823309",
+   "title": "Lağvedilmişti: Alman ordusunda 14 yıl sonra bir ilk",
+   "at": "2026-12-08T10:09:44.967902+00:00",
+   "yazim": "claude",
+   "metin": "Almanya ordusu, 14 yıl önce lağvettiği Kara Hava Savunma Birliği'ni yeniden kurdu.\n\n— Birlik, Mart 2012'de bütçe kesintileri ve personel azaltma kararıyla kapatılmıştı.\n— O dönemde ordu, yurt dışı görevlere daha fazla odaklanmıştı.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/alman-ordusunda-14-yil-sonra-yeniden-kara-hava-savunma-birligi-kuruldu/4151592",
+    "TRT Haber: https://www.trthaber.com/haber/dunya/alman-ordusunda-yeniden-kara-hava-savunma-birligi-kuruldu-965835.html",
+    "Milliyet: https://www.milliyet.com.tr/dunya/son-dakika-almanyada-14-yil-sonra-bir-ilk-savasa-hazirlik-mi-7717108",
+    "BirGün: https://www.birgun.net/haber/lagvedilmisti-alman-ordusunda-14-yil-sonra-bir-ilk-750818",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/dunya/son-dakika-almanyada-14-yil-sonra-bir-ilk-savasa-hazirlik-mi-7717108"
+   ]
   }
  ],
  "fails": {
@@ -15222,7 +15218,8 @@
   "3a1d588b7c": 2,
   "cbb90924b2": 2,
   "7bddc29c4d": 1,
-  "e4f2380d68": 1
+  "e4f2380d68": 1,
+  "ba4fb864ed": 1
  },
  "fail_log": [
   "2026-12-08T05:45 Yere düşeni bedava toplanıyor, tepesinden indirene günlük 7  -> ValueError: yanıt okunamadı",
