@@ -2,41 +2,6 @@
  "seen": [
   {
    "fp": [
-    "emin",
-    "olcay",
-    "oyunc"
-   ],
-   "tok": [
-    "alına",
-    "alınd",
-    "alınm",
-    "anjiy",
-    "ardın",
-    "bakım",
-    "bekle",
-    "bilgi",
-    "bugün",
-    "dan",
-    "durum",
-    "emin",
-    "evind",
-    "ilişk",
-    "işlem",
-    "kalp",
-    "krizi",
-    "olaca",
-    "olcay",
-    "oyunc",
-    "sağlı",
-    "usta",
-    "var",
-    "yoğun",
-    "öğren"
-   ],
-   "at": "2026-12-07T08:11:32.675691+00:00"
-  },
-  {
-   "fp": [
     "221",
     "5",
     "günde",
@@ -12332,20 +12297,83 @@
     "şey"
    ],
    "at": "2026-12-08T20:01:14.384967+00:00"
+  },
+  {
+   "fp": [
+    "den",
+    "dmm",
+    "doğal",
+    "düşür",
+    "gaz",
+    "gazın",
+    "iddia",
+    "kalit",
+    "kulla",
+    "sunul",
+    "türki",
+    "yalan"
+   ],
+   "tok": [
+    "aksak",
+    "alan",
+    "alınd",
+    "arz",
+    "asıls",
+    "basın",
+    "bazı",
+    "belir",
+    "den",
+    "dezen",
+    "değiş",
+    "dmm",
+    "doğal",
+    "düşür",
+    "düşüş",
+    "edild",
+    "gaz",
+    "gazda",
+    "gazın",
+    "giren",
+    "giriş",
+    "göre",
+    "herha",
+    "iddia",
+    "istas",
+    "kalit",
+    "karşı",
+    "krite",
+    "kulla",
+    "kurum",
+    "medya",
+    "mikta",
+    "mücad",
+    "nokta",
+    "organ",
+    "resmi",
+    "siste",
+    "sosya",
+    "stand",
+    "sunul",
+    "tamam",
+    "tartı",
+    "tekni",
+    "test",
+    "ulusa",
+    "ulusl",
+    "vatan",
+    "yalan",
+    "yalnı",
+    "yanıt",
+    "yer",
+    "yok",
+    "yönün",
+    "ölçüm",
+    "şebek"
+   ],
+   "at": "2026-12-08T20:13:54.487880+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8acb256c1c",
-   "post_id": "529346797199852_1492596286313412",
-   "title": "Türkiye'nin 13 şehrinde tek bir AVM yok",
-   "at": "2026-12-07T00:40:20.171850+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'de 13 ilde, Ticaret Bakanlığı'nın şartlarını karşılayan tek bir AVM yok.\n\n— 2026 Gayrimenkul Piyasası Raporu'na göre 81 ilin 68'inde, en az 10 bin metrekare kiralanabilir alana sahip en az bir AVM bulunuyor.\n— Bu 13 ilin 10'u Doğu Anadolu ve Karadeniz bölgelerinde yer alıyor.\n— Marmara ve Ege'deki illerin tamamında bu ölçüte uyan AVM var.\n— Coğrafi bilgi sistemleri uzmanı Ahmet Kargın, verilere göre hazırladığı haritayla illerin dağılımını gösterdi.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/hangi-illerde-avm-yok-turkiyede-avm-bulunmayan-iller-hangileri-hangi-2088478"
-   ]
-  },
   {
    "id": "01962cd17f",
    "post_id": "529346797199852_1492605169645857",
@@ -14889,6 +14917,22 @@
    "metin": "Grup Başkanvekili Sezai Temelli, iktidarın terör vurgusu için:\n\n“İşçilerin ölmemesi için bir şey yapmamak terördür. (...) Kendi ülkesine bu zulmü yapandan daha büyük terörist mi olur?”\n\n— Temelli, iktidarın barış ve demokrasi yerine terör konuşmasını eleştirdi.\n— Konuşmasında Can Atalay, Selahattin Demirtaş ve Figen Yüksekdağ'ın cezaevinde olmasına da değindi.\n— Bu sözler, TBMM Genel Kurulu'nda 2027 bütçeleri görüşülürken geldi.",
    "sources": [
     "ANKA: https://ankahaber.net/haber/2027-butcesi-tbmm-genel-kurulu-nda-sezai-temelli-den-iktidara-teror-elestirisi-kendi-ulkesine-bu-zulmu-yapandan-daha-buyuk-terorist-mi-olur-810ac55e"
+   ]
+  },
+  {
+   "id": "8bebf81474",
+   "post_id": "529346797199852_1494712099435164",
+   "title": "DMM'den doğal gaz iddialarına yanıt: Kalite ve miktarda değişiklik yok",
+   "at": "2026-12-08T20:13:54.487880+00:00",
+   "yazim": "claude",
+   "metin": "Türkiye'de doğal gazın kalitesinin ve miktarının düşürüldüğü yönündeki iddiaları DMM yalanladı.\n\n— DMM, sosyal medyada ve bazı basın organlarında yer alan iddiaların \"tamamen asılsız\" olduğunu açıkladı.\n— Kurum, ulusal şebekeye giren gazın giriş noktalarındaki ölçüm istasyonlarında uluslararası standartlara göre test edildiğini ve yalnızca teknik kriterleri karşılayan gazın sisteme alındığını belirtti.\n— Açıklamaya göre vatandaşlara sunulan doğal gazın kalitesinde, basıncında ve arz miktarında herhangi bir düşüş ya da aksaklık yok.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/dmm-turkiyede-kullanima-sunulan-dogal-gazin-kalitesinin-dusuruldugu-iddiasini-yalanladi/4152363",
+    "TRT Haber: https://www.trthaber.com/haber/gundem/turkiyede-kullanima-sunulan-dogal-gazin-kalitesinin-dusuruldugu-iddiasina-yalanlama-965884.html",
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/dmmden-dogal-gaz-iddialarina-yalanlama-43407050",
+    "Milliyet: https://www.milliyet.com.tr/gundem/dmm-turkiyede-kullanima-sunulan-dogal-gazin-kalitesinin-dusuruldugu-iddiasini-yalanladi-7717532",
+    "Sabah: https://www.sabah.com.tr/gundem/2026/12/08/dmmden-dogal-gaz-kalitesi-iddialarina-yalanlama",
+    "Habertürk: https://www.haberturk.com/gundem/dmm-dogalgaz-kalitesinin-dusuruldugu-iddiasini-yalanladi-3933385"
    ]
   }
  ],
