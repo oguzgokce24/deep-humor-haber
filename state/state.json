@@ -3,82 +3,6 @@
   {
    "fp": [
     "1",
-    "başlı",
-    "bilgi",
-    "dijit",
-    "dönüş",
-    "fatur",
-    "fişi",
-    "ocak",
-    "ticar",
-    "yerin"
-   ],
-   "tok": [
-    "arşiv",
-    "başlı",
-    "belir",
-    "bilet",
-    "bilgi",
-    "bulun",
-    "cihaz",
-    "dahil",
-    "dijit",
-    "diş",
-    "doğru",
-    "dönüş",
-    "düzen",
-    "fatur",
-    "fişi",
-    "gazet",
-    "gelir",
-    "getir",
-    "girec",
-    "hazin",
-    "hekim",
-    "idare",
-    "istis",
-    "itiba",
-    "işlet",
-    "kalac",
-    "kaldı",
-    "kalma",
-    "kapsa",
-    "kasım",
-    "kayde",
-    "makbu",
-    "maliy",
-    "mesle",
-    "mevzu",
-    "ocak",
-    "olmay",
-    "olurs",
-    "pos",
-    "resmi",
-    "salon",
-    "serbe",
-    "seyir",
-    "sinem",
-    "siste",
-    "tarih",
-    "ticar",
-    "uygul",
-    "veter",
-    "yayım",
-    "yerin",
-    "yürür",
-    "zorun",
-    "çalış",
-    "çıkar",
-    "ödeme",
-    "özel",
-    "üreti",
-    "üzeri"
-   ],
-   "at": "2026-12-06T22:37:25.966780+00:00"
-  },
-  {
-   "fp": [
-    "1",
     "570",
     "dacia",
     "deki",
@@ -12542,25 +12466,46 @@
     "şartl"
    ],
    "at": "2026-12-08T10:35:41.140372+00:00"
+  },
+  {
+   "fp": [
+    "can",
+    "davas",
+    "deki",
+    "ertel",
+    "gazet",
+    "getir",
+    "günde",
+    "iddia",
+    "lgs",
+    "uğur"
+   ],
+   "tok": [
+    "aralı",
+    "can",
+    "dair",
+    "davas",
+    "deki",
+    "ertel",
+    "gazet",
+    "getir",
+    "günde",
+    "iddia",
+    "lgs",
+    "müdür",
+    "sonuç",
+    "sınav",
+    "taşım",
+    "taşıy",
+    "temmu",
+    "uğur",
+    "yargı",
+    "şaibe"
+   ],
+   "at": "2026-12-08T10:48:17.561976+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "48d0ee68b4",
-   "post_id": "529346797199852_1492136899692684",
-   "title": "Kocaeli'de okullara kar tatili. Eğitime bir gün ara verildi",
-   "at": "2026-12-06T14:54:44.471547+00:00",
-   "yazim": "claude",
-   "metin": "Kocaeli'de beklenen kar yağışı nedeniyle 7 Aralık Pazartesi günü okullarda eğitim bir gün durduruldu.\n\nKocaeli Valiliği kararı, il genelindeki resmi ve özel tüm okulları, sürücü kurslarını, rehabilitasyon merkezlerini ve açık öğretim kurumlarını kapsıyor.\n\n— Gazi, malül gazi, hamile, engelli ve kronik hastalığı olan personel ile anaokulu ve kreşe çocuğu giden kadın çalışanlar pazartesi idari izinli sayılacak.\n— Mesaisi zorunlu olan personel bu kapsamın dışında tutuldu.\n— Meteoroloji, Kocaeli'nin de aralarında olduğu 6 il için turuncu, 43 il için sarı kodlu kuvvetli yağış uyarısı yaptı.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/kocaelide-kar-nedeniyle-egitime-bir-gun-ara-verildi/4149640",
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/kocaelinde-egitime-kar-molasi-965626.html",
-    "CNN Türk: https://www.cnnturk.com/turkiye/son-dakika-kocaelide-egitime-bir-gun-ara-verildi-3502626",
-    "NTV: https://www.ntv.com.tr/turkiye/kocalelide-okullara-kar-tatili-1754236",
-    "Sözcü: https://www.sozcu.com.tr/kocaeli-nde-egitime-bir-gun-ara-verildi-p387248",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/valilik-duyurdu-kocaelide-egitime-bir-gun-ara-verildi-4880486"
-   ]
-  },
   {
    "id": "485fcfcd6a",
    "post_id": "529346797199852_1492149286358112",
@@ -15076,6 +15021,17 @@
    "sources": [
     "Karar: https://www.karar.com/spor-haberleri/trabzonsporda-richarlison-bombasi-temsilcisi-istanbula-geldi-2088810",
     "Sözcü Spor: https://www.sozcu.com.tr/richarlisonun-temsilcisi-transfer-icin-istanbula-geldi-p387812"
+   ]
+  },
+  {
+   "id": "8e10e45279",
+   "post_id": "529346797199852_1494198016153239",
+   "title": "LGS’deki iddiaları gündeme getirmişti: Gazeteci Can Uğur'un davası ertelendi",
+   "at": "2026-12-08T10:48:17.561976+00:00",
+   "yazim": "claude",
+   "metin": "LGS'deki şaibe iddialarını gündeme taşıyan gazeteci Can Uğur'un yargılandığı dava 30 Aralık'a ertelendi.\n\n— LGS sonuçları 11 Temmuz'da açıklanmıştı. Uğur, sınava dair iddiaları Cumhuriyet Gazetesi Haber Müdürü olarak gündeme taşımıştı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/lgsdeki-iddialari-gundeme-getirmisti-gazeteci-can-ugur-un-davasi-ertelendi-750827"
    ]
   }
  ],
