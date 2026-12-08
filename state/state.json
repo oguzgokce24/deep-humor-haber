@@ -2,80 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "442",
-    "bin",
-    "işlem",
-    "liral",
-    "tutuk",
-    "şüphe"
-   ],
-   "tok": [
-    "adli",
-    "adliy",
-    "alınd",
-    "alıp",
-    "anlaş",
-    "aralı",
-    "bahan",
-    "banka",
-    "bin",
-    "bulun",
-    "bursa",
-    "bırak",
-    "cep",
-    "cezae",
-    "düzen",
-    "edile",
-    "eskiş",
-    "girer",
-    "gönde",
-    "harca",
-    "iddia",
-    "ilçes",
-    "inönü",
-    "işlem",
-    "kara",
-    "kasım",
-    "kendi",
-    "kontr",
-    "kulla",
-    "kütah",
-    "liral",
-    "mahal",
-    "mobil",
-    "nde",
-    "oklub",
-    "olay",
-    "osman",
-    "para",
-    "röpor",
-    "serbe",
-    "sevk",
-    "takib",
-    "tanıt",
-    "telef",
-    "trans",
-    "tuzağ",
-    "uygul",
-    "vatan",
-    "vurgu",
-    "yakla",
-    "yapan",
-    "yapma",
-    "yaptı",
-    "yaşan",
-    "yolu",
-    "youtu",
-    "çaldı",
-    "çalıp",
-    "üzeri",
-    "şartı"
-   ],
-   "at": "2026-12-07T11:10:13.483261+00:00"
-  },
-  {
-   "fp": [
     "esnaf",
     "lokan",
     "malat",
@@ -12368,20 +12294,56 @@
     "öngör"
    ],
    "at": "2026-12-08T23:05:11.132357+00:00"
+  },
+  {
+   "fp": [
+    "halin",
+    "meyve",
+    "sakar",
+    "sebze",
+    "yangı"
+   ],
+   "tok": [
+    "alevl",
+    "arifi",
+    "başla",
+    "beled",
+    "belir",
+    "bölge",
+    "büyük",
+    "ekipl",
+    "gönde",
+    "hali",
+    "halin",
+    "ihbar",
+    "ilçes",
+    "incel",
+    "itfai",
+    "kontr",
+    "meyve",
+    "müdah",
+    "nasıl",
+    "nde",
+    "nın",
+    "olay",
+    "otomo",
+    "perso",
+    "saatl",
+    "sakar",
+    "sebze",
+    "soğut",
+    "sürüy",
+    "yakla",
+    "yangı",
+    "yerin",
+    "çalış",
+    "çıkan",
+    "çıktı"
+   ],
+   "at": "2026-12-08T23:18:02.663485+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "980f3eb88a",
-   "post_id": "529346797199852_1492735932966114",
-   "title": "Sağlık hizmetine 2 milyon TL'lik engel",
-   "at": "2026-12-07T03:45:41.575009+00:00",
-   "yazim": "claude",
-   "metin": "İzmir'in Dikili ilçesindeki 1 No'lu Merkez ASM'nin 31 Aralık'a kadar boşaltılması istendi.\n\nBu sağlık merkezi yaklaşık 30 bin kişiye hizmet veriyor. Geçici yer olarak önerilen eski devlet hastanesinin ise deprem raporu bulunmuyor.\n\n— Binanın tadilatı için hekimlerden 2 milyon TL'yi kendi ceplerinden harcamaları ya da \"bağışçı bulmaları\" isteniyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/saglik-hizmetine-2-milyon-tl-lik-engel-750484"
-   ]
-  },
   {
    "id": "38c07bfb84",
    "post_id": "529346797199852_1492747006298340",
@@ -14953,6 +14915,20 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/alman-otomotiv-devinde-deprem-12-bin-500-kisi-isten-cikarilacak-2088966"
    ]
+  },
+  {
+   "id": "e12b5ee05c",
+   "post_id": "529346797199852_1494839776089063",
+   "title": "Sakarya'da sebze ve meyve halinde yangın",
+   "at": "2026-12-08T23:18:02.663485+00:00",
+   "yazim": "claude",
+   "metin": "Sakarya'da sebze ve meyve halinde yangın çıktı.\n\n— İhbar üzerine Sakarya Büyükşehir Belediyesi itfaiye ekipleri olay yerine gönderildi.\n— Ekipler, 8 araç ve 21 personelle alevlere müdahale etti.\n— Yangın bölgesinde soğutma çalışmaları sürüyor.\n— Yangının nasıl çıktığını belirlemek için inceleme başlatıldı.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/sakaryada-sebze-ve-meyve-halinde-yangin-7717608",
+    "CNN Türk: https://www.cnnturk.com/turkiye/sakaryada-sebze-ve-meyve-halinde-yangin-3504115",
+    "Sözcü: https://www.sozcu.com.tr/sakaryada-sebze-ve-meyve-halinde-yangin-p387956",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/sakaryada-sebze-ve-meyve-halinde-yangin-7717608"
+   ]
   }
  ],
  "fails": {
@@ -15137,7 +15113,6 @@
  "fail_log": [
   "2026-12-08T18:15 50 yıldır ekilmeyen tarlaları canlandırdılar: Artvin dağları -> ValueError: yanıt okunamadı",
   "2026-12-08T18:15 50 yıldır ekilmeyen tarlaları canlandırdılar: Artvin dağları -> ValueError: yanıt okunamadı",
-  "2026-12-08T18:15 50 yıldır ekilmeyen tarlaları canlandırdılar: Artvin dağları -> ValueError: yanıt okunamadı",
   "2026-12-08T18:15 Tarık Çelenk ile Sağduyu (122): Kızıl Sultan’dan Ulu Hakan’a -> ValueError: yanıt okunamadı",
   "2026-12-08T18:15 Tarık Çelenk ile Sağduyu (122): Kızıl Sultan’dan Ulu Hakan’a -> ValueError: yanıt okunamadı",
   "2026-12-08T18:15 Tarık Çelenk ile Sağduyu (122): Kızıl Sultan’dan Ulu Hakan’a -> ValueError: yanıt okunamadı",
@@ -15174,7 +15149,8 @@
   "2026-12-08T22:52 Arıkan’dan fon vurgunu çıkışı: Millet vurguncuların listesin -> ValueError: yanıt okunamadı",
   "2026-12-08T22:52 Arıkan’dan fon vurgunu çıkışı: Millet vurguncuların listesin -> ValueError: cümle yarım kalmış: '— Arıkan, Türkiye Yüzyılı'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-08T22:52 Hem gençlere hem kadınlara büyük fırsat: Köye dönene 100 küç -> ValueError: yanıt okunamadı",
-  "2026-12-08T22:52 Hem gençlere hem kadınlara büyük fırsat: Köye dönene 100 küç -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-08T22:52 Hem gençlere hem kadınlara büyük fırsat: Köye dönene 100 küç -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-08T23:18 Sakarya'da sebze ve meyve halinde yangın -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
