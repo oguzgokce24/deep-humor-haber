@@ -12251,6 +12251,47 @@
     "yürüt"
    ],
    "at": "2026-12-08T05:32:55.291208+00:00"
+  },
+  {
+   "fp": [
+    "120",
+    "2",
+    "45",
+    "5",
+    "bakır",
+    "başlı",
+    "den",
+    "fiyat",
+    "kaynı",
+    "kazan",
+    "lokum",
+    "saat",
+    "yayla",
+    "çeşit"
+   ],
+   "tok": [
+    "arası",
+    "bakır",
+    "başlı",
+    "den",
+    "değiş",
+    "farkl",
+    "fiyat",
+    "gelen",
+    "hatay",
+    "ilçes",
+    "kaynı",
+    "kazan",
+    "kilog",
+    "lokum",
+    "saat",
+    "ulaşı",
+    "yayla",
+    "çeşid",
+    "çeşit",
+    "üreti"
+   ],
+   "at": "2026-12-08T05:49:30.035165+00:00"
   }
  ],
  "posted": [
@@ -14941,21 +14982,11 @@
   "3cbf2f557b": 2,
   "6fd3cc8fd7": 2,
   "766700e774": 1,
-  "cf3a5c0adb": 2,
   "1af05e421a": 1,
-  "902cb217ad": 1,
-  "3a1d588b7c": 1
+  "902cb217ad": 2,
+  "3a1d588b7c": 2
  },
  "fail_log": [
-  "2026-12-08T05:08 Can Ataklı: Madem biliyorsunuz niye açıklamıyorsunuz? -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:08 Sadece keskin gözler 6 saniyede fark ediyor: Bu şekerlerin a -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:08 Sadece keskin gözler 6 saniyede fark ediyor: Bu şekerlerin a -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:08 Sadece keskin gözler 6 saniyede fark ediyor: Bu şekerlerin a -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:12 Abdulkadir Selvi: Cumhurbaşkanı Erdoğan'ın 'Emekli maaşların -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:12 Abdulkadir Selvi: Cumhurbaşkanı Erdoğan'ın 'Emekli maaşların -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:12 Abdulkadir Selvi: Cumhurbaşkanı Erdoğan'ın 'Emekli maaşların -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:12 Can Ataklı: Madem biliyorsunuz niye açıklamıyorsunuz? -> ValueError: yanıt okunamadı",
-  "2026-12-08T05:12 Can Ataklı: Madem biliyorsunuz niye açıklamıyorsunuz? -> ValueError: yanıt okunamadı",
   "2026-12-08T05:12 Can Ataklı: Madem biliyorsunuz niye açıklamıyorsunuz? -> ValueError: yanıt okunamadı",
   "2026-12-08T05:12 Sadece keskin gözler 6 saniyede fark ediyor: Bu şekerlerin a -> ValueError: yanıt okunamadı",
   "2026-12-08T05:12 Sadece keskin gözler 6 saniyede fark ediyor: Bu şekerlerin a -> ValueError: yanıt okunamadı",
@@ -14986,7 +15017,16 @@
   "2026-12-08T05:45 Bakır kazanlarda 2,5 saat kaynıyor: 45 çeşit Yayladağı lokum -> ValueError: yanıt okunamadı",
   "2026-12-08T05:45 Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızl -> ValueError: yanıt okunamadı",
   "2026-12-08T05:45 Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızl -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-08T05:45 Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızl -> ValueError: yanıt okunamadı"
+  "2026-12-08T05:45 Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızl -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Yere düşeni bedava toplanıyor, tepesinden indirene günlük 7  -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Yere düşeni bedava toplanıyor, tepesinden indirene günlük 7  -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Yere düşeni bedava toplanıyor, tepesinden indirene günlük 7  -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Bakır kazanlarda 2,5 saat kaynıyor: 45 çeşit Yayladağı lokum -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Bakır kazanlarda 2,5 saat kaynıyor: 45 çeşit Yayladağı lokum -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Bakır kazanlarda 2,5 saat kaynıyor: 45 çeşit Yayladağı lokum -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızl -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızl -> ValueError: yanıt okunamadı",
+  "2026-12-08T05:49 Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
