@@ -2,51 +2,6 @@
  "seen": [
   {
    "fp": [
-    "esnaf",
-    "lokan",
-    "malat",
-    "patla",
-    "var",
-    "yaral"
-   ],
-   "tok": [
-    "ambul",
-    "araşt",
-    "ardın",
-    "başla",
-    "belir",
-    "bölge",
-    "ekipl",
-    "esnaf",
-    "faali",
-    "geldi",
-    "gelen",
-    "göre",
-    "göste",
-    "hasta",
-    "henüz",
-    "incel",
-    "içeri",
-    "kaldı",
-    "kent",
-    "lokan",
-    "malat",
-    "meyda",
-    "müdah",
-    "neden",
-    "patla",
-    "saatl",
-    "sağlı",
-    "sebep",
-    "var",
-    "yerin",
-    "çarşı",
-    "öğle"
-   ],
-   "at": "2026-12-07T11:22:54.298814+00:00"
-  },
-  {
-   "fp": [
     "arsa",
     "indir",
     "satış",
@@ -12341,20 +12296,66 @@
     "çıktı"
    ],
    "at": "2026-12-08T23:18:02.663485+00:00"
+  },
+  {
+   "fp": [
+    "anlat",
+    "lucas",
+    "sinir",
+    "torre",
+    "zor"
+   ],
+   "tok": [
+    "aek",
+    "aktar",
+    "aleyh",
+    "altın",
+    "anlat",
+    "ardın",
+    "attı",
+    "bazı",
+    "berab",
+    "biten",
+    "bölüm",
+    "dakik",
+    "dan",
+    "depla",
+    "değin",
+    "futbo",
+    "galat",
+    "galib",
+    "golün",
+    "görüş",
+    "hafta",
+    "hakem",
+    "işled",
+    "kaldı",
+    "kaybı",
+    "kontr",
+    "kırmı",
+    "ligi",
+    "lucas",
+    "maç",
+    "maçı",
+    "maçın",
+    "nin",
+    "puan",
+    "rahat",
+    "sarı",
+    "sinir",
+    "torre",
+    "uefa",
+    "urugu",
+    "zor",
+    "öneml",
+    "üzüld",
+    "şampi",
+    "şeyle"
+   ],
+   "at": "2026-12-08T23:31:11.097885+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "38c07bfb84",
-   "post_id": "529346797199852_1492747006298340",
-   "title": "Çorum’u yenip ligde 9’da 9 yaptı",
-   "at": "2026-12-07T03:58:40.053103+00:00",
-   "yazim": "claude",
-   "metin": "Trabzonspor, sahasında Çorum FK'yi 3-0 yenerek ligde üst üste 9. galibiyetini aldı.\n\nSalah, Ali ve Onuachu'nun golleriyle kazanan Trabzonspor, lider Galatasaray ile arasındaki 1 puanlık farkı korudu.\n\n— Salah 10. dakikada skoru açtı, Ali 24. dakikada golünü attı.\n— Onuachu 90+2. dakikada maçın son golünü kaydetti.\n— Bordo-Mavililer, teknik direktör Reis yönetiminde Süper Lig'de üst üste 9. maçını kazandı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/corum-u-yenip-ligde-9-da-9-yapti-2562587"
-   ]
-  },
   {
    "id": "e061afe282",
    "post_id": "529346797199852_1492756616297379",
@@ -14929,6 +14930,19 @@
     "Sözcü: https://www.sozcu.com.tr/sakaryada-sebze-ve-meyve-halinde-yangin-p387956",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/sakaryada-sebze-ve-meyve-halinde-yangin-7717608"
    ]
+  },
+  {
+   "id": "147470f38d",
+   "post_id": "529346797199852_1494852082754499",
+   "title": "Lucas Torreira'dan AEK maçı açıklaması: 'Sinirimi anlatmak çok zor'",
+   "at": "2026-12-08T23:31:11.097885+00:00",
+   "yazim": "claude",
+   "metin": "Lucas Torreira, 3-3 biten AEK maçı için:\n\n“Rahatsızlığımı, sinirimi anlatmak çok zor. Maç kontrolümüz altındaydı. (...) Galibiyet önemli ama beraberlik oldu.”\n\n— Galatasaray, UEFA Şampiyonlar Ligi'nin 6. haftasında AEK deplasmanında 3-3 berabere kaldı.\n— Torreira, sarı-kırmızılıların 41. dakikadaki golünü attı ve maçın son bölümündeki puan kaybına çok üzüldüğünü söyledi.\n— Hakem kararlarına da değinen Torreira, \"Bazı şeyler aleyhimize işledi.\" dedi.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/spor/aek-galatasaray-macinin-ardindan-lucas-torreira-sinirimi-anlatmak-cok-zor-3933411",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/lucas-torreira-dan-aek-maci-aciklamasi-sinirimi-anlatmak-cok-zor-2563289",
+    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/sporarena/lucas-torreira-sinirimi-anlatmak-cok-zor-43407165"
+   ]
   }
  ],
  "fails": {
@@ -15108,12 +15122,10 @@
   "8e5a7148e7": 3,
   "3343be8a7c": 1,
   "9c4edf1eb7": 2,
-  "1defb4a980": 1
+  "1defb4a980": 1,
+  "5b008f2e02": 1
  },
  "fail_log": [
-  "2026-12-08T18:15 50 yıldır ekilmeyen tarlaları canlandırdılar: Artvin dağları -> ValueError: yanıt okunamadı",
-  "2026-12-08T18:15 50 yıldır ekilmeyen tarlaları canlandırdılar: Artvin dağları -> ValueError: yanıt okunamadı",
-  "2026-12-08T18:15 Tarık Çelenk ile Sağduyu (122): Kızıl Sultan’dan Ulu Hakan’a -> ValueError: yanıt okunamadı",
   "2026-12-08T18:15 Tarık Çelenk ile Sağduyu (122): Kızıl Sultan’dan Ulu Hakan’a -> ValueError: yanıt okunamadı",
   "2026-12-08T18:15 Tarık Çelenk ile Sağduyu (122): Kızıl Sultan’dan Ulu Hakan’a -> ValueError: yanıt okunamadı",
   "2026-12-08T18:15 Atıf Ünaldı ile Netizen (423) : Yapay zekâ internet güvenliğ -> ValueError: yanıt okunamadı",
@@ -15150,7 +15162,10 @@
   "2026-12-08T22:52 Arıkan’dan fon vurgunu çıkışı: Millet vurguncuların listesin -> ValueError: cümle yarım kalmış: '— Arıkan, Türkiye Yüzyılı'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-08T22:52 Hem gençlere hem kadınlara büyük fırsat: Köye dönene 100 küç -> ValueError: yanıt okunamadı",
   "2026-12-08T22:52 Hem gençlere hem kadınlara büyük fırsat: Köye dönene 100 küç -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-08T23:18 Sakarya'da sebze ve meyve halinde yangın -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-08T23:18 Sakarya'da sebze ve meyve halinde yangın -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-08T23:31 Erciyes Dağı’nın yükseklerinde yaşıyorlardı: Sabahın erken s -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-08T23:31 Erciyes Dağı’nın yükseklerinde yaşıyorlardı: Sabahın erken s -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-08T23:31 Erciyes Dağı’nın yükseklerinde yaşıyorlardı: Sabahın erken s -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
