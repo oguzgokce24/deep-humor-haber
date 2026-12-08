@@ -2,68 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "6",
-    "8",
-    "beşik",
-    "gollü",
-    "maçta",
-    "samsu"
-   ],
-   "tok": [
-    "beşik",
-    "bitir",
-    "dakik",
-    "damga",
-    "ettiğ",
-    "evind",
-    "fabio",
-    "farka",
-    "galib",
-    "geldi",
-    "girdi",
-    "gitti",
-    "golle",
-    "gollü",
-    "görme",
-    "hafta",
-    "hat",
-    "josaf",
-    "kaldı",
-    "kart",
-    "karta",
-    "karşı",
-    "kazan",
-    "konuk",
-    "kötü",
-    "kırmı",
-    "lig",
-    "maç",
-    "maçlı",
-    "maçta",
-    "mağlu",
-    "mende",
-    "miret",
-    "mücad",
-    "puan",
-    "puanı",
-    "samsu",
-    "seris",
-    "sonra",
-    "süper",
-    "trend",
-    "trick",
-    "vurdu",
-    "yendi",
-    "yener",
-    "yıl",
-    "çıkar",
-    "özeti"
-   ],
-   "at": "2026-12-06T15:20:09.748416+00:00"
-  },
-  {
-   "fp": [
     "50",
     "60",
     "altın",
@@ -12297,23 +12235,62 @@
     "ısısı"
    ],
    "at": "2026-12-08T03:15:02.243260+00:00"
+  },
+  {
+   "fp": [
+    "anaya",
+    "den",
+    "geçit",
+    "net",
+    "tuzağ",
+    "yanıt",
+    "yok",
+    "özel"
+   ],
+   "tok": [
+    "anaya",
+    "bahçe",
+    "bey",
+    "den",
+    "devle",
+    "değer",
+    "diplo",
+    "geçer",
+    "geçit",
+    "ilişk",
+    "imamo",
+    "ise",
+    "isted",
+    "kanun",
+    "kulis",
+    "lider",
+    "mhp",
+    "muhal",
+    "net",
+    "nin",
+    "nun",
+    "parti",
+    "sefer",
+    "seçil",
+    "tayyi",
+    "tekli",
+    "tuzağ",
+    "uysun",
+    "veren",
+    "verme",
+    "vurgu",
+    "yanıt",
+    "yaptı",
+    "yok",
+    "çağrı",
+    "özel",
+    "özgür",
+    "şartl"
+   ],
+   "at": "2026-12-08T03:27:46.008612+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d90d7bb0aa",
-   "post_id": "529346797199852_1491777216395319",
-   "title": "Palamut ve hamsinin ardından 'istavrit' bolluğu: Kilosu 50 liraya düştü!",
-   "at": "2026-12-06T08:07:53.210048+00:00",
-   "yazim": "claude",
-   "metin": "İstavrit bolluğu başladı, Beylikdüzü Balıkçılar Çarşısı'nda kilosu 200 liraya kadar çıkan istavrit 50 liraya düştü.\n\n— Palamut ve hamsinin ardından ağlar istavritle doldu.\n— Balıkçı Kenan Balcı, \"Enflasyonun belini bu sene balık kırdı\" dedi.\n— Balcı, fiyatların düşmesiyle vatandaşların haftada dört gün balık yemesini önerdi.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/palamut-ve-hamsinin-ardindan-istavrit-bollugu-basladi-kilosu-50-liraya-dustu-3502344",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/palamut-ve-hamsinin-ardindan-istavrit-bollugu-kilosu-50-liraya-dustu-2562396",
-    "Yeni Şafak: https://www.yenisafak.com/video/gundem/palamut-ve-hamsinin-ardindan-istavrit-bollugu-kilosu-50-liraya-dustu-4880346",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/istavrit-bollugu-basladi-kilosu-50-liraya-dustu-4880337"
-   ]
-  },
   {
    "id": "64687d337a",
    "post_id": "529346797199852_1491786363061071",
@@ -14839,6 +14816,17 @@
     "Sözcü: https://www.sozcu.com.tr/ankara-eksi-6yi-gordu-kugulu-parktaki-havuz-buz-tuttu-p387653",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/baskentte-donduran-soguk-kugulu-parktaki-havuzun-yuzeyi-buz-tuttu-7716767"
    ]
+  },
+  {
+   "id": "e56998a903",
+   "post_id": "529346797199852_1493866692853038",
+   "title": "'Anayasa tuzağı'na geçit yok: Özel'den net yanıt",
+   "at": "2026-12-08T03:27:46.008612+00:00",
+   "yazim": "claude",
+   "metin": "Özgür Özel, Bahçeli'nin çağrısına yanıtında:\n\n“Bu sefer Tayyip Bey anayasaya uysun.”\n\nBahçeli, YENİ Parti'nin cumhurbaşkanı seçilme şartlarına ilişkin bir kanun teklifi vermesini istedi. Muhalefet kulislerinde bu çağrı \"yeni Anayasa tuzağı\" olarak değerlendirildi.\n\n— Özel, İmamoğlu'nun diplomalarının geçerli olduğunu vurguladı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/anayasa-tuzagi-na-gecit-yok-ozel-den-net-yanit-750676"
+   ]
   }
  ],
  "fails": {
@@ -14996,12 +14984,10 @@
   "74837da268": 2,
   "683eae572a": 2,
   "e4d820e2cc": 2,
-  "4f4c9065c4": 1
+  "4f4c9065c4": 1,
+  "855e56e2f9": 1
  },
  "fail_log": [
-  "2026-12-07T23:12 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
-  "2026-12-07T23:12 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
-  "2026-12-07T23:12 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
   "2026-12-07T23:25 Uber sistemlerinde dev veri sızıntısı: 149 bin 346 kişinin b -> ValueError: yanıt okunamadı",
   "2026-12-07T23:50 Babasının otomobilini aldı, ortalığı birbirine kattı! 7 araç -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-08T00:03 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
@@ -15038,7 +15024,10 @@
   "2026-12-08T02:49 Kıbrıs halkı sandıkta 'özne' olduğunu gösterdi: Talimatlara  -> ValueError: yanıt okunamadı",
   "2026-12-08T03:02 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
   "2026-12-08T03:02 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
-  "2026-12-08T03:02 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-12-08T03:02 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-08T03:27 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:27 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
+  "2026-12-08T03:27 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
