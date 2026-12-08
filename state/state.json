@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "beşik",
-    "maçın",
-    "samsu",
-    "stady",
-    "terk",
-    "yönet"
-   ],
-   "tok": [
-    "atıld",
-    "aykır",
-    "beşik",
-    "bilgi",
-    "davra",
-    "değer",
-    "duyur",
-    "etik",
-    "ettil",
-    "hakar",
-    "hedef",
-    "ikinc",
-    "kamuo",
-    "kart",
-    "karşı",
-    "kulüp",
-    "kurul",
-    "küfür",
-    "kınıy",
-    "kırmı",
-    "maçta",
-    "maçı",
-    "maçın",
-    "nda",
-    "ndaki",
-    "neden",
-    "oynan",
-    "oyund",
-    "prote",
-    "ruhun",
-    "samsu",
-    "sporu",
-    "stady",
-    "stadı",
-    "sunuy",
-    "terk",
-    "tezah",
-    "tüpra",
-    "yarıs",
-    "yönel",
-    "yönet",
-    "yükse",
-    "yıldı",
-    "çirki",
-    "çıktı",
-    "şidde"
-   ],
-   "at": "2026-12-06T16:11:07.230799+00:00"
-  },
-  {
-   "fp": [
     "kaldı",
     "kilit",
     "otobü",
@@ -12340,21 +12281,61 @@
     "çevre"
    ],
    "at": "2026-12-08T04:01:26.570651+00:00"
+  },
+  {
+   "fp": [
+    "büyüt",
+    "değil",
+    "halk",
+    "isten",
+    "pazar",
+    "sağlı",
+    "ticar"
+   ],
+   "tok": [
+    "açmak",
+    "açmay",
+    "büyüt",
+    "bırak",
+    "devre",
+    "değil",
+    "dışı",
+    "dışın",
+    "eczac",
+    "eczan",
+    "edici",
+    "edile",
+    "görüş",
+    "göste",
+    "gıdal",
+    "halk",
+    "hazır",
+    "inter",
+    "isten",
+    "mecra",
+    "mesle",
+    "pazar",
+    "platf",
+    "rahat",
+    "satıl",
+    "satış",
+    "sağlı",
+    "takvi",
+    "tasla",
+    "tepki",
+    "tesli",
+    "ticar",
+    "yaptı",
+    "yerle",
+    "çalış",
+    "önünü",
+    "örgüt",
+    "ürünl"
+   ],
+   "at": "2026-12-08T04:14:18.978012+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "6afa5309c0",
-   "post_id": "529346797199852_1491805866392454",
-   "title": "İsrail: Hamas'ın Gazze'deki askeri kanat lideri Nafez Sabih öldürüldü",
-   "at": "2026-12-06T08:46:09.946297+00:00",
-   "yazim": "claude",
-   "metin": "İsrail, Hamas'ın Gazze'deki askeri kanat lideri Nafez Sabih'i öldürdüğünü duyurdu.\n\n— İsrail Savunma Kuvvetleri'ne göre Sabih, İzzeddin el-Kassam Tugayları komutanıydı ve gece Gazze kentine yapılan bir saldırıda öldü. Hamas'a yakın kaynaklar da El-Kuds bölgesindeki bir daireyi hedef alan hava saldırısında öldüğünü doğruladı.\n\n— İsrail ordusu, Sabih'in Hamas'ın askeri kapasitesini yeniden kurmaya çalıştığını ve ateşkes anlaşmasını ihlal ederek silahsızlanmayı engellediğini savundu.\n\n— Sabih, Ekim 2023'te savaş başladığından bu yana hedef alınan beşinci Hamas askeri kanat lideri oldu.\n\n— Savunma Bakanı Israel Katz ise \"Hamas dağıtılana ve Gazze tüm tehditlerden arındırılana kadar izlediğimiz politika bu\" dedi.",
-   "sources": [
-    "Euronews: https://tr.euronews.com/2026/12/06/israil-hamasin-gazzedeki-askeri-kanat-lideri-nafez-sabih-olduruldu",
-    "BirGün: https://www.birgun.net/haber/israil-in-saldirisinda-hamas-komutani-subeyh-olduruldu-750405"
-   ]
-  },
   {
    "id": "a78ce6531a",
    "post_id": "529346797199852_1491815826391458",
@@ -14875,6 +14856,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/meteoroloji-uyardi-bircok-bolgede-kar-kuvvetli-yagis-ve-firtina-bekleniyor-750704"
    ]
+  },
+  {
+   "id": "f127ce3040",
+   "post_id": "529346797199852_1493905052849202",
+   "title": "Halk sağlığı değil ticari pazar büyütülmek isteniyor",
+   "at": "2026-12-08T04:14:18.978012+00:00",
+   "yazim": "claude",
+   "metin": "Sağlık Bakanlığı, takviye gıdaların internet ve eczane dışında satılmasının önünü açmak için taslak hazırladı.\n\nEczacılar bu taslağa tepki gösterdi. Eczacılar:\n\n“Sağlık ürünleri ticari pazar yerlerine teslim edilemez.”\n\n— Taslakta eczacı ve sağlık meslek örgütleri devre dışı bırakıldı.\n— Bakanlığın ticari platformlarla yaptığı görüşmeler de eczacıları rahatsız etti.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/halk-sagligi-degil-ticari-pazar-buyutulmek-isteniyor-750674"
+   ]
   }
  ],
  "fails": {
@@ -15032,15 +15024,11 @@
   "74837da268": 2,
   "683eae572a": 2,
   "e4d820e2cc": 2,
-  "4f4c9065c4": 1
+  "4f4c9065c4": 1,
+  "d18ff7abb7": 1,
+  "9fb7baffaa": 1
  },
  "fail_log": [
-  "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
-  "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
-  "2026-12-08T02:49 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
-  "2026-12-08T02:49 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
-  "2026-12-08T02:49 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-08T02:49 Kıbrıs halkı sandıkta 'özne' olduğunu gösterdi: Talimatlara  -> ValueError: yanıt okunamadı",
   "2026-12-08T02:49 Kıbrıs halkı sandıkta 'özne' olduğunu gösterdi: Talimatlara  -> ValueError: yanıt okunamadı",
   "2026-12-08T02:49 Kıbrıs halkı sandıkta 'özne' olduğunu gösterdi: Talimatlara  -> ValueError: yanıt okunamadı",
   "2026-12-08T03:02 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
@@ -15074,7 +15062,13 @@
   "2026-12-08T03:48 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
   "2026-12-08T03:48 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
   "2026-12-08T03:48 Rize'de cinayet şüphelisi aranıyor. 2 bin ev kontrol edildi -> ValueError: cümle yarım kalmış: 'el, bir keşif uçağı, dron ve iz takip kö'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-08T03:48 Rize'de cinayet şüphelisi aranıyor. 2 bin ev kontrol edildi -> ValueError: yanıt okunamadı"
+  "2026-12-08T03:48 Rize'de cinayet şüphelisi aranıyor. 2 bin ev kontrol edildi -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:14 Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirl -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:14 Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirl -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:14 Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirl -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:14 Siz de bu hatayı yapıyor olabilirsiniz! Sütü buzdolabında bu -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:14 Siz de bu hatayı yapıyor olabilirsiniz! Sütü buzdolabında bu -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:14 Siz de bu hatayı yapıyor olabilirsiniz! Sütü buzdolabında bu -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
