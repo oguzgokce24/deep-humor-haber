@@ -2,83 +2,6 @@
  "seen": [
   {
    "fp": [
-    "78",
-    "adli",
-    "kontr",
-    "neden",
-    "otobü",
-    "yaşın",
-    "yolcu",
-    "ölümü",
-    "şoför"
-   ],
-   "tok": [
-    "adli",
-    "adliy",
-    "akşam",
-    "aldı",
-    "altın",
-    "alını",
-    "ardın",
-    "açık",
-    "bazı",
-    "belir",
-    "bırak",
-    "cadde",
-    "denge",
-    "durak",
-    "durma",
-    "dün",
-    "düştü",
-    "düşüp",
-    "edile",
-    "ekipl",
-    "fenal",
-    "geldi",
-    "halk",
-    "hanif",
-    "ilişk",
-    "inerk",
-    "kadın",
-    "kalan",
-    "kaldı",
-    "kapıd",
-    "kapıy",
-    "karad",
-    "kontr",
-    "kunda",
-    "mahal",
-    "nde",
-    "neden",
-    "nın",
-    "olay",
-    "olayı",
-    "olmuş",
-    "otobü",
-    "otomo",
-    "serbe",
-    "sevk",
-    "teker",
-    "terak",
-    "yakın",
-    "yavaş",
-    "yaşan",
-    "yaşın",
-    "yere",
-    "yerin",
-    "yolcu",
-    "yönel",
-    "zongu",
-    "çıkar",
-    "ölümü",
-    "üzere",
-    "şartı",
-    "şoför"
-   ],
-   "at": "2026-12-06T14:41:42.227297+00:00"
-  },
-  {
-   "fp": [
     "ara",
     "eğiti",
     "gün",
@@ -12306,20 +12229,56 @@
     "öğren"
    ],
    "at": "2026-12-08T02:36:32.219713+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "3",
+    "beled",
+    "bütçe",
+    "lik",
+    "malze",
+    "milyo",
+    "müftü"
+   ],
+   "tok": [
+    "alaca",
+    "alına",
+    "alıyo",
+    "batma",
+    "bazıl",
+    "bağlı",
+    "beled",
+    "bulun",
+    "buzdo",
+    "bünye",
+    "bütçe",
+    "diyan",
+    "fırın",
+    "idare",
+    "kayyu",
+    "kuran",
+    "kursl",
+    "lik",
+    "liral",
+    "liste",
+    "malze",
+    "milya",
+    "müftü",
+    "nin",
+    "salla",
+    "süpür",
+    "yer",
+    "yönet",
+    "çocuk",
+    "öğren",
+    "ürün",
+    "ürünl"
+   ],
+   "at": "2026-12-08T02:49:39.059842+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "098393bdb4",
-   "post_id": "529346797199852_1491747469731627",
-   "title": "Taklit ve tağşiş listesi güncellendi: İşte soframızdaki hileli ürünler",
-   "at": "2026-12-06T07:29:32.371479+00:00",
-   "yazim": "claude",
-   "metin": "Tarım ve Orman Bakanlığı, taklit ve tağşiş yapılan gıdaların listesini güncelledi.\n\nListede toz biberden baklavaya kadar birçok üründe hile tespit edildi. Bazı ürünler insan sağlığını tehlikeye düşürebilecek nitelikte.\n\n— Toz biberde domates, sumakta gıda boyası bulundu.\n— Lahmacun ve köftede sakatat, dönerde tek tırnaklı hayvan eti tespit edildi.\n— Fıstıklı baklavada ay çekirdeği kullanıldığı ortaya çıktı.\n— Bazı yağ ve bal ürünlerinde de mevzuata aykırı uygulamalar saptandı.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/taklit-ve-tagsis-listesi-guncellendi-iste-soframizdaki-hileli-urunler-2088357"
-   ]
-  },
   {
    "id": "8c43b5eddd",
    "post_id": "529346797199852_1491758259730548",
@@ -14848,6 +14807,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/havuza-katilim-1-8-milyar-tl-lik-reklam-ilan-750693"
    ]
+  },
+  {
+   "id": "036d41e91d",
+   "post_id": "529346797199852_1493839009522473",
+   "title": "Belediye bütçesinden müftülüğe: 2,3 milyon TL'lik malzeme",
+   "at": "2026-12-08T02:49:39.059842+00:00",
+   "yazim": "claude",
+   "metin": "Batman Belediyesi, Diyanet'e bağlı Çocuk Kuran Kurslarına 2,3 milyon liralık malzeme alacak.\n\nKayyum yönetimindeki belediyenin 12 milyar liralık bütçesinden müftülüğe bağlı kurslara ürün alacağı öğrenildi.\n\n— Listede sallanan at, süpürge, fırın ve buzdolabı yer alıyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/belediye-butcesinden-muftuluge-2-3-milyon-tl-lik-malzeme-750694"
+   ]
   }
  ],
  "fails": {
@@ -15005,15 +14975,10 @@
   "74837da268": 2,
   "683eae572a": 2,
   "e4d820e2cc": 2,
-  "301ba1884f": 1
+  "301ba1884f": 2,
+  "4f4c9065c4": 1
  },
  "fail_log": [
-  "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:09 'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG he -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-07T22:47 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:47 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:47 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
   "2026-12-07T23:12 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
   "2026-12-07T23:12 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
   "2026-12-07T23:12 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
@@ -15047,7 +15012,13 @@
   "2026-12-08T01:58 İmamoğlu’nun kampanya danışmanı Necati Özkan Cumhuriyet’e ko -> ValueError: cümle yarım kalmış: 'ının en zor ve en ızdırap verici kararı”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
   "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
-  "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı"
+  "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
+  "2026-12-08T02:49 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
+  "2026-12-08T02:49 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
+  "2026-12-08T02:49 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-08T02:49 Kıbrıs halkı sandıkta 'özne' olduğunu gösterdi: Talimatlara  -> ValueError: yanıt okunamadı",
+  "2026-12-08T02:49 Kıbrıs halkı sandıkta 'özne' olduğunu gösterdi: Talimatlara  -> ValueError: yanıt okunamadı",
+  "2026-12-08T02:49 Kıbrıs halkı sandıkta 'özne' olduğunu gösterdi: Talimatlara  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
