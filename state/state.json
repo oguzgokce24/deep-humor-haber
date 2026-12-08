@@ -2,35 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "otomo",
-    "çankı",
-    "çarpı"
-   ],
-   "tok": [
-    "bilgi",
-    "dair",
-    "geldi",
-    "gelen",
-    "henüz",
-    "kazan",
-    "köyü",
-    "mağar",
-    "mevki",
-    "meyda",
-    "neden",
-    "otomo",
-    "payla",
-    "tuz",
-    "yolun",
-    "çankı",
-    "çarpı",
-    "çivi"
-   ],
-   "at": "2026-12-06T18:09:09.014030+00:00"
-  },
-  {
-   "fp": [
     "ctp",
     "kktc",
     "sonuç"
@@ -12410,21 +12381,64 @@
     "çıkar"
    ],
    "at": "2026-12-08T06:06:00.707524+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "alabo",
+    "gölü",
+    "kayıp",
+    "nde",
+    "tekne",
+    "terko",
+    "ölü"
+   ],
+   "tok": [
+    "ade",
+    "afad",
+    "alabo",
+    "alama",
+    "arama",
+    "arkad",
+    "arnav",
+    "açıla",
+    "balık",
+    "başvu",
+    "biri",
+    "bulma",
+    "bulun",
+    "cesed",
+    "daki",
+    "diğer",
+    "ekipl",
+    "facia",
+    "gölü",
+    "güven",
+    "hasta",
+    "itfai",
+    "kaldı",
+    "kayıp",
+    "kurta",
+    "nde",
+    "olay",
+    "ortay",
+    "sahil",
+    "sağ",
+    "sürdü",
+    "süre",
+    "tekne",
+    "terko",
+    "tutma",
+    "uzun",
+    "yakın",
+    "yetki",
+    "çalış",
+    "çıktı"
+   ],
+   "at": "2026-12-08T06:18:44.979948+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b0e8c79e2f",
-   "post_id": "529346797199852_1491889546384086",
-   "title": "Samsun'da 'kentsel dönüşüm' tepkisi: 'Tapulu haklarımızı kimseye teslim etmeyiz'",
-   "at": "2026-12-06T10:27:31.723443+00:00",
-   "yazim": "claude",
-   "metin": "Samsun'daki Eski Sanayi Ticari Alanı esnafı, bölgenin rezerv alan ilan edilip kentsel dönüşüme alınmasına tepki gösterdi.\n\n— Yaklaşık 50 yıldır faaliyet gösteren alanın mülk sahipleri ve kiracıları, tapulu haklarının korunmasını ve kendilerine danışılmasını istiyor.\n\n— Esnaf adına konuşan Gülderen Semizoğlu, planlamaya karşı olmadıklarını ama fikirlerinin alınmasını istediklerini söyledi.\n\n— Semizoğlu, rezerv alan ilanı halinde 15",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/samsun-da-kentsel-donusum-tepkisi-tapulu-haklarimizi-kimseye-teslim-etmeyiz-2562436",
-    "ANKA: https://ankahaber.net/haber/samsun-eski-sanayi-esnafindan-kentsel-donusum-tepkisi-tapulu-haklarimizi-kimseye-teslim-etmeyiz-4a41bce0"
-   ]
-  },
   {
    "id": "1e8315fa3d",
    "post_id": "529346797199852_1491900979716276",
@@ -14930,6 +14944,21 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/dunya/kktc-nin-mustakbel-basbakani-incirli-cumhuriyet-e-konustu-ada-da-federal-cozume-isaret-2562919",
     "Medyascope: https://medyascope.tv/2026/12/08/kktcnin-mustakbel-basbakani-sila-usar-incirli-yeni-donemi-anlatti-kibrisli-turklerin-hak-ve-cikarlarinin-cok-daha-guclu-savunulacagi-bir-doneme-girdik/"
+   ]
+  },
+  {
+   "id": "ab8b6e8a2d",
+   "post_id": "529346797199852_1493993426173698",
+   "title": "Terkos Gölü’nde tekne faciası! 3 arkadaştan 1’i öldü, 1’i kayıp",
+   "at": "2026-12-08T06:18:44.979948+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'daki Terkos Gölü'nde balık tutmak için açılan tekne alabora oldu: 1 kişi hayatını kaybetti, 1 kişi kayıp.\n\n— Tekneyle açılan 3 arkadaştan biri cansız bulundu, bir diğeri sağ olarak kurtarılıp hastaneye kaldırıldı.\n— Kayıp kişiyi bulmak için Sahil Güvenlik, AFAD, itfaiye ekipleri ve balıkçılar arama çalışmalarını sürdürüyor.\n— Olay, yakınların üç arkadaştan uzun süre haber alamayıp yetkililere başvurmasıyla ortaya çıktı.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/terkos-golu-nde-tekne-faciasi-3-arkadastan-1-i-oldu-1-i-kayip-p387698",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/istanbul-da-terkos-golu-nde-tekne-alabora-oldu-1-olu-1-kayip-2562942",
+    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/terkos-golunde-tekne-alabora-oldu-1-olu-4881031",
+    "BirGün: https://www.birgun.net/haber/terkos-golunde-balikci-teknesi-alabora-oldu-1-olu-1-kayip-750707",
+    "Karar: https://www.karar.com/guncel-haberler/terkos-golunde-tekne-alabora-oldu-1-olu-1-kayip-2088727"
    ]
   }
  ],
