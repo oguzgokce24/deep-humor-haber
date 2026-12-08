@@ -2,80 +2,6 @@
  "seen": [
   {
    "fp": [
-    "anlar",
-    "kamer",
-    "silah",
-    "önünd"
-   ],
-   "tok": [
-    "abdül",
-    "anlar",
-    "anı",
-    "arala",
-    "ateş",
-    "açıld",
-    "bacağ",
-    "başla",
-    "bildi",
-    "birbi",
-    "boş",
-    "bulun",
-    "cuma",
-    "duydu",
-    "ekipl",
-    "gelme",
-    "görev",
-    "görül",
-    "görün",
-    "günü",
-    "güven",
-    "kamer",
-    "kaçan",
-    "kovan",
-    "mahal",
-    "memur",
-    "müdah",
-    "ndeki",
-    "okul",
-    "okuld",
-    "okulu",
-    "olay",
-    "olaya",
-    "olmad",
-    "saat",
-    "sakin",
-    "sağ",
-    "serka",
-    "sesi",
-    "silah",
-    "sulta",
-    "sürdü",
-    "sırad",
-    "sıral",
-    "tanıd",
-    "tanık",
-    "tartı",
-    "tehli",
-    "uzakl",
-    "vurdu",
-    "vurul",
-    "yansı",
-    "yaşan",
-    "yaşın",
-    "yediğ",
-    "yemek",
-    "yerin",
-    "çalış",
-    "çevre",
-    "çıktı",
-    "önced",
-    "önünd",
-    "öğren"
-   ],
-   "at": "2026-12-06T12:09:16.810999+00:00"
-  },
-  {
-   "fp": [
     "afad",
     "bölge",
     "cisim",
@@ -12329,22 +12255,53 @@
     "ınsta"
    ],
    "at": "2026-12-08T00:03:37.616104+00:00"
+  },
+  {
+   "fp": [
+    "ateş",
+    "açıp",
+    "eyüps",
+    "kaçtı",
+    "resto"
+   ],
+   "tok": [
+    "aldı",
+    "ateş",
+    "açıld",
+    "açıp",
+    "başla",
+    "belir",
+    "beyaz",
+    "boş",
+    "bulun",
+    "camla",
+    "ekipl",
+    "eyüps",
+    "gelen",
+    "geler",
+    "güven",
+    "ihbar",
+    "ilçes",
+    "incel",
+    "kaçtı",
+    "kimli",
+    "kovan",
+    "kırıl",
+    "olay",
+    "otomo",
+    "resto",
+    "silah",
+    "yapan",
+    "yerin",
+    "çalış",
+    "çevre",
+    "önlem",
+    "önüne"
+   ],
+   "at": "2026-12-08T00:16:42.499845+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "9253da1fdc",
-   "post_id": "529346797199852_1491619199744454",
-   "title": "Meteoroloji açıkladı: 6 Aralık 2026 hava durumu raporu... Bugün hava nasıl olacak?",
-   "at": "2026-12-06T04:41:28.992957+00:00",
-   "yazim": "claude",
-   "metin": "Meteoroloji Genel Müdürlüğü, 6 Aralık için yurt genelinde soğuk ve yağışlı hava uyarısı yaptı.\n\n— İstanbul dahil birçok ilde kuvvetli sağanak, kar yağışı ve fırtına bekleniyor.\n— Sıcaklıklar yurt genelinde mevsim normallerinin altında seyredecek.\n— Marmara'nın doğusu, İç Anadolu, Karadeniz, Doğu ve Güneydoğu Anadolu'da yağış görülecek; iç kesimlerde kar yağışı bekleniyor.\n— Rüzgârın yer yer 40-70 km/saat hızla kısa süreli fırtına şeklinde esmesi tahmin ediliyor.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-6-aralik-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2562351",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/cizerler/kim-kime-dum-duma-6-aralik-2026-2562343",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/cizerler/cizgilik-6-aralik-2026-2562344"
-   ]
-  },
   {
    "id": "26df65a89e",
    "post_id": "529346797199852_1491627883076919",
@@ -14883,6 +14840,17 @@
    "sources": [
     "Karar: https://www.karar.com/teknoloji-haberleri/instagram-hikaye-nasil-duzenlenir-duzenleme-sure-siniri-kac-dakika-2088717"
    ]
+  },
+  {
+   "id": "3f357bc506",
+   "post_id": "529346797199852_1493731699533204",
+   "title": "Eyüpsultan’da restorana ateş açıp kaçtılar",
+   "at": "2026-12-08T00:16:42.499845+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Eyüpsultan ilçesinde bir restorana ateş açıldı, saldırganlar otomobille kaçtı.\n\nSaldırıda restoranın camları kırıldı.\n\n— İhbar üzerine polis ekipleri olay yerine gelerek güvenlik önlemi aldı.\n— Çevredeki incelemede boş kovanlar bulundu.\n— Polis, saldırıyı yapan şüphelilerin kimliğini belirleyip yakalamak için çalışma başlattı.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/eyupsultanda-restorana-ates-acip-kactilar-p387648"
+   ]
   }
  ],
  "fails": {
@@ -15036,15 +15004,11 @@
   "6ffc579462": 1,
   "1b587c9e9f": 1,
   "f8a91161b9": 2,
-  "e82d6aaffa": 2
+  "e82d6aaffa": 2,
+  "74837da268": 1,
+  "683eae572a": 1
  },
  "fail_log": [
-  "2026-12-07T21:47 Kandil’den bu kez “meşe palamudu ekin”çağrısı geldi -> ValueError: yanıt okunamadı",
-  "2026-12-07T21:47 Kandil’den bu kez “meşe palamudu ekin”çağrısı geldi -> ValueError: yanıt okunamadı",
-  "2026-12-07T21:47 Aile sağlığı merkezi çalışanları: Tükendik -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:00 'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG he -> ValueError: cümle yarım kalmış: ' programda TGTV Mütevelli Heyeti Başkanı'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-07T22:00 'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG he -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-07T22:00 'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG he -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-07T22:00 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
   "2026-12-07T22:00 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
   "2026-12-07T22:00 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
@@ -15078,7 +15042,13 @@
   "2026-12-08T00:03 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
   "2026-12-08T00:03 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
   "2026-12-08T00:03 MasterChef Türkiye'de mavi takımın kaptanı kim oldu? 7 Aralı -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:03 Instagram'da artık hikayeler yayınlandıktan sonra izlenme ka -> ValueError: yanıt okunamadı"
+  "2026-12-08T00:03 Instagram'da artık hikayeler yayınlandıktan sonra izlenme ka -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:16 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:16 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:16 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
