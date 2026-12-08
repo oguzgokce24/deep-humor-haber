@@ -2,67 +2,6 @@
  "seen": [
   {
    "fp": [
-    "afad",
-    "bölge",
-    "cisim",
-    "ekipl",
-    "elazı",
-    "ihbar",
-    "incel",
-    "koştu",
-    "köylü",
-    "paniğ",
-    "şüphe"
-   ],
-   "tok": [
-    "afad",
-    "bildi",
-    "bilgi",
-    "biyol",
-    "bulun",
-    "bölge",
-    "cisim",
-    "cismi",
-    "dair",
-    "düşen",
-    "düştü",
-    "ekibi",
-    "ekipl",
-    "elazı",
-    "gerçe",
-    "geçti",
-    "gönde",
-    "harek",
-    "herha",
-    "ihbar",
-    "ilçes",
-    "incel",
-    "kbrn",
-    "keban",
-    "kimya",
-    "kontr",
-    "koyun",
-    "koştu",
-    "köylü",
-    "köyü",
-    "kırsa",
-    "mevki",
-    "nükle",
-    "olduğ",
-    "olums",
-    "paniğ",
-    "payla",
-    "radyo",
-    "rastl",
-    "sevk",
-    "tanım",
-    "yönün",
-    "ölçüm"
-   ],
-   "at": "2026-12-06T12:22:05.368067+00:00"
-  },
-  {
-   "fp": [
     "davas",
     "duyur",
     "hsk",
@@ -12299,23 +12238,54 @@
     "önüne"
    ],
    "at": "2026-12-08T00:16:42.499845+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "adliy",
+    "narko",
+    "opera",
+    "sevk",
+    "sinop",
+    "şüphe"
+   ],
+   "tok": [
+    "adliy",
+    "akşam",
+    "alına",
+    "alınd",
+    "amirl",
+    "arama",
+    "bağla",
+    "birli",
+    "biten",
+    "boyab",
+    "büro",
+    "düzen",
+    "ekipl",
+    "emniy",
+    "getir",
+    "hakim",
+    "işlem",
+    "madde",
+    "mücad",
+    "müdür",
+    "narko",
+    "olayl",
+    "saatl",
+    "savcı",
+    "sevk",
+    "sinop",
+    "suçla",
+    "sürüy",
+    "uyuşt",
+    "yürüt",
+    "şube"
+   ],
+   "at": "2026-12-08T00:29:32.562762+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "26df65a89e",
-   "post_id": "529346797199852_1491627883076919",
-   "title": "Kadını darbedip taksiye bindirdiler! Şoför fark etti, polis harekete geçti",
-   "at": "2026-12-06T04:54:05.831721+00:00",
-   "yazim": "claude",
-   "metin": "Bursa'nın Osmangazi ilçesinde darbedilen bir kadın taksiye bindirildi.\n\n— Kadının yaralı olduğunu fark eden taksi şoförü durumu polise bildirdi ve ekipler Altıparmak Caddesi'ne sevk edildi.\n— Kadın, Ali Osman Sönmez Devlet Hastanesi'ne kaldırılarak tedavi altına alındı.\n— Polis, olayın nedenini bilmediğini belirterek soruşturma başlattı.",
-   "sources": [
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/darp-edilen-kadin-taksi-soforunun-ihbariyla-hastaneye-kaldirildi-43403178",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/kadini-darbedip-taksiye-bindirdiler-sofor-fark-etti-polis-harekete-gecti-2562353",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/bursada-darp-edilen-kadin-taksiye-bindirildi-4880280",
-    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/gundem/darp-edilen-kadin-taksi-soforunun-ihbariyla-hastaneye-kaldirildi-43403178"
-   ]
-  },
   {
    "id": "98fb3a0d6a",
    "post_id": "529346797199852_1491639139742460",
@@ -14851,6 +14821,17 @@
    "sources": [
     "Sözcü: https://www.sozcu.com.tr/eyupsultanda-restorana-ates-acip-kactilar-p387648"
    ]
+  },
+  {
+   "id": "9a4a5464bd",
+   "post_id": "529346797199852_1493740079532366",
+   "title": "Sinop’ta narkotik operasyonu: 5 şüpheli adliyeye sevk edildi",
+   "at": "2026-12-08T00:29:32.562762+00:00",
+   "yazim": "claude",
+   "metin": "Sinop'ta uyuşturucu operasyonunda gözaltına alınan 5 şüpheli adliyeye sevk edildi.\n\n— Operasyonu Sinop İl Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube ekipleri ile Boyabat Narkotik Büro Amirliği birlikte yürüttü.\n— Aramalarda uyuşturucu madde ele geçirildi, olayla bağlantılı 5 kişi gözaltına alındı.\n— Emniyetteki işlemleri biten şüpheliler akşam saatlerinde Boyabat Adliyesi'ne getirildi.\n\nŞüphelilerin savcılık ve hakimlikteki işlemleri sürüyor.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sinop-ta-narkotik-operasyonu-5-supheli-adliyeye-sevk-edildi-2562923"
+   ]
   }
  ],
  "fails": {
@@ -15005,16 +14986,10 @@
   "1b587c9e9f": 1,
   "f8a91161b9": 2,
   "e82d6aaffa": 2,
-  "74837da268": 1,
-  "683eae572a": 1
+  "74837da268": 2,
+  "683eae572a": 2
  },
  "fail_log": [
-  "2026-12-07T22:00 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:00 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:00 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:00 Kandil’den bu kez “meşe palamudu ekin”çağrısı geldi -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:00 Kandil’den bu kez “meşe palamudu ekin”çağrısı geldi -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:00 Kandil’den bu kez “meşe palamudu ekin”çağrısı geldi -> ValueError: yanıt okunamadı",
   "2026-12-07T22:04 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
   "2026-12-07T22:04 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
   "2026-12-07T22:04 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
@@ -15048,7 +15023,13 @@
   "2026-12-08T00:16 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
   "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
   "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
-  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı"
+  "2026-12-08T00:16 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:29 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:29 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:29 Vatikan'da Noel ağacı ve doğuş sahnesi: Kanserli çocukların  -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:29 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:29 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı",
+  "2026-12-08T00:29 Gemini ayarlarında gizli kalan özellikleri açanlar, yapay ze -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
