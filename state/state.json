@@ -12259,22 +12259,64 @@
     "yılma"
    ],
    "at": "2026-12-08T04:27:11.823118+00:00"
+  },
+  {
+   "fp": [
+    "kısıt",
+    "motok",
+    "motos",
+    "samsu",
+    "trafi",
+    "çıkış"
+   ],
+   "tok": [
+    "aksak",
+    "aldı",
+    "amacı",
+    "amaçl",
+    "aralı",
+    "buzla",
+    "dikka",
+    "don",
+    "duyur",
+    "etkil",
+    "genel",
+    "günü",
+    "güven",
+    "hava",
+    "isted",
+    "kar",
+    "karşı",
+    "kent",
+    "korum",
+    "koşul",
+    "kısıt",
+    "motok",
+    "motos",
+    "neden",
+    "olmas",
+    "olums",
+    "riski",
+    "saat",
+    "salı",
+    "samsu",
+    "sürüc",
+    "tedbi",
+    "trafi",
+    "türlü",
+    "uygul",
+    "valil",
+    "vatan",
+    "yağış",
+    "yaşan",
+    "yolla",
+    "çıkış",
+    "önlem"
+   ],
+   "at": "2026-12-08T04:43:32.884106+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0ab433e0ec",
-   "post_id": "529346797199852_1491827183056989",
-   "title": "Erciyes'teki yılkı atları güvenli bölgeye götürüldü",
-   "at": "2026-12-06T09:12:02.320114+00:00",
-   "yazim": "claude",
-   "metin": "Erciyes Dağı'nda yaşayan yaklaşık 100 yılkı atı, kış gelmeden güvenli bölgelere indirildi.\n\n— Zirvede hava soğudu, kar yağdı ve yüksek otlaklar kapandı. Kızılören köyü halkı atları kendi binek atlarıyla takip edip aşağı indirdi.\n\n— Atlar kış boyunca yemlenecek ve yırtıcılardan korunacak. Baharda karlar eriyince yeniden Erciyes'in yüksek yaylalarına salınacak.\n\nDernek Başkanı Muhammed Koçak:\n\n“Kardan, kıştan önce atları aşağıya indirmek için geldik. (...) Bunu bir geleneği yaşatmak için yapıyoruz.”",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/kayseri/erciyesteki-yilki-atlari-agir-kis-sartlari-oncesi-at-sirtinda-takip-edilerek-meralara-indirildi-3502394",
-    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/erciyeste-yilki-atlari-kis-oncesi-meralara-indirildi-4880355",
-    "Diken: https://www.diken.com.tr/erciyesteki-yilki-atlari-guvenli-bolgeye-goturuldu/?utm_source=rss&utm_medium=rss&utm_campaign=erciyesteki-yilki-atlari-guvenli-bolgeye-goturuldu"
-   ]
-  },
   {
    "id": "d7a5a1fe85",
    "post_id": "529346797199852_1491836819722692",
@@ -14791,6 +14833,18 @@
     "Habertürk: https://www.haberturk.com/magazin/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-3933134",
     "Karar: https://www.karar.com/guncel-haberler/bkmnin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-2088723"
    ]
+  },
+  {
+   "id": "56a37fca21",
+   "post_id": "529346797199852_1493925649513809",
+   "title": "Samsun'da motosiklet ve motokuryelerin trafiğe çıkışı kısıtlandı",
+   "at": "2026-12-08T04:43:32.884106+00:00",
+   "yazim": "claude",
+   "metin": "Samsun'da her türlü motosiklet ve motokuryenin trafiğe çıkışı 8 Aralık Salı günü saat 13.00'e kadar kısıtlandı.\n\nValilik, kent genelinde etkili olan kar yağışı, buzlanma ve don riskine karşı trafik güvenliğini korumak için bu tedbiri aldı.\n\n— Kısıtlama, olumsuz hava koşullarında yaşanabilecek aksaklıkları önlemek amacıyla uygulanıyor.\n\n— Valilik, sürücülerin ve vatandaşların yollarda dikkatli ve tedbirli olmasını istedi.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/samsunda-motosiklet-ve-motokuryelerin-trafige-cikisi-kisitlandi-965767.html",
+    "Karar: https://www.karar.com/sehir-haberleri/samsunda-motosiklet-ve-motokuryelerin-trafige-cikisi-kisitlandi-2088729"
+   ]
   }
  ],
  "fails": {
@@ -14951,16 +15005,10 @@
   "4f4c9065c4": 1,
   "d18ff7abb7": 2,
   "9fb7baffaa": 1,
-  "3cbf2f557b": 1,
-  "6fd3cc8fd7": 1
+  "3cbf2f557b": 2,
+  "6fd3cc8fd7": 2
  },
  "fail_log": [
-  "2026-12-08T03:40 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
-  "2026-12-08T03:40 Uzaylılar gelmedi, program halkı vurdu: Faturayı emekçi öded -> ValueError: yanıt okunamadı",
-  "2026-12-08T03:40 Uzaylılar gelmedi, program halkı vurdu: Faturayı emekçi öded -> ValueError: yanıt okunamadı",
-  "2026-12-08T03:40 Uzaylılar gelmedi, program halkı vurdu: Faturayı emekçi öded -> ValueError: yanıt okunamadı",
-  "2026-12-08T03:40 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
-  "2026-12-08T03:40 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
   "2026-12-08T03:40 Doğum çatlağı korkunuz olmasın! Birkaç basit tüyoyla çatlak  -> ValueError: yanıt okunamadı",
   "2026-12-08T03:44 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
   "2026-12-08T03:44 Denizi olmayan Ankara’da vatandaş balığa doydu: Palamut devr -> ValueError: yanıt okunamadı",
@@ -14994,7 +15042,13 @@
   "2026-12-08T04:40 Gümüşhane'de 400 milyon yıllık yeraltı sarayı: İçerideki hav -> ValueError: yanıt okunamadı",
   "2026-12-08T04:40 Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirl -> ValueError: yanıt okunamadı",
   "2026-12-08T04:40 Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirl -> ValueError: yanıt okunamadı",
-  "2026-12-08T04:40 Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirl -> ValueError: yanıt okunamadı"
+  "2026-12-08T04:40 Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirl -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:43 Işık kirliliği yasasını ilk uygulayan şehir: yıldızları göre -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:43 Işık kirliliği yasasını ilk uygulayan şehir: yıldızları göre -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:43 Işık kirliliği yasasını ilk uygulayan şehir: yıldızları göre -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:43 Gümüşhane'de 400 milyon yıllık yeraltı sarayı: İçerideki hav -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:43 Gümüşhane'de 400 milyon yıllık yeraltı sarayı: İçerideki hav -> ValueError: yanıt okunamadı",
+  "2026-12-08T04:43 Gümüşhane'de 400 milyon yıllık yeraltı sarayı: İçerideki hav -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
