@@ -2,84 +2,6 @@
  "seen": [
   {
    "fp": [
-    "asgar",
-    "emekl",
-    "günde",
-    "kabin",
-    "topla",
-    "yarın",
-    "ücret"
-   ],
-   "tok": [
-    "abd",
-    "alına",
-    "aralı",
-    "arası",
-    "artış",
-    "asgar",
-    "aylık",
-    "başlı",
-    "bekle",
-    "beşte",
-    "bilgi",
-    "boğaz",
-    "bölge",
-    "değer",
-    "durum",
-    "düzen",
-    "emekl",
-    "enfla",
-    "erdoğ",
-    "ettiğ",
-    "farkı",
-    "geril",
-    "görüş",
-    "günde",
-    "güven",
-    "hürmü",
-    "ilişk",
-    "iran",
-    "istih",
-    "kabin",
-    "komis",
-    "kuzey",
-    "maaş",
-    "masad",
-    "nda",
-    "olaca",
-    "payı",
-    "planl",
-    "rapor",
-    "recep",
-    "refah",
-    "rusya",
-    "savaş",
-    "sosya",
-    "sürec",
-    "tayyi",
-    "terk",
-    "terör",
-    "topla",
-    "ukray",
-    "vedat",
-    "verme",
-    "yapac",
-    "yapıl",
-    "yarın",
-    "yoğun",
-    "zam",
-    "çalış",
-    "önces",
-    "örgüt",
-    "ücret",
-    "üyele",
-    "ırak",
-    "ışıkh"
-   ],
-   "at": "2026-12-06T14:29:03.987446+00:00"
-  },
-  {
-   "fp": [
     "78",
     "adli",
     "kontr",
@@ -12344,22 +12266,49 @@
     "şey"
    ],
    "at": "2026-12-08T02:23:44.068744+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "8",
+    "havuz",
+    "ilan",
+    "katıl",
+    "lik",
+    "milya",
+    "rekla"
+   ],
+   "tok": [
+    "atan",
+    "ayda",
+    "aynı",
+    "açığa",
+    "banka",
+    "bağlı",
+    "dönem",
+    "eylül",
+    "harca",
+    "havuz",
+    "ilan",
+    "imza",
+    "katıl",
+    "lik",
+    "milya",
+    "ocak",
+    "ortay",
+    "rekla",
+    "topla",
+    "ulaşm",
+    "vakıf",
+    "yaptı",
+    "ziraa",
+    "çıktı",
+    "öğren"
+   ],
+   "at": "2026-12-08T02:36:32.219713+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c542ac9445",
-   "post_id": "529346797199852_1491737489732625",
-   "title": "Van'da beyaz esaret: Kapanan 91 yerleşim yerinden 88'i açıldı",
-   "at": "2026-12-06T07:17:03.209385+00:00",
-   "yazim": "claude",
-   "metin": "Van'da kar yağışı nedeniyle kapanan 91 yerleşim yerinden 88'inin yolu yeniden açıldı.\n\n— Yağış iki gün önce 31 mahalle ve 60 mezra yolunun ulaşıma kapanmasına neden olmuştu.\n— Van Büyükşehir Belediyesi karla mücadele ekipleri, kapanan yolları açmak için çalışma başlattı.\n— Kapalı kalan 3 mezra yolunda çalışmalar aralıksız sürüyor.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/vanda-karin-kapattigi-91-yoldan-88i-acildi-p387111",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/van-da-beyaz-esaret-kapanan-91-yerlesim-yerinden-88-i-acildi-2562367",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/vanda-kardan-kapanan-yollarin-88i-yeniden-ulasima-acildi-4880318"
-   ]
-  },
   {
    "id": "098393bdb4",
    "post_id": "529346797199852_1491747469731627",
@@ -14888,6 +14837,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/fon-krizi-golgesinde-butce-haberin-varsa-istifa-et-750686"
    ]
+  },
+  {
+   "id": "2606ff2ec6",
+   "post_id": "529346797199852_1493829136190127",
+   "title": "'Havuza' katılım: 1,8 milyar TL'lik reklam-ilan",
+   "at": "2026-12-08T02:36:32.219713+00:00",
+   "yazim": "claude",
+   "metin": "Ziraat ve Vakıf'a bağlı katılım bankaları dokuz ayda toplam 1,8 milyar TL reklam harcadı.\n\nOcak-Eylül 2026 döneminde Vakıf Katılım ile Ziraat Katılım'ın reklam-ilan harcamaları ortaya çıktı.\n\n— Aynı dönemde Ziraat Bankası ile Vakıfbank'ın reklam-ilan harcaması 4,5 milyar TL'ye ulaşmıştı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/havuza-katilim-1-8-milyar-tl-lik-reklam-ilan-750693"
+   ]
   }
  ],
  "fails": {
@@ -15044,12 +15004,10 @@
   "e82d6aaffa": 2,
   "74837da268": 2,
   "683eae572a": 2,
-  "e4d820e2cc": 2
+  "e4d820e2cc": 2,
+  "301ba1884f": 1
  },
  "fail_log": [
-  "2026-12-07T22:04 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:04 Abisinin kaybının üzerinden bir yıl geçti: Açelya Akkoyun’da -> ValueError: yanıt okunamadı",
-  "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
   "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
   "2026-12-07T22:09 'Londra Muzu' tartışması İstanbul'a sıçradı: Süpermarket şub -> ValueError: yanıt okunamadı",
   "2026-12-07T22:09 'Müjde': 2027 YKS'de ilk beşe giren imam hatiplilere TOGG he -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15086,7 +15044,10 @@
   "2026-12-08T01:58 Ankara eksi 6'yı gördü: Kuğulu Park'taki havuz buz tuttu -> ValueError: yanıt okunamadı",
   "2026-12-08T01:58 Ankara eksi 6'yı gördü: Kuğulu Park'taki havuz buz tuttu -> ValueError: yanıt okunamadı",
   "2026-12-08T01:58 Ankara eksi 6'yı gördü: Kuğulu Park'taki havuz buz tuttu -> ValueError: yanıt okunamadı",
-  "2026-12-08T01:58 İmamoğlu’nun kampanya danışmanı Necati Özkan Cumhuriyet’e ko -> ValueError: cümle yarım kalmış: 'ının en zor ve en ızdırap verici kararı”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-08T01:58 İmamoğlu’nun kampanya danışmanı Necati Özkan Cumhuriyet’e ko -> ValueError: cümle yarım kalmış: 'ının en zor ve en ızdırap verici kararı”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
+  "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı",
+  "2026-12-08T02:36 Erkek şiddeti durmuyor: Bir ayda 19 kadın cinayeti, 26 şüphe -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
