@@ -2,51 +2,6 @@
  "seen": [
   {
    "fp": [
-    "9",
-    "alınd",
-    "ankar",
-    "deaş",
-    "gözal",
-    "opera",
-    "şüphe"
-   ],
-   "tok": [
-    "adres",
-    "altın",
-    "alınd",
-    "arama",
-    "başsa",
-    "bilgi",
-    "cep",
-    "deaş",
-    "dizüs",
-    "düzen",
-    "ekipl",
-    "hakla",
-    "ilçed",
-    "kapsa",
-    "kart",
-    "keçiö",
-    "nın",
-    "ruhsa",
-    "sım",
-    "taban",
-    "tamam",
-    "telef",
-    "terör",
-    "yapıl",
-    "yönel",
-    "yürüt",
-    "zaman",
-    "çanka",
-    "örgüt",
-    "üyeli",
-    "ışid"
-   ],
-   "at": "2026-12-08T06:57:17.762250+00:00"
-  },
-  {
-   "fp": [
     "biliy",
     "erdoğ",
     "eski",
@@ -12889,22 +12844,80 @@
     "özgür"
    ],
    "at": "2026-12-09T18:45:28.588787+00:00"
+  },
+  {
+   "fp": [
+    "başka",
+    "güven",
+    "kriti",
+    "ndan",
+    "siber",
+    "uyarı"
+   ],
+   "tok": [
+    "adı",
+    "altya",
+    "asp",
+    "açık",
+    "açığa",
+    "açığı",
+    "başla",
+    "bildi",
+    "buldu",
+    "bulgu",
+    "bulup",
+    "cve",
+    "dikka",
+    "doğru",
+    "duyur",
+    "dönük",
+    "edili",
+    "edilm",
+    "etkil",
+    "genel",
+    "geriy",
+    "günce",
+    "güven",
+    "hemen",
+    "incel",
+    "isted",
+    "isten",
+    "istis",
+    "işlet",
+    "kamu",
+    "kayıt",
+    "kimli",
+    "kod",
+    "kodu",
+    "kriti",
+    "kurum",
+    "micro",
+    "ndan",
+    "neden",
+    "nemes",
+    "net",
+    "olmad",
+    "sektö",
+    "siber",
+    "siste",
+    "sunuc",
+    "taram",
+    "tehli",
+    "tespi",
+    "uyarı",
+    "uygul",
+    "uzakt",
+    "veril",
+    "zafiy",
+    "çalış",
+    "çeken",
+    "özel",
+    "ülke"
+   ],
+   "at": "2026-12-09T18:58:20.275367+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "785ab9c5ae",
-   "post_id": "529346797199852_1493691459537228",
-   "title": "Terkos Gölü'ne balık tutmaya giden 3 kişiden haber alınamıyor",
-   "at": "2026-12-07T23:12:17.416083+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'un Arnavutköy ilçesindeki Terkos Gölü'nde balık tutmaya giden grubun tekneleri alabora oldu. Üç kişiden biri cansız bulundu.\n\n— Gece saat 23.45 sıralarında 112 ve Jandarma Harekat Merkezi'ne ulaşan bilgiler üzerine ekipler aramaya başladı.\n\n— Jandarma, itfaiye ve AFAD ekipleri gölde yaptığı aramada bir kişinin cansız bedenine, bir kişiye de sağ olarak ulaştı.\n\n— Üçüncü kişinin aranması sürüyor.",
-   "sources": [
-    "NTV: https://www.ntv.com.tr/turkiye/terkos-golunde-tekne-alabora-oldu-balik-tutmaya-giden-3-kisiden-birinin-cansiz-bedeni-bulundu-1754415",
-    "Habertürk: https://www.haberturk.com/gundem/3-kisi-terkos-golu-nde-kayboldu-3933129",
-    "Sözcü: https://www.sozcu.com.tr/terkos-golune-balik-tutmaya-giden-3-kisiden-haber-alinamiyor-p387645"
-   ]
-  },
   {
    "id": "d37902b146",
    "post_id": "529346797199852_1493699106203130",
@@ -15466,6 +15479,19 @@
    "sources": [
     "Habertürk: https://www.haberturk.com/gundem/yeni-parti-lideri-ozgur-ozel-izleme-komisyonuna-uye-vermeme-kararinin-degismedigini-soyledi-3933689",
     "BirGün: https://www.birgun.net/haber/ozel-den-izleme-komisyonu-aciklamasi-tutum-degistirmemiz-mumkun-degil-751127"
+   ]
+  },
+  {
+   "id": "f203c3552d",
+   "post_id": "529346797199852_1495790095994031",
+   "title": "Siber Güvenlik Başkanlığından kritik uyarı: Ülke genelinde tarama başlatıldı",
+   "at": "2026-12-09T18:58:20.275367+00:00",
+   "yazim": "claude",
+   "metin": "Siber Güvenlik Başkanlığı, Microsoft'un ASP.NET uygulamalarında kritik bir açık bulduğunu duyurdu ve ülke genelinde tarama başlattı.\n\n— Açığa \"NemesIIS\" adı verildi, kodu CVE-2026-142748.\n— Açık istismar edilirse saldırganlar kimlik doğrulaması olmadan sistemlerde kod çalıştırabilecek.\n— Başkanlık, kamu kurumları, kritik altyapı işletmecileri ve özel sektörden etkilenen sunucuları bulup Microsoft'un güncellemelerini hemen uygulamalarını istedi.\n— Kurumlardan sistem kayıtlarını geriye dönük inceleyip şüpheli bulguları bildirmeleri istendi.",
+   "sources": [
+    "Sabah: https://www.sabah.com.tr/gundem/2026/12/09/siber-guvenlik-baskanligindan-dikkat-ceken-uyari-uzaktan-kod-calistirma-zafiyeti-tespit-edilmistir",
+    "NTV: https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/siber-guvenlik-baskanligindan-kritik-uyari-microsoft-sistemlerinde-tehlikeli-acik-4881637"
    ]
   }
  ],
