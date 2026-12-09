@@ -12879,6 +12879,52 @@
     "üzeri"
    ],
    "at": "2026-12-09T21:11:21.649226+00:00"
+  },
+  {
+   "fp": [
+    "anlar",
+    "bozul",
+    "bırak",
+    "deyip",
+    "indi",
+    "otobü",
+    "otomo",
+    "psiko",
+    "terk",
+    "çevir",
+    "şaşkı",
+    "şoför"
+   ],
+   "tok": [
+    "anlar",
+    "araba",
+    "ardın",
+    "bozul",
+    "bırak",
+    "cep",
+    "deyip",
+    "diyen",
+    "diyer",
+    "elazı",
+    "indi",
+    "içi",
+    "kamer",
+    "münak",
+    "otobü",
+    "otomo",
+    "psiko",
+    "sürem",
+    "telef",
+    "terk",
+    "yansı",
+    "yaşan",
+    "çevir",
+    "şaşkı",
+    "şehir",
+    "şekil",
+    "şoför"
+   ],
+   "at": "2026-12-09T21:25:10.058966+00:00"
   }
  ],
  "posted": [
@@ -15656,21 +15702,11 @@
   "2ab61b7be2": 1,
   "3d3f24b2bf": 1,
   "b7463ad8b0": 1,
-  "1ab0ee7da2": 2,
   "0708632728": 1,
-  "8e3f570cda": 1,
-  "278a7f1fef": 1
+  "8e3f570cda": 2,
+  "278a7f1fef": 2
  },
  "fail_log": [
-  "2026-12-09T19:11 Uygur Soykırımı kararının üzerinden beş yıl geçti: Çin’e kar -> ValueError: cümle yarım kalmış: '— Anti-Slavery'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-09T19:24 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:24 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:24 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:37 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:37 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:37 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:37 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:37 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
   "2026-12-09T19:37 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
   "2026-12-09T19:50 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
   "2026-12-09T19:50 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
@@ -15701,7 +15737,16 @@
   "2026-12-09T21:24 Yüksekten korkmayan 5.000 TL kazanıyor: Aydın’da 4.000 TL’li -> ValueError: yanıt okunamadı",
   "2026-12-09T21:24 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı",
   "2026-12-09T21:24 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı",
-  "2026-12-09T21:24 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı"
+  "2026-12-09T21:24 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 'Psikolojim bozuldu' dedi, otobüs şoförü aracı bırakıp indi -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 'Psikolojim bozuldu' dedi, otobüs şoförü aracı bırakıp indi -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 'Psikolojim bozuldu' dedi, otobüs şoförü aracı bırakıp indi -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 Yüksekten korkmayan 5.000 TL kazanıyor: Aydın’da 4.000 TL’li -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 Yüksekten korkmayan 5.000 TL kazanıyor: Aydın’da 4.000 TL’li -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 Yüksekten korkmayan 5.000 TL kazanıyor: Aydın’da 4.000 TL’li -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:25 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
