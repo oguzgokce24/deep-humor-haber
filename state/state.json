@@ -2,88 +2,6 @@
  "seen": [
   {
    "fp": [
-    "30",
-    "arttı",
-    "ihrac",
-    "yüzde",
-    "çin"
-   ],
-   "tok": [
-    "alman",
-    "altya",
-    "arttı",
-    "ayı",
-    "açığı",
-    "bazda",
-    "belir",
-    "borç",
-    "brüks",
-    "deste",
-    "duyul",
-    "dönem",
-    "dışiş",
-    "ekono",
-    "emlak",
-    "eşiği",
-    "fazla",
-    "getir",
-    "geçen",
-    "göre",
-    "harca",
-    "hazır",
-    "ihrac",
-    "iletk",
-    "ise",
-    "ithal",
-    "johan",
-    "kasım",
-    "krizi",
-    "küres",
-    "milya",
-    "neden",
-    "nered",
-    "ocak",
-    "olmad",
-    "oranı",
-    "rağme",
-    "rekor",
-    "satış",
-    "savun",
-    "sektö",
-    "sorun",
-    "sunuc",
-    "söyle",
-    "sürdü",
-    "süren",
-    "talep",
-    "ticar",
-    "trily",
-    "tüket",
-    "ulaşt",
-    "uzun",
-    "veril",
-    "wadep",
-    "yakla",
-    "yapay",
-    "yarı",
-    "yüzde",
-    "yılki",
-    "yıllı",
-    "zayıf",
-    "zeka",
-    "çekin",
-    "çin",
-    "çıkar",
-    "çıktı",
-    "ülke",
-    "ülkey",
-    "ürünl",
-    "üçte"
-   ],
-   "at": "2026-12-08T06:44:41.962502+00:00"
-  },
-  {
-   "fp": [
     "9",
     "alınd",
     "ankar",
@@ -12928,20 +12846,52 @@
     "üst"
    ],
    "at": "2026-12-09T18:32:56.047081+00:00"
+  },
+  {
+   "fp": [
+    "açıkl",
+    "den",
+    "izlem",
+    "komis",
+    "özel"
+   ],
+   "tok": [
+    "abdul",
+    "ardın",
+    "belir",
+    "bildi",
+    "bulun",
+    "dem",
+    "demok",
+    "den",
+    "değil",
+    "değiş",
+    "edece",
+    "genel",
+    "görüş",
+    "heyet",
+    "ilett",
+    "ilişk",
+    "imral",
+    "ise",
+    "izlem",
+    "komis",
+    "konus",
+    "madde",
+    "mesaj",
+    "mümkü",
+    "parti",
+    "takip",
+    "tutum",
+    "öcala",
+    "öneri",
+    "özel",
+    "özgür"
+   ],
+   "at": "2026-12-09T18:45:28.588787+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b5c151e537",
-   "post_id": "529346797199852_1493682892871418",
-   "title": "Edirne’de feci olay: Yanan otomobilin içinden çıkamadı",
-   "at": "2026-12-07T22:59:25.864878+00:00",
-   "yazim": "claude",
-   "metin": "Edirne'nin Lalapaşa ilçesinde yanan otomobilin içinde 85 yaşındaki bir sürücü hayatını kaybetti.\n\nOlay, Vaysal köyü yakınlarındaki bir göletin kenarında yaşandı.\n\n— Aracın nedeni henüz belirlenemeyen yangını kısa sürede büyüdü ve alevler otomobili sardı.\n— İhbarın ardından sağlık, jandarma ve itfaiye ekipleri bölgeye sevk edildi. İtfaiye yangını kontrol altına alıp söndürdü.\n— Cenaze, otopsi işlemleri için Trakya Üniversitesi Tıp Fakültesi Hastanesi morguna kaldırıldı. Jandarma incelemesi sürüyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/edirnede-feci-olay-yanan-otomobilin-icinden-cikamadi-2088713"
-   ]
-  },
   {
    "id": "785ab9c5ae",
    "post_id": "529346797199852_1493691459537228",
@@ -15504,6 +15454,18 @@
     "Euronews: https://tr.euronews.com/2026/12/09/putin-zaporijyanin-tamamini-ele-gecirme-sozu-verdi",
     "CNN Türk: https://www.cnnturk.com/video/dunya/putinden-rus-ordusuna-ukrayna-talimati-zaporijya-ve-donetskin-tumunu-ele-gecirin-3504628",
     "Karar: https://www.karar.com/dunya-haberleri/putinden-donetsk-ve-zaporijyada-tam-kontrol-hedefi-2089164"
+   ]
+  },
+  {
+   "id": "8add95cf60",
+   "post_id": "529346797199852_1495781585994882",
+   "title": "Özel'den İzleme Komisyonu açıklaması: Tutum değiştirmemiz mümkün değil",
+   "at": "2026-12-09T18:45:28.588787+00:00",
+   "yazim": "claude",
+   "metin": "YENİ Parti Genel Başkanı Özgür Özel, İzleme Komisyonu konusunda tutumlarını değiştirmeyeceklerini söyledi.\n\n— Özel, DEM Parti İmralı Heyeti ile görüştükten sonra açıklama yaptı.\n— Demokratikleşme maddesini takip edecek bir komisyon önerilmedikçe partisinin tutumunun değişmeyeceğini belirtti.\n— İmralı Heyeti, görüşmede Abdullah Öcalan'ın mesajlarını Özel'e ilettiğini bildirdi.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/gundem/yeni-parti-lideri-ozgur-ozel-izleme-komisyonuna-uye-vermeme-kararinin-degismedigini-soyledi-3933689",
+    "BirGün: https://www.birgun.net/haber/ozel-den-izleme-komisyonu-aciklamasi-tutum-degistirmemiz-mumkun-degil-751127"
    ]
   }
  ],
