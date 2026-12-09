@@ -12787,23 +12787,92 @@
     "öneml"
    ],
    "at": "2026-12-09T05:10:12.646517+00:00"
+  },
+  {
+   "fp": [
+    "başka",
+    "buruk",
+    "okan"
+   ],
+   "tok": [
+    "adamı",
+    "aek",
+    "anlam",
+    "anlat",
+    "ardın",
+    "basın",
+    "bağla",
+    "ben",
+    "bence",
+    "berab",
+    "bitir",
+    "buruk",
+    "böyle",
+    "dakik",
+    "defa",
+    "depla",
+    "dilem",
+    "dolan",
+    "dolay",
+    "eleşt",
+    "eren",
+    "galat",
+    "gerek",
+    "gergi",
+    "girip",
+    "golle",
+    "golü",
+    "hakem",
+    "hala",
+    "hangi",
+    "hatal",
+    "hiç",
+    "kaldı",
+    "karşı",
+    "kazan",
+    "kendi",
+    "komik",
+    "korid",
+    "kulüp",
+    "ligi",
+    "mario",
+    "maç",
+    "maçı",
+    "maçın",
+    "nde",
+    "odas",
+    "okan",
+    "onu",
+    "palya",
+    "penal",
+    "peşim",
+    "rakip",
+    "sahay",
+    "seviy",
+    "sona",
+    "sonra",
+    "söylü",
+    "tam",
+    "tekni",
+    "topla",
+    "veril",
+    "yanlı",
+    "yaşam",
+    "yaşan",
+    "yaşıy",
+    "yediğ",
+    "yürüd",
+    "özür",
+    "ıliop",
+    "şampi",
+    "şey",
+    "şeyi",
+    "şeyle"
+   ],
+   "at": "2026-12-09T05:13:47.207482+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "28305d97e5",
-   "post_id": "529346797199852_1492991536273887",
-   "title": "Beşiktaş, son 10 sezonun en iyi performansını yakaladı",
-   "at": "2026-12-07T09:28:37.409600+00:00",
-   "yazim": "claude",
-   "metin": "Beşiktaş, Tüpraş Stadı'nda Samsunspor'u 6-2 yendi.\n\n— Italiano yönetindeki Beşiktaş, 14 haftada 29 puana ulaşarak son 10 sezonun en iyi performansını yakaladı.\n— Siyah-beyazlılar 9 galibiyet, 2 beraberlik ve 3 yenilgi aldı; lider Galatasaray 35, Trabzonspor 34 puanda.\n— Beşiktaş ligde 34 gol attı. Dusan Vlahovic 13 golle takımın en golcü ismi oldu.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/spor/besiktastan-italiano-ile-son-10-sezonun-en-iyi-performansi/4150193",
-    "CNN Türk: https://www.cnnturk.com/spor/futbol/besiktas-10-sezon-sonra-en-basarili-donemini-yasiyor-3503002",
-    "Karar: https://www.karar.com/spor-haberleri/besiktas-son-10-sezonun-en-iyi-performansini-yakaladi-2088559",
-    "Sözcü Spor: https://www.sozcu.com.tr/besiktas-italiano-ile-son-10-sezonun-en-iyisi-p387461"
-   ]
-  },
   {
    "id": "500b76f18d",
    "post_id": "529346797199852_1493000912939616",
@@ -15360,6 +15429,18 @@
    "sources": [
     "Sözcü: https://www.sozcu.com.tr/10-yillik-evlilikleri-biten-unlu-cift-yeniden-mahkemelik-oldu-p387981"
    ]
+  },
+  {
+   "id": "c481a06bcd",
+   "post_id": "529346797199852_1495111812728526",
+   "title": "Okan Buruk: Rakip kulüp başkanı koridorda peşimizde dolandı",
+   "at": "2026-12-09T05:13:47.207482+00:00",
+   "yazim": "claude",
+   "metin": "Okan Buruk, AEK maçının ardından hakemleri eleştirdi:\n\n“Bence kazanabileceğimiz maçı son dakikada yediğimiz bir golle berabere bitirdik.”\n\n— Galatasaray, Şampiyonlar Ligi'nde deplasmanda AEK ile 3-3 berabere kaldı.\n— Buruk, verilmeyen bir golü ve yanlış verilen penaltıyı hakem kararlarına bağladı.\n— AEK Başkanı Marios Iliopoulos'un sahaya girip kendisine yürüdüğünü anlattı.\n— Maç sonrası yaşanan gerginlik için hatalarından dolayı özür dilemek gerektiğini söyledi.",
+   "sources": [
+    "Karar: https://www.karar.com/spor-haberleri/okan-buruk-rakip-kulup-baskani-koridorda-pesimizde-dolandi-2088987",
+    "Karar: https://www.karar.com/spor-haberleri/aek-baskani-marios-iliopoulos-okan-buruk-tam-bir-palyaco-2088981"
+   ]
   }
  ],
  "fails": {
@@ -15545,7 +15626,6 @@
  "fail_log": [
   "2026-12-09T03:46 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
   "2026-12-09T03:46 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
-  "2026-12-09T03:46 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
   "2026-12-09T03:59 BASE 10. yılında 127 yeni mezun sanatçının eserini bir araya -> ValueError: yanıt okunamadı",
   "2026-12-09T03:59 BASE 10. yılında 127 yeni mezun sanatçının eserini bir araya -> ValueError: yanıt okunamadı",
   "2026-12-09T03:59 BASE 10. yılında 127 yeni mezun sanatçının eserini bir araya -> ValueError: yanıt okunamadı",
@@ -15582,7 +15662,8 @@
   "2026-12-09T05:10 Nuray Babacan: Irak'ta yaşanan gelişmeler, süreci enfekte et -> ValueError: yanıt okunamadı",
   "2026-12-09T05:10 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
   "2026-12-09T05:10 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
-  "2026-12-09T05:10 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı"
+  "2026-12-09T05:10 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:13 Okan Buruk: Rakip kulüp başkanı koridorda peşimizde dolandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
