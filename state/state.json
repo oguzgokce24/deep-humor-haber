@@ -2,91 +2,6 @@
  "seen": [
   {
    "fp": [
-    "biliy",
-    "erdoğ",
-    "eski",
-    "haber",
-    "hakkı",
-    "ibb",
-    "iddia",
-    "işi",
-    "karşı",
-    "kendi",
-    "kişi",
-    "özel",
-    "özgür"
-   ],
-   "tok": [
-    "biliy",
-    "erdoğ",
-    "eski",
-    "haber",
-    "hakkı",
-    "ibb",
-    "iddia",
-    "işi",
-    "karşı",
-    "kendi",
-    "medya",
-    "özel",
-    "özgür"
-   ],
-   "at": "2026-12-08T07:10:09.472367+00:00"
-  },
-  {
-   "fp": [
-    "bakan",
-    "birli",
-    "danış",
-    "dava",
-    "düzen",
-    "hekim",
-    "nden",
-    "sağlı"
-   ],
-   "tok": [
-    "açtı",
-    "bağla",
-    "belir",
-    "birli",
-    "danış",
-    "dayan",
-    "durdu",
-    "düzen",
-    "edile",
-    "ettir",
-    "göre",
-    "güven",
-    "hedef",
-    "hekim",
-    "hizme",
-    "hukuk",
-    "ilişk",
-    "iptal",
-    "istih",
-    "istiy",
-    "kabul",
-    "kanun",
-    "kapsa",
-    "nden",
-    "nın",
-    "perfo",
-    "perso",
-    "sayıl",
-    "sağlı",
-    "sendi",
-    "sözle",
-    "tartı",
-    "taşıd",
-    "usull",
-    "yenil",
-    "yürüt",
-    "çalış"
-   ],
-   "at": "2026-12-08T07:10:17.619963+00:00"
-  },
-  {
-   "fp": [
     "kazan",
     "otomo",
     "yatır"
@@ -12915,20 +12830,98 @@
     "ülke"
    ],
    "at": "2026-12-09T18:58:20.275367+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "dünya",
+    "geçme",
+    "geçti",
+    "harek",
+    "karar",
+    "karşı",
+    "soykı",
+    "uygur",
+    "yıl",
+    "çağrı",
+    "çin",
+    "üzeri"
+   ],
+   "tok": [
+    "adım",
+    "aldığ",
+    "anti",
+    "aralı",
+    "asia",
+    "atmay",
+    "baskı",
+    "bağım",
+    "beşin",
+    "ceza",
+    "cezae",
+    "daki",
+    "dini",
+    "dolay",
+    "doğu",
+    "dünya",
+    "dışın",
+    "free",
+    "geçme",
+    "geçti",
+    "göre",
+    "günü",
+    "haber",
+    "harek",
+    "hükme",
+    "hüküm",
+    "ibade",
+    "insan",
+    "kadın",
+    "karşı",
+    "kasım",
+    "keyfi",
+    "kurul",
+    "kölel",
+    "kısıt",
+    "londr",
+    "nitel",
+    "nın",
+    "oluşt",
+    "radio",
+    "rapor",
+    "sayan",
+    "slave",
+    "somut",
+    "sonuc",
+    "soykı",
+    "suç",
+    "sürdü",
+    "tanım",
+    "taşıd",
+    "uyduğ",
+    "uygul",
+    "uygur",
+    "vardı",
+    "yapan",
+    "yayım",
+    "yaşın",
+    "yurt",
+    "yönel",
+    "yıl",
+    "yıllı",
+    "yılın",
+    "zorla",
+    "çalış",
+    "çağrı",
+    "çağır",
+    "çin",
+    "üzeri",
+    "ınter"
+   ],
+   "at": "2026-12-09T19:11:18.126167+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d37902b146",
-   "post_id": "529346797199852_1493699106203130",
-   "title": "Uber sistemlerinde dev veri sızıntısı: 149 bin 346 kişinin bilgileri çalındı",
-   "at": "2026-12-07T23:25:21.099798+00:00",
-   "yazim": "claude",
-   "metin": "ABD'de Uber'in veri tabanından 149 bin 346 kişinin bilgileri çalındı.\n\nSaldırganlar, yapay zeka altyapı şirketi Fireworks AI'nin sistemlerine sızarak Uber'e ait sürücü bilgilerini kopyaladı.\n\n— Uber, olayı 9 Ekim 2026'da Fireworks AI'nin bildirmesiyle öğrendi.\n— Sürücü sayısı ayrıca açıklanmadı, etkilenen toplam kişi sayısı 149 bin 346.\n— Saldırganlar Uber'in gerçek erişim bilgilerini kullandığı için güvenlik sistemleri alarm vermedi.\n— Fireworks AI, saldırganların çalınan erişim anahtarlarını yasa dışı pazarlarda satmayı hedeflediğini söyledi.\n— Aynı saldırı dalgasında Notion ve Cursor da verilerinin çalındığını doğruladı.\n— Bu, Uber'in bu yıl kamuoyuna yansıyan ikinci veri ihlali. Ağustosta Uber Freight da siber saldırıya uğramıştı.",
-   "sources": [
-    "Karar: https://www.karar.com/teknoloji-haberleri/uber-veri-ihlalinde-kac-kisinin-bilgisi-calindi-uber-suruculerinin-2088715"
-   ]
-  },
   {
    "id": "1c19363dc0",
    "post_id": "529346797199852_1493706772869030",
@@ -15493,6 +15486,17 @@
     "NTV: https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743",
     "Yeni Şafak: https://www.yenisafak.com/gundem/siber-guvenlik-baskanligindan-kritik-uyari-microsoft-sistemlerinde-tehlikeli-acik-4881637"
    ]
+  },
+  {
+   "id": "512dff9a73",
+   "post_id": "529346797199852_1495800465992994",
+   "title": "Uygur Soykırımı kararının üzerinden beş yıl geçti: Çin’e karşı dünyaya harekete geçme çağrısı",
+   "at": "2026-12-09T19:11:18.126167+00:00",
+   "yazim": "claude",
+   "metin": "Çin'in Uygurlara yönelik uygulamalarını soykırım sayan bağımsız mahkemenin kararının beşinci yılında Uygur Hareketi, hükümetleri Çin'e karşı somut adım atmaya çağırdı.\n\n— Londra'daki bağımsız Uygur Mahkemesi, 9 Aralık 2021'de Çin'in uygulamalarının soykırım tanımına uyduğuna hükmetmişti.\n— Uygur Hareketi, zorla çalıştırma, dini ibadet kısıtlamaları ve yurt dışındaki Uygurlara yönelik baskıların sürdüğünü söyledi.\n— Radio Free Asia'nın haberine göre 23 yaşındaki bir Uygur kadın, 15 yaşında tutuklandığı ve 12 yıllık ceza aldığı cezaevinde hayatını kaybetti.\n— Anti-Slavery International'ın Kasım 2026'da yayımladığı rapor, zorla çalıştırmanın insanlığa karşı suç olan köleleştirme oluşturduğu sonucuna vardı.",
+   "sources": [
+    "Karar: https://www.karar.com/dunya-haberleri/uygur-soykirimi-kararinin-uzerinden-bes-yil-gecti-cine-karsi-dunyaya-2089181"
+   ]
   }
  ],
  "fails": {
@@ -15683,8 +15687,6 @@
   "3d3f24b2bf": 1
  },
  "fail_log": [
-  "2026-12-09T06:40 Altın fiyatlarında kritik gün: Piyasaların gözü Fed'in faiz  -> ValueError: yanıt okunamadı",
-  "2026-12-09T06:53 Altın fiyatlarında kritik gün: Piyasaların gözü Fed'in faiz  -> ValueError: yanıt okunamadı",
   "2026-12-09T06:53 Altın fiyatlarında kritik gün: Piyasaların gözü Fed'in faiz  -> ValueError: yanıt okunamadı",
   "2026-12-09T06:53 Altın fiyatlarında kritik gün: Piyasaların gözü Fed'in faiz  -> ValueError: yanıt okunamadı",
   "2026-12-09T06:53 Nestlé’ye siber saldırı iddiası: 80 milyon dolarlık fidye ta -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -15722,7 +15724,9 @@
   "2026-12-09T15:48 Çin'de eski kamu görevlisi yolsuzluk yaptığı gerekçesiyle id -> ValueError: yanıt okunamadı",
   "2026-12-09T16:00 Çin'de eski kamu görevlisi yolsuzluk yaptığı gerekçesiyle id -> ValueError: yanıt okunamadı",
   "2026-12-09T16:00 Çin'de eski kamu görevlisi yolsuzluk yaptığı gerekçesiyle id -> ValueError: yanıt okunamadı",
-  "2026-12-09T16:38 GTA 6 bir ülkede yasaklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-09T16:38 GTA 6 bir ülkede yasaklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-09T19:11 Uygur Soykırımı kararının üzerinden beş yıl geçti: Çin’e kar -> ValueError: yanıt okunamadı",
+  "2026-12-09T19:11 Uygur Soykırımı kararının üzerinden beş yıl geçti: Çin’e kar -> ValueError: cümle yarım kalmış: '— Anti-Slavery'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
