@@ -2,43 +2,6 @@
  "seen": [
   {
    "fp": [
-    "can",
-    "davas",
-    "deki",
-    "ertel",
-    "gazet",
-    "getir",
-    "günde",
-    "iddia",
-    "lgs",
-    "uğur"
-   ],
-   "tok": [
-    "aralı",
-    "can",
-    "dair",
-    "davas",
-    "deki",
-    "ertel",
-    "gazet",
-    "getir",
-    "günde",
-    "iddia",
-    "lgs",
-    "müdür",
-    "sonuç",
-    "sınav",
-    "taşım",
-    "taşıy",
-    "temmu",
-    "uğur",
-    "yargı",
-    "şaibe"
-   ],
-   "at": "2026-12-08T10:48:17.561976+00:00"
-  },
-  {
-   "fp": [
     "birbi",
     "fotoğ",
     "girdi",
@@ -13142,20 +13105,96 @@
     "şeyi"
    ],
    "at": "2026-12-09T22:38:14.409029+00:00"
+  },
+  {
+   "fp": [
+    "afd",
+    "alman",
+    "bayra",
+    "bırak",
+    "insan",
+    "jürge",
+    "klopp",
+    "mesaj",
+    "net",
+    "tan",
+    "yanlı"
+   ],
+   "tok": [
+    "adam",
+    "aday",
+    "adını",
+    "afd",
+    "almak",
+    "alman",
+    "anmad",
+    "ardın",
+    "aşırı",
+    "basın",
+    "bayra",
+    "başar",
+    "biri",
+    "biris",
+    "bırak",
+    "daki",
+    "deki",
+    "derdi",
+    "değer",
+    "direk",
+    "diye",
+    "düşün",
+    "eylül",
+    "geri",
+    "gurur",
+    "göste",
+    "günde",
+    "ileri",
+    "insan",
+    "isted",
+    "istem",
+    "istiy",
+    "jürge",
+    "kadro",
+    "kimse",
+    "klopp",
+    "konuş",
+    "mesaj",
+    "milli",
+    "net",
+    "nin",
+    "olmad",
+    "oturd",
+    "parti",
+    "sakso",
+    "salla",
+    "sağcı",
+    "senin",
+    "seçim",
+    "siyah",
+    "siyas",
+    "sözle",
+    "taktı",
+    "takım",
+    "tan",
+    "tekni",
+    "tepki",
+    "topla",
+    "ulusa",
+    "ulusl",
+    "uzman",
+    "veril",
+    "yanlı",
+    "yanıt",
+    "yazıl",
+    "yaşın",
+    "çıktı",
+    "ülked",
+    "şapka"
+   ],
+   "at": "2026-12-09T22:50:51.777338+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "036d41e91d",
-   "post_id": "529346797199852_1493839009522473",
-   "title": "Belediye bütçesinden müftülüğe: 2,3 milyon TL'lik malzeme",
-   "at": "2026-12-08T02:49:39.059842+00:00",
-   "yazim": "claude",
-   "metin": "Batman Belediyesi, Diyanet'e bağlı Çocuk Kuran Kurslarına 2,3 milyon liralık malzeme alacak.\n\nKayyum yönetimindeki belediyenin 12 milyar liralık bütçesinden müftülüğe bağlı kurslara ürün alacağı öğrenildi.\n\n— Listede sallanan at, süpürge, fırın ve buzdolabı yer alıyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/belediye-butcesinden-muftuluge-2-3-milyon-tl-lik-malzeme-750694"
-   ]
-  },
   {
    "id": "a0eba06d9c",
    "post_id": "529346797199852_1493848056188235",
@@ -15734,6 +15773,17 @@
    "metin": "ABD Başkanı Donald Trump, Fed'in faiz artırımı için:\n\n“Fed, Amerikan tarihinin potansiyel olarak en büyük ekonomisini öldürmek için elinden gelen her şeyi yapıyor. Faizleri artırmak yerine düşürmeliler.”\n\n— ABD Merkez Bankası (Fed), 8-9 Aralık toplantısında politika faizini 25 baz puan artırarak yüzde 4-4,25 aralığına çıkardı.\n— Karar oy birliğiyle alındı. Fed, enflasyonu yüzde 2 hedefine döndürmek için faizi artırdığını açıkladı.\n— Trump, faizler düşerse borç ödemelerine daha fazla kaynak ayrılabileceğini söyledi.",
    "sources": [
     "Karar: https://www.karar.com/dunya-haberleri/trump-ekonomiyi-oldurmeye-calisiyorlar-2089207"
+   ]
+  },
+  {
+   "id": "53bbc26261",
+   "post_id": "529346797199852_1495944209311953",
+   "title": "Jürgen Klopp'tan AfD'ye net mesaj: Alman bayrağını yanlış insanlara bırakmayacağım",
+   "at": "2026-12-09T22:50:51.777338+00:00",
+   "yazim": "claude",
+   "metin": "Jürgen Klopp, ülkedeki seçimlerin ardından Alman bayrağı hakkında:\n\n“Birisi bayrağı salladığında kimsenin ‘Senin derdin ne?’ diye düşünmemesini istiyorum. Ulusal gururu yanlış insanlara bırakmak istemiyorum.”\n\n— Almanya Milli Takım Teknik Direktörü Klopp, 17 Eylül'deki basın toplantısına “83 milyondan biri” yazılı siyah bir şapkayla çıktı.\n— Uluslararası basın bu sözleri, aşırı sağcı AfD'nin Saksonya'daki seçim başarısına verilmiş bir yanıt olarak değerlendirdi. Klopp partinin adını anmadı.\n— Klopp, siyasette uzman olmadığını ve ileride basın toplantılarında siyaset konuşmak istemediğini de söyledi.",
+   "sources": [
+    "Karar: https://www.karar.com/dunya-haberleri/jurgen-klopp-afd-icin-ne-dedi-83-milyondan-biri-sapkasi-ne-anlama-2089208"
    ]
   }
  ],
