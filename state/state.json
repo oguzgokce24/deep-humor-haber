@@ -2,54 +2,6 @@
  "seen": [
   {
    "fp": [
-    "aek",
-    "galat",
-    "kadro",
-    "kamp",
-    "maçı"
-   ],
-   "tok": [
-    "aek",
-    "akşam",
-    "almad",
-    "depla",
-    "duyur",
-    "eksik",
-    "galat",
-    "hafta",
-    "kadro",
-    "kamp",
-    "kişil",
-    "konuk",
-    "kırmı",
-    "leao",
-    "ligi",
-    "maç",
-    "maçı",
-    "maçın",
-    "nde",
-    "nin",
-    "olaca",
-    "osimh",
-    "puan",
-    "rafae",
-    "sahay",
-    "sakat",
-    "sarı",
-    "sonun",
-    "süren",
-    "topla",
-    "tsi",
-    "victo",
-    "yarın",
-    "yer",
-    "çıkac",
-    "şampi"
-   ],
-   "at": "2026-12-07T15:51:32.460584+00:00"
-  },
-  {
-   "fp": [
     "3",
     "4",
     "büyük",
@@ -12686,23 +12638,62 @@
     "ısrar"
    ],
    "at": "2026-12-09T03:46:43.434044+00:00"
+  },
+  {
+   "fp": [
+    "anaya",
+    "başka",
+    "bugün",
+    "mahke",
+    "nde",
+    "seçim",
+    "yapıl"
+   ],
+   "tok": [
+    "aday",
+    "adayl",
+    "alan",
+    "anaya",
+    "aralı",
+    "aym",
+    "belir",
+    "bugün",
+    "devam",
+    "dolac",
+    "doluy",
+    "edece",
+    "görev",
+    "günü",
+    "kadir",
+    "kulla",
+    "nde",
+    "neden",
+    "nin",
+    "nın",
+    "olamı",
+    "olmas",
+    "oylam",
+    "oyunu",
+    "sayıy",
+    "sekiz",
+    "seçil",
+    "seçim",
+    "sonra",
+    "süres",
+    "turla",
+    "ulaşı",
+    "yapıl",
+    "yenid",
+    "yürüt",
+    "yüzde",
+    "çarşa",
+    "özkay",
+    "üyeni"
+   ],
+   "at": "2026-12-09T03:59:24.433488+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7ab5a08c55",
-   "post_id": "529346797199852_1492940372945670",
-   "title": "İçişleri Bakanlığı: Siber suç operasyonlarında 5 günde 221 şüpheli yakalandı",
-   "at": "2026-12-07T08:24:12.710183+00:00",
-   "yazim": "claude",
-   "metin": "İçişleri Bakanlığı, son 5 günde 17 ilde yapılan siber suç operasyonlarında 221 şüpheliyi yakaladı.\n\n— 94 şüpheli tutuklandı, 70 kişi hakkında adli kontrol kararı uygulandı.\n\n— Operasyonlar çocuk müstehcenliği, yasa dışı bahis, nitelikli dolandırıcılık ve bilişim sistemine girme suçlarına yönelik.\n\n— Şüphelilerin vatandaşların mobil bankacılık hesaplarına izinsiz girdiği, sahte yatırım ve ürün vaatleriyle dolandırdığı belirlendi.\n\n— Ayrıca 4 bin 163 hesap ve kişi ile 1781 internet adresi hakkında işlem yapıldı. Bunların bir kısmının erişimi engellendi, bir kısmındaki içerikler kaldırıldı.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/gundem/17-il-merkezli-siber-suc-operasyonlarinda-221-supheli-yakalandi-965685.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/siber-suclarla-mucadele-5-gunde-221-supheli-yakalandi-43404478",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/icisleri-duyurdu-siber-suc-operasyonlarinda-son-durum-5-gunde-221-supheli-yakalandi-2562697",
-    "Karar: https://www.karar.com/guncel-haberler/icisleri-bakanligi-siber-suc-operasyonlarinda-5-gunde-221-supheli-2088556"
-   ]
-  },
   {
    "id": "39f030c32f",
    "post_id": "529346797199852_1492950149611359",
@@ -15269,6 +15260,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/akp-li-yazici-nin-alacati-israrina-tepkilere-karsin-bakanlik-onayi-2563278"
    ]
+  },
+  {
+   "id": "ca6e89d105",
+   "post_id": "529346797199852_1495057502733957",
+   "title": "Anayasa Mahkemesi'nde başkanlık seçimi bugün yapılacak",
+   "at": "2026-12-09T03:59:24.433488+00:00",
+   "yazim": "claude",
+   "metin": "Anayasa Mahkemesi'nin yeni başkanı 9 Aralık'ta seçilecek.\n\n— Başkan Kadir Özkaya'nın görev süresi 22 Aralık'ta doluyor, seçim bu yüzden yapılıyor.\n— Özkaya yeniden aday olamıyor ama seçimi yürütecek ve oy kullanabilecek.\n— Adaylardan 15 üyenin en az sekizinin oyunu alan başkan seçiliyor. İlk oylamada bu sayıya ulaşılamazsa seçim sonraki turlarda devam edecek.",
+   "sources": [
+    "BBC Türkçe: https://www.bbc.com/turkce/articles/crd93kgqgjpvo?at_medium=RSS&at_campaign=rss"
+   ]
   }
  ],
  "fails": {
@@ -15447,12 +15449,10 @@
   "8e5a7148e7": 3,
   "3343be8a7c": 1,
   "1defb4a980": 1,
-  "5b008f2e02": 2
+  "5b008f2e02": 2,
+  "733b9ff583": 1
  },
  "fail_log": [
-  "2026-12-09T00:39 Beş yıldır Ukrayna'dan bildiriyorum: Yaşadığım en korkunç an -> ValueError: yanıt okunamadı",
-  "2026-12-09T00:39 Beş yıldır Ukrayna'dan bildiriyorum: Yaşadığım en korkunç an -> ValueError: yanıt okunamadı",
-  "2026-12-09T00:43 Şirketlerin içini kemiren dev tehlike: Her iki suistimal vak -> ValueError: yanıt okunamadı",
   "2026-12-09T00:43 Şirketlerin içini kemiren dev tehlike: Her iki suistimal vak -> ValueError: yanıt okunamadı",
   "2026-12-09T00:43 Şirketlerin içini kemiren dev tehlike: Her iki suistimal vak -> ValueError: yanıt okunamadı",
   "2026-12-09T00:43 Sanatseverleri ikiye bölen sıra dışı uygulama: Ziyaretçiler  -> ValueError: yanıt okunamadı",
@@ -15489,7 +15489,10 @@
   "2026-12-09T03:46 Yangına müdahale eden itfaiye erinin üzerine direk devrildi -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-09T03:46 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
   "2026-12-09T03:46 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
-  "2026-12-09T03:46 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı"
+  "2026-12-09T03:46 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
+  "2026-12-09T03:59 BASE 10. yılında 127 yeni mezun sanatçının eserini bir araya -> ValueError: yanıt okunamadı",
+  "2026-12-09T03:59 BASE 10. yılında 127 yeni mezun sanatçının eserini bir araya -> ValueError: yanıt okunamadı",
+  "2026-12-09T03:59 BASE 10. yılında 127 yeni mezun sanatçının eserini bir araya -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
