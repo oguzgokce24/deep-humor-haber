@@ -2,54 +2,6 @@
  "seen": [
   {
    "fp": [
-    "4",
-    "5",
-    "adli",
-    "geliş",
-    "istem",
-    "kontr",
-    "sarıg",
-    "soruş",
-    "taleb",
-    "tutuk"
-   ],
-   "tok": [
-    "adli",
-    "adliy",
-    "aklam",
-    "alınd",
-    "ardın",
-    "belir",
-    "değer",
-    "dışın",
-    "emniy",
-    "firar",
-    "geliş",
-    "ifade",
-    "ilişk",
-    "istem",
-    "isten",
-    "işlem",
-    "kapsa",
-    "kayna",
-    "kontr",
-    "malva",
-    "sarıg",
-    "savcı",
-    "sevk",
-    "suçta",
-    "suçun",
-    "taleb",
-    "talep",
-    "yurt",
-    "yürüt",
-    "çıktı",
-    "öğren"
-   ],
-   "at": "2026-12-07T19:52:57.673296+00:00"
-  },
-  {
-   "fp": [
     "artık",
     "den",
     "erdoğ",
@@ -12863,20 +12815,76 @@
     "ürünl"
    ],
    "at": "2026-12-09T07:44:10.528861+00:00"
+  },
+  {
+   "fp": [
+    "225",
+    "514",
+    "açıld",
+    "inin",
+    "kar",
+    "van",
+    "yerin",
+    "yerle",
+    "yolu"
+   ],
+   "tok": [
+    "aralı",
+    "açıld",
+    "açılm",
+    "beled",
+    "büyük",
+    "daki",
+    "devam",
+    "durdu",
+    "edild",
+    "ediyo",
+    "ekipl",
+    "etkil",
+    "gevaş",
+    "gündü",
+    "gürpı",
+    "ilçel",
+    "inin",
+    "iptal",
+    "kalan",
+    "kalın",
+    "kapal",
+    "kapan",
+    "kar",
+    "kent",
+    "kentt",
+    "kesim",
+    "kırsa",
+    "mahal",
+    "metre",
+    "mezra",
+    "neden",
+    "okull",
+    "otobü",
+    "santi",
+    "sefer",
+    "sürdü",
+    "tatil",
+    "ulaşı",
+    "van",
+    "yapıl",
+    "yarım",
+    "yağıy",
+    "yağış",
+    "yenid",
+    "yerin",
+    "yerle",
+    "yolla",
+    "yolu",
+    "yükse",
+    "çalış",
+    "çıktı"
+   ],
+   "at": "2026-12-09T07:57:01.416527+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2c43f80cba",
-   "post_id": "529346797199852_1493118646261176",
-   "title": "İzmir'de 2 belediye başkanının yargılandığı \"rüşvet\" davası yarın başlıyor",
-   "at": "2026-12-07T12:01:15.401652+00:00",
-   "yazim": "claude",
-   "metin": "İzmir'de Güzelbahçe ve Balçova belediye başkanlarının da yargılandığı rüşvet davası yarın başlıyor.\n\n— Güzelbahçe Belediye Başkanı Mustafa Günay, Balçova Belediye Başkanı Onur Yiğit, meclis üyesi Doğuş Bayır ve Malatya Milletvekili Veli Ağbaba'nın danışmanı Özlem Akyılmaz yargılanacak.\n\n— Savcılık, 2024 yerel seçimleri öncesinde toplam 1 milyon 300 bin TL'lik para transferinin yasal bağış dışında yapıldığını öne sürdü.\n\n— Günay, Yiğit ve Bayır için 4 yıldan 12 yıla kadar, Akyılmaz için 5 yıldan 21 yıla kadar hapis cezası isteniyor.\n\n— Yiğit, para transferinden haberdar olmadığını belirtti.",
-   "sources": [
-    "ANKA: https://ankahaber.net/haber/izmir-de-2-belediye-baskaninin-yargilandigi-rusvet-davasi-yarin-basliyor-804a7777"
-   ]
-  },
   {
    "id": "91d8f3a377",
    "post_id": "529346797199852_1493129979593376",
@@ -15421,6 +15429,18 @@
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/bursa/bursada-sahte-deterjan-operasyonunda-4-supheli-yakalandi-3504291",
     "Sözcü: https://www.sozcu.com.tr/bursa-da-sahte-deterjan-operasyonu-30-milyon-tl-degerinde-urun-ele-gecirildi-p388044",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/30-milyon-liralik-sahte-deterjan-operasyonu-4-kisi-gozaltina-alindi-2563339"
+   ]
+  },
+  {
+   "id": "50a2b51595",
+   "post_id": "529346797199852_1495227699383604",
+   "title": "Van'da kar hayatı durdurdu: 514 yerleşim yerinden 225'inin yolu açıldı",
+   "at": "2026-12-09T07:57:01.416527+00:00",
+   "yazim": "claude",
+   "metin": "Van'da kar yağışı nedeniyle kapanan 514 yerleşim yerinden 225'inin yolu yeniden açıldı.\n\nKar iki gündür aralıklarla yağıyor. Kent merkezinde kar kalınlığı 25 santimetreye, yüksek kesimlerde yarım metreye kadar çıktı.\n\n— Okullar tatil edildi.\n— Kapalı kalan 136 mahalle ve 153 mezra yolu için ekipler çalışmayı sürdürüyor.\n— Büyükşehir Belediyesi, Van merkezden ilçelere ve kırsal mahallelere yapılacak otobüs seferlerini iptal etti. Gevaş ve Gürpınar'daki seferler devam ediyor.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/van/vanda-kar-nedeniyle-ulasima-kapanan-514-yerlesim-yerinden-225inin-yolu-acildi-3504289",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/van-da-kar-hayati-durdurdu-514-yerlesim-yerinden-225-inin-yolu-acildi-2563323"
    ]
   }
  ],
