@@ -2,76 +2,6 @@
  "seen": [
   {
    "fp": [
-    "antal",
-    "dilen",
-    "evren",
-    "işare",
-    "kamer",
-    "küçük",
-    "kız",
-    "yardı",
-    "çocuğ"
-   ],
-   "tok": [
-    "antal",
-    "apart",
-    "aralı",
-    "ardın",
-    "bana",
-    "basıp",
-    "başla",
-    "başsa",
-    "birli",
-    "daire",
-    "dilen",
-    "edin",
-    "edinc",
-    "egeme",
-    "ekipl",
-    "eliyl",
-    "etmed",
-    "ettir",
-    "evren",
-    "fark",
-    "giren",
-    "görün",
-    "güven",
-    "harek",
-    "ilgil",
-    "ilçes",
-    "isted",
-    "işare",
-    "kadın",
-    "kamer",
-    "kapıs",
-    "kayde",
-    "küçük",
-    "kız",
-    "kızda",
-    "mahal",
-    "manav",
-    "milli",
-    "nde",
-    "nın",
-    "olay",
-    "olayl",
-    "payla",
-    "sahib",
-    "taleb",
-    "yanın",
-    "yaptı",
-    "yardı",
-    "yaşan",
-    "yetiş",
-    "zile",
-    "çocuk",
-    "çocuğ",
-    "çığlı"
-   ],
-   "at": "2026-12-07T12:13:54.408059+00:00"
-  },
-  {
-   "fp": [
     "6",
     "binad",
     "ekipl",
@@ -12431,20 +12361,81 @@
     "yılın"
    ],
    "at": "2026-12-09T00:13:25.591334+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "başka",
+    "beled",
+    "davas",
+    "duruş",
+    "görül",
+    "izmir",
+    "rüşve",
+    "yargı"
+   ],
+   "tok": [
+    "adayl",
+    "arala",
+    "açıla",
+    "ağır",
+    "balço",
+    "beled",
+    "bin",
+    "birin",
+    "bulun",
+    "ceza",
+    "davad",
+    "davas",
+    "depre",
+    "duruş",
+    "etmiy",
+    "gerçe",
+    "gönde",
+    "görül",
+    "gün",
+    "günay",
+    "güzel",
+    "hapsi",
+    "heyet",
+    "hâkim",
+    "iddia",
+    "ilişk",
+    "ise",
+    "izmir",
+    "kabul",
+    "kaldı",
+    "karşı",
+    "kendi",
+    "kez",
+    "konus",
+    "musta",
+    "nde",
+    "onur",
+    "para",
+    "paral",
+    "paran",
+    "redde",
+    "rüşve",
+    "sanık",
+    "savun",
+    "seçim",
+    "suçla",
+    "söz",
+    "trans",
+    "verdi",
+    "yardı",
+    "yargı",
+    "yerel",
+    "yiğit",
+    "çalış",
+    "çıktı",
+    "önces"
+   ],
+   "at": "2026-12-09T00:26:23.847231+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ffccffab12",
-   "post_id": "529346797199852_1492784302961277",
-   "title": "Çankırı'da feci kaza: 2 ölü, 4 yaralı",
-   "at": "2026-12-07T04:49:36.929426+00:00",
-   "yazim": "claude",
-   "metin": "Çankırı'da Tuz Mağarası yolunda iki otomobil çarpıştı: 2 kişi hayatını kaybetti, 4 kişi yaralandı.\n\nKarşı yönden gelen iki otomobil Çivi köyü mevkisinde çarpıştı.\n\n— Hayatını kaybeden iki genç 19 ve 20 yaşlarındaydı. Yapılan tüm müdahalelere rağmen hastanede öldüler.\n— Araçlarda sıkışan yaralılar itfaiye ekiplerince çıkarılarak sağlık ekiplerine teslim edildi.\n— Diğer dört yaralının hayati tehlikesinin bulunmadığı bildirildi.",
-   "sources": [
-    "Karar: https://www.karar.com/sehir-haberleri/cankirida-feci-kaza-2-olu-4-yarali-2088492"
-   ]
-  },
   {
    "id": "03bac18fd4",
    "post_id": "529346797199852_1492794392960268",
@@ -15023,6 +15014,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/erciyes-daginin-yukseklerinde-yasiyorlardi-sabahin-erken-saatlerinde-2088970"
    ]
+  },
+  {
+   "id": "7cd0e3e5b1",
+   "post_id": "529346797199852_1494887206084320",
+   "title": "İzmir’de iki belediye başkanının yargılandığı \"rüşvet\" davasında ilk duruşma görüldü",
+   "at": "2026-12-09T00:26:23.847231+00:00",
+   "yazim": "claude",
+   "metin": "İzmir'de, 2024 yerel seçimleri öncesi yapılan para transferlerine ilişkin “rüşvet” davasında Güzelbahçe ve Balçova belediye başkanları ilk kez hâkim karşısına çıktı.\n\n— Sanıklar suçlamaları reddetti. Paraların seçim çalışması ve depremzedelere yardım için gönderildiğini savundu.\n\n— Balçova Belediye Başkanı Onur Yiğit, “500 bin TL para verdiğim iddiasını kabul etmiyorum.” dedi.\n\n— Güzelbahçe Belediye Başkanı Mustafa Günay ise paranın kendi adaylığı açıklandıktan 25 gün sonra gönderildiğini savundu.\n\n— Dava, dört sanıklı ve İzmir 10. Ağır Ceza Mahkemesi'nde görülüyor. Mahkeme, sanıklardan birinin ev hapsini kaldırdı.",
+   "sources": [
+    "ANKA: https://ankahaber.net/haber/izmir-de-iki-belediye-baskaninin-yargilandigi-rusvet-davasinda-ilk-durusma-goruldu-3c7988fb"
+   ]
   }
  ],
  "fails": {
@@ -15207,7 +15209,6 @@
   "960c979078": 1
  },
  "fail_log": [
-  "2026-12-08T18:44 Megaspeed bağlantılı CEO'ya Nvidia çipli sunucuları Çin'e ka -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-08T19:23 YENİ Partili Ceylan’dan Bakan Güler'e S-400 tepkisi: \"Niye s -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-08T20:39 Hakan Fidan, Irak'ta: 'Taraflar sorunu barışçıl şekilde çözm -> ValueError: cümle yarım kalmış: 'u ve ziyaretin amacının son günlerde yük'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-08T20:52 Yapay zekayı geliştiren isimden korkutan itiraf: Kontrolden  -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
@@ -15246,7 +15247,8 @@
   "2026-12-08T23:44 Arıkan’dan fon vurgunu çıkışı: Millet vurguncuların listesin -> ValueError: yanıt okunamadı",
   "2026-12-09T00:13 Şirketlerin içini kemiren dev tehlike: Her iki suistimal vak -> ValueError: yanıt okunamadı",
   "2026-12-09T00:13 Şirketlerin içini kemiren dev tehlike: Her iki suistimal vak -> ValueError: yanıt okunamadı",
-  "2026-12-09T00:13 Şirketlerin içini kemiren dev tehlike: Her iki suistimal vak -> ValueError: yanıt okunamadı"
+  "2026-12-09T00:13 Şirketlerin içini kemiren dev tehlike: Her iki suistimal vak -> ValueError: yanıt okunamadı",
+  "2026-12-09T00:26 İzmir’de iki belediye başkanının yargılandığı \"rüşvet\" davas -> ValueError: cümle yarım kalmış: '— M'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
