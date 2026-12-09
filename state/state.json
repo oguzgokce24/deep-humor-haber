@@ -2,55 +2,6 @@
  "seen": [
   {
    "fp": [
-    "ankar",
-    "hasta",
-    "kavga",
-    "silah",
-    "yaral",
-    "önünd"
-   ],
-   "tok": [
-    "alınd",
-    "arala",
-    "arası",
-    "ateş",
-    "açan",
-    "açtı",
-    "ağır",
-    "belir",
-    "birbi",
-    "biri",
-    "birli",
-    "bulun",
-    "durum",
-    "grup",
-    "hasta",
-    "hayma",
-    "husum",
-    "ilgil",
-    "ilçes",
-    "karış",
-    "kavga",
-    "kaçan",
-    "kulla",
-    "nın",
-    "olay",
-    "olaya",
-    "olayl",
-    "pompa",
-    "silah",
-    "sonra",
-    "topla",
-    "tüfek",
-    "var",
-    "çalış",
-    "çıkan",
-    "önünd"
-   ],
-   "at": "2026-12-08T09:31:25.607166+00:00"
-  },
-  {
-   "fp": [
     "kamyo",
     "otomo",
     "yaral",
@@ -13108,21 +13059,61 @@
     "ürünü"
    ],
    "at": "2026-12-09T21:29:26.187461+00:00"
+  },
+  {
+   "fp": [
+    "bölün",
+    "ikiye",
+    "otomo"
+   ],
+   "tok": [
+    "araşt",
+    "bölün",
+    "bük",
+    "direk",
+    "ekipl",
+    "eğiti",
+    "gelen",
+    "gören",
+    "hakim",
+    "hasta",
+    "ikiye",
+    "itfai",
+    "kaldı",
+    "kar",
+    "kara",
+    "karşı",
+    "kasta",
+    "kayga",
+    "kontr",
+    "kurta",
+    "köyü",
+    "mevki",
+    "neden",
+    "otobü",
+    "otomo",
+    "sinop",
+    "sürüc",
+    "sıkış",
+    "tofaş",
+    "yağış",
+    "yaşan",
+    "yolcu",
+    "yolda",
+    "yolu",
+    "yolun",
+    "yönde",
+    "çarpa",
+    "çarpt",
+    "çevir",
+    "çıkan",
+    "üzeri",
+    "şaşkı"
+   ],
+   "at": "2026-12-09T21:42:33.274662+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "f6e7934395",
-   "post_id": "529346797199852_1493793386193702",
-   "title": "NASA'nın yeni nesil teleskobundan uzayın ilk görüntüleri",
-   "at": "2026-12-08T01:45:15.531224+00:00",
-   "yazim": "claude",
-   "metin": "NASA'nın yeni nesil Nancy Grace Roman Uzay Teleskobu, ilk görüntülerini yayımladı.\n\nTeleskop, 30 Ağustos'ta fırlatılmasının ardından beş yıllık görevinin 100. gününde ilk gözlem noktasına ulaştı.\n\n— NASA Başkanı Jared Isaacman, \"Uzaya gönderdiğimiz hiçbir gözlem aracı evrenin bu kadar geniş bir bölümünü görüntüleyememişti\" dedi.\n\n— Teleskobun görüş alanı, Hubble ve James Webb teleskoplarının yaklaşık 100 katı kadar geniş.\n\n— İlk görüntülerden biri, bizden yaklaşık 163 bin ışık yılı uzaktaki Büyük Macellan Bulutu'nu gösteriyor.\n\nBilim insanları, teleskobun Güneş Sistemi'nin dışında 100 binden fazla ötegezegen keşfetmesini bekliyor. Roman ayrıca evrenin neden genişlediğini anlamaya çalışacak.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/nasa-nancy-grace-roman-uzay-teleskobunun-elde-ettigi-ilk-goruntuleri-yayinladi/4151239",
-    "BBC Türkçe: https://www.bbc.com/turkce/articles/c3ly7x50yldvo?at_medium=RSS&at_campaign=rss"
-   ]
-  },
   {
    "id": "dea138ff30",
    "post_id": "529346797199852_1493802082859499",
@@ -15696,6 +15687,18 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/kuyumcular-altin-kasik-uretiyor-mu-altin-mama-kasigi-nereden-alinir-5-2089200"
    ]
+  },
+  {
+   "id": "cb4c2f4306",
+   "post_id": "529346797199852_1495902902649417",
+   "title": "Yolcu otobüsüne çarpan otomobil ikiye bölündü: 1 yaralı",
+   "at": "2026-12-09T21:42:33.274662+00:00",
+   "yazim": "claude",
+   "metin": "Kastamonu-Sinop kara yolunda kontrolden çıkan otomobil, karşı yönden gelen yolcu otobüsüne çarptı ve ikiye bölündü.\n\n— Kaza, kar yağışı nedeniyle kayganlaşan yolda Bük köyü mevkiinde yaşandı. Sürücü direksiyon hakimiyetini kaybetti.\n\n— Araçta sıkışan sürücüyü Kastamonu itfaiye ekipleri kurtardı.\n\n— Yaralı sürücü Kastamonu Eğitim ve Araştırma Hastanesi'ne kaldırıldı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/yolcu-otobusune-carpan-otomobil-ikiye-bolundu-1-yarali-2563596",
+    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/kastamonuda-gorenleri-saskina-ceviren-kaza-otomobil-ikiye-bolundu-4881655"
+   ]
   }
  ],
  "fails": {
@@ -15885,15 +15888,11 @@
   "2ab61b7be2": 1,
   "3d3f24b2bf": 1,
   "b7463ad8b0": 1,
-  "0708632728": 1
+  "0708632728": 1,
+  "75b8131e40": 1,
+  "305cfd3ed7": 1
  },
  "fail_log": [
-  "2026-12-09T19:54 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:54 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
-  "2026-12-09T20:07 Erdoğan “Geri dönüşümüz asla olamaz” demişti: S-400’leri eld -> ValueError: cümle yarım kalmış: 'ziyaretinin ardından geldi. Ziyarette F-'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-09T20:32 HABAŞ’ta hayatını kaybeden 19 işçi, patlamanın birinci ayınd -> ValueError: yanıt okunamadı",
-  "2026-12-09T20:32 HABAŞ’ta hayatını kaybeden 19 işçi, patlamanın birinci ayınd -> ValueError: yanıt okunamadı",
-  "2026-12-09T20:58 'Psikolojim bozuldu' dedi, otobüs şoförü aracı bırakıp indi -> ValueError: yanıt okunamadı",
   "2026-12-09T20:58 'Psikolojim bozuldu' dedi, otobüs şoförü aracı bırakıp indi -> ValueError: yanıt okunamadı",
   "2026-12-09T20:58 'Psikolojim bozuldu' dedi, otobüs şoförü aracı bırakıp indi -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-12-09T21:11 'Psikolojim bozuldu' dedi, otobüs şoförü aracı bırakıp indi -> ValueError: yanıt okunamadı",
@@ -15927,7 +15926,13 @@
   "2026-12-09T21:29 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı",
   "2026-12-09T21:29 Tuvalet kağıdı ihtiyacı bitiyor: Kişisel hijyen alışkanlıkla -> ValueError: yanıt okunamadı",
   "2026-12-09T21:29 Siparişlerin ardı arkası kesilmiyor: 35 bin TL'lik altın mam -> ValueError: yanıt okunamadı",
-  "2026-12-09T21:29 Siparişlerin ardı arkası kesilmiyor: 35 bin TL'lik altın mam -> ValueError: yanıt okunamadı"
+  "2026-12-09T21:29 Siparişlerin ardı arkası kesilmiyor: 35 bin TL'lik altın mam -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:42 Dünyayı karış karış gezdi en güzelini seçti: 197 ülkeyi geze -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:42 Dünyayı karış karış gezdi en güzelini seçti: 197 ülkeyi geze -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:42 Dünyayı karış karış gezdi en güzelini seçti: 197 ülkeyi geze -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:42 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:42 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
+  "2026-12-09T21:42 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
