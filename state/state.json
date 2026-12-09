@@ -15459,20 +15459,11 @@
   "5b008f2e02": 2,
   "733b9ff583": 2,
   "c6da5cb9e3": 1,
-  "7606b5316a": 1,
-  "185d7acf4e": 1,
-  "5c1f6d5cad": 1
+  "7606b5316a": 2,
+  "185d7acf4e": 2,
+  "5c1f6d5cad": 2
  },
  "fail_log": [
-  "2026-12-09T01:25 Yargı kararıyla geldiler, yargıyı eleştirdiler: Butlan yargı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-09T01:25 Yargı kararıyla geldiler, yargıyı eleştirdiler: Butlan yargı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-09T03:20 Yangına müdahale eden itfaiye erinin üzerine direk devrildi -> ValueError: yanıt okunamadı",
-  "2026-12-09T03:20 Yangına müdahale eden itfaiye erinin üzerine direk devrildi -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-09T03:20 Yangına müdahale eden itfaiye erinin üzerine direk devrildi -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-09T03:20 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
-  "2026-12-09T03:20 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
-  "2026-12-09T03:20 Nasırlarınız 24 saatte yok olacak! Yumuşacık oluyor, düzenli -> ValueError: yanıt okunamadı",
-  "2026-12-09T03:20 Suriye'de yönetim değişikliğinin ikinci yılı meydanlarda kut -> ValueError: yanıt okunamadı",
   "2026-12-09T03:20 Suriye'de yönetim değişikliğinin ikinci yılı meydanlarda kut -> ValueError: yanıt okunamadı",
   "2026-12-09T03:33 Yangına müdahale eden itfaiye erinin üzerine direk devrildi -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-09T03:33 Yangına müdahale eden itfaiye erinin üzerine direk devrildi -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
@@ -15503,7 +15494,16 @@
   "2026-12-09T05:03 Nuray Babacan: Irak'ta yaşanan gelişmeler, süreci enfekte et -> ValueError: yanıt okunamadı",
   "2026-12-09T05:03 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
   "2026-12-09T05:03 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
-  "2026-12-09T05:03 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı"
+  "2026-12-09T05:03 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Zülal Kalkandelen: Eşitleyin milletvekili maaşını asgari ücr -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Zülal Kalkandelen: Eşitleyin milletvekili maaşını asgari ücr -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Zülal Kalkandelen: Eşitleyin milletvekili maaşını asgari ücr -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Nuray Babacan: Irak'ta yaşanan gelişmeler, süreci enfekte et -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Nuray Babacan: Irak'ta yaşanan gelişmeler, süreci enfekte et -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Nuray Babacan: Irak'ta yaşanan gelişmeler, süreci enfekte et -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı",
+  "2026-12-09T05:06 Abdulkadir Selvi: Seçimin ucu gözüktü, ittifak arayışları ba -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
