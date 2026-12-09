@@ -12957,20 +12957,115 @@
     "şampi"
    ],
    "at": "2026-12-09T19:50:25.455135+00:00"
+  },
+  {
+   "fp": [
+    "beyru",
+    "denge",
+    "islam",
+    "kriz",
+    "kırıl",
+    "lübna",
+    "sokak",
+    "yazdı",
+    "özkan"
+   ],
+   "tok": [
+    "beyru",
+    "denge",
+    "hizbu",
+    "incel",
+    "islam",
+    "kriz",
+    "kırıl",
+    "lübna",
+    "medya",
+    "prote",
+    "silah",
+    "siyas",
+    "sokak",
+    "taki",
+    "tartı",
+    "yazdı",
+    "özkan"
+   ],
+   "at": "2026-12-09T19:53:53.650786+00:00"
+  },
+  {
+   "fp": [
+    "10",
+    "4",
+    "612",
+    "fabri",
+    "isten",
+    "lira",
+    "milyo",
+    "ordu",
+    "sadec",
+    "satış",
+    "tesis",
+    "çıkar"
+   ],
+   "tok": [
+    "altın",
+    "alıp",
+    "açılm",
+    "başla",
+    "bugün",
+    "bölge",
+    "deki",
+    "durdu",
+    "emlak",
+    "enteg",
+    "euro",
+    "faali",
+    "fabri",
+    "fatsa",
+    "fiyat",
+    "fındı",
+    "göre",
+    "günde",
+    "gıda",
+    "ilanı",
+    "ilçel",
+    "isten",
+    "karap",
+    "kent",
+    "kolla",
+    "kurma",
+    "kırma",
+    "liray",
+    "makin",
+    "maliy",
+    "ndeki",
+    "nun",
+    "ordu",
+    "organ",
+    "oturd",
+    "sadec",
+    "sanay",
+    "satıl",
+    "satış",
+    "tesis",
+    "ulaşı",
+    "ulube",
+    "yakla",
+    "yayım",
+    "yenid",
+    "yönel",
+    "yılın",
+    "çeşit",
+    "çikol",
+    "çıkar",
+    "ünye",
+    "üreti",
+    "şimdi",
+    "şirke"
+   ],
+   "at": "2026-12-09T19:54:06.797632+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b5568170b5",
-   "post_id": "529346797199852_1493723312867376",
-   "title": "Instagram'da artık hikayeler yayınlandıktan sonra izlenme kaybetmeden düzenlenebilecek",
-   "at": "2026-12-08T00:03:37.616104+00:00",
-   "yazim": "claude",
-   "metin": "Instagram, hikayeler yayınlandıktan sonra ilk 15 dakika içinde düzenlenmesine izin veren yeni özelliği kullanıma sunmaya başladı.\n\nBundan önce hikayelerde düzenleme yapılamıyordu. Hatalı bir hikayeyi düzeltmek için silip baştan yüklemek gerekiyordu.\n\n— Yeni sistemde izlenme, beğeni ve yanıt sayıları düzenleme sırasında korunuyor.\n\n— Yazım hataları, metin, müzik ve çıkartmalar bu 15 dakikalık sürede değiştirilebiliyor.\n\n— Düzenlenen hikayelerde izleyicilerin görebileceği bir \"Düzenlendi\" etiketi çıkacak.",
-   "sources": [
-    "Karar: https://www.karar.com/teknoloji-haberleri/instagram-hikaye-nasil-duzenlenir-duzenleme-sure-siniri-kac-dakika-2088717"
-   ]
-  },
   {
    "id": "3f357bc506",
    "post_id": "529346797199852_1493731699533204",
@@ -15535,6 +15630,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/sari-lacivertliler-ilk-pesinde-fenerbahce-ve-laskin-11leri-belli-oldu/?utm_source=rss&utm_medium=rss&utm_campaign=sari-lacivertliler-ilk-pesinde-fenerbahce-ve-laskin-11leri-belli-oldu"
    ]
+  },
+  {
+   "id": "673115079a",
+   "post_id": "529346797199852_1495830052656702",
+   "title": "Ordu’da 10 fabrika satışa çıkarıldı: Sadece dört tesis için 612 milyon lira isteniyor",
+   "at": "2026-12-09T19:54:06.797632+00:00",
+   "yazim": "claude",
+   "metin": "Ordu'da Ünye, Fatsa, Altınordu ve Ulubey'de 10 sanayi tesisi satışa çıkarıldı; sadece dört tesis için 612 milyon lira isteniyor.\n\n— Ulubey'deki fabrika 1983'te fındık kırma tesisi olarak açılmıştı ve şimdi 190 milyon liraya satılıyor. Fiyatı daha önce 210 milyon liraydı.\n\n— Altınordu Karapınar Organize Sanayi Bölgesi'ndeki bir fabrika 180 milyon liraya çıkarıldı. Fabrikanın üretimi durdurulmuştu.\n\n— İlanı yayımlayan emlak şirketine göre Ulubey'deki çikolata makinelerini bugün yeniden alıp kurmanın maliyeti yaklaşık 4,5 milyon euro.",
+   "sources": [
+    "Karar: https://www.karar.com/sehir-haberleri/orduda-10-fabrika-satisa-cikarildi-sadece-dort-tesis-icin-612-milyon-2089178"
+   ]
   }
  ],
  "fails": {
@@ -15722,13 +15828,9 @@
   "74d46324c8": 1,
   "a1f15e4359": 2,
   "2ab61b7be2": 1,
-  "3d3f24b2bf": 1,
-  "fa4eca0c7b": 2
+  "3d3f24b2bf": 1
  },
  "fail_log": [
-  "2026-12-09T09:01 Yeni Parti Türkiye’nin insan hakları bilançosunu açıkladı: 2 -> ValueError: cümle yarım kalmış: 'cin bölgede çatışmayı azalttığını ve bun'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-09T09:01 Yeni Parti Türkiye’nin insan hakları bilançosunu açıkladı: 2 -> ValueError: cümle yarım kalmış: 'çıklanamayacağını savundu: “Bir polisin”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-09T09:26 Serdal Adalı'dan Dusan Vlahovic açıklaması: 'Bir yere gitme  -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-09T09:52 Evinin ve dükkanının önüne koyanlar yandı: 6 yıla kadar hapi -> ValueError: yanıt okunamadı",
   "2026-12-09T09:52 Evinin ve dükkanının önüne koyanlar yandı: 6 yıla kadar hapi -> ValueError: yanıt okunamadı",
   "2026-12-09T09:52 Evinin ve dükkanının önüne koyanlar yandı: 6 yıla kadar hapi -> ValueError: yanıt okunamadı",
@@ -15765,7 +15867,10 @@
   "2026-12-09T19:50 Yarım asırdır ekilmeyen 35-40 dönümü canlandırdılar: Artvinl -> ValueError: yanıt okunamadı",
   "2026-12-09T19:50 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
   "2026-12-09T19:50 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
-  "2026-12-09T19:50 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı"
+  "2026-12-09T19:50 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
+  "2026-12-09T19:54 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
+  "2026-12-09T19:54 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı",
+  "2026-12-09T19:54 İslam Özkan yazdı: Beyrut sokaklarındaki kriz ve Lübnan’ın k -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
