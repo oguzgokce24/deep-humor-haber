@@ -40,7 +40,11 @@ jobs:
         run: |
           git config user.name "deep-humor-bot"
           git config user.email "bot@users.noreply.github.com"
-          PRIVATE=$(gh api "repos/${{ github.repository }}" --jq .private 2>/dev/null || echo true)
+          # Depo görünürlüğü: GitHub API'si anlık hata verirse 3 kez dene; yine okunamazsa açık depo varsay
+          # (bir kez yanlış "gizli" okunması zinciri koparıp botu saatlerce durduruyordu)
+          PRIVATE=""
+          for i in 1 2 3; do PRIVATE=$(gh api "repos/${{ github.repository }}" --jq .private 2>/dev/null) && break; sleep 5; done
+          [ -z "$PRIVATE" ] && PRIVATE=false
           if [ "$PRIVATE" = "false" ]; then LIMIT=$((50*60)); echo "Açık depo: kesintisiz mod"; else LIMIT=0; echo "Gizli depo: tek tarama"; fi
           END=$((SECONDS+LIMIT))
           while :; do
