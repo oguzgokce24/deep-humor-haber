@@ -2,66 +2,6 @@
  "seen": [
   {
    "fp": [
-    "16",
-    "2",
-    "alınd",
-    "baskı",
-    "dolan",
-    "gözal",
-    "istan",
-    "kişi",
-    "merke",
-    "opera",
-    "çağrı"
-   ],
-   "tok": [
-    "adres",
-    "alınd",
-    "arayı",
-    "avuka",
-    "banka",
-    "baskı",
-    "başsa",
-    "belir",
-    "bilgi",
-    "daire",
-    "dolan",
-    "dosya",
-    "düzen",
-    "eller",
-    "farkl",
-    "göre",
-    "görev",
-    "hiyer",
-    "icra",
-    "isiml",
-    "içind",
-    "kendi",
-    "kişil",
-    "kod",
-    "kulla",
-    "mücad",
-    "müdür",
-    "nün",
-    "nın",
-    "sayıd",
-    "siber",
-    "suçla",
-    "tanıt",
-    "vatan",
-    "veril",
-    "yurtt",
-    "yönel",
-    "yürüt",
-    "çalış",
-    "çağrı",
-    "üzeri",
-    "şube"
-   ],
-   "at": "2026-12-08T13:22:13.226817+00:00"
-  },
-  {
-   "fp": [
     "artan",
     "ilan",
     "kanad",
@@ -13267,20 +13207,84 @@
     "şubat"
    ],
    "at": "2026-12-10T01:12:22.013527+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "ayrı",
+    "bölün",
+    "denge",
+    "değiş",
+    "içind",
+    "kampa",
+    "sadec",
+    "yapay",
+    "yıl",
+    "zeka",
+    "şirke"
+   ],
+   "tok": [
+    "anali",
+    "arada",
+    "artış",
+    "ayrı",
+    "açıld",
+    "biliş",
+    "bulun",
+    "bölün",
+    "büyük",
+    "büyüs",
+    "deki",
+    "denge",
+    "değiş",
+    "faali",
+    "fark",
+    "fazla",
+    "firma",
+    "giriş",
+    "göre",
+    "hızlı",
+    "iken",
+    "içeri",
+    "içind",
+    "işlet",
+    "kampa",
+    "katta",
+    "katın",
+    "kayde",
+    "kulla",
+    "küçük",
+    "medya",
+    "oran",
+    "oranı",
+    "puana",
+    "puand",
+    "resea",
+    "sadec",
+    "sektö",
+    "seviy",
+    "süreç",
+    "telek",
+    "ulaşt",
+    "yakla",
+    "yapay",
+    "yayın",
+    "yükse",
+    "yüzde",
+    "yıl",
+    "yılda",
+    "zeka",
+    "çalış",
+    "çıktı",
+    "ölçek",
+    "öne",
+    "üzeri",
+    "şirke"
+   ],
+   "at": "2026-12-10T01:24:56.847818+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a2cb0919ea",
-   "post_id": "529346797199852_1493975479508826",
-   "title": "Settar Tanrıöğen’den yıllar sonra şaşırtan itiraf: \"Parasızlıktan minibüste köfte ekmek sattım!\"",
-   "at": "2026-12-08T05:53:25.202888+00:00",
-   "yazim": "claude",
-   "metin": "Settar Tanrıöğen, oyunculuk yıllarındaki parasızlığı anlatırken:\n\n“Ondan geçinmek mümkün değil. Dedim, buraya bir köfte tezgâhı kurayım.”\n\n— Usta oyuncu, dizilerde bölüm oyunculuğu yaptığı dönemde iş bulamayınca minibüste köfte satmaya başlamış.\n— Bunun için abisinden borç almış ve satabileceği kapasitede bir minibüs bulmuş.\n— 2024'te beyin kanaması geçiren Tanrıöğen, şimdi Tuzlu Kahve dizisinde Osman karakterini canlandırıyor.",
-   "sources": [
-    "Karar: https://www.karar.com/hayat-haberleri/settar-tanriogenden-yillar-sonra-sasirtan-itiraf-parasizliktan-2088740"
-   ]
-  },
   {
    "id": "ad2f5b04f3",
    "post_id": "529346797199852_1493984752841232",
@@ -15851,6 +15855,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sendika-baskaninin-sanik-oldugu-dava-surerken-ziyaret-tepki-cekti-kamuda-tarafsizlik-sorgusu-2563580"
    ]
+  },
+  {
+   "id": "7c59ad00c2",
+   "post_id": "529346797199852_1496038305969210",
+   "title": "Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketleri iki ayrı kampa bölündü",
+   "at": "2026-12-10T01:24:56.847818+00:00",
+   "yazim": "claude",
+   "metin": "Türkiye'de 10 ve daha fazla çalışanı olan şirketlerde yapay zeka kullanımı 2024'te yüzde 4,4 iken 2026'da yüzde 14'e yükseldi.\n\nBu artışta küçük şirketler öne çıktı, ama büyük şirketlerle aradaki fark açıldı.\n\n— 10-49 çalışanlı küçük şirketlerde kullanım iki yılda yaklaşık dört katına çıktı ve 2026'da yüzde 12,8 oldu.\n— 250 ve üzeri çalışanı olan büyük şirketlerde oran yüzde 37,1. Aradaki fark 2024'te 18,8 puandı, 2026'da 24,3 puana çıktı.\n— En yüksek kullanım bilişim ve medya sektörlerinde. Telekomünikasyon ve bilişim faaliyetlerinde oran yüzde 63,7, yayıncılık ve içerik faaliyetlerinde yüzde 57,1.",
+   "sources": [
+    "Karar: https://www.karar.com/ekonomi-haberleri/isletmelerde-yapay-zeka-kullanimi-ne-kadar-artti-yapay-zeka-en-cok-2089214"
+   ]
   }
  ],
  "fails": {
@@ -16045,7 +16060,6 @@
  },
  "fail_log": [
   "2026-12-09T21:42 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
-  "2026-12-09T21:42 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
   "2026-12-09T22:08 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
   "2026-12-09T22:08 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
   "2026-12-09T22:08 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
@@ -16083,7 +16097,8 @@
   "2026-12-10T00:46 Ünlü yorumcudan Emre Belözoğlu'na sert eleştiri: 'Küçük takı -> ValueError: yanıt okunamadı",
   "2026-12-10T00:59 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı",
   "2026-12-10T00:59 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı",
-  "2026-12-10T00:59 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı"
+  "2026-12-10T00:59 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı",
+  "2026-12-10T01:25 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
