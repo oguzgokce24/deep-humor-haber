@@ -2,73 +2,6 @@
  "seen": [
   {
    "fp": [
-    "basit",
-    "blok3",
-    "dava",
-    "suçla",
-    "yaral"
-   ],
-   "tok": [
-    "asliy",
-    "avuka",
-    "aydın",
-    "açıld",
-    "basit",
-    "başsa",
-    "belir",
-    "bilgi",
-    "blok3",
-    "ceza",
-    "darbe",
-    "delil",
-    "devam",
-    "değil",
-    "dizle",
-    "doğru",
-    "düzen",
-    "edece",
-    "etmed",
-    "eylem",
-    "ferha",
-    "geliş",
-    "göste",
-    "günü",
-    "hakan",
-    "iddia",
-    "ifade",
-    "ilişk",
-    "ilçes",
-    "kabul",
-    "kamuo",
-    "karag",
-    "kolla",
-    "kulla",
-    "mahla",
-    "menaj",
-    "olay",
-    "olmad",
-    "payla",
-    "savun",
-    "seyri",
-    "suçla",
-    "suçun",
-    "sırtı",
-    "tamam",
-    "temmu",
-    "ulaşı",
-    "vurdu",
-    "yanlı",
-    "yargı",
-    "yaşan",
-    "yönel",
-    "yürüt",
-    "şarkı",
-    "şişli"
-   ],
-   "at": "2026-12-09T10:04:55.210767+00:00"
-  },
-  {
-   "fp": [
     "15",
     "adayı",
     "akade",
@@ -11395,20 +11328,53 @@
     "öncek"
    ],
    "at": "2026-12-10T21:54:48.500410+00:00"
+  },
+  {
+   "fp": [
+    "davas",
+    "getty",
+    "redde",
+    "telif",
+    "yapay",
+    "zeka",
+    "ımage",
+    "şirke"
+   ],
+   "tok": [
+    "adlı",
+    "açtığ",
+    "bağla",
+    "başvu",
+    "davas",
+    "diffu",
+    "geliş",
+    "getty",
+    "görse",
+    "hakkı",
+    "ilgil",
+    "ilişk",
+    "ingil",
+    "karşı",
+    "komut",
+    "kötü",
+    "model",
+    "redde",
+    "stabi",
+    "stabl",
+    "telif",
+    "temyi",
+    "yapay",
+    "yazıl",
+    "zeka",
+    "ürete",
+    "üreti",
+    "ımage",
+    "şirke"
+   ],
+   "at": "2026-12-10T22:07:50.589528+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "34b871adc9",
-   "post_id": "529346797199852_1494802016092839",
-   "title": "Figen Yüksekdağ hakkında yeni hapis kararı: 'Cumhurbaşkanına hakaret' davasında 4 ay 10 gün ceza…",
-   "at": "2026-12-08T22:22:40.766058+00:00",
-   "yazim": "claude",
-   "metin": "Van 7'nci Asliye Ceza Mahkemesi, HDP eski Eş Genel Başkanı Figen Yüksekdağ'a 4 ay 10 gün hapis cezası verdi.\n\n— Dava, Yüksekdağ'ın 2016'da Van'da yaptığı üç konuşma nedeniyle \"Cumhurbaşkanına hakaret\" suçlamasıyla açılmıştı.\n— Mahkeme, 1 yıl 4 ay olan cezadan Mersin'de 2018'de kesinleşen 11 ay 20 günlük cezayı mahsup etti.\n— DEM Parti, kararı \"hukuksuzlukta ısrarın bir başka göstergesi\" olarak değerlendirdi.\n\n“Siyasi düşüncelerin ve eleştirilerin yargı yoluyla cezalandırılması, ifade özgürlüğünün açıkça ihlalidir.”",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/figen-yuksekdag-hakkinda-yeni-hapis-karari-cumhurbaskanina-hakaret-davasinda-4-ay-10-gun-hapis-cezasi-2563259"
-   ]
-  },
   {
    "id": "8a54fe7176",
    "post_id": "529346797199852_1494812882758419",
@@ -13953,6 +13919,18 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/palamut-hamsiyi-yedi-fiyat-500-tlye-firladi-tezgahlarda-balik-dengesi-2089446"
    ]
+  },
+  {
+   "id": "8ddb1415c1",
+   "post_id": "529346797199852_1496999215873119",
+   "title": "Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif hakkı davası reddedildi",
+   "at": "2026-12-10T22:07:50.589528+00:00",
+   "yazim": "claude",
+   "metin": "Temyiz Mahkemesi, Getty Images'ın Stability AI'a açtığı telif hakkı davasında temyiz başvurusunu reddetti.\n\n— Dava, Stability AI'ın geliştirdiği Stable Diffusion adlı yapay zeka modeliyle ilgili.\n— Bu model, yazılı komutlarla görsel üretiyor.\n— Mahkemenin kararıyla dava karara bağlanmış oldu.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/getty-imagesin-ingilterede-yapay-zeka-sirketine-karsi-telif-davasinda-temyiz-basvurusu-reddedildi/4155119",
+    "BirGün: https://www.birgun.net/haber/getty-images-e-kotu-haber-yapay-zeka-sirketine-actigi-telif-hakki-davasi-reddedildi-751356"
+   ]
   }
  ],
  "fails": {
@@ -14159,8 +14137,6 @@
   "205cb2ee69": 1
  },
  "fail_log": [
-  "2026-12-10T04:56 Esfender Korkmaz: Dolar kurunun 65,64 lira, Euro kurunun 71, -> ValueError: yanıt okunamadı",
-  "2026-12-10T05:00 Nvidia'dan dikkat çeken karar: Jensen Huang'ın maaşı 1 dolar -> ValueError: metin çok uzun",
   "2026-12-10T05:13 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
   "2026-12-10T05:13 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
   "2026-12-10T05:13 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
@@ -14198,7 +14174,9 @@
   "2026-12-10T21:54 Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif -> ValueError: yanıt okunamadı",
   "2026-12-10T21:54 Büyük otel sahiplerinin servet önerip \"Sat\" dediği eserlere  -> ValueError: yanıt okunamadı",
   "2026-12-10T21:54 Büyük otel sahiplerinin servet önerip \"Sat\" dediği eserlere  -> ValueError: yanıt okunamadı",
-  "2026-12-10T21:54 Büyük otel sahiplerinin servet önerip \"Sat\" dediği eserlere  -> ValueError: yanıt okunamadı"
+  "2026-12-10T21:54 Büyük otel sahiplerinin servet önerip \"Sat\" dediği eserlere  -> ValueError: yanıt okunamadı",
+  "2026-12-10T22:07 Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif -> ValueError: yanıt okunamadı",
+  "2026-12-10T22:07 Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
