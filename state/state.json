@@ -2,49 +2,6 @@
  "seen": [
   {
    "fp": [
-    "adres",
-    "nin",
-    "selçu",
-    "tepel"
-   ],
-   "tok": [
-    "adres",
-    "ana",
-    "ara",
-    "aralı",
-    "ayrıl",
-    "ayınd",
-    "ağust",
-    "başla",
-    "bekle",
-    "binas",
-    "dan",
-    "den",
-    "ekran",
-    "filmi",
-    "geçen",
-    "isted",
-    "kamer",
-    "karşı",
-    "krt",
-    "nin",
-    "now",
-    "selçu",
-    "sezon",
-    "sunuc",
-    "söyle",
-    "süre",
-    "tanıt",
-    "tepel",
-    "verme",
-    "yayın",
-    "çekil",
-    "çıkma"
-   ],
-   "at": "2026-12-08T16:45:23.190208+00:00"
-  },
-  {
-   "fp": [
     "abd",
     "bakan",
     "dan",
@@ -16027,18 +15984,12 @@
   "b7463ad8b0": 1,
   "87aff4c04f": 1,
   "c6a3e752a9": 2,
-  "44767b3084": 2
+  "44767b3084": 2,
+  "5a04fe7e18": 1,
+  "64b1824588": 1,
+  "9436bcb169": 1
  },
  "fail_log": [
-  "2026-12-10T03:14 Suni gündemler güven zedeliyor: Çıkış yolu toplumun gerçek d -> ValueError: yanıt okunamadı",
-  "2026-12-10T03:14 Suni gündemler güven zedeliyor: Çıkış yolu toplumun gerçek d -> ValueError: yanıt okunamadı",
-  "2026-12-10T03:27 Suni gündemler güven zedeliyor: Çıkış yolu toplumun gerçek d -> ValueError: yanıt okunamadı",
-  "2026-12-10T03:27 Suni gündemler güven zedeliyor: Çıkış yolu toplumun gerçek d -> ValueError: yanıt okunamadı",
-  "2026-12-10T03:27 Suni gündemler güven zedeliyor: Çıkış yolu toplumun gerçek d -> ValueError: yanıt okunamadı",
-  "2026-12-10T03:53 Baskı ve karartmanın son hedefi Onlar TV oldu -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-10T03:53 Baskı ve karartmanın son hedefi Onlar TV oldu -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-10T03:53 Baskı ve karartmanın son hedefi Onlar TV oldu -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-10T03:53 Trakya'da petrol kuşatması -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-10T03:53 Trakya'da petrol kuşatması -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-10T03:53 Trakya'da petrol kuşatması -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-10T03:53 Eğitim-İş ve Cumhuriyet’ten “Cumhuriyetçi Eğitim Kurultayı” -> ValueError: yanıt okunamadı",
@@ -16069,7 +16020,16 @@
   "2026-12-10T04:43 Bu farklı bulmak her yiğidin harcı değil: 12 saniyede 3 fark -> ValueError: yanıt okunamadı",
   "2026-12-10T04:43 Bu farklı bulmak her yiğidin harcı değil: 12 saniyede 3 fark -> ValueError: yanıt okunamadı",
   "2026-12-10T04:43 Bu farklı bulmak her yiğidin harcı değil: 12 saniyede 3 fark -> ValueError: yanıt okunamadı",
-  "2026-12-10T04:43 Altında Fed gecesi: Hop oturup hop kalktı -> ValueError: yanıt okunamadı"
+  "2026-12-10T04:43 Altında Fed gecesi: Hop oturup hop kalktı -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Ahmet Hakan: Hiçbir kayba benzemeyecektir Manisa -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Ahmet Hakan: Hiçbir kayba benzemeyecektir Manisa -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Ahmet Hakan: Hiçbir kayba benzemeyecektir Manisa -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Esfender Korkmaz: Dolar kurunun 65,64 lira, Euro kurunun 71, -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Esfender Korkmaz: Dolar kurunun 65,64 lira, Euro kurunun 71, -> ValueError: yanıt okunamadı",
+  "2026-12-10T04:56 Esfender Korkmaz: Dolar kurunun 65,64 lira, Euro kurunun 71, -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
