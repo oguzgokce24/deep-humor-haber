@@ -437,3 +437,32 @@ def photo_matches(im, story: str, model: str, log=print) -> bool:
     except Exception as e:
         log(f"  (fotoğraf kontrolü yapılamadı: {str(e)[:60]})")
         return True
+
+
+def already_posted(story: str, recent: list[str], model: str, log=print) -> str | None:
+    """Bu haber son 24 saatte paylaşılan haberlerden biriyle AYNI OLAY mı? Aynıysa o başlığı, değilse None döndürür.
+    Yalnızca önemli yeni gelişme (karar, tutuklama, ölü sayısı artışı, sonuç açıklandı…) yeni haber sayılır.
+    API'ye ulaşılamazsa engellemez."""
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    if not key or not recent:
+        return None
+    listing = "\n".join(f"{k + 1}. {t}" for k, t in enumerate(recent[:60]))
+    prompt = ("Bir haber sayfası aynı olayı iki kez paylaşmak istemiyor.\n\n"
+              f"YENİ HABER: {story[:500]}\n\nSON 24 SAATTE PAYLAŞILANLAR:\n{listing}\n\n"
+              "YENİ HABER listedeki bir haberle AYNI OLAYI mı anlatıyor? Aynı olayın farklı kelimelerle anlatımı, küçük bir "
+              "ayrıntısı, tarafların tepkisi, aynı maçın yorumları ya da aynı açıklamanın başka bir bölümü AYNI sayılır. "
+              "Yalnızca önemli YENİ bir gelişme (mahkeme kararı, tutuklama, ölü/yaralı sayısının değişmesi, seçim/oylama "
+              "sonucunun açıklanması, olayın sona ermesi) FARKLI sayılır.\n"
+              "Aynıysa yalnızca o haberin numarasını yaz (ör. 7). Değilse yalnızca 0 yaz.")
+    try:
+        r = requests.post(API_URL, timeout=40, headers={
+            "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+            json={"model": model, "max_tokens": 5, "messages": [{"role": "user", "content": prompt}]})
+        js = r.json()
+        ans = "".join(b.get("text", "") for b in js.get("content", [])).strip()
+        m = re.match(r"\d+", ans)
+        n = int(m.group(0)) if m else 0
+        return recent[n - 1] if 0 < n <= len(recent[:60]) else None
+    except Exception as e:
+        log(f"  (tekrar kontrolü yapılamadı: {str(e)[:60]})")
+        return None

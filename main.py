@@ -375,6 +375,18 @@ def main():
         tried += 1
         if tried > 3:
             break
+        # Aynı olayın farklı anlatımla ikinci kez paylaşılmasını engelle (yapay zekâ karşılaştırması, son 24 saat)
+        now_ = datetime.now(timezone.utc)
+        recent_titles24 = [p["title"] for p in reversed(st.get("posted", []))
+                           if now_ - datetime.fromisoformat(p["at"]) < timedelta(hours=24)]
+        mine = {t for t in story_tokens(c)}
+        near = [t for t in recent_titles24 if mine & {x for x in vtokens(t) if vstrong(x)}]
+        dup = writer.already_posted(story, near, model, log) if near else None
+        if dup:
+            log(f"  Aynı olay zaten paylaşıldı: {dup[:70]}")
+            st["seen"].append({"fp": sorted(c.fingerprint), "tok": sorted(story_tokens(c))[:80],
+                               "at": now_.isoformat()})
+            continue
         w = writer.write(c, cfg.get("writer", {}).get("model", "claude-haiku-5-5"), log)
         if w is None:
             fails = st.setdefault("fails", {})
