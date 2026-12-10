@@ -2,47 +2,6 @@
  "seen": [
   {
    "fp": [
-    "31",
-    "91",
-    "arttı",
-    "endek",
-    "inşaa",
-    "maliy",
-    "tüik",
-    "yüzde",
-    "yıllı"
-   ],
-   "tok": [
-    "arttı",
-    "artış",
-    "aylık",
-    "bazda",
-    "bina",
-    "dışı",
-    "ekimd",
-    "endek",
-    "eylül",
-    "geçti",
-    "göre",
-    "göste",
-    "hem",
-    "inşaa",
-    "işçil",
-    "maliy",
-    "malze",
-    "oran",
-    "tüik",
-    "veril",
-    "yapıl",
-    "yükse",
-    "yüzde",
-    "yıllı",
-    "önüne"
-   ],
-   "at": "2026-12-09T07:18:54.637071+00:00"
-  },
-  {
-   "fp": [
     "ferra",
     "otomo",
     "yanlı"
@@ -11380,24 +11339,73 @@
     "üzere"
    ],
    "at": "2026-12-10T19:07:28.149333+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "işlem",
+    "kişiy",
+    "spk",
+    "yasağ"
+   ],
+   "tok": [
+    "alınd",
+    "amacı",
+    "avrup",
+    "bildi",
+    "borsa",
+    "bozuc",
+    "bulun",
+    "dair",
+    "dan",
+    "den",
+    "değil",
+    "dolan",
+    "edild",
+    "egegy",
+    "egeya",
+    "engel",
+    "eylem",
+    "fiill",
+    "gayri",
+    "gerçe",
+    "getir",
+    "geçen",
+    "geçic",
+    "gyo",
+    "hak",
+    "hakla",
+    "harek",
+    "hisse",
+    "ilişk",
+    "işlem",
+    "işlen",
+    "kapsa",
+    "kapsı",
+    "korum",
+    "korun",
+    "kurul",
+    "makul",
+    "manip",
+    "menfa",
+    "neden",
+    "nun",
+    "oluşt",
+    "ortak",
+    "pay",
+    "piyas",
+    "spk",
+    "tespi",
+    "yalnı",
+    "yapay",
+    "yasak",
+    "yasağ",
+    "yatır"
+   ],
+   "at": "2026-12-10T19:20:04.368768+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "eb3d16fba5",
-   "post_id": "529346797199852_1494682946104746",
-   "title": "Oyun oynamak için evlerinden ayrılan 3 çocuk kayboldu",
-   "at": "2026-12-08T19:35:44.099920+00:00",
-   "yazim": "claude",
-   "metin": "Adana'nın Yüreğir ilçesinde 14, 13 ve 12 yaşlarındaki 3 çocuktan 2 gündür haber alınamıyor.\n\n— Çocuklar 6 Aralık Pazar günü oyun oynamak için Dedekorkut Mahallesi'nde evlerinden çıkmış.\n— Geri dönmeyince aileleri çevrede arama yapmış, sonuç alamayınca polise giderek kayıp bildirmiş.\n— Polis, çocukların bulunması için çalışma başlatmış.\n— Çocuklardan haber alan ya da onları gören olursa 112 Acil Çağrı Merkezi'ni araması isteniyor.",
-   "sources": [
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/adanada-oyun-oynamak-icin-evlerinden-ayrilan-3-cocuk-araniyor-43407001",
-    "Habertürk: https://www.haberturk.com/gundem/adana-da-3-cocuk-3-gundur-kayip-3933382",
-    "Sözcü: https://www.sozcu.com.tr/adanada-3-cocuk-kayboldu-p387924",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/oyun-oynamak-icin-evlerinden-ayrilan-3-cocuk-kayboldu-2563207",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/oynamak-icin-evden-ciktilar-bir-daha-donmediler-uc-cocuktan-uc-gundur-haber-alinamiyor-4881329"
-   ]
-  },
   {
    "id": "390921af96",
    "post_id": "529346797199852_1494693079437066",
@@ -13946,6 +13954,18 @@
     "Hürriyet: https://www.hurriyet.com.tr/gundem/mardinde-korkunc-olay-elleri-bagli-tavana-asili-halde-olu-bulundu-43409739",
     "Sözcü: https://www.sozcu.com.tr/korkunc-hadise-cesedi-elleri-baglanip-tavana-asilmis-halde-bulundu-p388559",
     "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/mardinde-korkunc-olum-evinde-elleri-bagli-tavana-asili-halde-olu-bulundu-4881947"
+   ]
+  },
+  {
+   "id": "4e861ee7dc",
+   "post_id": "529346797199852_1496888759217498",
+   "title": "SPK'dan Egeyapı Avrupa GYO hisselerinde manipülasyon şüphesi: 3 kişiye 6 ay işlem yasağı",
+   "at": "2026-12-10T19:20:04.368768+00:00",
+   "yazim": "claude",
+   "metin": "SPK, Egeyapı Avrupa GYO'nun (EGEGY) hisselerindeki şüpheli işlemler nedeniyle üç kişiye 6 ay işlem yasağı getirdi.\n\n— SPK, bu işlemlerde piyasa dolandırıcılığı kapsamında fiiller işlendiğine dair makul şüphe bulunduğunu bildirdi.\n— Yasak yalnızca EGEGY hisselerini değil, borsadaki tüm işlemleri kapsıyor.\n— Kurul, kararın yatırımcıların haklarını korumak ve yapay piyasa oluşturulmasını engellemek için alındığını açıkladı.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/spkden-3-kisiye-gecici-islem-yasagi-43409763",
+    "Karar: https://www.karar.com/ekonomi-haberleri/spkdan-egeyapi-avrupa-gyo-hisselerinde-manipulasyon-suphesi-3-kisiye-2089421"
    ]
   }
  ],
