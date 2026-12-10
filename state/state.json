@@ -2,67 +2,6 @@
  "seen": [
   {
    "fp": [
-    "alarm",
-    "istan",
-    "lodos",
-    "valil"
-   ],
-   "tok": [
-    "akşam",
-    "alarm",
-    "açabi",
-    "baca",
-    "batı",
-    "başta",
-    "bekle",
-    "bildi",
-    "bulun",
-    "dikka",
-    "doğal",
-    "duyur",
-    "esmes",
-    "gazla",
-    "gece",
-    "geri",
-    "güney",
-    "isted",
-    "itere",
-    "karşı",
-    "kayna",
-    "kente",
-    "kentt",
-    "kilom",
-    "kuvve",
-    "lodos",
-    "olmak",
-    "olmal",
-    "olums",
-    "orta",
-    "rüzga",
-    "saatl",
-    "saatt",
-    "soba",
-    "tedbi",
-    "uyard",
-    "uyarı",
-    "valil",
-    "vatan",
-    "yaşan",
-    "yetki",
-    "yol",
-    "yurtt",
-    "zaman",
-    "zehir",
-    "çıkab",
-    "çıkac",
-    "çıkma",
-    "özell",
-    "üzere"
-   ],
-   "at": "2026-12-08T14:12:40.088955+00:00"
-  },
-  {
-   "fp": [
     "alman",
     "dan",
     "olaca",
@@ -13279,21 +13218,66 @@
     "şidde"
    ],
    "at": "2026-12-10T02:02:56.937139+00:00"
+  },
+  {
+   "fp": [
+    "bile",
+    "geris",
+    "kaldı",
+    "karar",
+    "kendi",
+    "kurul",
+    "sofra",
+    "talep",
+    "veril",
+    "çıkac"
+   ],
+   "tok": [
+    "altın",
+    "araşt",
+    "asgar",
+    "atala",
+    "aylık",
+    "bekar",
+    "belir",
+    "bile",
+    "bin",
+    "ergun",
+    "ettik",
+    "geris",
+    "göre",
+    "hesab",
+    "hüküm",
+    "işver",
+    "işçi",
+    "işçin",
+    "kaldı",
+    "kalıy",
+    "kanad",
+    "katıl",
+    "kendi",
+    "komis",
+    "kurul",
+    "maliy",
+    "net",
+    "sendi",
+    "sofra",
+    "taleb",
+    "talep",
+    "temsi",
+    "topla",
+    "ulaşt",
+    "ulaşı",
+    "veril",
+    "yani",
+    "yaşam",
+    "çıkac",
+    "ücret"
+   ],
+   "at": "2026-12-10T02:15:46.487092+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1673b2bf11",
-   "post_id": "529346797199852_1494012026171838",
-   "title": "Çin'in ihracatı yüzde otuz arttı: ticaret fazlası yeni rekora yaklaştı",
-   "at": "2026-12-08T06:44:41.962502+00:00",
-   "yazim": "claude",
-   "metin": "Çin'in kasım ayı ihracatı yıllık bazda yüzde 30,2 arttı, ticaret fazlası 117,5 milyar dolara ulaştı.\n\n— Ocak-kasım döneminde ticaret fazlası 1,16 trilyon dolara çıktı. Ülke geçen yılki 1,19 trilyon dolarlık rekora yaklaşıyor.\n\n— İthalat yüzde 41,8 arttı. Yapay zeka altyapısına duyulan küresel talep, yarı iletken ve sunucu gibi ürünlerin satışını destekliyor.\n\n— İç tüketim ise zayıf. Emlak sektöründeki uzun süren borç krizi nedeniyle tüketiciler harcamaktan çekiniyor.\n\n— AB ile ticaret fazlası kasımda 34,8 milyar dolara çıktı. Almanya Dışişleri Bakanı Johann Wadephul, açığın \"sürdürülebilir olmadığını\" söyleyerek Brüksel'in çıkarlarını savunmaya hazır olduğunu belirtti.",
-   "sources": [
-    "Euronews: https://tr.euronews.com/2026/12/08/cinin-ihracati-yuzde-otuz-artti-ticaret-fazlasi-yeni-rekora-yaklasti",
-    "Habertürk: https://www.haberturk.com/ekonomi/cin-in-kasimda-ihracati-yuzde-30-2-artti-3933171"
-   ]
-  },
   {
    "id": "6a6435cb77",
    "post_id": "529346797199852_1494020086171032",
@@ -15853,6 +15837,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/gazetecilere-yonelik-siddet-suruyor-bir-yilda-35-gazeteci-meslegi-nedeniyle-olduruldu-751154"
    ]
+  },
+  {
+   "id": "8c552f86bb",
+   "post_id": "529346797199852_1496070839299290",
+   "title": "Talepleri kendi verilerinin bile gerisinde kaldı: Çıkacak kararla sofra kurulamaz",
+   "at": "2026-12-10T02:15:46.487092+00:00",
+   "yazim": "claude",
+   "metin": "2027 asgari ücretini belirleyecek komisyon, işçi temsilcilerinin katılmadığı ilk toplantısını hükümet ve işveren kanadıyla yaptı.\n\n— TÜRK-İŞ'in araştırmasına göre bekar bir işçinin aylık yaşam maliyeti 50 bin 998 TL'ye ulaştı.\n\n— TÜRK-İŞ Başkanı Ergun Atalay, 2027 için 46 bin TL net ücret talep ettiklerini açıkladı.\n\n— Yani sendikanın talebi, kendi hesabına göre bile yaşam maliyetinin altında kalıyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/talepleri-kendi-verilerinin-bile-gerisinde-kaldi-cikacak-kararla-sofra-kurulamaz-751143"
+   ]
   }
  ],
  "fails": {
@@ -16043,15 +16038,11 @@
   "3d3f24b2bf": 1,
   "b7463ad8b0": 1,
   "87aff4c04f": 1,
-  "c6a3e752a9": 2
+  "c6a3e752a9": 2,
+  "0bfb522e50": 1,
+  "e21e4da450": 1
  },
  "fail_log": [
-  "2026-12-09T22:08 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
-  "2026-12-09T22:08 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
-  "2026-12-09T22:08 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
-  "2026-12-09T22:08 Dünyayı karış karış gezdi en güzelini seçti: 197 ülkeyi geze -> ValueError: yanıt okunamadı",
-  "2026-12-09T22:08 Dünyayı karış karış gezdi en güzelini seçti: 197 ülkeyi geze -> ValueError: yanıt okunamadı",
-  "2026-12-09T22:08 Dünyayı karış karış gezdi en güzelini seçti: 197 ülkeyi geze -> ValueError: yanıt okunamadı",
   "2026-12-09T22:21 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
   "2026-12-09T22:21 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
   "2026-12-09T22:21 Bugün bilmeniz gerekenler (9 Aralık 2026) -> ValueError: yanıt okunamadı",
@@ -16085,7 +16076,13 @@
   "2026-12-10T00:59 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı",
   "2026-12-10T00:59 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı",
   "2026-12-10T01:25 Sadece iki yıl içinde dengeler değişti: Yapay zeka, şirketle -> ValueError: yanıt okunamadı",
-  "2026-12-10T02:03 Gazetecilere yönelik şiddet sürüyor: Bir yılda 35 gazeteci m -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-12-10T02:03 Gazetecilere yönelik şiddet sürüyor: Bir yılda 35 gazeteci m -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-10T02:15 \"Gözaltındaki heykelin\" 36 yıllık direniş hafızası belgesel  -> ValueError: yanıt okunamadı",
+  "2026-12-10T02:15 \"Gözaltındaki heykelin\" 36 yıllık direniş hafızası belgesel  -> ValueError: yanıt okunamadı",
+  "2026-12-10T02:15 \"Gözaltındaki heykelin\" 36 yıllık direniş hafızası belgesel  -> ValueError: yanıt okunamadı",
+  "2026-12-10T02:15 Tandoğan Meydanı için ortak çağrı: Yan yana yeni yollar açac -> ValueError: yanıt okunamadı",
+  "2026-12-10T02:15 Tandoğan Meydanı için ortak çağrı: Yan yana yeni yollar açac -> ValueError: yanıt okunamadı",
+  "2026-12-10T02:15 Tandoğan Meydanı için ortak çağrı: Yan yana yeni yollar açac -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
