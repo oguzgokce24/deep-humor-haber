@@ -2,69 +2,6 @@
  "seen": [
   {
    "fp": [
-    "edece",
-    "kabul",
-    "lider",
-    "muhal",
-    "netan",
-    "yenil"
-   ],
-   "tok": [
-    "basın",
-    "başba",
-    "bildi",
-    "binya",
-    "bitme",
-    "deste",
-    "diye",
-    "edece",
-    "eisen",
-    "erken",
-    "etmiş",
-    "gadi",
-    "göre",
-    "günü",
-    "güven",
-    "halin",
-    "herzo",
-    "hüküm",
-    "israi",
-    "kabul",
-    "kala",
-    "karşı",
-    "kez",
-    "koali",
-    "kurac",
-    "kurdu",
-    "kurma",
-    "lider",
-    "mecli",
-    "muhal",
-    "netan",
-    "nitel",
-    "olası",
-    "parti",
-    "perşe",
-    "prote",
-    "saatl",
-    "tören",
-    "yapan",
-    "yapıl",
-    "yarın",
-    "yasha",
-    "yemin",
-    "yenil",
-    "yetki",
-    "yıkım",
-    "çağrı",
-    "çağır",
-    "önünd",
-    "ısaac"
-   ],
-   "at": "2026-12-08T18:32:02.136847+00:00"
-  },
-  {
-   "fp": [
     "nvidi",
     "sunuc",
     "suçla",
@@ -13351,20 +13288,67 @@
     "şirke"
    ],
    "at": "2026-12-10T06:29:35.357888+00:00"
+  },
+  {
+   "fp": [
+    "artvi",
+    "düştü",
+    "giriş",
+    "heyel",
+    "kapat",
+    "kayal",
+    "tünel",
+    "yola",
+    "yolu"
+   ],
+   "tok": [
+    "ardın",
+    "artvi",
+    "açıld",
+    "açılm",
+    "derin",
+    "durdu",
+    "düştü",
+    "ekipl",
+    "gelen",
+    "giriş",
+    "heyel",
+    "kaldı",
+    "kapat",
+    "kara",
+    "karay",
+    "kaya",
+    "kayal",
+    "kontr",
+    "kopan",
+    "korku",
+    "makin",
+    "meyda",
+    "saat",
+    "saatl",
+    "sabah",
+    "sürdü",
+    "süren",
+    "tamam",
+    "tek",
+    "trafi",
+    "tünel",
+    "ulaşı",
+    "yakla",
+    "yamaç",
+    "yol",
+    "yola",
+    "yolda",
+    "yolu",
+    "yolun",
+    "yusuf",
+    "çalış",
+    "şerit"
+   ],
+   "at": "2026-12-10T06:42:08.511146+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8e10e45279",
-   "post_id": "529346797199852_1494198016153239",
-   "title": "LGS’deki iddiaları gündeme getirmişti: Gazeteci Can Uğur'un davası ertelendi",
-   "at": "2026-12-08T10:48:17.561976+00:00",
-   "yazim": "claude",
-   "metin": "LGS'deki şaibe iddialarını gündeme taşıyan gazeteci Can Uğur'un yargılandığı dava 30 Aralık'a ertelendi.\n\n— LGS sonuçları 11 Temmuz'da açıklanmıştı. Uğur, sınava dair iddiaları Cumhuriyet Gazetesi Haber Müdürü olarak gündeme taşımıştı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/lgsdeki-iddialari-gundeme-getirmisti-gazeteci-can-ugur-un-davasi-ertelendi-750827"
-   ]
-  },
   {
    "id": "726e0b94e8",
    "post_id": "529346797199852_1494207816152259",
@@ -15886,6 +15870,22 @@
     "NTV: https://www.ntv.com.tr/turkiye/imamoglu-insaata-sorusturma-mevlut-imamoglu-hakkinda-gozalti-karari-1754788",
     "Sözcü: https://www.sozcu.com.tr/son-dakika-mevlut-imamoglu-hakkinda-gozalti-karari-p388347",
     "Yeni Şafak: https://www.yenisafak.com/gundem/son-dakika-mevlut-imamoglu-hakkinda-gozalti-karari-4881726"
+   ]
+  },
+  {
+   "id": "49252c4d32",
+   "post_id": "529346797199852_1496254212614286",
+   "title": "Artvin-Yusufeli kara yolunda heyelan: Tünel girişine kaya düştü, ulaşım durdu!",
+   "at": "2026-12-10T06:42:08.511146+00:00",
+   "yazim": "claude",
+   "metin": "Artvin'de Artvin-Yusufeli kara yolundaki Deriner-3 Tüneli girişinde yamaçtan kopan kayalar yolu kapattı.\n\n— Karayolları ekipleri iş makineleriyle kayaları yoldan kaldırmak için çalıştı.\n— Yaklaşık bir saat süren çalışmanın ardından yol tek şeritten kontrollü olarak trafiğe açıldı.\n— Yolun tamamen açılması için ekipler çalışmalarını sürdürüyor.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/artvinde-tunel-girisinde-heyelan-kayalar-yola-dustu-43408572",
+    "Habertürk: https://www.haberturk.com/artvin-de-tunel-girisinde-heyelan-kayalar-yola-dustu-3933787",
+    "Sözcü: https://www.sozcu.com.tr/artvinde-tunel-girisinde-heyelan-kayalar-yolu-kapatti-p388354",
+    "Sözcü: https://www.sozcu.com.tr/artvin-yusufeli-kara-yolunda-heyelan-tunel-girisine-kaya-dustu-ulasim-durdu-p388340",
+    "BirGün: https://www.birgun.net/haber/artvinde-heyelan-yamactan-kopan-kayalar-yolu-kapatti-751192",
+    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/gundem/artvinde-tunel-girisinde-heyelan-kayalar-yola-dustu-43408572"
    ]
   }
  ],
