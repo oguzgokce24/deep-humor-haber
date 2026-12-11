@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "kavcı",
-    "kurul",
-    "ttnet",
-    "yönet"
-   ],
-   "tok": [
-    "adı",
-    "alınd",
-    "aralı",
-    "ayrıl",
-    "ağust",
-    "bağır",
-    "bddk",
-    "dair",
-    "değiş",
-    "erdi",
-    "eski",
-    "etmiş",
-    "fon",
-    "gelen",
-    "geçti",
-    "görev",
-    "hazin",
-    "isim",
-    "ismi",
-    "istif",
-    "izni",
-    "kalac",
-    "kavcı",
-    "kenan",
-    "kurul",
-    "maliy",
-    "mehme",
-    "ndan",
-    "neden",
-    "nun",
-    "seçil",
-    "sona",
-    "teki",
-    "temsi",
-    "tesci",
-    "ttnet",
-    "verdi",
-    "vurgu",
-    "yapıl",
-    "yerin",
-    "yetki",
-    "yusuf",
-    "yönet",
-    "üyeli",
-    "üyesi",
-    "şahap",
-    "şimşe",
-    "şirke"
-   ],
-   "at": "2026-12-10T11:35:05.684998+00:00"
-  },
-  {
-   "fp": [
     "2",
     "3",
     "apart",
@@ -10847,6 +10788,20 @@
     "şartı"
    ],
    "at": "2026-12-11T23:26:20.278317+00:00"
+  },
+  {
+   "fp": [
+    "27",
+    "asliy",
+    "istan",
+    "mahke"
+   ],
+   "tok": [
+    "asliy",
+    "ceza",
+    "ticar"
+   ],
+   "at": "2026-12-11T23:39:31.473338+00:00"
   }
  ],
  "posted": [
@@ -13674,20 +13629,11 @@
   "4ddd5b41ad": 2,
   "b94db70280": 1,
   "df36a597ea": 1,
-  "aa2388d7c5": 2,
   "916688768b": 1,
-  "416258565d": 1
+  "416258565d": 2,
+  "b0b21f621a": 1
  },
  "fail_log": [
-  "2026-12-11T21:32 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:32 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:13 Emekli öğretmene Bekir Bozdağ paylaşımı nedeniyle tutuklama: -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-11T22:26 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:26 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:26 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:26 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:26 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:26 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
   "2026-12-11T22:26 Netanyahu dönemi resmen kapandı: Adı farklı zihniyet aynı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-11T22:39 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
   "2026-12-11T22:39 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
@@ -13718,7 +13664,16 @@
   "2026-12-11T22:44 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:26 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
   "2026-12-11T23:26 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:26 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı"
+  "2026-12-11T23:26 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-11T23:39 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:39 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:39 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
