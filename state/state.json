@@ -2,64 +2,6 @@
  "seen": [
   {
    "fp": [
-    "heyel",
-    "kapat",
-    "kaya",
-    "mahal",
-    "parça",
-    "topra",
-    "yolun",
-    "zongu"
-   ],
-   "tok": [
-    "ardın",
-    "açma",
-    "beled",
-    "bildi",
-    "bölge",
-    "dik",
-    "ekipl",
-    "etkil",
-    "gece",
-    "geldi",
-    "güney",
-    "heyel",
-    "ilçes",
-    "kapat",
-    "kar",
-    "karşı",
-    "kaya",
-    "kaydı",
-    "kozlu",
-    "mahal",
-    "meyda",
-    "nde",
-    "olası",
-    "olay",
-    "otomo",
-    "parça",
-    "saatl",
-    "sağan",
-    "sonra",
-    "sürdü",
-    "tehli",
-    "temiz",
-    "topra",
-    "trafi",
-    "yamaç",
-    "yağış",
-    "yaşan",
-    "yolu",
-    "yolun",
-    "yoğun",
-    "yumuş",
-    "zongu",
-    "çalış"
-   ],
-   "at": "2026-12-09T13:15:37.539738+00:00"
-  },
-  {
-   "fp": [
     "arama",
     "avuka",
     "baro",
@@ -11282,20 +11224,52 @@
     "çökün"
    ],
    "at": "2026-12-11T01:04:49.127459+00:00"
+  },
+  {
+   "fp": [
+    "abd",
+    "iran",
+    "karar",
+    "mecli",
+    "temsi"
+   ],
+   "tok": [
+    "abd",
+    "amaçl",
+    "artık",
+    "asker",
+    "demok",
+    "deste",
+    "edile",
+    "engel",
+    "evet",
+    "geldi",
+    "hayır",
+    "iran",
+    "kabul",
+    "kızdı",
+    "massi",
+    "mecli",
+    "nde",
+    "nden",
+    "onayl",
+    "oyuyl",
+    "sıra",
+    "talim",
+    "tasar",
+    "temsi",
+    "thoma",
+    "trump",
+    "verme",
+    "yanı",
+    "zaman",
+    "çatış",
+    "çekme"
+   ],
+   "at": "2026-12-11T01:17:33.189951+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "f14c1051b2",
-   "post_id": "529346797199852_1494951816077859",
-   "title": "Frank Miller hayatını kaybetti: Batman ve Sin City'nin arkasındaki isim 69 yaşındaydı",
-   "at": "2026-12-09T01:51:13.304346+00:00",
-   "yazim": "claude",
-   "metin": "Batman: Kara Şövalye Dönüyor ve Sin City'nin arkasındaki çizgi roman sanatçısı Frank Miller, 69 yaşında New York'ta hayatını kaybetti.\n\n— Ölümünü kardeşi Steve Miller duyurdu. Steve Miller, aterosklerotik kardiyovasküler hastalık nedeniyle öldüğünü açıkladı.\n— Miller, Marvel ve DC Comics için Wolverine ve Daredevil gibi karakterler üzerinde çalışmıştı. Elektra'yı da o yaratmıştı.\n— Sin City 2005'te, 300 ise 2007'de beyaz perdeye uyarlandı. Miller, 300'ün yürütücü yapımcılığını da üstlenmişti.\n— Sin City'de rol alan Elijah Wood, X'ten \"Efsanevi Frank Miller'a veda\" diye yazdı.",
-   "sources": [
-    "Karar: https://www.karar.com/hayat-haberleri/frank-miller-hayatini-kaybetti-batman-ve-sin-citynin-arkasindaki-isim-2088975"
-   ]
-  },
   {
    "id": "7f9e8764d8",
    "post_id": "529346797199852_1494962072743500",
@@ -13855,6 +13829,18 @@
     "Sözcü: https://www.sozcu.com.tr/tarihi-konagin-duvari-coktu-yan-evdeki-3-kisi-kurtarildi-p388611",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/safranboluda-tarihi-konagin-duvari-coktu-bitisikteki-evde-mahsur-kalanlar-kurtarildi-7719369"
    ]
+  },
+  {
+   "id": "933f26218e",
+   "post_id": "529346797199852_1497122915860749",
+   "title": "ABD Temsilciler Meclisi'nden Trump kızdıracak İran kararı",
+   "at": "2026-12-11T01:17:33.189951+00:00",
+   "yazim": "claude",
+   "metin": "Cumhuriyetçi Temsilci Thomas Massie, ABD Temsilciler Meclisi'nde kabul edilen İran kararı için:\n\n“Artık (Trump'a) askerleri çatışmadan çekme talimatını vermenin zamanı geldi.”\n\n— Karar tasarısı 213 “evet”, 208 “hayır” oyuyla kabul edildi.\n\n— Demokratların yanı sıra dört Cumhuriyetçi de tasarıyı destekledi.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisi-irana-saldirilari-engellemeyi-amaclayan-karar-tasarisini-onayladi/4155229",
+    "Sözcü Son Dakika: https://www.sozcu.com.tr/temsilciler-meclisinden-trump-kizdiracak-iran-karari-p388612"
+   ]
   }
  ],
  "fails": {
@@ -14058,12 +14044,10 @@
   "da987c35ac": 1,
   "4b5d223d2b": 1,
   "43f9d284e5": 1,
-  "205cb2ee69": 1
+  "205cb2ee69": 1,
+  "cad0380765": 1
  },
  "fail_log": [
-  "2026-12-10T05:13 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
-  "2026-12-10T05:13 Didem Eryar Ünlü: Türkiye'de yatırım bekleyen çok sayıda yen -> ValueError: yanıt okunamadı",
-  "2026-12-10T05:13 Nevşin Mengü: Umutvar olalım ama saf olmayalım -> ValueError: yanıt okunamadı",
   "2026-12-10T05:13 Nevşin Mengü: Umutvar olalım ama saf olmayalım -> ValueError: yanıt okunamadı",
   "2026-12-10T05:13 Nevşin Mengü: Umutvar olalım ama saf olmayalım -> ValueError: yanıt okunamadı",
   "2026-12-10T07:20 ALTINDA SON DURUM! 10 Aralık 2026 Perşembe Güncel Altın Fiya -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -14100,7 +14084,10 @@
   "2026-12-10T21:54 Büyük otel sahiplerinin servet önerip \"Sat\" dediği eserlere  -> ValueError: yanıt okunamadı",
   "2026-12-10T22:07 Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif -> ValueError: yanıt okunamadı",
   "2026-12-10T22:07 Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif -> ValueError: yanıt okunamadı",
-  "2026-12-11T00:02 Kilis’in ilk tescillisi oldu: Gaziantep’ten farklı yapılıyor -> ValueError: yanıt okunamadı"
+  "2026-12-11T00:02 Kilis’in ilk tescillisi oldu: Gaziantep’ten farklı yapılıyor -> ValueError: yanıt okunamadı",
+  "2026-12-11T01:17 Herkes bu şehirlerde yaşamak isteyecek: Depreme dayanıklı şe -> ValueError: yanıt okunamadı",
+  "2026-12-11T01:17 Herkes bu şehirlerde yaşamak isteyecek: Depreme dayanıklı şe -> ValueError: yanıt okunamadı",
+  "2026-12-11T01:17 Herkes bu şehirlerde yaşamak isteyecek: Depreme dayanıklı şe -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
