@@ -2,70 +2,6 @@
  "seen": [
   {
    "fp": [
-    "gözal",
-    "imamo",
-    "inşaa",
-    "karar",
-    "mevlü",
-    "soruş"
-   ],
-   "tok": [
-    "akrab",
-    "alanl",
-    "alınd",
-    "anlaş",
-    "artır",
-    "aykır",
-    "başla",
-    "başsa",
-    "beyli",
-    "bildi",
-    "denet",
-    "doğru",
-    "ekrem",
-    "etkin",
-    "ettiğ",
-    "firma",
-    "gizle",
-    "göre",
-    "haksı",
-    "harek",
-    "hesap",
-    "ifade",
-    "ilişk",
-    "ilçes",
-    "imamo",
-    "incel",
-    "inşa",
-    "inşaa",
-    "kapsa",
-    "kazan",
-    "kulla",
-    "mevlü",
-    "nde",
-    "nun",
-    "pişma",
-    "proje",
-    "ruhsa",
-    "savcı",
-    "sağla",
-    "sürdü",
-    "sürül",
-    "titiz",
-    "veril",
-    "yaptı",
-    "yapı",
-    "yönel",
-    "yönlü",
-    "yürüt",
-    "önced",
-    "öne",
-    "şirke"
-   ],
-   "at": "2026-12-10T06:29:35.357888+00:00"
-  },
-  {
-   "fp": [
     "artvi",
     "düştü",
     "giriş",
@@ -10859,22 +10795,65 @@
     "şehza"
    ],
    "at": "2026-12-11T18:16:51.245858+00:00"
+  },
+  {
+   "fp": [
+    "11",
+    "15",
+    "16",
+    "49",
+    "5",
+    "dolan",
+    "gözal",
+    "harek",
+    "ilde",
+    "lik",
+    "merke",
+    "mersi",
+    "milya",
+    "opera",
+    "para",
+    "sivas",
+    "tutuk"
+   ],
+   "tok": [
+    "adli",
+    "alına",
+    "ardın",
+    "banka",
+    "belir",
+    "bulma",
+    "bırak",
+    "dolan",
+    "düzen",
+    "edili",
+    "hacmi",
+    "harek",
+    "hesap",
+    "ifade",
+    "işlem",
+    "kontr",
+    "lik",
+    "liral",
+    "mersi",
+    "milya",
+    "para",
+    "serbe",
+    "sine",
+    "sivas",
+    "sürül",
+    "tespi",
+    "uygul",
+    "vaadi",
+    "vatan",
+    "yakla",
+    "yatır",
+    "öne"
+   ],
+   "at": "2026-12-11T18:29:42.796652+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "f203c3552d",
-   "post_id": "529346797199852_1495790095994031",
-   "title": "Siber Güvenlik Başkanlığından kritik uyarı: Ülke genelinde tarama başlatıldı",
-   "at": "2026-12-09T18:58:20.275367+00:00",
-   "yazim": "claude",
-   "metin": "Siber Güvenlik Başkanlığı, Microsoft'un ASP.NET uygulamalarında kritik bir açık bulduğunu duyurdu ve ülke genelinde tarama başlattı.\n\n— Açığa \"NemesIIS\" adı verildi, kodu CVE-2026-142748.\n— Açık istismar edilirse saldırganlar kimlik doğrulaması olmadan sistemlerde kod çalıştırabilecek.\n— Başkanlık, kamu kurumları, kritik altyapı işletmecileri ve özel sektörden etkilenen sunucuları bulup Microsoft'un güncellemelerini hemen uygulamalarını istedi.\n— Kurumlardan sistem kayıtlarını geriye dönük inceleyip şüpheli bulguları bildirmeleri istendi.",
-   "sources": [
-    "Sabah: https://www.sabah.com.tr/gundem/2026/12/09/siber-guvenlik-baskanligindan-dikkat-ceken-uyari-uzaktan-kod-calistirma-zafiyeti-tespit-edilmistir",
-    "NTV: https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743",
-    "Yeni Şafak: https://www.yenisafak.com/gundem/siber-guvenlik-baskanligindan-kritik-uyari-microsoft-sistemlerinde-tehlikeli-acik-4881637"
-   ]
-  },
   {
    "id": "512dff9a73",
    "post_id": "529346797199852_1495800465992994",
@@ -13448,6 +13427,20 @@
    "metin": "Manisa'daki soruşturmada tutuklanan Özgür Özel'in eski danışmanı Cem Yüzer tahliye edildi.\n\n— Yüzer, Şehzadeler Belediyesi iştiraki Yatırım A.Ş.'nin genel müdürü.\n— Daha önce Özgür Özel'in danışmanlığını yapmıştı.\n— Operasyonda Yüzer ile bir başka isim gözaltına alınmış, adliyeye sevk edilen ikisi hakkında da tutuklama kararı verilmişti.",
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ozgur-ozel-in-eski-danismani-cem-yuzer-tahliye-edildi-2564132"
+   ]
+  },
+  {
+   "id": "11faf3bc8b",
+   "post_id": "529346797199852_1497954852444222",
+   "title": "Mersin merkezli 15 ilde dolandırıcılık operasyonu: 5 tutuklama",
+   "at": "2026-12-11T18:29:42.796652+00:00",
+   "yazim": "claude",
+   "metin": "Mersin merkezli 15 ilde, iş bulma ve yatırım vaadiyle vatandaşları dolandırdığı öne sürülen şüphelilere operasyon düzenlendi; 5 kişi tutuklandı.\n\n— Operasyonda 270 kişinin yaklaşık 15 milyon lira dolandırıldığı belirlendi.\n\n— Şüphelilerin banka hesaplarında yaklaşık 4 milyar liralık işlem hacmi tespit edildi.\n\n— Gözaltına alınan 34 şüpheliden 22'si ifadesinin ardından serbest bırakıldı, 7'sine adli kontrol uygulandı.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/sivas-merkezli-11-ilde-dolandiricilik-operasyonunda-49-gozalti-16-milyar-tllik-para-hareketi-7719984",
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/mersin/mersin-merkezli-15-ilde-dolandiricilik-operasyonu-5-tutuklama-3505817",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/mersin-merkezli-15-ilde-dolandiricilik-operasyonu-5-tutuklama-2564131",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/sivas-merkezli-11-ilde-dolandiricilik-operasyonunda-49-gozalti-16-milyar-tllik-para-hareketi-7719984"
    ]
   }
  ],
