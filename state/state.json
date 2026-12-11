@@ -2,85 +2,6 @@
  "seen": [
   {
    "fp": [
-    "alınm",
-    "aslan",
-    "demir",
-    "gözal",
-    "nuri",
-    "tepki",
-    "volka"
-   ],
-   "tok": [
-    "aklan",
-    "alınd",
-    "alınm",
-    "aslan",
-    "açtı",
-    "açılı",
-    "bekli",
-    "beled",
-    "bulun",
-    "büyük",
-    "daki",
-    "dan",
-    "demir",
-    "dükka",
-    "dün",
-    "ekrem",
-    "etabı",
-    "etmed",
-    "genel",
-    "gençl",
-    "gönlü",
-    "göste",
-    "hizme",
-    "hub",
-    "hukuk",
-    "ibb",
-    "ikinc",
-    "ilkel",
-    "imamo",
-    "inanc",
-    "inşal",
-    "kabul",
-    "kafe",
-    "kalbi",
-    "kapsa",
-    "kara",
-    "karin",
-    "kenti",
-    "kimse",
-    "konuş",
-    "masum",
-    "müzes",
-    "nuri",
-    "para",
-    "prof",
-    "resto",
-    "sabah",
-    "sekre",
-    "siliv",
-    "sini",
-    "süley",
-    "sürec",
-    "sıra",
-    "tam",
-    "tasar",
-    "temel",
-    "tepki",
-    "tören",
-    "uygun",
-    "volka",
-    "yönün",
-    "yürüt",
-    "öyle",
-    "öğren",
-    "şekil"
-   ],
-   "at": "2026-12-09T14:31:24.693304+00:00"
-  },
-  {
-   "fp": [
     "35",
     "5",
     "bayra",
@@ -11332,20 +11253,65 @@
     "ümit"
    ],
    "at": "2026-12-11T02:22:34.881954+00:00"
+  },
+  {
+   "fp": [
+    "296",
+    "etik",
+    "ihlal",
+    "kamud",
+    "karar",
+    "kurul",
+    "ndan",
+    "teped",
+    "tırna",
+    "çürüm"
+   ],
+   "tok": [
+    "akrab",
+    "aldı",
+    "aldığ",
+    "alına",
+    "atama",
+    "başta",
+    "başın",
+    "beled",
+    "derin",
+    "dürüs",
+    "etik",
+    "fazla",
+    "geliy",
+    "genel",
+    "görev",
+    "ihlal",
+    "kamu",
+    "kamud",
+    "konul",
+    "koyuy",
+    "kurul",
+    "liyak",
+    "müdür",
+    "ndan",
+    "neden",
+    "nepot",
+    "nun",
+    "olmak",
+    "ortay",
+    "taraf",
+    "teped",
+    "topla",
+    "tırna",
+    "veril",
+    "yansı",
+    "yönel",
+    "çürüm",
+    "çıktı",
+    "üzere"
+   ],
+   "at": "2026-12-11T02:35:19.328725+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "822b97f0b5",
-   "post_id": "529346797199852_1495013512738356",
-   "title": "Mimar değeri olan yapıların tescili kaldırıldı: Cumhuriyet mirası korumasız",
-   "at": "2026-12-09T03:07:04.885028+00:00",
-   "yazim": "claude",
-   "metin": "Burdur ve Manisa'daki Cumhuriyet dönemi yapılarının tescili, kamu kurumlarının itirazıyla kaldırıldı.\n\n— Burdur'un Bucak ilçesindeki 1949 yapımı eski hükümet konağı, Bucak Kaymakamlığı'nın itirazının ardından tescilinden çıkarıldı. Koruma statüsü yalnızca 56 gün sürdü.\n\n— Manisa'daki 1946 tarihli Mesleki ve Teknik Anadolu Lisesi'nin atölyeleri ile Salihli'deki Adala Karataş Lisesi de tescil kaydından çıkarıldı.\n\n— Uzmanlar bu yapıların tarihi ve mimari değer taşıdığını savunuyor. Danıştay, kararların iptali için açılan davalarda bilirkişi incelemesi yapılması gerektiğine hükmetti.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/mimar-degeri-olan-yapilarin-tescili-kaldirildi-cumhuriyet-mirasi-korumasiz-2563285"
-   ]
-  },
   {
    "id": "b3b531d64a",
    "post_id": "529346797199852_1495024276070613",
@@ -13904,6 +13870,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/merkez-bankasi-kendiyle-celisiyor-politika-faizi-yuzde-36-gercek-fonlama-maliyeti-yuzde-39-751333"
    ]
+  },
+  {
+   "id": "075155d1b1",
+   "post_id": "529346797199852_1497173062522401",
+   "title": "Kamuda tepeden tırnağa çürüme: Etik Kurulu'ndan 296 ihlal kararı",
+   "at": "2026-12-11T02:35:19.328725+00:00",
+   "yazim": "claude",
+   "metin": "Etik Kurulu, kamu görevlilerine yönelik toplam 296 ihlal kararı aldı.\n\n— Kararların başında \"dürüstlük ve tarafsızlık ihlali\" geliyor.\n\n— En çok karar, ilçe belediye başkanları ile genel müdürler hakkında çıktı.\n\n— Haber, liyakatsiz atamaların ve akrabalara iş verilmesinin (nepotizm) kamudaki yansımalarını bu verilerle ortaya koyuyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/kamuda-tepeden-tirnaga-curume-etik-kurulu-ndan-296-ihlal-karari-751345"
+   ]
   }
  ],
  "fails": {
@@ -14112,7 +14089,6 @@
  "fail_log": [
   "2026-12-10T20:37 Balkanlar'dan gelen kar ve yağmur Edirne'yi canlandırdı: Mer -> ValueError: yanıt okunamadı",
   "2026-12-10T20:37 Balkanlar'dan gelen kar ve yağmur Edirne'yi canlandırdı: Mer -> ValueError: yanıt okunamadı",
-  "2026-12-10T20:37 Balkanlar'dan gelen kar ve yağmur Edirne'yi canlandırdı: Mer -> ValueError: yanıt okunamadı",
   "2026-12-10T21:03 PORTRE | İsrail’in ilk Mizrahi başbakanı: 41 yıl orduda göre -> ValueError: yanıt okunamadı",
   "2026-12-10T21:03 PORTRE | İsrail’in ilk Mizrahi başbakanı: 41 yıl orduda göre -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-10T21:16 T.C. İSTANBUL ANADOLU 22. İCRA CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
@@ -14149,7 +14125,8 @@
   "2026-12-11T01:44 Dünya’da en çok ziyaret edilen ülkeler sıralandı: Türkiye dö -> ValueError: yanıt okunamadı",
   "2026-12-11T01:57 “American Pie”ın unutulmaz ismi Don McLean hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-11T01:57 “American Pie”ın unutulmaz ismi Don McLean hayatını kaybetti -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-11T01:57 “American Pie”ın unutulmaz ismi Don McLean hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
+  "2026-12-11T01:57 “American Pie”ın unutulmaz ismi Don McLean hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-11T02:35 Kamuda tepeden tırnağa çürüme: Etik Kurulu'ndan 296 ihlal ka -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
