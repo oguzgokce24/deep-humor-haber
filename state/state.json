@@ -2,73 +2,6 @@
  "seen": [
   {
    "fp": [
-    "133",
-    "717",
-    "bakan",
-    "konul",
-    "liral",
-    "mal",
-    "milya",
-    "opera",
-    "suç",
-    "varlı",
-    "çiftç",
-    "örgüt"
-   ],
-   "tok": [
-    "afet",
-    "anlat",
-    "ayınd",
-    "bahis",
-    "bin",
-    "bugün",
-    "bütçe",
-    "devle",
-    "değer",
-    "dönüş",
-    "dışı",
-    "genel",
-    "gerçe",
-    "görüş",
-    "göç",
-    "ilişk",
-    "içişl",
-    "konul",
-    "konuş",
-    "kurul",
-    "liral",
-    "mal",
-    "milya",
-    "musta",
-    "mücad",
-    "nın",
-    "organ",
-    "payla",
-    "polit",
-    "siber",
-    "strat",
-    "suç",
-    "suçla",
-    "sürec",
-    "sıras",
-    "tbmm",
-    "terör",
-    "uyuşt",
-    "varlı",
-    "veril",
-    "yaptı",
-    "yapıl",
-    "yasa",
-    "yönel",
-    "yılı",
-    "çalış",
-    "çiftç",
-    "örgüt"
-   ],
-   "at": "2026-12-09T21:55:13.141356+00:00"
-  },
-  {
-   "fp": [
     "150",
     "alman",
     "asker",
@@ -11175,24 +11108,58 @@
     "çıktı"
    ],
    "at": "2026-12-11T09:46:14.544378+00:00"
+  },
+  {
+   "fp": [
+    "1043",
+    "alkol",
+    "ele",
+    "etil",
+    "geçir",
+    "istan",
+    "içki",
+    "litre",
+    "opera",
+    "sahte"
+   ],
+   "tok": [
+    "adliy",
+    "adres",
+    "alkol",
+    "alınd",
+    "aroma",
+    "düzen",
+    "edile",
+    "ekipm",
+    "etil",
+    "ilçes",
+    "içki",
+    "içkin",
+    "kanun",
+    "kaçak",
+    "kiti",
+    "kulla",
+    "litre",
+    "muhal",
+    "mücad",
+    "pendi",
+    "sahte",
+    "satıl",
+    "sayıl",
+    "sevk",
+    "suçla",
+    "yönel",
+    "yürüt",
+    "yılba",
+    "çalış",
+    "önces",
+    "önlem",
+    "üreti"
+   ],
+   "at": "2026-12-11T09:59:08.104925+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8c81b36a20",
-   "post_id": "529346797199852_1495343619372012",
-   "title": "Yeni yılda ekmek fiyatları değişiyor: Fırıncılardan rekor zam hazırlığı",
-   "at": "2026-12-09T10:30:33.277745+00:00",
-   "yazim": "claude",
-   "metin": "Yeni yılın başında ekmek fiyatları yeniden belirlenecek. Türkiye Fırıncılar Federasyonu Başkanı Halil İbrahim Balcı, maliyetlerin yüzde 35 artış gerektirdiğini söyledi.\n\n— Un, akaryakıt ve maya fiyatları nisan ayından bu yana yüzde 45 ile 51 arasında arttı.\n\n— Ekmeğin kilogram fiyatı 1 Nisan 2026'da 87,5 liraya çıkmıştı ve o tarihten beri değişmedi.\n\n— Balcı, \"Maliyet yüzde 35'i gerektiriyor ama yüzde 35 fiyat artışı olacak anlamı da çıkmasın\" dedi.\n\n— Görüşmelerde yüzde 25 ve yüzde 30 gibi oranların da konuşulduğu belirtildi.\n\n— Balcı, zincir marketlerin fırıncılara 1.400 liralık unu 1.650-1.700 liradan fatura ettiğini ve bunun durdurulmazsa ilgili bakanlığa başvuracaklarını söyledi.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/ekonomi/firincilar-federasyonu-baskani-balcidan-ekmek-fiyatlarina-iliskin-aciklama-965963.html",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/ekmek-fiyatlarina-dev-zam-gundemde-firincilar-tarih-verdi-2563399",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/altinda-fiyatlarinda-yeni-rekor-beklentisi-dev-banka-tarih-ve-hedef-verdi-2563373",
-    "ANKA: https://ankahaber.net/haber/turkiye-firincilar-federasyonu-genel-baskani-balci-2027-nin-basinda-ureticiye-nefes-aldiracak-bir-fiyat-belirlemis-olacagiz-aa428ade",
-    "Karar: https://www.karar.com/ekonomi-haberleri/yeni-yilda-ekmek-fiyatlari-degisiyor-firincilardan-rekor-zam-hazirligi-2089092"
-   ]
-  },
   {
    "id": "d41d26cc64",
    "post_id": "529346797199852_1495353096037731",
@@ -13753,6 +13720,19 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/balkondan-esyalari-atti-polis-itfaiye-sepetiyle-eve-girdi-2563964",
     "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/esyalari-balkondan-atti-polis-itfaiye-sepetiyle-eve-girdi-boyle-gelin-gelmistim-boyle-gidiyorum-ah-mutlu-son-4882097",
     "Hürriyet Anasayfa: https://www.hurriyet.com.tr/gundem/sinir-krizi-gecirip-esyalari-balkondan-atti-polis-itfaiye-aracinin-sepetiyle-eve-girerek-gozaltina-aldi-boyle-gelin-gelmistim-43410036"
+   ]
+  },
+  {
+   "id": "2dba61a80e",
+   "post_id": "529346797199852_1497475595825481",
+   "title": "İstanbul'da sahte içki operasyonu: 1043 litre etil alkol ele geçirildi",
+   "at": "2026-12-11T09:59:08.104925+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Pendik ilçesinde yılbaşı öncesi sahte içki üretimine operasyon düzenlendi, 2 şüpheli gözaltına alındı.\n\n— Adreste 1043 litre etil alkol, 1451 aroma kiti ve üretim ekipmanı ele geçirildi.\n— Polis, kaçak ve sahte içkinin yılbaşı öncesinde üretilip satılmasını önlemek için çalışma yürütüyordu.\n— Şüpheliler, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet suçlamasıyla adliyeye sevk edilecek.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/istanbulda-sahte-icki-operasyonunda-1043-litre-etil-alkol-ele-gecirildi-3505541",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/istanbul-da-sahte-icki-operasyonu-1043-litre-etil-alkol-ele-gecirildi-2564011",
+    "BirGün: https://www.birgun.net/haber/yilbasi-oncesi-sahte-icki-operasyonu-2-gozalti-751426"
    ]
   }
  ],
