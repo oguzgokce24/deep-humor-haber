@@ -10802,6 +10802,49 @@
     "ticar"
    ],
    "at": "2026-12-11T23:39:31.473338+00:00"
+  },
+  {
+   "fp": [
+    "ankar",
+    "artvi",
+    "emekç",
+    "geçin",
+    "harek",
+    "mitin"
+   ],
+   "tok": [
+    "aralı",
+    "artvi",
+    "bütçe",
+    "demok",
+    "düzen",
+    "emekç",
+    "erol",
+    "etmiy",
+    "eğiti",
+    "geçin",
+    "hakkı",
+    "harek",
+    "istiy",
+    "kabul",
+    "katıl",
+    "lük",
+    "mitin",
+    "oyunl",
+    "sefal",
+    "sen",
+    "sözle",
+    "toplu",
+    "yola",
+    "yüzde",
+    "zamla",
+    "çağat",
+    "çıktı",
+    "ülkem",
+    "üzere",
+    "şube"
+   ],
+   "at": "2026-12-11T23:43:13.378378+00:00"
   }
  ],
  "posted": [
@@ -13630,19 +13673,10 @@
   "b94db70280": 1,
   "df36a597ea": 1,
   "916688768b": 1,
-  "416258565d": 2,
-  "b0b21f621a": 1
+  "b0b21f621a": 2,
+  "19a4c1d777": 1
  },
  "fail_log": [
-  "2026-12-11T22:26 Netanyahu dönemi resmen kapandı: Adı farklı zihniyet aynı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-11T22:39 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:39 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:39 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:39 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:39 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T22:39 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T22:40 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
   "2026-12-11T22:40 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
@@ -13673,7 +13707,16 @@
   "2026-12-11T23:39 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı"
+  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
