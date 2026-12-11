@@ -10732,6 +10732,44 @@
     "öğren"
    ],
    "at": "2026-12-11T21:15:23.522380+00:00"
+  },
+  {
+   "fp": [
+    "amode",
+    "anthr",
+    "ceo",
+    "dönüş",
+    "endiş",
+    "gerçe",
+    "yapay"
+   ],
+   "tok": [
+    "aktar",
+    "amode",
+    "anthr",
+    "artık",
+    "başla",
+    "belir",
+    "ceo",
+    "ciddi",
+    "dair",
+    "dönüş",
+    "endiş",
+    "gerçe",
+    "göre",
+    "konus",
+    "oluşt",
+    "potan",
+    "somut",
+    "tehdi",
+    "yakla",
+    "yapay",
+    "yönel",
+    "yıl",
+    "zekan",
+    "zekay"
+   ],
+   "at": "2026-12-11T21:32:07.474260+00:00"
   }
  ],
  "posted": [
@@ -13545,21 +13583,11 @@
   "49ec73bbff": 2,
   "4ddd5b41ad": 2,
   "b94db70280": 1,
-  "453ffe90aa": 2,
   "df36a597ea": 1,
-  "1eb21e1d7f": 1,
-  "4856ed5cdd": 1
+  "1eb21e1d7f": 2,
+  "4856ed5cdd": 2
  },
  "fail_log": [
-  "2026-12-11T09:46 Balkondan eşyaları attı: Polis itfaiye sepetiyle eve girdi -> ValueError: cümle yarım kalmış: '— Eve giren'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-11T10:50 Interpol'ün aradığı eski Rus Bakan Antalya'da gözaltına alın -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-11T11:53 Bir meslek grubuna daha yeşil pasaport geliyor: Meclis'e tek -> ValueError: yanıt okunamadı",
-  "2026-12-11T13:10 Deniz Yavuzyılmaz'ın istifasının nedeni ne, Yeni Parti ne di -> ValueError: cümle yarım kalmış: 'nışmanlarının tehdit edildiğini, bunun ü'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-11T13:10 Deniz Yavuzyılmaz'ın istifasının nedeni ne, Yeni Parti ne di -> ValueError: cümle yarım kalmış: '— TBMM, 10 Aralık'ta Yavuzyılma'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-11T14:02 Bodrum’da “13. Toprak Ana Günü ve Yerli Malı Haftası” kutlan -> ValueError: yanıt okunamadı",
-  "2026-12-11T14:02 Bodrum’da “13. Toprak Ana Günü ve Yerli Malı Haftası” kutlan -> ValueError: yanıt okunamadı",
-  "2026-12-11T14:02 Bodrum’da “13. Toprak Ana Günü ve Yerli Malı Haftası” kutlan -> ValueError: yanıt okunamadı",
-  "2026-12-11T14:02 Aile Dayanışma Ağı: “Dayanışmamızdan güç, haklılığımızdan ce -> ValueError: yanıt okunamadı",
   "2026-12-11T14:15 Bodrum’da “13. Toprak Ana Günü ve Yerli Malı Haftası” kutlan -> ValueError: yanıt okunamadı",
   "2026-12-11T14:15 Bodrum’da “13. Toprak Ana Günü ve Yerli Malı Haftası” kutlan -> ValueError: yanıt okunamadı",
   "2026-12-11T14:15 Bodrum’da “13. Toprak Ana Günü ve Yerli Malı Haftası” kutlan -> ValueError: yanıt okunamadı",
@@ -13590,7 +13618,16 @@
   "2026-12-11T21:28 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
   "2026-12-11T21:28 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
   "2026-12-11T21:28 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:28 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı"
+  "2026-12-11T21:28 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
+  "2026-12-11T21:32 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
