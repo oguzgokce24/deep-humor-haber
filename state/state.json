@@ -10845,6 +10845,49 @@
     "şube"
    ],
    "at": "2026-12-11T23:43:13.378378+00:00"
+  },
+  {
+   "fp": [
+    "20",
+    "7",
+    "alanı",
+    "birbi",
+    "döndü",
+    "facia",
+    "girdi",
+    "ortal",
+    "otomo",
+    "savaş",
+    "sayıd",
+    "var",
+    "yaral"
+   ],
+   "tok": [
+    "alanı",
+    "arala",
+    "birbi",
+    "bulun",
+    "davet",
+    "diyar",
+    "döndü",
+    "dönül",
+    "eşiği",
+    "facia",
+    "girdi",
+    "kar",
+    "kara",
+    "karış",
+    "ortal",
+    "otomo",
+    "savaş",
+    "sayıd",
+    "var",
+    "yağış",
+    "yolun",
+    "çıkar",
+    "şanlı"
+   ],
+   "at": "2026-12-11T23:46:46.739687+00:00"
   }
  ],
  "posted": [
@@ -13673,17 +13716,10 @@
   "b94db70280": 1,
   "df36a597ea": 1,
   "916688768b": 1,
-  "b0b21f621a": 2,
-  "19a4c1d777": 1
+  "19a4c1d777": 2,
+  "dd87b72c3a": 1
  },
  "fail_log": [
-  "2026-12-11T22:39 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:40 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:40 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:40 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:40 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:40 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:40 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T22:40 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T22:40 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T22:40 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
@@ -13716,7 +13752,14 @@
   "2026-12-11T23:43 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
   "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
+  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:47 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-12-11T23:47 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:47 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:47 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:47 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:47 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
+  "2026-12-11T23:47 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
