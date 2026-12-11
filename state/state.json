@@ -2,74 +2,6 @@
  "seen": [
   {
    "fp": [
-    "akom",
-    "geliy",
-    "istan",
-    "kuvve",
-    "sağan",
-    "tarih"
-   ],
-   "tok": [
-    "afet",
-    "akom",
-    "aralı",
-    "arası",
-    "ardın",
-    "bekle",
-    "beled",
-    "büyük",
-    "cumar",
-    "dan",
-    "derec",
-    "duyur",
-    "düşec",
-    "düşme",
-    "etkil",
-    "etkis",
-    "geliy",
-    "genel",
-    "geril",
-    "getir",
-    "günle",
-    "günü",
-    "hafif",
-    "hafta",
-    "hava",
-    "ibb",
-    "ila",
-    "kent",
-    "kilog",
-    "koord",
-    "kuvve",
-    "lodos",
-    "metre",
-    "nemli",
-    "olaca",
-    "pazar",
-    "salı",
-    "sağan",
-    "seyre",
-    "sonu",
-    "sıcak",
-    "tarih",
-    "uyard",
-    "uyarı",
-    "verdi",
-    "verer",
-    "yağmu",
-    "yağış",
-    "yenid",
-    "yükse",
-    "çarşa",
-    "çıkar",
-    "öngör",
-    "özell",
-    "ılık"
-   ],
-   "at": "2026-12-10T10:43:37.532650+00:00"
-  },
-  {
-   "fp": [
     "14",
     "5",
     "balin",
@@ -10829,6 +10761,63 @@
     "ülkes"
    ],
    "at": "2026-12-11T22:26:33.913799+00:00"
+  },
+  {
+   "fp": [
+    "35",
+    "bata",
+    "beypa",
+    "ediyo",
+    "hasat",
+    "ndan",
+    "sevki",
+    "tonla",
+    "yapıy",
+    "çamur",
+    "çıka"
+   ],
+   "tok": [
+    "bata",
+    "başla",
+    "beypa",
+    "büyük",
+    "devam",
+    "edile",
+    "ediyo",
+    "emekl",
+    "hasad",
+    "hasat",
+    "ilçes",
+    "kapla",
+    "ndan",
+    "nın",
+    "satış",
+    "sevki",
+    "soğan",
+    "sunul",
+    "tarla",
+    "tonla",
+    "yapıy",
+    "yer",
+    "yeşil",
+    "zorlu",
+    "çamur",
+    "çıka",
+    "ürünl",
+    "şartl"
+   ],
+   "at": "2026-12-11T22:44:23.993628+00:00"
+  },
+  {
+   "fp": [
+    "istan",
+    "mahke",
+    "çocuk"
+   ],
+   "tok": [
+    "çocuk"
+   ],
+   "at": "2026-12-11T22:44:40.524817+00:00"
   }
  ],
  "posted": [
@@ -13645,20 +13634,10 @@
   "4ddd5b41ad": 2,
   "b94db70280": 1,
   "df36a597ea": 1,
-  "a112fd5775": 2,
   "aa2388d7c5": 2,
-  "c7d82dad17": 2
+  "916688768b": 1
  },
  "fail_log": [
-  "2026-12-11T21:28 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:28 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:28 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:28 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:28 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:32 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:32 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:32 Berrin Sönmez yazdı: Her yol mübah sayılan o amaç nedir? -> ValueError: yanıt okunamadı",
-  "2026-12-11T21:32 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
   "2026-12-11T21:32 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
   "2026-12-11T21:32 Hem anne hem çiftçi hem pazarcı: Antalya’da üretiyor, Avrupa -> ValueError: yanıt okunamadı",
   "2026-12-11T21:32 Anthropic CEO'su Amodei: Yapay zekaya yönelik endişeler gerç -> ValueError: yanıt okunamadı",
@@ -13689,7 +13668,16 @@
   "2026-12-11T22:40 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T22:40 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T22:40 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:40 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı"
+  "2026-12-11T22:40 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 Çamura bata çıka hasat ediyorlar: Beypazarı’ndan 35 TL’ye to -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
+  "2026-12-11T22:44 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
