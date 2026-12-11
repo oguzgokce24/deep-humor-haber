@@ -11267,20 +11267,81 @@
     "ırak"
    ],
    "at": "2026-12-11T04:21:30.291440+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "328",
+    "bin",
+    "gündü",
+    "hapis",
+    "kaval",
+    "osman"
+   ],
+   "tok": [
+    "aktiv",
+    "alınd",
+    "appea",
+    "aralı",
+    "avrup",
+    "aşama",
+    "bin",
+    "buna",
+    "bırak",
+    "cezae",
+    "darbe",
+    "derha",
+    "diken",
+    "diye",
+    "edilm",
+    "erdoğ",
+    "eylem",
+    "first",
+    "gazia",
+    "gezi",
+    "giriş",
+    "gönde",
+    "göste",
+    "gündü",
+    "hakla",
+    "hapis",
+    "hedef",
+    "ihlal",
+    "ikinc",
+    "ilgil",
+    "insan",
+    "itiba",
+    "kasım",
+    "kaval",
+    "konse",
+    "linka",
+    "neden",
+    "nin",
+    "nın",
+    "onu",
+    "osman",
+    "post",
+    "prose",
+    "rağme",
+    "serbe",
+    "siliv",
+    "site",
+    "sivil",
+    "soros",
+    "suçla",
+    "tahli",
+    "taşıd",
+    "temmu",
+    "the",
+    "toplu",
+    "uymam",
+    "verdi",
+    "şubat"
+   ],
+   "at": "2026-12-11T04:25:47.419878+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2b32877da5",
-   "post_id": "529346797199852_1495093556063685",
-   "title": "10 yıllık evlilikleri biten ünlü çift, yeniden mahkemelik oldu",
-   "at": "2026-12-09T04:50:20.109835+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da Ortaköy'deki bir daire yüzünden boşanmış ünlü çift yeniden mahkemelik oldu. Kanioğlu, eski eşi Meral Kaplan'ın mahkeme kararına rağmen daireyi haksız kullandığını ve 2024, 2025 ve 2026 giderlerini ödemediğini öne sürdü.\n\n— Site yönetimi, 311 bin 949 liralık borç nedeniyle Kanioğlu hakkında icra takibi başlattı.\n\n— Kanioğlu da aynı tutarı tahsil etmek için Kaplan hakkında icra takibi başlattı. Kaplan takibe itiraz edince Kanioğlu, İstanbul Asliye Hukuk Mahkemesi'nde itirazın iptali ve tazminat davası açtı.\n\n— Dava dilekçesine göre daire, boşanma kararı kesinleşince çocuklara geçici olarak tahsis edilme niteliğini kaybetti. Daha önce açılan bir davada da Kaplan'ın daireyi haksız kullanmasının önlenmesine karar verilmişti.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/10-yillik-evlilikleri-biten-unlu-cift-yeniden-mahkemelik-oldu-p387981"
-   ]
-  },
   {
    "id": "c481a06bcd",
    "post_id": "529346797199852_1495111812728526",
@@ -13836,6 +13897,17 @@
     "Sözcü: https://www.sozcu.com.tr/isten-donen-kocaya-kanli-pusu-esi-ve-sevgilisi-tutuklandi-p388610",
     "Sözcü Son Dakika: https://www.sozcu.com.tr/isten-donen-kocaya-kanli-pusu-esi-ve-sevgilisi-tutuklandi-p388610"
    ]
+  },
+  {
+   "id": "7f91a243f7",
+   "post_id": "529346797199852_1497249902514717",
+   "title": "Osman Kavala 3 bin 328 gündür hapiste",
+   "at": "2026-12-11T04:25:47.419878+00:00",
+   "yazim": "claude",
+   "metin": "Sivil toplum aktivisti Osman Kavala 3 bin 328 gündür cezaevinde.\n\n— Kavala, 2017'de Gaziantep'te gözaltına alındı, 1 Kasım'da tutuklanarak Silivri Cezaevi'ne gönderildi.\n— Gezi eylemleri ve 15 Temmuz darbe girişimiyle ilgili suçlamalarla tutuklandı. Cumhurbaşkanı Erdoğan onu daha önce \"Türkiye'nin Soros'u\" diye hedef göstermişti.\n— Avrupa İnsan Hakları Mahkemesi 2019'da Kavala'nın derhal serbest bırakılmasına karar verdi. Buna rağmen Kavala tahliye edilmedi.\n— Şubat 2022'de Avrupa Konseyi, Türkiye'nin bu karara uymamasını nedeniyle ihlal prosedürünü ikinci aşamaya taşıdı.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/osman-kavala-3-bin-328-gundur-hapiste/?utm_source=rss&utm_medium=rss&utm_campaign=osman-kavala-3-bin-328-gundur-hapiste"
+   ]
   }
  ],
  "fails": {
@@ -14041,15 +14113,11 @@
   "43f9d284e5": 1,
   "205cb2ee69": 1,
   "7143be5dd4": 1,
-  "fb04a67028": 1,
-  "2f8e1df842": 1
+  "fb04a67028": 2,
+  "2f8e1df842": 1,
+  "bf6f0b6750": 1
  },
  "fail_log": [
-  "2026-12-11T01:57 “American Pie”ın unutulmaz ismi Don McLean hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-11T01:57 “American Pie”ın unutulmaz ismi Don McLean hayatını kaybetti -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-11T01:57 “American Pie”ın unutulmaz ismi Don McLean hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-11T02:35 Kamuda tepeden tırnağa çürüme: Etik Kurulu'ndan 296 ihlal ka -> ValueError: yanıt okunamadı",
-  "2026-12-11T02:48 Fon depreminde kolonlar çatladı: İktidar \"dosya kapandı\" alg -> ValueError: yanıt okunamadı",
   "2026-12-11T02:48 Fon depreminde kolonlar çatladı: İktidar \"dosya kapandı\" alg -> ValueError: yanıt okunamadı",
   "2026-12-11T02:48 Fon depreminde kolonlar çatladı: İktidar \"dosya kapandı\" alg -> ValueError: yanıt okunamadı",
   "2026-12-11T03:00 Fon depreminde kolonlar çatladı: İktidar \"dosya kapandı\" alg -> ValueError: yanıt okunamadı",
@@ -14084,7 +14152,12 @@
   "2026-12-11T04:22 Lübnan'dan Sudan'a, Irak'tan Libya'ya: ABD'nin 'merkezileşme -> ValueError: yanıt okunamadı",
   "2026-12-11T04:22 Kubilay Kundakçı cinayetinde yeni soru işaretleri! Babadan ş -> ValueError: cümle yarım kalmış: 'gılanan bir kadının beraatine karar verd'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-11T04:22 Kubilay Kundakçı cinayetinde yeni soru işaretleri! Babadan ş -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-11T04:22 Kubilay Kundakçı cinayetinde yeni soru işaretleri! Babadan ş -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-11T04:22 Kubilay Kundakçı cinayetinde yeni soru işaretleri! Babadan ş -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-11T04:25 Küçücüktü kocaman oldu: Ebru Şallı’nın minik oğlu büyüdü, ya -> ValueError: yanıt okunamadı",
+  "2026-12-11T04:25 Küçücüktü kocaman oldu: Ebru Şallı’nın minik oğlu büyüdü, ya -> ValueError: yanıt okunamadı",
+  "2026-12-11T04:25 Küçücüktü kocaman oldu: Ebru Şallı’nın minik oğlu büyüdü, ya -> ValueError: yanıt okunamadı",
+  "2026-12-11T04:25 Nihat Kahveci'den Beşiktaşlı genç yıldıza ağır eleştiri: 'Ra -> ValueError: yanıt okunamadı",
+  "2026-12-11T04:25 Nihat Kahveci'den Beşiktaşlı genç yıldıza ağır eleştiri: 'Ra -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
  ],
  "x": {
   "bpthaber": {
