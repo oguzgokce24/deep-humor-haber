@@ -2,47 +2,6 @@
  "seen": [
   {
    "fp": [
-    "anaya",
-    "bakan",
-    "gürle"
-   ],
-   "tok": [
-    "anaya",
-    "asla",
-    "bizim",
-    "bulun",
-    "darbe",
-    "ekled",
-    "ettiğ",
-    "gölge",
-    "gürle",
-    "hak",
-    "hazır",
-    "herke",
-    "irade",
-    "kazan",
-    "konud",
-    "mille",
-    "milli",
-    "nın",
-    "sahip",
-    "sözün",
-    "taviz",
-    "temel",
-    "tutum",
-    "uzak",
-    "vazge",
-    "verme",
-    "vesay",
-    "yüzyı",
-    "zihni",
-    "öncel",
-    "özünd"
-   ],
-   "at": "2026-12-09T18:07:35.347946+00:00"
-  },
-  {
-   "fp": [
     "anda",
     "dervi",
     "dolaş",
@@ -11296,21 +11255,77 @@
     "şanta"
    ],
    "at": "2026-12-11T05:56:40.952656+00:00"
+  },
+  {
+   "fp": [
+    "beyde",
+    "den",
+    "durum",
+    "gidiy",
+    "iyiye",
+    "kızın",
+    "sağlı",
+    "sevin",
+    "ufuk"
+   ],
+   "tok": [
+    "altın",
+    "alınd",
+    "ardın",
+    "arttı",
+    "bakım",
+    "bebek",
+    "bebeğ",
+    "bekle",
+    "beyde",
+    "birli",
+    "bulun",
+    "den",
+    "diren",
+    "doğan",
+    "doğum",
+    "durum",
+    "dünya",
+    "erken",
+    "geldi",
+    "gelen",
+    "geçen",
+    "gidiy",
+    "giren",
+    "gitti",
+    "gün",
+    "günlü",
+    "hafta",
+    "hasta",
+    "holla",
+    "iyiye",
+    "kovac",
+    "kızı",
+    "kızın",
+    "minik",
+    "mutlu",
+    "müzis",
+    "neden",
+    "norma",
+    "ruby",
+    "sağlı",
+    "sevin",
+    "sharo",
+    "sonra",
+    "süred",
+    "takip",
+    "tedav",
+    "tutul",
+    "ufuk",
+    "umay",
+    "zorlu",
+    "özel",
+    "şarkı"
+   ],
+   "at": "2026-12-11T06:09:25.811402+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d1d883d46e",
-   "post_id": "529346797199852_1495172799389094",
-   "title": "'Kaçak vücut geliştirme hapı' imalathanesine baskın: 37 bin 407 hap ele geçirildi!",
-   "at": "2026-12-09T06:40:13.372684+00:00",
-   "yazim": "claude",
-   "metin": "İzmir'in Buca ilçesinde sahte vücut geliştirme hapı üretilen bir adrese baskın yapıldı, 37 bin 407 hap ele geçirildi.\n\n— Polis, İzmir Cumhuriyet Başsavcılığı'nın yürüttüğü çalışmada üretim yapılan adresi tespit etti.\n— Adreste 22 kilo 360 gram sıvı ve toz halinde ilaç ham maddesi ile boş şişe, kapak ve etiketlerin de aralarında bulunduğu 19 bin 854 imalat malzemesi çıktı.\n— Ekipler ayrıca 8 kapsül doldurma aparatı, 2 hassas terazi ve 1 ambalaj makinesine el koydu.\n— Bir şüpheli, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet suçundan gözaltına alındı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/kacak-vucut-gelistirme-hapi-imalathanesine-baskin-37-bin-407-hap-ele-gecirildi-2563307",
-    "Karar: https://www.karar.com/guncel-haberler/izmirde-kacak-vucut-gelistirme-hapi-imalathanesine-baskin-2089012"
-   ]
-  },
   {
    "id": "b56140ec84",
    "post_id": "529346797199852_1495181206054920",
@@ -13863,6 +13878,17 @@
    "sources": [
     "ANKA: https://ankahaber.net/haber/kilicdaroglu-bizden-ayrilan-herkes-chp-ye-gelmelidir-d5c2abbe"
    ]
+  },
+  {
+   "id": "4bd97782cb",
+   "post_id": "529346797199852_1497322845840756",
+   "title": "Ufuk Beydemir’den sevindiren haber: Kızının sağlık durumu iyiye gidiyor",
+   "at": "2026-12-11T06:09:25.811402+00:00",
+   "yazim": "claude",
+   "metin": "Müzisyen Ufuk Beydemir, erken doğan kızının sağlık durumunun iyiye gittiğini açıkladı.\n\n— Bebek normalden çok önce dünyaya geldi ve doğumun ardından hastanede özel bakım altına alındı.\n— Beydemir, tedavi nedeniyle bir süredir Hollanda'da bulunuyor.\n— Beydemir, bebeğin direncinin arttığını ve her geçen gün daha iyiye gittiğini söyledi.",
+   "sources": [
+    "Karar: https://www.karar.com/hayat-haberleri/ufuk-beydemirden-sevindiren-haber-kizinin-saglik-durumu-iyiye-gidiyor-2089477"
+   ]
   }
  ],
  "fails": {
@@ -14072,12 +14098,10 @@
   "2f8e1df842": 1,
   "bf6f0b6750": 1,
   "d7ccd26108": 1,
-  "93474f9c4c": 2
+  "93474f9c4c": 2,
+  "2921f22ce8": 1
  },
  "fail_log": [
-  "2026-12-11T04:25 Küçücüktü kocaman oldu: Ebru Şallı’nın minik oğlu büyüdü, ya -> ValueError: yanıt okunamadı",
-  "2026-12-11T04:25 Nihat Kahveci'den Beşiktaşlı genç yıldıza ağır eleştiri: 'Ra -> ValueError: yanıt okunamadı",
-  "2026-12-11T04:25 Nihat Kahveci'den Beşiktaşlı genç yıldıza ağır eleştiri: 'Ra -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-12-11T04:38 Meteoroloji açıkladı: 11 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
   "2026-12-11T05:04 Abdulkadir Selvi: Yeni bir diploma krizinin peşindeler -> ValueError: yanıt okunamadı",
   "2026-12-11T05:04 Abdulkadir Selvi: Yeni bir diploma krizinin peşindeler -> ValueError: yanıt okunamadı",
@@ -14114,7 +14138,10 @@
   "2026-12-11T05:15 Taha Akyol: MÜSİAD 'cibilliyet' avantajını kullanarak yüksek -> ValueError: yanıt okunamadı",
   "2026-12-11T05:15 Esfender Korkmaz: Ücret verilmez, alınır -> ValueError: yanıt okunamadı",
   "2026-12-11T05:15 Esfender Korkmaz: Ücret verilmez, alınır -> ValueError: yanıt okunamadı",
-  "2026-12-11T05:15 Esfender Korkmaz: Ücret verilmez, alınır -> ValueError: yanıt okunamadı"
+  "2026-12-11T05:15 Esfender Korkmaz: Ücret verilmez, alınır -> ValueError: yanıt okunamadı",
+  "2026-12-11T06:09 Süleyman Soylu'nun eski danışmanına dolandırıcılıktan hapis  -> ValueError: yanıt okunamadı",
+  "2026-12-11T06:09 Süleyman Soylu'nun eski danışmanına dolandırıcılıktan hapis  -> ValueError: yanıt okunamadı",
+  "2026-12-11T06:09 Süleyman Soylu'nun eski danışmanına dolandırıcılıktan hapis  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
