@@ -11258,20 +11258,62 @@
     "üzeri"
    ],
    "at": "2026-12-11T03:13:48.760221+00:00"
+  },
+  {
+   "fp": [
+    "arttı",
+    "cezae",
+    "hak",
+    "ihlal",
+    "sonra",
+    "sürüy",
+    "tipi",
+    "ölüml",
+    "şüphe"
+   ],
+   "tok": [
+    "ardın",
+    "arttı",
+    "başta",
+    "büyüy",
+    "cezae",
+    "engel",
+    "erdoğ",
+    "erişe",
+    "erişi",
+    "ertel",
+    "eşsöz",
+    "göre",
+    "göste",
+    "güven",
+    "hak",
+    "hasta",
+    "ihd",
+    "ihlal",
+    "infaz",
+    "mahpu",
+    "olmak",
+    "sonra",
+    "sürdü",
+    "sürüy",
+    "tahli",
+    "tecri",
+    "tedav",
+    "tepki",
+    "tipi",
+    "tutsa",
+    "uygul",
+    "yakma",
+    "yusuf",
+    "yönel",
+    "yükse",
+    "ölüml",
+    "üzere"
+   ],
+   "at": "2026-12-11T03:17:51.443710+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ea315b8c81",
-   "post_id": "529346797199852_1495045559401818",
-   "title": "AKP’li Yazıcı’nın Alaçatı ısrarına tepkilere karşın bakanlık onayı",
-   "at": "2026-12-09T03:46:43.434044+00:00",
-   "yazim": "claude",
-   "metin": "Çeşme'nin Babür Koyu'nda iş insanı Serkan Yazıcı'nın yat limanı ve otel projesine Bakanlık \"ÇED olumlu\" kararı verdi.\n\nKarar, imar planı olmayan doğal sit alanında yapılaşmanın önünü açıyor.\n\n— Proje 241,5 milyon TL'lik yatırım; 47 yatlık liman, 9 villa tipi konaklama birimi ve bir deniz feneri içeriyor.\n— İzmir Büyükşehir Belediyesi ve Çeşme Belediyesi projeye karşı çıktı. Tepkiler nedeniyle halkın katılım toplantısı yapılamadı.\n— Koyda 45 bin metreküp dip taraması yapılacak ve koruma altındaki deniz çayırları sökülecek. Akdeniz foklarının yaşam alanı da bu çalışmanın içinde.\n— Tesise ulaşmak için orman alanından 2 bin 630 metrekarelik yeni bir yol açılacak.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/akp-li-yazici-nin-alacati-israrina-tepkilere-karsin-bakanlik-onayi-2563278"
-   ]
-  },
   {
    "id": "ca6e89d105",
    "post_id": "529346797199852_1495057502733957",
@@ -13830,6 +13872,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/ankara-onkoloji-yok-edilmesin-on-binlerce-kanser-hastasi-tedavisine-nerede-devam-edecek-751327"
    ]
+  },
+  {
+   "id": "d74140c858",
+   "post_id": "529346797199852_1497201979186176",
+   "title": "Cezaevlerinde hak ihlalleri sürüyor: \"S ve Y tipi cezaevleri sonrası şüpheli ölümler arttı\"",
+   "at": "2026-12-11T03:17:51.443710+00:00",
+   "yazim": "claude",
+   "metin": "Yusuf Erdoğan, Yüksek Güvenlikli Cezaevleri ile S ve Y tipi cezaevlerinin ardından şüpheli ölümlerin arttığını söyledi.\n\n— Erdoğan'a göre hasta mahpuslar tedaviye erişemiyor, tecrit uygulamaları da sürüyor.\n— Erdoğan, hasta tutsaklara yönelik infaz yakma ve tahliye erteleme kararlarına tepki gösterdi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/cezaevlerinde-hak-ihlalleri-suruyor-s-ve-y-tipi-cezaevleri-sonrasi-supheli-olumler-artti-751346"
+   ]
   }
  ],
  "fails": {
@@ -14034,13 +14087,10 @@
   "4b5d223d2b": 1,
   "43f9d284e5": 1,
   "205cb2ee69": 1,
-  "4b415edeef": 1,
+  "4b415edeef": 2,
   "7143be5dd4": 1
  },
  "fail_log": [
-  "2026-12-10T21:54 Büyük otel sahiplerinin servet önerip \"Sat\" dediği eserlere  -> ValueError: yanıt okunamadı",
-  "2026-12-10T21:54 Büyük otel sahiplerinin servet önerip \"Sat\" dediği eserlere  -> ValueError: yanıt okunamadı",
-  "2026-12-10T22:07 Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif -> ValueError: yanıt okunamadı",
   "2026-12-10T22:07 Getty Images'e kötü haber: Yapay zeka şirketine açtığı telif -> ValueError: yanıt okunamadı",
   "2026-12-11T00:02 Kilis’in ilk tescillisi oldu: Gaziantep’ten farklı yapılıyor -> ValueError: yanıt okunamadı",
   "2026-12-11T01:17 Herkes bu şehirlerde yaşamak isteyecek: Depreme dayanıklı şe -> ValueError: yanıt okunamadı",
@@ -14077,7 +14127,10 @@
   "2026-12-11T03:14 Avrupa'da öfke büyüyor: Brüksel'de hem emekçiler hem çiftçil -> ValueError: yanıt okunamadı",
   "2026-12-11T03:14 Cezaevlerinde hak ihlalleri sürüyor: \"S ve Y tipi cezaevleri -> ValueError: yanıt okunamadı",
   "2026-12-11T03:14 Cezaevlerinde hak ihlalleri sürüyor: \"S ve Y tipi cezaevleri -> ValueError: yanıt okunamadı",
-  "2026-12-11T03:14 Cezaevlerinde hak ihlalleri sürüyor: \"S ve Y tipi cezaevleri -> ValueError: yanıt okunamadı"
+  "2026-12-11T03:14 Cezaevlerinde hak ihlalleri sürüyor: \"S ve Y tipi cezaevleri -> ValueError: yanıt okunamadı",
+  "2026-12-11T03:17 Avrupa'da öfke büyüyor: Brüksel'de hem emekçiler hem çiftçil -> ValueError: yanıt okunamadı",
+  "2026-12-11T03:17 Avrupa'da öfke büyüyor: Brüksel'de hem emekçiler hem çiftçil -> ValueError: yanıt okunamadı",
+  "2026-12-11T03:17 Avrupa'da öfke büyüyor: Brüksel'de hem emekçiler hem çiftçil -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
