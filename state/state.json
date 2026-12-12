@@ -12382,6 +12382,43 @@
     "çocuk"
    ],
    "at": "2026-12-12T22:38:47.104673+00:00"
+  },
+  {
+   "fp": [
+    "anide",
+    "atlad",
+    "bayku",
+    "kafas",
+    "komed",
+    "sinca",
+    "vahşi",
+    "yaşam",
+    "ödülü"
+   ],
+   "tok": [
+    "anide",
+    "appea",
+    "atlad",
+    "bayku",
+    "diken",
+    "first",
+    "japon",
+    "kafas",
+    "kazan",
+    "komed",
+    "linka",
+    "nikon",
+    "post",
+    "sinca",
+    "site",
+    "the",
+    "vahşi",
+    "yaşam",
+    "ödüll",
+    "ödülü",
+    "şirke"
+   ],
+   "at": "2026-12-12T22:55:44.039142+00:00"
   }
  ],
  "posted": [
@@ -15197,20 +15234,10 @@
   "b355938434": 1,
   "451ecd7d9d": 2,
   "efe0faa081": 1,
-  "8f5c0b8b64": 2,
-  "b2940b8f04": 1,
-  "67df882dab": 1
+  "b2940b8f04": 2,
+  "67df882dab": 2
  },
  "fail_log": [
-  "2026-12-12T20:17 Tek bir kuruş abonelik ücreti istenmeyecek: Öğrenciler, Goog -> ValueError: yanıt okunamadı",
-  "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı",
-  "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı",
-  "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı",
-  "2026-12-12T20:30 Komşulara giden elektrik hatları kasayı doldurdu: Türkiye'ni -> ValueError: yanıt okunamadı",
-  "2026-12-12T20:55 Almanya’da AfD’ye karşı 40’tan fazla kentte protesto: 130 bi -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T21:46 2026’nın mimarlık ödülü Hindistan’a gitti: Tam 463 basamakta -> ValueError: yanıt okunamadı",
-  "2026-12-12T21:46 2026’nın mimarlık ödülü Hindistan’a gitti: Tam 463 basamakta -> ValueError: yanıt okunamadı",
-  "2026-12-12T21:46 2026’nın mimarlık ödülü Hindistan’a gitti: Tam 463 basamakta -> ValueError: yanıt okunamadı",
   "2026-12-12T21:46 Aralık ayında gökyüzü şov yapacak: Yılın en büyük Süper Ayı  -> ValueError: yanıt okunamadı",
   "2026-12-12T21:46 Aralık ayında gökyüzü şov yapacak: Yılın en büyük Süper Ayı  -> ValueError: yanıt okunamadı",
   "2026-12-12T21:46 Aralık ayında gökyüzü şov yapacak: Yılın en büyük Süper Ayı  -> ValueError: yanıt okunamadı",
@@ -15241,7 +15268,16 @@
   "2026-12-12T22:51 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
   "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
   "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
-  "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı"
+  "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T22:55 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:55 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
