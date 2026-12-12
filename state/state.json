@@ -11692,20 +11692,64 @@
     "ünlü"
    ],
    "at": "2026-12-12T01:49:31.347903+00:00"
+  },
+  {
+   "fp": [
+    "den",
+    "milyo",
+    "yılda"
+   ],
+   "tok": [
+    "adı",
+    "altın",
+    "atık",
+    "ayrıl",
+    "ayırd",
+    "ağırl",
+    "bandr",
+    "bin",
+    "bütçe",
+    "cengi",
+    "den",
+    "dikka",
+    "dışar",
+    "edile",
+    "edili",
+    "finan",
+    "gelen",
+    "gider",
+    "göre",
+    "günde",
+    "harca",
+    "harcı",
+    "kalem",
+    "karad",
+    "konak",
+    "konuk",
+    "kurum",
+    "lik",
+    "misaf",
+    "nin",
+    "perso",
+    "planı",
+    "sayış",
+    "sini",
+    "tonlu",
+    "trt",
+    "tutar",
+    "ulaşı",
+    "veril",
+    "yurtt",
+    "yılda",
+    "yıllı",
+    "çekti",
+    "ödedi",
+    "ücret"
+   ],
+   "at": "2026-12-12T02:02:32.494922+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "311fa4a21e",
-   "post_id": "529346797199852_1496063525966688",
-   "title": "Gazetecilere yönelik şiddet sürüyor: Bir yılda 35 gazeteci mesleği nedeniyle öldürüldü",
-   "at": "2026-12-10T02:02:56.937139+00:00",
-   "yazim": "claude",
-   "metin": "Son bir yılda dünyada 35 gazeteci mesleği nedeniyle öldürüldü; bunların 18'i Latin Amerika'da yaşandı.\n\n— Sınır Tanımayan Gazeteciler'in 1 Aralık'a kadar olan bir yılı kapsayan raporuna göre İsrail güçleri Filistin ve Lübnan'da 7 gazeteciyi öldürdü.\n\n— Aynı raporda dünya genelinde 474 gazetecinin cezaevinde tutulduğu belirtildi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/gazetecilere-yonelik-siddet-suruyor-bir-yilda-35-gazeteci-meslegi-nedeniyle-olduruldu-751154"
-   ]
-  },
   {
    "id": "8c552f86bb",
    "post_id": "529346797199852_1496070839299290",
@@ -14307,6 +14351,18 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/cocuk-istismari-davasinda-10-yil-sonra-karar-cikti-2564198"
    ]
+  },
+  {
+   "id": "39b2095cdc",
+   "post_id": "529346797199852_1498277352411972",
+   "title": "TRT'den milyonluk misafirperverlik: Konaklamaya yılda 67,5 milyon TL",
+   "at": "2026-12-12T02:02:32.494922+00:00",
+   "yazim": "claude",
+   "metin": "TRT, \"personel konaklama gideri\" adı altında günde 185 bin TL harcıyor.\n\nSayıştay verilerine göre bu kalemin yıllık tutarı 67,5 milyon TL'ye ulaşıyor.\n\n— Yıllık bütçenin 14,4 milyon TL'si dışarıdan gelen konukların ağırlanmasına ayrıldı.\n— Kurumun harcamaları, yurttaşın ödediği bandrol ücretleriyle finanse ediliyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/trt-den-milyonluk-misafirperverlik-konaklamaya-yilda-67-5-milyon-tl-751565",
+    "BirGün: https://www.birgun.net/haber/cengiz-den-karadeniz-e-yilda-2-milyon-tonluk-atik-plani-751545"
+   ]
   }
  ],
  "fails": {
@@ -14529,12 +14585,11 @@
   "a2df97e8dd": 2,
   "45b78c9aa5": 1,
   "258eb90722": 1,
-  "935ca59dcb": 1
+  "935ca59dcb": 1,
+  "6d901dca69": 1,
+  "305a286d16": 1
  },
  "fail_log": [
-  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:20 Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK tara -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
@@ -14571,7 +14626,10 @@
   "2026-12-12T01:49 Domuz gribi vakalarındaki artış alarm veriyor: Aşının rolü ö -> ValueError: yanıt okunamadı",
   "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
   "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı"
+  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
