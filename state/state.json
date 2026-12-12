@@ -11747,20 +11747,55 @@
     "ücret"
    ],
    "at": "2026-12-12T02:02:32.494922+00:00"
+  },
+  {
+   "fp": [
+    "barın",
+    "derin",
+    "istan",
+    "kiray",
+    "krizi",
+    "maaş",
+    "yetmi"
+   ],
+   "tok": [
+    "arnav",
+    "asgar",
+    "barın",
+    "bedel",
+    "bile",
+    "bin",
+    "derin",
+    "eseny",
+    "göre",
+    "göste",
+    "ilçel",
+    "ilçes",
+    "kapsa",
+    "kapsı",
+    "karşı",
+    "kenti",
+    "kentt",
+    "kira",
+    "kiral",
+    "kiray",
+    "krizi",
+    "lik",
+    "maaş",
+    "ortal",
+    "sahip",
+    "tutar",
+    "ucuz",
+    "ulaşt",
+    "veril",
+    "yetmi",
+    "ödeme",
+    "ücret"
+   ],
+   "at": "2026-12-12T02:15:23.837141+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8c552f86bb",
-   "post_id": "529346797199852_1496070839299290",
-   "title": "Talepleri kendi verilerinin bile gerisinde kaldı: Çıkacak kararla sofra kurulamaz",
-   "at": "2026-12-10T02:15:46.487092+00:00",
-   "yazim": "claude",
-   "metin": "2027 asgari ücretini belirleyecek komisyon, işçi temsilcilerinin katılmadığı ilk toplantısını hükümet ve işveren kanadıyla yaptı.\n\n— TÜRK-İŞ'in araştırmasına göre bekar bir işçinin aylık yaşam maliyeti 50 bin 998 TL'ye ulaştı.\n\n— TÜRK-İŞ Başkanı Ergun Atalay, 2027 için 46 bin TL net ücret talep ettiklerini açıkladı.\n\n— Yani sendikanın talebi, kendi hesabına göre bile yaşam maliyetinin altında kalıyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/talepleri-kendi-verilerinin-bile-gerisinde-kaldi-cikacak-kararla-sofra-kurulamaz-751143"
-   ]
-  },
   {
    "id": "9c394fea9a",
    "post_id": "529346797199852_1496079882631719",
@@ -14363,6 +14398,17 @@
     "BirGün: https://www.birgun.net/haber/trt-den-milyonluk-misafirperverlik-konaklamaya-yilda-67-5-milyon-tl-751565",
     "BirGün: https://www.birgun.net/haber/cengiz-den-karadeniz-e-yilda-2-milyon-tonluk-atik-plani-751545"
    ]
+  },
+  {
+   "id": "698a8f41f2",
+   "post_id": "529346797199852_1498286055744435",
+   "title": "İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetmiyor",
+   "at": "2026-12-12T02:15:23.837141+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'da ortalama kira 48 bin TL'ye ulaştı, asgari ücret bu kirayı karşılamıyor.\n\n— Veriler kentin 39 ilçesini kapsıyor ve barınma krizinin derinleştiğini gösteriyor.\n— Asgari ücret 28 bin 75 TL. Bu tutar, en ucuz kiralı ilçelerde bile kirayı ödemeye yetmiyor.\n— En ucuz kiralar Esenyurt ve Arnavutköy'de, ortalama 30 bin TL.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/istanbul-da-barinma-krizi-derinlesiyor-bir-maas-kiraya-yetmiyor-751548"
+   ]
   }
  ],
  "fails": {
@@ -14586,7 +14632,7 @@
   "45b78c9aa5": 1,
   "258eb90722": 1,
   "935ca59dcb": 1,
-  "6d901dca69": 1,
+  "6d901dca69": 2,
   "305a286d16": 1
  },
  "fail_log": [
