@@ -10926,6 +10926,59 @@
     "şekil"
    ],
    "at": "2026-12-11T23:50:52.910890+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "asliy",
+    "hukuk",
+    "mahke",
+    "söke"
+   ],
+   "tok": [
+    "asliy",
+    "hakim",
+    "hukuk",
+    "söke",
+    "tekma"
+   ],
+   "at": "2026-12-12T00:03:25.640634+00:00"
+  },
+  {
+   "fp": [
+    "den",
+    "esra",
+    "gelme",
+    "sen",
+    "tekli",
+    "yanım",
+    "zaim"
+   ],
+   "tok": [
+    "alıyo",
+    "birik",
+    "den",
+    "değiş",
+    "duyul",
+    "esra",
+    "gelme",
+    "ihtiy",
+    "insan",
+    "kendi",
+    "korum",
+    "kırgı",
+    "sen",
+    "sözle",
+    "tekli",
+    "tüken",
+    "umudu",
+    "uzakl",
+    "yanım",
+    "zaim",
+    "zaman",
+    "şarkı"
+   ],
+   "at": "2026-12-12T00:03:33.015424+00:00"
   }
  ],
  "posted": [
@@ -13753,20 +13806,10 @@
   "4ddd5b41ad": 2,
   "b94db70280": 1,
   "df36a597ea": 1,
-  "916688768b": 2,
   "19a4c1d777": 2,
-  "dd87b72c3a": 2
+  "8b5d42060b": 1
  },
  "fail_log": [
-  "2026-12-11T22:44 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:44 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:44 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:44 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:44 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T22:44 T.C. İSTANBUL 1. ÇOCUK MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:26 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:26 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:26 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -13797,7 +13840,16 @@
   "2026-12-11T23:50 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:50 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
   "2026-12-11T23:50 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:50 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı"
+  "2026-12-11T23:50 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:04 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:04 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:04 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:04 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:04 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:04 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: metin çok kısa, bağlam yok",
+  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: ', gereksiz yere istenen endoskopilerin b'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
