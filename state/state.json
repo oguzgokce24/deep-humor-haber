@@ -12344,6 +12344,81 @@
     "çeyre"
    ],
    "at": "2026-12-12T06:10:32.695663+00:00"
+  },
+  {
+   "fp": [
+    "10",
+    "ahmet",
+    "gireb",
+    "görül",
+    "hakan",
+    "istif",
+    "kötü",
+    "liste",
+    "metin",
+    "tarih"
+   ],
+   "tok": [
+    "ahmet",
+    "appea",
+    "diken",
+    "first",
+    "gireb",
+    "görül",
+    "hakan",
+    "istif",
+    "kötü",
+    "linka",
+    "liste",
+    "metin",
+    "muazz",
+    "post",
+    "site",
+    "stres",
+    "tarih",
+    "the",
+    "var",
+    "yankı",
+    "yönet",
+    "çünkü"
+   ],
+   "at": "2026-12-12T06:14:24.777273+00:00"
+  },
+  {
+   "fp": [
+    "alan",
+    "ağıre",
+    "dikka",
+    "eliyl",
+    "görev",
+    "itfai",
+    "kamu",
+    "karar",
+    "murat",
+    "yok",
+    "yürüt",
+    "zorun"
+   ],
+   "tok": [
+    "alan",
+    "anaya",
+    "appea",
+    "ağıre",
+    "diken",
+    "dikka",
+    "eliyl",
+    "first",
+    "görev",
+    "itfai",
+    "kamu",
+    "murat",
+    "post",
+    "the",
+    "yok",
+    "yürüt",
+    "zorun"
+   ],
+   "at": "2026-12-12T06:14:31.663337+00:00"
   }
  ],
  "posted": [
@@ -15175,16 +15250,9 @@
   "935ca59dcb": 1,
   "305a286d16": 1,
   "71ed79a27b": 2,
-  "29abe593f7": 2,
-  "8b08d0ee8a": 2
+  "fd5bc2fd15": 1
  },
  "fail_log": [
-  "2026-12-12T03:43 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
   "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
   "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
   "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
@@ -15218,7 +15286,13 @@
   "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı"
+  "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:14 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:14 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:14 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:14 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:14 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:14 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
