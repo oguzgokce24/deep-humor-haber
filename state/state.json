@@ -11538,20 +11538,86 @@
     "şubel"
    ],
    "at": "2026-12-12T01:23:56.915031+00:00"
+  },
+  {
+   "fp": [
+    "akp",
+    "başla",
+    "erken",
+    "kavga",
+    "liste",
+    "seçim",
+    "sürer",
+    "tartı"
+   ],
+   "tok": [
+    "aday",
+    "adayl",
+    "akp",
+    "alan",
+    "aylar",
+    "ayrıl",
+    "baskı",
+    "bazı",
+    "başla",
+    "bekle",
+    "biz",
+    "chp",
+    "den",
+    "diye",
+    "dönem",
+    "edili",
+    "ediyo",
+    "erdoğ",
+    "erken",
+    "gelec",
+    "gelen",
+    "göste",
+    "gözet",
+    "iddia",
+    "iktid",
+    "ise",
+    "isiml",
+    "istiy",
+    "iyi",
+    "içind",
+    "işare",
+    "kasım",
+    "katıl",
+    "kavga",
+    "konuş",
+    "kulis",
+    "liste",
+    "mart",
+    "mayıs",
+    "mille",
+    "nisan",
+    "olaca",
+    "olmay",
+    "parti",
+    "recep",
+    "seçen",
+    "seçim",
+    "sorum",
+    "soruy",
+    "sözü",
+    "sürer",
+    "tartı",
+    "tayyi",
+    "temsi",
+    "teşki",
+    "vekil",
+    "verdi",
+    "yarat",
+    "yenid",
+    "yılla",
+    "zor",
+    "çalış"
+   ],
+   "at": "2026-12-12T01:36:34.960036+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "6a10121bbf",
-   "post_id": "529346797199852_1496045985968442",
-   "title": "AKP’de transfer çalışmaları sürüyor: ‘Erdoğan, vekilleri AKP’ye ikna etmek için Saray’a çağırıyor’ iddiası",
-   "at": "2026-12-10T01:37:30.311921+00:00",
-   "yazim": "claude",
-   "metin": "Cumhurbaşkanı Erdoğan'ın, İYİ Parti'den AKP'ye geçen bazı milletvekillerini gece geç saatte Külliye'ye çağırıp partiye katılmaya ikna ettiği iddia edildi.\n\n— DEVA Partisi lideri Ali Babacan, Erdoğan'ın kendi partisinin bazı milletvekillerini de “gece saatlerinde Külliye’ye çağırarak AKP’ye katılmalarını istediğini” öne sürdü.\n\n— AKP'li kaynaklar, Erdoğan'ın bu milletvekilleriyle geç saatlerde bire bir görüştüğünü ve benzer görüşmelerin sürdüğünü anlattı.\n\n— Meclis'te anayasa değişikliği için 360 ve 400 oy hedefleniyor. AKP, MHP, HÜDA PAR ve DSP'nin toplam 331 milletvekili var; 360'a 29 oy eksik.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/akp-de-transfer-calismalari-suruyor-erdogan-vekilleri-akp-ye-ikna-etmek-icin-saray-a-cagiriyor-iddiasi-2563546"
-   ]
-  },
   {
    "id": "285094bddb",
    "post_id": "529346797199852_1496054435967597",
@@ -14153,6 +14219,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sendikalardan-okulda-hijyen-tepkisi-egitim-ortamini-olumsuz-etkiliyor-2564188"
    ]
+  },
+  {
+   "id": "b17bc43d06",
+   "post_id": "529346797199852_1498259172413790",
+   "title": "Erken seçim tartışmaları sürerken: AKP’de liste kavgası başladı",
+   "at": "2026-12-12T01:36:34.960036+00:00",
+   "yazim": "claude",
+   "metin": "AKP'de aday listesi tartışması başladı: Cumhurbaşkanı Erdoğan'ın başka partilerden gelen bazı milletvekillerine yeni dönemde aday gösterme sözü verdiği iddia ediliyor.\n\n— Yeniden aday olmayı bekleyen bazı AKP'li vekiller \"Biz ne olacağız?\" diye soruyor.\n— Vekiller, yıllardır teşkilatta çalışan ve zor dönemlerde sorumluluk alan isimlerin de gözetilmesini istiyor.\n— 14 Mayıs 2023 seçimlerinden sonra İYİ Parti, Gelecek Partisi ve CHP'den ayrılan 20 milletvekili AKP'ye katıldı.\n— Kulislerde Mayıs 2027'de baskın seçim, Kasım 2027'de erken seçim ve 2028 seçenekleri konuşuluyor. İktidar temsilcileri ise 2028'in mart ve nisan aylarını işaret ediyor.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/erken-secim-tartismalari-surerken-akp-de-liste-kavgasi-basladi-2564182"
+   ]
   }
  ],
  "fails": {
@@ -14376,7 +14453,6 @@
   "45b78c9aa5": 1
  },
  "fail_log": [
-  "2026-12-12T00:04 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
   "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: metin çok kısa, bağlam yok",
   "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: ', gereksiz yere istenen endoskopilerin b'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -14415,7 +14491,8 @@
   "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
   "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
   "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T01:36 Erken seçim tartışmaları sürerken: AKP’de liste kavgası başl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
