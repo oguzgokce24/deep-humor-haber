@@ -2,61 +2,6 @@
  "seen": [
   {
    "fp": [
-    "dönem",
-    "düzen",
-    "hasar",
-    "motor",
-    "otomo",
-    "sigor",
-    "tazmi"
-   ],
-   "tok": [
-    "başlı",
-    "dahil",
-    "dijit",
-    "dosya",
-    "dönem",
-    "düzen",
-    "edebi",
-    "esas",
-    "gazet",
-    "hasar",
-    "ihtiy",
-    "işlem",
-    "kasko",
-    "kdv",
-    "mali",
-    "motor",
-    "nakit",
-    "ocak",
-    "olaca",
-    "ortam",
-    "otomo",
-    "pert",
-    "plaka",
-    "resmi",
-    "resmî",
-    "sahip",
-    "satış",
-    "sefer",
-    "sigor",
-    "sorum",
-    "süreç",
-    "takip",
-    "tazmi",
-    "tek",
-    "trafi",
-    "yayım",
-    "yenid",
-    "yönet",
-    "zorun",
-    "ödene",
-    "ödenm"
-   ],
-   "at": "2026-12-11T08:03:42.488796+00:00"
-  },
-  {
-   "fp": [
     "7",
     "opera",
     "tutuk",
@@ -12305,21 +12250,72 @@
     "yapac"
    ],
    "at": "2026-12-12T19:51:11.858013+00:00"
+  },
+  {
+   "fp": [
+    "abd",
+    "assan",
+    "julia",
+    "katil",
+    "model",
+    "sağlı",
+    "yapay",
+    "zeka",
+    "şirke"
+   ],
+   "tok": [
+    "abd",
+    "amacı",
+    "anthr",
+    "appea",
+    "assan",
+    "boyun",
+    "denet",
+    "diken",
+    "donal",
+    "fazla",
+    "fikri",
+    "güç",
+    "hackl",
+    "hüküm",
+    "insan",
+    "ise",
+    "julia",
+    "kalac",
+    "kandı",
+    "karşı",
+    "katil",
+    "kitle",
+    "kuruc",
+    "model",
+    "opena",
+    "payla",
+    "peş",
+    "peşe",
+    "post",
+    "redde",
+    "sağla",
+    "sağlı",
+    "sürdü",
+    "teki",
+    "the",
+    "trump",
+    "ulusl",
+    "wikil",
+    "yapay",
+    "yayam",
+    "zeka",
+    "zekay",
+    "öldür",
+    "ölçek",
+    "ölüml",
+    "öne",
+    "şirke"
+   ],
+   "at": "2026-12-12T20:04:03.837168+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "743dd7e958",
-   "post_id": "529346797199852_1497066469199727",
-   "title": "Hatay’da apartman yangınında 3 kişi dumandan etkilendi",
-   "at": "2026-12-10T23:49:21.174379+00:00",
-   "yazim": "claude",
-   "metin": "Hatay'da bir apartman dairesinde çıkan yangında 3 kişi dumandan etkilendi.\n\nİhbar üzerine olay yerine giden ekipler, yangına tazyikli suyla müdahale etti.\n\n— Binada mahsur kalan 3 kişi itfaiye ekiplerince tahliye edildi.\n— Dumandan etkilenen kişiler ambulanslarla hastaneye götürüldü.\n— Yangın diğer dairelere sıçramadan söndürüldü, ama alevlerin çıktığı evde hasar oluştu.\n— Yangının çıkış nedenini belirlemek için inceleme başlatıldı.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/hatay/reyhanli/hatayda-evde-yangin-3-kisi-dumandan-etkilendi-3505338",
-    "Sözcü: https://www.sozcu.com.tr/hatay-da-apartman-yangininda-3-kisi-dumandan-etkilendi-p388571"
-   ]
-  },
   {
    "id": "44a44537ea",
    "post_id": "529346797199852_1497074119198962",
@@ -14879,6 +14875,17 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/binalara-5-yilda-bir-zorunlu-denetim-ne-zaman-basliyor-5-yilda-bir-2089840"
    ]
+  },
+  {
+   "id": "9850b1f573",
+   "post_id": "529346797199852_1499141168992257",
+   "title": "Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller' sağlıyor",
+   "at": "2026-12-12T20:04:03.837168+00:00",
+   "yazim": "claude",
+   "metin": "Julian Assange, yapay zeka şirketleri hakkında:\n\n“Yapay zekayı daha fazla güç merkezine yayamazsak, boyunduruk ve ölümle karşı karşıya kalacağız.”\n\n— Assange, Anthropic ve OpenAI gibi şirketlerin ABD hükümetine insanları kitlesel ölçekte öldürmek, hacklemek ve kandırmak amacıyla \"katil yapay zeka\" modelleri sağladığını öne sürdü.\n\n— Açıklamalarını X'teki peş peşe paylaşımlarıyla yaptı.\n\n— ABD Başkanı Donald Trump ise uluslararası denetleme fikrini reddediyor.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/julian-assange-yapay-zeka-sirketleri-abdye-katil-modeller-sagliyor/?utm_source=rss&utm_medium=rss&utm_campaign=julian-assange-yapay-zeka-sirketleri-abdye-katil-modeller-sagliyor"
+   ]
   }
  ],
  "fails": {
@@ -15121,8 +15128,6 @@
   "e2101e3d4d": 1
  },
  "fail_log": [
-  "2026-12-12T11:44 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
-  "2026-12-12T11:44 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
   "2026-12-12T11:57 Bahçeli'den Siyaset ve Liderlik Okulu'nda dikkat çeken mesaj -> ValueError: yanıt okunamadı",
   "2026-12-12T11:57 Bahçeli'den Siyaset ve Liderlik Okulu'nda dikkat çeken mesaj -> ValueError: yanıt okunamadı",
   "2026-12-12T11:57 Bahçeli'den Siyaset ve Liderlik Okulu'nda dikkat çeken mesaj -> ValueError: yanıt okunamadı",
@@ -15160,7 +15165,9 @@
   "2026-12-12T19:25 Hugh Grant'i aratmadı: Cebelitarık başbakanından dansla veda -> ValueError: yanıt okunamadı",
   "2026-12-12T19:25 Hugh Grant'i aratmadı: Cebelitarık başbakanından dansla veda -> ValueError: yanıt okunamadı",
   "2026-12-12T19:38 10 bin liralık doğalgaz faturası: Eski AK Partili vekilden a -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T19:38 10 bin liralık doğalgaz faturası: Eski AK Partili vekilden a -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T19:38 10 bin liralık doğalgaz faturası: Eski AK Partili vekilden a -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T20:04 Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T20:04 Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
