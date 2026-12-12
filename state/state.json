@@ -12202,6 +12202,57 @@
     "şimdi"
    ],
    "at": "2026-12-12T03:32:02.433636+00:00"
+  },
+  {
+   "fp": [
+    "halkı",
+    "iktid",
+    "muhal",
+    "sarsı",
+    "siyas",
+    "tek",
+    "yolsu",
+    "çare",
+    "çözül",
+    "özne"
+   ],
+   "tok": [
+    "ayakt",
+    "aşman",
+    "baskı",
+    "buluş",
+    "elitl",
+    "geçiy",
+    "halkl",
+    "halkı",
+    "hayal",
+    "iktid",
+    "işi",
+    "kalma",
+    "karşı",
+    "kurum",
+    "kırık",
+    "muhal",
+    "olmak",
+    "sarsı",
+    "seçme",
+    "siyas",
+    "sokak",
+    "tek",
+    "trans",
+    "tıkan",
+    "yarat",
+    "yoksu",
+    "yolsu",
+    "yolu",
+    "yıpra",
+    "çalış",
+    "çare",
+    "çözül",
+    "çıkıp",
+    "özne"
+   ],
+   "at": "2026-12-12T03:35:24.800463+00:00"
   }
  ],
  "posted": [
@@ -15038,18 +15089,10 @@
   "258eb90722": 1,
   "935ca59dcb": 1,
   "305a286d16": 1,
-  "b4389b8207": 2
+  "933e5e2fe9": 1,
+  "b786d12457": 1
  },
  "fail_log": [
-  "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T01:36 Erken seçim tartışmaları sürerken: AKP’de liste kavgası başl -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:49 Domuz gribi vakalarındaki artış alarm veriyor: Aşının rolü ö -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:49 Domuz gribi vakalarındaki artış alarm veriyor: Aşının rolü ö -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:49 Domuz gribi vakalarındaki artış alarm veriyor: Aşının rolü ö -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
   "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
   "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
   "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -15080,7 +15123,16 @@
   "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı"
+  "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:35 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
