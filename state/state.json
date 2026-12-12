@@ -2,54 +2,6 @@
  "seen": [
   {
    "fp": [
-    "3",
-    "bıçak",
-    "eskiş",
-    "kavga",
-    "kişi",
-    "yaral"
-   ],
-   "tok": [
-    "akrab",
-    "ambul",
-    "arala",
-    "arası",
-    "ayırm",
-    "başla",
-    "belir",
-    "birbi",
-    "bulun",
-    "bıçak",
-    "dönüş",
-    "ekipl",
-    "eskiş",
-    "gülte",
-    "hasta",
-    "henüz",
-    "husum",
-    "ilgil",
-    "ilçes",
-    "incel",
-    "kaldı",
-    "kavga",
-    "kentt",
-    "kuzen",
-    "mahal",
-    "nde",
-    "neden",
-    "odunp",
-    "olay",
-    "olayl",
-    "taraf",
-    "tartı",
-    "yaşan",
-    "çalış",
-    "çıkan"
-   ],
-   "at": "2026-12-10T23:11:30.245709+00:00"
-  },
-  {
-   "fp": [
     "alman",
     "bağış",
     "etmey",
@@ -12345,22 +12297,74 @@
     "çarpt"
    ],
    "at": "2026-12-12T11:00:28.453041+00:00"
+  },
+  {
+   "fp": [
+    "4",
+    "alınd",
+    "anlar",
+    "gözal",
+    "günlü",
+    "istan",
+    "kayde",
+    "kişi",
+    "kunda",
+    "taram",
+    "çete"
+   ],
+   "tok": [
+    "alınd",
+    "alını",
+    "anlar",
+    "ataşe",
+    "aynı",
+    "bağcı",
+    "belir",
+    "bulun",
+    "dökül",
+    "düzen",
+    "engel",
+    "erişi",
+    "galer",
+    "getir",
+    "giriş",
+    "göste",
+    "günlü",
+    "haraç",
+    "hesab",
+    "ise",
+    "isted",
+    "içeri",
+    "karış",
+    "kayde",
+    "kendi",
+    "kunda",
+    "madde",
+    "medya",
+    "oto",
+    "payla",
+    "sanal",
+    "silah",
+    "suç",
+    "sürül",
+    "taram",
+    "vatan",
+    "yanıc",
+    "yapıl",
+    "yerin",
+    "yerle",
+    "yönel",
+    "zaman",
+    "çalış",
+    "çete",
+    "öne",
+    "örgüt",
+    "şişli"
+   ],
+   "at": "2026-12-12T11:13:05.666958+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "97a67c707f",
-   "post_id": "529346797199852_1496447262594981",
-   "title": "Rusya Ukrayna’da alışveriş merkezini vurdu: 1 ölü, 35 yaralı",
-   "at": "2026-12-10T11:09:21.558578+00:00",
-   "yazim": "claude",
-   "metin": "Rusya, Ukrayna'nın Çernigiv kentindeki bir alışveriş merkezini hava saldırısıyla vurdu; 1 kişi öldü, 35 kişi yaralandı.\n\nUkrayna Devlet Acil Durum Servisi'ne göre yaralıların 7'si çocuk. Merkezde arama kurtarma çalışmaları sürüyor.\n\n— Aynı gün Rus ordusu başkent Kiev'e de saldırı düzenledi.\n— Servis, Kiev'in Darnitskiy semtindeki bazı binaların hasar gördüğünü bildirdi.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/video/dunya/rus-ihalari-bu-kez-alisveris-merkezini-vurdu-3504906",
-    "Karar: https://www.karar.com/dunya-haberleri/rusya-ukraynada-alisveris-merkezini-vurdu-1-olu-35-yarali-2089309",
-    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/dunya/saldiri-ani-kameraya-yansidi-rusya-ukraynada-alisveris-merkezini-vurdu-43408771"
-   ]
-  },
   {
    "id": "19a6acce32",
    "post_id": "529346797199852_1496458479260526",
@@ -14923,6 +14927,17 @@
     "Sözcü: https://www.sozcu.com.tr/istanbul-da-korkunc-kaza-1-olu-2-agir-yarali-p388980",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sultangazi-de-kamyonet-yayalara-carpti-1-kisi-hayatini-kaybetti-2-agir-yarali-2564286",
     "BirGün: https://www.birgun.net/haber/sultangazi-de-otomobil-yayalara-carpti-1-olu-2-agir-yarali-751655"
+   ]
+  },
+  {
+   "id": "245dbe6e74",
+   "post_id": "529346797199852_1498677419038632",
+   "title": "İstanbul'da çete günlüğü... Kundaklama ve tarama anlarını kaydetmişler: 4 kişi gözaltına alındı",
+   "at": "2026-12-12T11:13:05.666958+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'da iş yerlerini kundaklamaya ve bir oto galeriye silahlı saldırıya karıştığı belirlenen 4 şüpheli gözaltına alındı.\n\n— Bağcılar ve Şişli'de iki iş yerine yanıcı madde dökülerek kundaklama girişiminde bulunuldu. Ataşehir'de ise bir oto galeriye silahlı saldırı düzenlendi.\n— Polis, üç saldırının aynı örgüt tarafından yapıldığını belirledi. Şüphelilerin kendilerini suç örgütü gibi gösterip vatandaşlardan haraç istediği öne sürüldü.\n— Operasyonda 42 sanal medya hesabı ile suç içerikli 9 paylaşıma erişim engeli getirildi.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/istanbul-da-cete-gunlugu-kundaklama-ve-tarama-anlarini-kaydetmisler-4-kisi-gozaltina-alindi-2564292"
    ]
   }
  ],
