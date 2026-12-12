@@ -12253,6 +12253,87 @@
     "özne"
    ],
    "at": "2026-12-12T03:35:24.800463+00:00"
+  },
+  {
+   "fp": [
+    "ayakl",
+    "buz",
+    "eller",
+    "hep",
+    "neden",
+    "yapma"
+   ],
+   "tok": [
+    "appea",
+    "ayakl",
+    "bazen",
+    "belir",
+    "buz",
+    "ciddi",
+    "değil",
+    "diken",
+    "durum",
+    "eller",
+    "endiş",
+    "first",
+    "genel",
+    "hep",
+    "kesme",
+    "linka",
+    "neden",
+    "olabi",
+    "post",
+    "site",
+    "the",
+    "veric",
+    "yapma"
+   ],
+   "at": "2026-12-12T03:43:05.213984+00:00"
+  },
+  {
+   "fp": [
+    "duvar",
+    "imç"
+   ],
+   "tok": [
+    "alıyo",
+    "amacı",
+    "aralı",
+    "açıld",
+    "dayan",
+    "diren",
+    "duvar",
+    "filis",
+    "gazze",
+    "gelec",
+    "günü",
+    "hakla",
+    "halkı",
+    "hazır",
+    "imzal",
+    "imç",
+    "insan",
+    "kapsa",
+    "kayıp",
+    "lies",
+    "manif",
+    "more",
+    "mücad",
+    "nda",
+    "nin",
+    "odağı",
+    "resmi",
+    "sanat",
+    "sıra",
+    "umudu",
+    "yanı",
+    "yapıt",
+    "yaşan",
+    "yıkım",
+    "çarşı",
+    "özgür"
+   ],
+   "at": "2026-12-12T03:43:13.911627+00:00"
   }
  ],
  "posted": [
@@ -15089,20 +15170,9 @@
   "258eb90722": 1,
   "935ca59dcb": 1,
   "305a286d16": 1,
-  "933e5e2fe9": 2,
-  "b786d12457": 2,
-  "a674ca6c2d": 1
+  "a674ca6c2d": 2
  },
  "fail_log": [
-  "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:06 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:06 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:06 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:06 Kara deliğe 'stratejik' savunması: Stratejik olarak değerli  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15133,7 +15203,16 @@
   "2026-12-12T03:39 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
   "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
   "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: metin çok kısa, bağlam yok",
-  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: cümle yarım kalmış: '— Araştırmacılara göre tek bir'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: cümle yarım kalmış: '— Araştırmacılara göre tek bir'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T03:43 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
