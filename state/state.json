@@ -11793,24 +11793,54 @@
     "ücret"
    ],
    "at": "2026-12-12T02:15:23.837141+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "ajans",
+    "bilmi",
+    "dur",
+    "durak",
+    "engel",
+    "erişi",
+    "sansü"
+   ],
+   "tok": [
+    "ajans",
+    "aynı",
+    "basın",
+    "başla",
+    "bilmi",
+    "diğer",
+    "dur",
+    "durak",
+    "dönem",
+    "engel",
+    "erişi",
+    "gazet",
+    "getir",
+    "güven",
+    "hesap",
+    "iktid",
+    "itira",
+    "kendi",
+    "kıska",
+    "mezop",
+    "nın",
+    "onlar",
+    "sansü",
+    "siber",
+    "sürer",
+    "taleb",
+    "welat",
+    "yanda",
+    "yaşam",
+    "yönel"
+   ],
+   "at": "2026-12-12T02:27:55.423879+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "9c394fea9a",
-   "post_id": "529346797199852_1496079882631719",
-   "title": "Ankara'da palet fabrikasında yangın: Alevler kısa sürede büyüdü",
-   "at": "2026-12-10T02:28:18.011909+00:00",
-   "yazim": "claude",
-   "metin": "Ankara'da bir palet fabrikasında yangın çıktı, alevler kısa sürede büyüdü.\n\n— Yangının nedeni henüz belli değil.\n— Yangını fark edenlerin ihbarı üzerine itfaiye ve sağlık ekipleri olay yerine gönderildi.\n— Olayda yaralanan olmadı.\n— Fabrikada soğutma çalışmaları sürüyor.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/ankarada-kereste-palet-fabrikasinda-yangin-966025.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/ankarada-kereste-palet-fabrikasinda-yangin-43408517",
-    "Milliyet: https://www.milliyet.com.tr/gundem/ankara-altindagda-palet-fabrikasinda-gece-yarisi-yangin-7718521",
-    "Sözcü: https://www.sozcu.com.tr/ankarada-palet-fabrikasinda-yangin-alevler-kisa-surede-buyudu-p388286",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/ankara-altindagda-palet-fabrikasinda-gece-yarisi-yangin-7718521"
-   ]
-  },
   {
    "id": "97f2d1f8ec",
    "post_id": "529346797199852_1496095642630143",
@@ -14409,6 +14439,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/istanbul-da-barinma-krizi-derinlesiyor-bir-maas-kiraya-yetmiyor-751548"
    ]
+  },
+  {
+   "id": "f02621f969",
+   "post_id": "529346797199852_1498294899076884",
+   "title": "Sansür dur durak bilmiyor: İki ajansa daha erişim engeli",
+   "at": "2026-12-12T02:27:55.423879+00:00",
+   "yazim": "claude",
+   "metin": "Mezopotamya Ajansı ile Ajansa Welat'ın X hesapları, Siber Güvenlik Başkanlığı'nın talebiyle erişime engellendi.\n\n— Onlar TV, kendi hesaplarına getirilen erişim engeli kararlarına itiraz etti.\n\n— Aynı dönemde Yeni Yaşam gazetesi hakkında soruşturma başlatıldı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/sansur-dur-durak-bilmiyor-iki-ajansa-daha-erisim-engeli-751562"
+   ]
   }
  ],
  "fails": {
@@ -14632,7 +14673,7 @@
   "45b78c9aa5": 1,
   "258eb90722": 1,
   "935ca59dcb": 1,
-  "6d901dca69": 2,
+  "6d901dca69": 3,
   "305a286d16": 1
  },
  "fail_log": [
