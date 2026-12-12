@@ -11315,20 +11315,48 @@
     "şirke"
    ],
    "at": "2026-12-12T00:53:59.290787+00:00"
+  },
+  {
+   "fp": [
+    "11",
+    "2026",
+    "3",
+    "adayı",
+    "aralı",
+    "dokun",
+    "eleme",
+    "hafta",
+    "kazan",
+    "kim",
+    "maste",
+    "oyunu",
+    "türki"
+   ],
+   "tok": [
+    "adayı",
+    "aralı",
+    "armağ",
+    "birey",
+    "dokun",
+    "eleme",
+    "enes",
+    "hafta",
+    "kazan",
+    "kim",
+    "maste",
+    "mavi",
+    "mücad",
+    "oyunu",
+    "peki",
+    "sürüy",
+    "takım",
+    "yarış",
+    "şampi"
+   ],
+   "at": "2026-12-12T00:57:46.151302+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "9b2f8f8c8d",
-   "post_id": "529346797199852_1496022109304163",
-   "title": "Sular 10 metre çekildi Türkiye’nin asırlık yolu gün yüzüne çıktı: Görmek isteyen sahile koştu",
-   "at": "2026-12-10T00:59:40.632542+00:00",
-   "yazim": "claude",
-   "metin": "Tekirdağ'ın Altınova Mahallesi kıyılarında deniz yaklaşık 10 metre çekildi ve asırlık \"Kral Yolu\"nun bir bölümü su yüzüne çıktı.\n\n— Vatandaşlar sahile koşarak tarihi yolu yakından gördü ve cep telefonlarıyla görüntüledi.\n— Bölge sakinlerinden biri, bu yıl çekilmenin önceki dönemlere göre çok daha belirgin olduğunu söyledi.\n— Tekirdağ Namık Kemal Üniversitesi Coğrafya Bölümü Başkanı Prof. Dr. Emre Özşahin, olayın mevsimsel ve meteorolojik şartlardan kaynaklandığını belirtti.\n— Özşahin'e göre rüzgarın belirli dönemlerde aynı yönden esmesi bu çekilmeye yol açıyor. Olağanüstü ya da korkulacak bir durum olmadığını vurgulayan Özşahin, vatandaşların tedirgin olmasına gerek olmadığını söyledi.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/sular-10-metre-cekildi-turkiyenin-asirlik-yolu-gun-yuzune-cikti-gormek-2089211"
-   ]
-  },
   {
    "id": "61f95d9740",
    "post_id": "529346797199852_1496030599303314",
@@ -13930,6 +13958,17 @@
     "Habertürk: https://www.haberturk.com/dunya/son-dakika-milwaukee-deki-islami-dava-merkezi-ne-silahli-saldiri-duzenlendi-3934347",
     "ANKA: https://ankahaber.net/haber/abd-de-camiye-silahli-saldiri-6f0aff97"
    ]
+  },
+  {
+   "id": "00ff9327a9",
+   "post_id": "529346797199852_1498232399083134",
+   "title": "MasterChef Türkiye'de haftanın 3. eleme adayı kim oldu? 11 Aralık 2026 MasterChef’te dokunulmazlık oyununu kim kazandı?",
+   "at": "2026-12-12T00:57:46.151302+00:00",
+   "yazim": "claude",
+   "metin": "MasterChef Türkiye'de haftanın 3. eleme adayı Enes oldu.\n\n— Haftanın 3. dokunulmazlık oyununu mavi takım kazandı.\n— Bireysel dokunulmazlığı Armağan kazandı.\n— Yarışmada şampiyonluk mücadelesi ilk 9 yarışmacıyla sürüyor.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-turkiye-de-haftanin-3-eleme-adayi-kim-oldu-11-aralik-2026-masterchef-te-dokunulmazlik-oyununu-kim-kazandi-2564189"
+   ]
   }
  ],
  "fails": {
@@ -14149,7 +14188,7 @@
   "df36a597ea": 1,
   "19a4c1d777": 2,
   "8b5d42060b": 2,
-  "a2df97e8dd": 1
+  "a2df97e8dd": 2
  },
  "fail_log": [
   "2026-12-12T00:04 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
