@@ -2,57 +2,6 @@
  "seen": [
   {
    "fp": [
-    "demok",
-    "nin",
-    "parti",
-    "süreç",
-    "tutum",
-    "yok",
-    "yoksa",
-    "üye"
-   ],
-   "tok": [
-    "aktar",
-    "alm",
-    "almay",
-    "arzu",
-    "belir",
-    "dem",
-    "demok",
-    "değil",
-    "değiş",
-    "ederd",
-    "gördü",
-    "görüy",
-    "görüş",
-    "günde",
-    "heyet",
-    "imral",
-    "ise",
-    "isted",
-    "komis",
-    "madde",
-    "mümkü",
-    "nin",
-    "olmal",
-    "olmam",
-    "parti",
-    "sözle",
-    "süreç",
-    "tutum",
-    "verme",
-    "yaptı",
-    "yaşad",
-    "yok",
-    "yoksa",
-    "zorlu",
-    "öcala",
-    "üye"
-   ],
-   "at": "2026-12-11T03:56:09.679778+00:00"
-  },
-  {
-   "fp": [
     "dönen",
     "eşi",
     "işten",
@@ -12340,20 +12289,66 @@
     "öneml"
    ],
    "at": "2026-12-12T15:48:04.963397+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "300",
+    "metre",
+    "otomo",
+    "samsu",
+    "uçuru",
+    "yuvar",
+    "ölü"
+   ],
+   "tok": [
+    "afad",
+    "atara",
+    "aşağı",
+    "başla",
+    "belir",
+    "bölge",
+    "canik",
+    "cenaz",
+    "ekipl",
+    "enkaz",
+    "erkek",
+    "henüz",
+    "ihbar",
+    "ilçes",
+    "itfai",
+    "kadın",
+    "kimli",
+    "kontr",
+    "metre",
+    "mevki",
+    "minib",
+    "olay",
+    "otomo",
+    "samsu",
+    "sarıb",
+    "sağlı",
+    "sevk",
+    "sokak",
+    "sürdü",
+    "sürüc",
+    "takla",
+    "uçuru",
+    "yakla",
+    "yaşam",
+    "yaşan",
+    "yerin",
+    "yitir",
+    "yuvar",
+    "çalış",
+    "çıkan",
+    "çıkar",
+    "ölenl"
+   ],
+   "at": "2026-12-12T16:00:40.647402+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "e57671a89b",
-   "post_id": "529346797199852_1496905969215777",
-   "title": "Borsada 6 şirket için kritik karar: TMSF yönetim kayyumluğundan çekiliyor",
-   "at": "2026-12-10T19:45:57.249322+00:00",
-   "yazim": "claude",
-   "metin": "Investco Holding soruşturması kapsamında altı şirkette TMSF'nin yönetim kayyumluğu denetim kayyumluğuna dönüştürüldü.\n\nBu değişiklikle şirketlerin yönetim kurulu başkan ve üyelerinin görevlerine son verildi, yerlerine 11 isim getirildi. Şirketlerin kararları artık görevlendirilen üyelerin onayına bağlı.\n\n— Karar, İstanbul 3. Asliye Ceza Mahkemesi'nin 4 ve 7 Aralık tarihli kararlarına dayanıyor.\n— Denetim kayyumluğunda şirketlerin aldığı kararlar ve yaptığı işlemler kayyumun onayına tabi tutuluyor.\n— Borsa İstanbul'da işlem gören İnnosa Teknoloji (INTEK) de listede yer alıyor.\n— Investco Holding'e 4 Kasım 2025'te kayyum atanmış, 14 Kasım'da bağlı 20 şirket daha kayyum yönetimine alınmıştı.\n\nKayyumluk tamamen kalkmadı, soruşturma da sürüyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/borsada-6-sirket-icin-kritik-karar-tmsf-yonetim-kayyumlugundan-cekiliyor-2089429"
-   ]
-  },
   {
    "id": "c747c443b2",
    "post_id": "529346797199852_1496914089214965",
@@ -14906,6 +14901,19 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/calisma-yasami/buro-is-ten-milletvekili-danismanlari-aciklamasi-faaliyetleri-gorunmeyen-emekcilerdir-2564304",
     "BirGün: https://www.birgun.net/haber/deniz-yavuzyilmaz-in-istifasiyla-gundeme-gelmisti-buro-is-ten-vekil-danismanlari-aciklamasi-751711"
+   ]
+  },
+  {
+   "id": "d0c857abe4",
+   "post_id": "529346797199852_1498942249012149",
+   "title": "Samsun’da otomobil 300 metrelik uçuruma yuvarlandı: 2 ölü",
+   "at": "2026-12-12T16:00:40.647402+00:00",
+   "yazim": "claude",
+   "metin": "Samsun'un Canik ilçesinde sürücünün kontrolünden çıkan otomobil yaklaşık 300 metrelik uçuruma yuvarlandı, araçtaki bir kadın ve bir erkek hayatını kaybetti.\n\n— Kaza Sarıbıyık mevkisindeki Merkez Sokak'ta yaşandı. Araç uçurumdan taklalar atarak aşağı yuvarlandı.\n— İhbar üzerine polis, sağlık, itfaiye ve AFAD ekipleri olay yerine sevk edildi.\n— Ölenlerin kimlikleri henüz belirlenemedi.\n— Ekipler, cenazelerin ve araç enkazının bölgeden çıkarılması için çalışmayı sürdürüyor.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/gundem/samsun-da-minibus-200-metrelik-ucuruma-yuvarlandi-2-olu-3934502",
+    "Sözcü: https://www.sozcu.com.tr/300-metrelik-ucuruma-yuvarlanan-aractaki-2-kisi-oldu-p389067",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/samsun-da-otomobil-300-metrelik-ucuruma-yuvarlandi-2-olu-2564374"
    ]
   }
  ],
