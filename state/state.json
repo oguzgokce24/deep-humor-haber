@@ -10979,20 +10979,53 @@
     "şarkı"
    ],
    "at": "2026-12-12T00:03:33.015424+00:00"
+  },
+  {
+   "fp": [
+    "11",
+    "kişi",
+    "kript",
+    "soruş",
+    "tutuk"
+   ],
+   "tok": [
+    "adli",
+    "adliy",
+    "aktar",
+    "alına",
+    "alıyo",
+    "aralı",
+    "bırak",
+    "davas",
+    "dışın",
+    "edile",
+    "firar",
+    "gülib",
+    "ibb",
+    "iddia",
+    "isimd",
+    "isiml",
+    "kişid",
+    "kontr",
+    "konu",
+    "kript",
+    "kulla",
+    "murat",
+    "para",
+    "platf",
+    "serbe",
+    "sevk",
+    "suret",
+    "trans",
+    "veril",
+    "yurt",
+    "yürüt",
+    "üzeri"
+   ],
+   "at": "2026-12-12T00:07:52.479679+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a14000209e",
-   "post_id": "529346797199852_1495997742639933",
-   "title": "Yüksek maaşlar işçiyi sevindirdi: Maaşları 115 bin TL oldu üstelik her üç ayda bir zam alacaklar",
-   "at": "2026-12-10T00:21:02.875329+00:00",
-   "yazim": "claude",
-   "metin": "Kocaeli'nin Dilovası ilçesindeki OMSA Metal fabrikasında işçiler, toplu iş sözleşmesiyle maaş artışı kazandı.\n\n— Taban ücret 70 bin TL'ye, en yüksek maaş 115 bin TL'ye yükseldi.\n— Sendikalaşma öncesinde maaşlar 35 bin ile 50 bin TL arasındaydı.\n— Sözleşmenin bir yıllık süresince Ocak dahil her üç ayda bir maaşlara yeni zam yansıtılacak.\n— Yaklaşık 40 işçiyi kapsayan sözleşme, Birleşik Metal-İş Sendikası Gebze 1 No'lu Şube ile şirket arasında uzlaşmayla imzalandı.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/yuksek-maaslar-isciyi-sevindirdi-maaslari-115-bin-tl-oldu-ustelik-her-2089215"
-   ]
-  },
   {
    "id": "0e8143ce9a",
    "post_id": "529346797199852_1496005359305838",
@@ -13589,6 +13622,17 @@
    "sources": [
     "Karar: https://www.karar.com/spor-haberleri/super-ligde-kritik-mucadele-emre-belozoglu-ve-thomas-reisin-derbi-plani-2089675"
    ]
+  },
+  {
+   "id": "ea42399b6e",
+   "post_id": "529346797199852_1498202449086129",
+   "title": "Kripto soruşturmasında 11 kişi tutuklandı",
+   "at": "2026-12-12T00:07:52.479679+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'da kripto para üzerinden yurt dışına para aktarıldığı iddiasıyla yürütülen soruşturmada 11 kişi tutuklandı.\n\n— Soruşturma, İBB davasının firari isimlerinden Murat Gülibrahimoğlu üzerinden yapılan transferleri konu alıyor.\n— 8 Aralık'ta 32 şüpheli hakkında gözaltı kararı verilmişti. Adliyeye sevk edilen 20 kişiden 9'u adli kontrolle serbest bırakıldı.",
+   "sources": [
+    "ANKA: https://ankahaber.net/haber/kripto-sorusturmasinda-11-kisi-tutuklandi-551f5e58"
+   ]
   }
  ],
  "fails": {
@@ -13807,15 +13851,10 @@
   "b94db70280": 1,
   "df36a597ea": 1,
   "19a4c1d777": 2,
-  "8b5d42060b": 1
+  "8b5d42060b": 2,
+  "f7e9e52864": 1
  },
  "fail_log": [
-  "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:39 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-11T23:39 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:39 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:39 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
@@ -13849,7 +13888,13 @@
   "2026-12-12T00:04 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
   "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: metin çok kısa, bağlam yok",
   "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: ', gereksiz yere istenen endoskopilerin b'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T00:07 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:07 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:07 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
