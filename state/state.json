@@ -12277,21 +12277,75 @@
     "ölüm"
    ],
    "at": "2026-12-12T11:26:31.322722+00:00"
+  },
+  {
+   "fp": [
+    "13",
+    "buluş",
+    "garı",
+    "hayda",
+    "sesiy",
+    "tren",
+    "yenid",
+    "yıl"
+   ],
+   "tok": [
+    "abdul",
+    "altya",
+    "asrı",
+    "aynı",
+    "açıla",
+    "aşan",
+    "buluş",
+    "daki",
+    "demir",
+    "den",
+    "ersoy",
+    "gar",
+    "garda",
+    "garı",
+    "gerçe",
+    "hayda",
+    "hızlı",
+    "iyile",
+    "kabin",
+    "kültü",
+    "makin",
+    "mehme",
+    "millî",
+    "miras",
+    "nda",
+    "nuri",
+    "nın",
+    "rayla",
+    "resto",
+    "sefer",
+    "sesi",
+    "sesiy",
+    "söğüt",
+    "sürüş",
+    "tamam",
+    "tekno",
+    "test",
+    "tren",
+    "treni",
+    "trenl",
+    "turiz",
+    "ulaşt",
+    "ulusl",
+    "uralo",
+    "yenid",
+    "yerli",
+    "yolcu",
+    "yüzyı",
+    "yıl",
+    "çalış",
+    "şehir"
+   ],
+   "at": "2026-12-12T11:44:05.971049+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "30f6b65724",
-   "post_id": "529346797199852_1496469435926097",
-   "title": "Yönetim kurulu üyesiydi: Şahap Kavcıoğlu TTNET'teki görevinden de alındı!",
-   "at": "2026-12-10T11:35:05.684998+00:00",
-   "yazim": "claude",
-   "metin": "Eski BDDK Başkanı Şahap Kavcıoğlu, TTNET Yönetim Kurulu üyeliğinden de ayrıldı.\n\n— Kavcıoğlu, fon soruşturmasında adı geçtikten sonra BDDK Başkanlığı'ndan istifa etmişti.\n— Yerine BDDK Başkanı Yusuf Kenan Bağır, TTNET Yönetim Kurulu'na seçildi ve 22 Ağustos 2027'ye kadar görevde kalacak.\n— Değişiklik 8 Aralık'ta tescil edildi ve Kavcıoğlu'nun şirketi temsil yetkisi de sona erdi.\n— Hazine ve Maliye Bakanı Mehmet Şimşek, Kavcıoğlu hakkında soruşturma izni verdi.\n— Görevden ayrılmasının nedenine dair bir açıklama yapılmadı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/yonetim-kurulu-uyesiydi-sahap-kavcioglu-ttnet-teki-gorevinden-de-alindi-2563727",
-    "BirGün: https://www.birgun.net/haber/bddk-baskanligi-ndan-istifa-etmisti-kavcioglu-nun-ttnet-yonetim-kurulu-uyeligi-de-sona-erdi-751254"
-   ]
-  },
   {
    "id": "7f915dbbd4",
    "post_id": "529346797199852_1496479285925112",
@@ -14854,6 +14908,20 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/manisa-da-sir-olay-garda-cesedi-bulundu-2564281",
     "BirGün: https://www.birgun.net/haber/manisa-da-tren-garinda-ceset-bulundu-751667"
    ]
+  },
+  {
+   "id": "c61ac417b1",
+   "post_id": "529346797199852_1498703099036064",
+   "title": "Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi",
+   "at": "2026-12-12T11:44:05.971049+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'daki Haydarpaşa Garı, 13 yıl sonra ilk test sürüşüyle yeniden trenle buluştu.\n\nUlaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu:\n\n“Bir asrı aşan demiryolu mirasımız ile Türkiye Yüzyılı’nın yerli ve millî teknolojisini aynı raylarda buluşturduk.”\n\n— Gar, restorasyon ve iyileştirme çalışmaları tamamlanınca şehirlerarası ve uluslararası tren seferlerine yeniden açılacak.\n— Uraloğlu ile Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Söğütlüçeşme'den Haydarpaşa'ya yerli ve millî hızlı trenin makinist kabininde yolculuk etti.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/haydarpasa-gari-13-yil-sonra-yeniden-tren-sesiyle-bulustu-43411575",
+    "CNN Türk: https://www.cnnturk.com/turkiye/haydarpasa-gari-13-yil-sonra-yeniden-tren-sesiyle-bulustu-3506041",
+    "NTV: https://www.ntv.com.tr/turkiye/galeri-haydarpasa-garinda-13-yil-sonra-ilk-tren-sesi-1755179",
+    "Karar: https://www.karar.com/sehir-haberleri/haydarpasa-gari-13-yil-sonra-trenle-bulustu-2089761"
+   ]
   }
  ],
  "fails": {
@@ -15085,14 +15153,11 @@
   "eb128fedcc": 1,
   "15a2d43463": 1,
   "7e93600562": 1,
-  "d2d7652842": 1,
+  "d2d7652842": 2,
   "68a26ae83b": 1,
   "5c15555e05": 1
  },
  "fail_log": [
-  "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
@@ -15129,7 +15194,10 @@
   "2026-12-12T11:40 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
   "2026-12-12T11:40 Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T11:40 Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi -> ValueError: cümle yarım kalmış: '— Ers'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T11:40 Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi -> ValueError: metin çok kısa, bağlam yok"
+  "2026-12-12T11:40 Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi -> ValueError: metin çok kısa, bağlam yok",
+  "2026-12-12T11:44 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
+  "2026-12-12T11:44 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
+  "2026-12-12T11:44 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
