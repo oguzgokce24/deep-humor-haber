@@ -11932,20 +11932,64 @@
     "özer"
    ],
    "at": "2026-12-12T02:40:37.269764+00:00"
+  },
+  {
+   "fp": [
+    "60",
+    "bekle",
+    "binle",
+    "emekl",
+    "hayal",
+    "işkur",
+    "kapıs",
+    "yurtt",
+    "ından"
+   ],
+   "tok": [
+    "arama",
+    "arayı",
+    "arıyo",
+    "bekle",
+    "bin",
+    "binle",
+    "boyut",
+    "bulur",
+    "bunla",
+    "edili",
+    "emekl",
+    "geçen",
+    "göre",
+    "göste",
+    "gözle",
+    "hayal",
+    "ileri",
+    "ini",
+    "işkur",
+    "işsiz",
+    "kapıs",
+    "kayıt",
+    "mahkû",
+    "oluşt",
+    "rakam",
+    "sayıs",
+    "sefal",
+    "serdi",
+    "veril",
+    "yaş",
+    "yaşta",
+    "yaşın",
+    "yurtt",
+    "zorun",
+    "çağın",
+    "önüne",
+    "üstü",
+    "üzeri",
+    "ından"
+   ],
+   "at": "2026-12-12T02:53:16.844897+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "da26315f30",
-   "post_id": "529346797199852_1496104672629240",
-   "title": "Facia geliyorum dedi: Denetim soruları yanıtsız",
-   "at": "2026-12-10T03:02:08.070567+00:00",
-   "yazim": "claude",
-   "metin": "Hattat Madencilik'teki faciadan günler önce Çalışma Bakanlığı'na sorulan kritik sorular yanıtsız bırakıldı.\n\n— Yanıtsız kaldığı belirtilen önergelerden ikisinde \"Madende kaç denetim yapılmıştır?\" ve \"Denetimlerde kaç mevzuata aykırılık tespit edilmiştir?\" soruları yer alıyordu.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/facia-geliyorum-dedi-denetim-sorulari-yanitsiz-751144"
-   ]
-  },
   {
    "id": "4911c121c0",
    "post_id": "529346797199852_1496113659295008",
@@ -14544,6 +14588,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/iktidardan-secmeli-goreve-iade-demokrasi-parca-parca-islemez-751560"
    ]
+  },
+  {
+   "id": "3c3d6def4d",
+   "post_id": "529346797199852_1498311502408557",
+   "title": "Emeklilik hayal oldu: 60'ından sonra iş bekleyen binlerce yurttaş İŞKUR kapısında",
+   "at": "2026-12-12T02:53:16.844897+00:00",
+   "yazim": "claude",
+   "metin": "İŞKUR kayıtlarına göre 60 yaş ve üzeri 31 bin 601 kişi iş arıyor.\n\n— Bunların 8 bin 741'i 65 yaşın üzerinde.\n\n— Bu rakamlar, emeklilik çağını geçenlerin de iş aramak zorunda olduğunu gösteriyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/emeklilik-hayal-oldu-60-indan-sonra-is-bekleyen-binlerce-yurttas-iskur-kapisinda-751551"
+   ]
   }
  ],
  "fails": {
@@ -14768,15 +14823,11 @@
   "258eb90722": 1,
   "935ca59dcb": 1,
   "305a286d16": 1,
-  "b4389b8207": 1
+  "b4389b8207": 1,
+  "9a35e11a56": 1,
+  "386f08785e": 1
  },
  "fail_log": [
-  "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: cümle yarım kalmış: 'tematikçiler, bu sınırlamaların bilimsel'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
@@ -14810,7 +14861,13 @@
   "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
   "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı"
+  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
