@@ -2,61 +2,6 @@
  "seen": [
   {
    "fp": [
-    "6",
-    "iett",
-    "minib",
-    "otobü",
-    "pendi",
-    "yaral",
-    "çarpı"
-   ],
-   "tok": [
-    "aldı",
-    "ambul",
-    "başla",
-    "cadde",
-    "ekipl",
-    "geldi",
-    "güven",
-    "halin",
-    "hasta",
-    "iett",
-    "ilgil",
-    "ilçes",
-    "incel",
-    "itfai",
-    "kaldı",
-    "kazay",
-    "kesiş",
-    "mahal",
-    "meyda",
-    "minib",
-    "nde",
-    "olay",
-    "otobü",
-    "pendi",
-    "reyha",
-    "saat",
-    "sağlı",
-    "sevk",
-    "seyir",
-    "sürül",
-    "sıral",
-    "var",
-    "yeniş",
-    "yerin",
-    "yol",
-    "yolcu",
-    "çarpt",
-    "çarpı",
-    "çıkan",
-    "öne",
-    "önlem"
-   ],
-   "at": "2026-12-11T09:20:27.810433+00:00"
-  },
-  {
-   "fp": [
     "adale",
     "eskiş",
     "eylem",
@@ -12343,22 +12288,65 @@
     "şubat"
    ],
    "at": "2026-12-12T21:08:15.641687+00:00"
+  },
+  {
+   "fp": [
+    "artvi",
+    "dev",
+    "heyel",
+    "hopa",
+    "kapat",
+    "kayal",
+    "mahal",
+    "ulaşı",
+    "yolun"
+   ],
+   "tok": [
+    "afad",
+    "artvi",
+    "beled",
+    "dev",
+    "düştü",
+    "ekipl",
+    "eseri",
+    "gece",
+    "geldi",
+    "heyel",
+    "hopa",
+    "hopak",
+    "ihbar",
+    "ilçes",
+    "itfai",
+    "kapan",
+    "kapat",
+    "kaya",
+    "kayal",
+    "kimse",
+    "kopan",
+    "kuled",
+    "mahal",
+    "meyda",
+    "nde",
+    "olay",
+    "olayd",
+    "olmad",
+    "paniğ",
+    "parça",
+    "saatl",
+    "sevk",
+    "ulaşı",
+    "yamaç",
+    "yerin",
+    "yolu",
+    "yolun",
+    "ölen",
+    "ölmed",
+    "şans"
+   ],
+   "at": "2026-12-12T21:20:48.765683+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "775d31381c",
-   "post_id": "529346797199852_1497114442528263",
-   "title": "Tarihi konağın duvarı çöktü: Yan evdeki 3 kişi kurtarıldı",
-   "at": "2026-12-11T01:04:49.127459+00:00",
-   "yazim": "claude",
-   "metin": "Safranbolu'da tarihi bir konağın duvarı çöktü, yan evdeki 3 kişi kurtarıldı.\n\n— İhbar üzerine itfaiye, sağlık, polis ve AFAD ekipleri olay yerine gönderildi.\n— İtfaiye ekipleri aileyi merdivenli araçla pencereden tahliye etti.\n— Sağlık ekipleri 3 kişinin de iyi durumda olduğunu belirledi.\n— Aile, Safranbolu Belediyesi tarafından misafirhaneye yerleştirildi.",
-   "sources": [
-    "Milliyet: https://www.milliyet.com.tr/gundem/safranboluda-tarihi-konagin-duvari-coktu-bitisikteki-evde-mahsur-kalanlar-kurtarildi-7719369",
-    "Sözcü: https://www.sozcu.com.tr/tarihi-konagin-duvari-coktu-yan-evdeki-3-kisi-kurtarildi-p388611",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/safranboluda-tarihi-konagin-duvari-coktu-bitisikteki-evde-mahsur-kalanlar-kurtarildi-7719369"
-   ]
-  },
   {
    "id": "933f26218e",
    "post_id": "529346797199852_1497122915860749",
@@ -14909,6 +14897,20 @@
    "metin": "Adana'da 6 Şubat depreminde yıkılan Tutar Yapı Sitesi'nde ölen bir kişinin yakınları, aldıkları manevi tazminat istinafta bozuldu ve aileye 40 bin lira vekâlet ücreti yüklendi.\n\n— Davayı, ölen kişinin 7 yakını Çukurova Belediyesi, Adana Büyükşehir Belediyesi, AFAD ve Çevre Bakanlığı'na karşı açmıştı.\n— Adana 1. İdare Mahkemesi 7 davacıya toplam 175 bin lira manevi tazminat vermişti.\n— Adana Bölge İdare Mahkemesi bu kararı kaldırdı ve manevi tazminat talebini reddetti.\n— Avukat Gülsüm Özdoğru karara tepki gösterdi: “Çektikleri acıların yanında aileler bir de borçlu çıkıyor.”",
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/dava-actilar-borclu-ciktilar-deprem-magduruna-mahkeme-soku-2089838"
+   ]
+  },
+  {
+   "id": "99b7ee9f8a",
+   "post_id": "529346797199852_1499194572320250",
+   "title": "Hopa’da heyelan: Dev kayalar mahalle yolunu ulaşıma kapattı",
+   "at": "2026-12-12T21:20:48.765683+00:00",
+   "yazim": "claude",
+   "metin": "Artvin'in Hopa ilçesi Kuledibi Mahallesi'nde yamaçtan kopan dev kayalar mahalle yoluna düştü ve yolu ulaşıma kapattı.\n\n— Heyelan gece saatlerinde meydana geldi. Olayda kimse ölmedi, kimse yaralanmadı.\n\n— İhbar üzerine Hopa Belediyesi itfaiye, HOPAK, jandarma ve AFAD ekipleri olay yerine sevk edildi.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/artvin-hopada-heyelan-dev-kayalar-mahalle-yolunu-ulasima-kapatti-7720552",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/hopa-da-heyelan-dev-kayalar-mahalle-yolunu-ulasima-kapatti-2564425",
+    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/artvinde-heyelan-panigi-dev-kayalar-yolu-kapatti-4882474",
+    "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/artvin-hopada-heyelan-dev-kayalar-mahalle-yolunu-ulasima-kapatti-7720552"
    ]
   }
  ],
