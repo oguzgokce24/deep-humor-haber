@@ -12334,20 +12334,108 @@
     "özgür"
    ],
    "at": "2026-12-12T03:43:13.911627+00:00"
+  },
+  {
+   "fp": [
+    "arkas",
+    "bekle",
+    "dünya",
+    "meyve",
+    "mütte",
+    "prest",
+    "sineğ",
+    "şarap"
+   ],
+   "tok": [
+    "alkol",
+    "arkas",
+    "artır",
+    "bekle",
+    "besle",
+    "bulun",
+    "diken",
+    "dünya",
+    "katkı",
+    "larva",
+    "mayal",
+    "meyve",
+    "mikta",
+    "mütte",
+    "post",
+    "prest",
+    "sağla",
+    "sineğ",
+    "suyun",
+    "the",
+    "üreti",
+    "üzüm",
+    "şarap",
+    "şeker"
+   ],
+   "at": "2026-12-12T03:46:52.983073+00:00"
+  },
+  {
+   "fp": [
+    "11",
+    "12",
+    "edile",
+    "katle",
+    "kazan",
+    "nihat",
+    "polis",
+    "tespi",
+    "yaşın",
+    "yeri",
+    "yıldı"
+   ],
+   "tok": [
+    "başın",
+    "bildi",
+    "bulun",
+    "bülte",
+    "cizre",
+    "dem",
+    "dosya",
+    "edile",
+    "göçme",
+    "günde",
+    "hangi",
+    "harek",
+    "irmez",
+    "içişl",
+    "katle",
+    "kazan",
+    "konuy",
+    "kırmı",
+    "mecli",
+    "mehme",
+    "nihat",
+    "nurba",
+    "olayı",
+    "olduğ",
+    "parti",
+    "sanığ",
+    "sorus",
+    "taşın",
+    "tespi",
+    "vurul",
+    "yanıt",
+    "yaşın",
+    "yeri",
+    "yıldı",
+    "yılın",
+    "zeki",
+    "çocuğ",
+    "çıkar",
+    "öldür",
+    "özel",
+    "ülked",
+    "şırna"
+   ],
+   "at": "2026-12-12T03:47:02.711859+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2cefc268da",
-   "post_id": "529346797199852_1496131905959850",
-   "title": "Maliyet katlandı, AKP'li müteahhit kazandı",
-   "at": "2026-12-10T03:40:30.560172+00:00",
-   "yazim": "claude",
-   "metin": "Çankırı'daki 400 yataklı devlet hastanesinin inşaatı için müteahhit Peker ile 4,4 milyar TL'lik yeni bir sözleşme imzalandı.\n\n— Hastanenin ihalesi Mayıs 2023'te 1,5 milyar TL'ye yapılmıştı. Hastane hâlâ bitirilmedi.\n\n— Sözleşmenin imzalandığı Peker, AKP'den iki kez milletvekili adayı olmuş biri.\n\n— Yeni sözleşmeyle hastanenin maliyeti 1,5 milyar liradan 4,4 milyar liraya çıktı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/maliyet-katlandi-akp-li-muteahhit-kazandi-751139"
-   ]
-  },
   {
    "id": "9707083049",
    "post_id": "529346797199852_1496148679291506",
@@ -14946,6 +15034,17 @@
    "sources": [
     "Diken: https://www.diken.com.tr/tandogan-mitingi-ankarada-yollar-ve-iki-metro-istasyonu-kapatiliyor/?utm_source=rss&utm_medium=rss&utm_campaign=tandogan-mitingi-ankarada-yollar-ve-iki-metro-istasyonu-kapatiliyor"
    ]
+  },
+  {
+   "id": "d93ffea86b",
+   "post_id": "529346797199852_1498349585738082",
+   "title": "12 yaşındaki Nihat Kazanhan'ı katleden polisin yeri 11 yıldır tespit edilemedi",
+   "at": "2026-12-12T03:47:02.711859+00:00",
+   "yazim": "claude",
+   "metin": "Cizre'de 2015'te 12 yaşındaki bir çocuğun öldürüldüğü olayın sanığı özel harekat polisinin yeri 11 yıldır bulunamıyor.\n\n— Dosya Meclis gündemine taşındı. DEM Partili Mehmet Zeki İrmez'in sorusunu yanıtlayan İçişleri Bakanlığı, konuyu açıkladı.\n\n— Bakanlık, hakkında kırmızı bülten çıkarılan sanığın hangi ülkede olduğunun tespit edilemediğini bildirdi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/12-yasindaki-nihat-kazanhan-i-katleden-polisin-yeri-11-yildir-tespit-edilemedi-751568"
+   ]
   }
  ],
  "fails": {
@@ -15169,13 +15268,9 @@
   "45b78c9aa5": 1,
   "258eb90722": 1,
   "935ca59dcb": 1,
-  "305a286d16": 1,
-  "a674ca6c2d": 2
+  "305a286d16": 1
  },
  "fail_log": [
-  "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:06 Kara deliğe 'stratejik' savunması: Stratejik olarak değerli  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T03:19 Tandoğan mitingi: Ankara'da yollar ve iki metro istasyonu ka -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
@@ -15212,7 +15307,10 @@
   "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
   "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
   "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı"
+  "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
