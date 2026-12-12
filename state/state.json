@@ -11987,20 +11987,60 @@
     "ından"
    ],
    "at": "2026-12-12T02:53:16.844897+00:00"
+  },
+  {
+   "fp": [
+    "deliğ",
+    "değer",
+    "kara",
+    "savun",
+    "strat",
+    "yatır"
+   ],
+   "tok": [
+    "ayrıl",
+    "ayırd",
+    "bütçe",
+    "deliğ",
+    "değer",
+    "düşün",
+    "eleşt",
+    "garan",
+    "görüş",
+    "haval",
+    "ilgil",
+    "ise",
+    "kara",
+    "köi",
+    "köprü",
+    "lik",
+    "milya",
+    "model",
+    "mütea",
+    "norma",
+    "proj",
+    "proje",
+    "savun",
+    "strat",
+    "sözle",
+    "temmu",
+    "ulaşt",
+    "uralo",
+    "veren",
+    "yanıt",
+    "yapab",
+    "yapam",
+    "yatır",
+    "yönel",
+    "zafer",
+    "zaman",
+    "ödene",
+    "şehit"
+   ],
+   "at": "2026-12-12T03:06:41.326669+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "4911c121c0",
-   "post_id": "529346797199852_1496113659295008",
-   "title": "İklim değişti adres aynı: 'Cengiz’in taşeronuna' dev ihale",
-   "at": "2026-12-10T03:14:52.021767+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'deki YHT hatlarına yönelik 7,8 milyar TL'lik “İklim değişikliğine bağlı iyileştirme” ihalesi, davet usulüyle Duygu İnşaat'a gitti.\n\n— Kamuoyunda “Cengiz İnşaat'ın alt yüklenicisi” olarak anılan şirket, işi aldı.\n— İhale, güvenlik uyarılarına karşın açılan YHT hatlarıyla ilgili.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/iklim-degisti-adres-ayni-cengizin-taseronuna-dev-ihale-751147"
-   ]
-  },
   {
    "id": "6fba222398",
    "post_id": "529346797199852_1496123495960691",
@@ -14599,6 +14639,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/emeklilik-hayal-oldu-60-indan-sonra-is-bekleyen-binlerce-yurttas-iskur-kapisinda-751551"
    ]
+  },
+  {
+   "id": "d2d9b726cf",
+   "post_id": "529346797199852_1498321965740844",
+   "title": "Kara deliğe 'stratejik' savunması: Stratejik olarak değerli yatırım",
+   "at": "2026-12-12T03:06:41.326669+00:00",
+   "yazim": "claude",
+   "metin": "Bakan Uraloğlu, Zafer Havalimanı için:\n\n“Normal zamanda düşünmeyin, stratejik olarak değerli yatırımlardır.”\n\n— Uraloğlu, bu sözleri Ulaştırma Bakanlığı bütçe görüşmelerinde söyledi.\n— Bakanlık, müteahhitlere 134,1 milyar TL'lik garanti ödeneği ayırdı.\n— KÖİ modeline yönelik eleştirilere de yanıt veren Uraloğlu, “KÖİ projelerini bütçeden yapabilirdik ama o zaman 15 Temmuz Şehitler Köprüsü'nü yapamazdık” dedi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/kara-delige-stratejik-savunmasi-stratejik-olarak-degerli-yatirim-751549"
+   ]
   }
  ],
  "fails": {
@@ -14824,17 +14875,10 @@
   "935ca59dcb": 1,
   "305a286d16": 1,
   "b4389b8207": 1,
-  "9a35e11a56": 1,
-  "386f08785e": 1
+  "9a35e11a56": 2,
+  "386f08785e": 2
  },
  "fail_log": [
-  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
@@ -14867,7 +14911,14 @@
   "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı"
+  "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:06 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:06 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:06 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:06 Kara deliğe 'stratejik' savunması: Stratejik olarak değerli  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
