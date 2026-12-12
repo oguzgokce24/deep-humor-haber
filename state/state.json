@@ -2,63 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bağcı",
-    "diren",
-    "firar",
-    "hüküm",
-    "polis"
-   ],
-   "tok": [
-    "adliy",
-    "alını",
-    "anlar",
-    "arana",
-    "arbed",
-    "bağcı",
-    "binan",
-    "biten",
-    "bulun",
-    "cezae",
-    "cezas",
-    "diren",
-    "edere",
-    "ekipl",
-    "emniy",
-    "etkis",
-    "firar",
-    "getir",
-    "girme",
-    "gönde",
-    "güven",
-    "hale",
-    "hapis",
-    "hüküm",
-    "ilçes",
-    "istem",
-    "isten",
-    "itti",
-    "işlem",
-    "kamer",
-    "kesin",
-    "memur",
-    "müdah",
-    "neden",
-    "olayı",
-    "sevk",
-    "suçun",
-    "sır",
-    "uyuşt",
-    "yakın",
-    "yansı",
-    "yere",
-    "yıl",
-    "çalış",
-    "çıktı"
-   ],
-   "at": "2026-12-10T23:36:39.612053+00:00"
-  },
-  {
-   "fp": [
     "3",
     "duman",
     "etkil",
@@ -15141,15 +15084,12 @@
   "efa016f427": 1,
   "eb128fedcc": 1,
   "15a2d43463": 1,
-  "7e93600562": 1
+  "7e93600562": 1,
+  "d2d7652842": 1,
+  "68a26ae83b": 1,
+  "5c15555e05": 1
  },
  "fail_log": [
-  "2026-12-12T05:58 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
-  "2026-12-12T05:58 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
-  "2026-12-12T05:58 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:10 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:10 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:10 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
   "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
@@ -15183,7 +15123,13 @@
   "2026-12-12T11:26 Son dakika: MHP lideri Bahçeli konuşuyor... -> ValueError: yanıt okunamadı",
   "2026-12-12T11:26 Rize’de cinayet zanlısı Apar’ı yemek kokusu ele verdi. Eski  -> ValueError: cümle yarım kalmış: 'Z'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T11:26 Rize’de cinayet zanlısı Apar’ı yemek kokusu ele verdi. Eski  -> ValueError: yanıt okunamadı",
-  "2026-12-12T11:26 Rize’de cinayet zanlısı Apar’ı yemek kokusu ele verdi. Eski  -> ValueError: yanıt okunamadı"
+  "2026-12-12T11:26 Rize’de cinayet zanlısı Apar’ı yemek kokusu ele verdi. Eski  -> ValueError: yanıt okunamadı",
+  "2026-12-12T11:40 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
+  "2026-12-12T11:40 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
+  "2026-12-12T11:40 Bahçeli: Siyaset her gün kendini güncellemeli -> ValueError: yanıt okunamadı",
+  "2026-12-12T11:40 Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T11:40 Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi -> ValueError: cümle yarım kalmış: '— Ers'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T11:40 Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi -> ValueError: metin çok kısa, bağlam yok"
  ],
  "x": {
   "bpthaber": {
