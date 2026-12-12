@@ -14015,18 +14015,11 @@
   "df36a597ea": 1,
   "19a4c1d777": 2,
   "8b5d42060b": 2,
-  "f7e9e52864": 1
+  "f7e9e52864": 2,
+  "ac97fc597e": 1,
+  "868bcdd485": 1
  },
  "fail_log": [
-  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 Artvin'de emekçiler, \"Geçinemiyoruz\" mitingi için Ankara'ya  -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:47 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
@@ -14057,7 +14050,16 @@
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:20 Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK tara -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T00:20 Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK tara -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: cümle yarım kalmış: 'tematikçiler, bu sınırlamaların bilimsel'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
