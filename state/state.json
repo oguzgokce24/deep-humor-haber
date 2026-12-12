@@ -11615,20 +11615,86 @@
     "çalış"
    ],
    "at": "2026-12-12T01:36:34.960036+00:00"
+  },
+  {
+   "fp": [
+    "10",
+    "davas",
+    "istis",
+    "karar",
+    "yıl",
+    "çocuk",
+    "çıktı"
+   ],
+   "tok": [
+    "ailen",
+    "alınm",
+    "arası",
+    "asla",
+    "avuka",
+    "ayşe",
+    "açısı",
+    "bağ",
+    "bedel",
+    "beyan",
+    "bozma",
+    "bozmu",
+    "ceza",
+    "cezas",
+    "ciddi",
+    "cinse",
+    "daire",
+    "davad",
+    "davas",
+    "esra",
+    "genel",
+    "hapis",
+    "hapse",
+    "hiçbi",
+    "hüküm",
+    "istis",
+    "izmir",
+    "kaldı",
+    "kesin",
+    "kurma",
+    "kurul",
+    "mahkû",
+    "neden",
+    "olma",
+    "onand",
+    "oybir",
+    "polat",
+    "sanığ",
+    "suçta",
+    "suçun",
+    "taşıd",
+    "tunca",
+    "tıbbi",
+    "uğrad",
+    "uğray",
+    "veril",
+    "yargı",
+    "yaşam",
+    "yaşın",
+    "yitir",
+    "yönel",
+    "yıl",
+    "yılın",
+    "çocuk",
+    "çocuğ",
+    "çıktı",
+    "çınar",
+    "ödeme",
+    "ölüm",
+    "ölüme",
+    "önem",
+    "öneml",
+    "ünlü"
+   ],
+   "at": "2026-12-12T01:49:31.347903+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "285094bddb",
-   "post_id": "529346797199852_1496054435967597",
-   "title": "Dondurucu soğuklar sürüyor: Hangi il ve ilçelerde okullar tatil?",
-   "at": "2026-12-10T01:50:14.174943+00:00",
-   "yazim": "claude",
-   "metin": "Bolu, Kastamonu, Karabük, Van ve Samsun dahil birçok ilde kar ve dondurucu soğuk nedeniyle bazı okullar 10 Aralık Perşembe günü tatil edildi.\n\n— Bolu'nun Gerede, Göynük, Mengen gibi ilçelerinde tüm okullarda bir gün eğitime ara verildi.\n\n— Van'ın Saray, Çatak, Özalp ve Gevaş ilçelerinde buzlanma ve don nedeniyle eğitime ara verildi.\n\n— Kastamonu'nun Pınarbaşı, Küre, Şenpazar ve Azdavay ilçelerinde okullar tatil edildi. Samsun'un 7 ilçesindeki bazı okullarda da kar nedeniyle eğitim yapılmayacak.",
-   "sources": [
-    "NTV: https://www.ntv.com.tr/turkiye/galeri-dondurucu-soguklar-suruyor-hangi-il-ve-ilcelerde-okullar-tatil-1754749"
-   ]
-  },
   {
    "id": "311fa4a21e",
    "post_id": "529346797199852_1496063525966688",
@@ -14230,6 +14296,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/erken-secim-tartismalari-surerken-akp-de-liste-kavgasi-basladi-2564182"
    ]
+  },
+  {
+   "id": "8892c6d289",
+   "post_id": "529346797199852_1498267412412966",
+   "title": "Çocuk istismarı davasında 10 yıl sonra karar çıktı",
+   "at": "2026-12-12T01:49:31.347903+00:00",
+   "yazim": "claude",
+   "metin": "İzmir'de 2016'da cinsel istismara uğrayan sekiz yaşındaki çocuğa yönelik davada, 12 yıl hapis cezası 10 yıl sonra kesinleşti.\n\nÇocuk, istismardan dört ay sonra hayatını kaybetmişti. Mahkeme, istismar ile ölüm arasında tıbbi bağ kurulamadığı için ölüme neden olma suçundan hüküm kurmadı, sanığı istismar suçundan 12 yıl hapse mahkûm etti.\n\n— Yargıtay 9. Ceza Dairesi, 2022'de kararı bozmuştu.\n— Yargıtay Ceza Genel Kurulu bozmayı kaldırdı ve karar oybirliğiyle onandı.\n\nAilenin avukatı, kararın çocukların beyanlarının ciddiye alınması açısından önemli olduğunu söyledi.\n\nAilenin avukatı:\n\n“Hiçbir çocuk uğradığı istismarın bedelini asla hayatıyla ödememelidir.”",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/cocuk-istismari-davasinda-10-yil-sonra-karar-cikti-2564198"
+   ]
   }
  ],
  "fails": {
@@ -14450,15 +14527,11 @@
   "19a4c1d777": 2,
   "8b5d42060b": 2,
   "a2df97e8dd": 2,
-  "45b78c9aa5": 1
+  "45b78c9aa5": 1,
+  "258eb90722": 1,
+  "935ca59dcb": 1
  },
  "fail_log": [
-  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: metin çok kısa, bağlam yok",
-  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: ', gereksiz yere istenen endoskopilerin b'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T00:04 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T00:07 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:07 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:07 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: yanıt okunamadı",
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
@@ -14492,7 +14565,13 @@
   "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
   "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T01:36 Erken seçim tartışmaları sürerken: AKP’de liste kavgası başl -> ValueError: yanıt okunamadı"
+  "2026-12-12T01:36 Erken seçim tartışmaları sürerken: AKP’de liste kavgası başl -> ValueError: yanıt okunamadı",
+  "2026-12-12T01:49 Domuz gribi vakalarındaki artış alarm veriyor: Aşının rolü ö -> ValueError: yanıt okunamadı",
+  "2026-12-12T01:49 Domuz gribi vakalarındaki artış alarm veriyor: Aşının rolü ö -> ValueError: yanıt okunamadı",
+  "2026-12-12T01:49 Domuz gribi vakalarındaki artış alarm veriyor: Aşının rolü ö -> ValueError: yanıt okunamadı",
+  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
+  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
+  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
