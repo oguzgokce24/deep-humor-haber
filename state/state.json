@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "alan",
-    "barış",
-    "nobel",
-    "pilla",
-    "ödülü"
-   ],
-   "tok": [
-    "abd",
-    "adale",
-    "alan",
-    "ayınd",
-    "açıkç",
-    "barış",
-    "bugün",
-    "ceza",
-    "daki",
-    "donal",
-    "ekim",
-    "eleşt",
-    "etmiş",
-    "gazze",
-    "görül",
-    "göste",
-    "hiçe",
-    "hukuk",
-    "ilan",
-    "israi",
-    "isted",
-    "karşı",
-    "komis",
-    "layık",
-    "navan",
-    "navi",
-    "nin",
-    "nitel",
-    "nobel",
-    "olmad",
-    "olmaz",
-    "oslo",
-    "pilla",
-    "redde",
-    "savcı",
-    "sayıl",
-    "sert",
-    "soykı",
-    "suçla",
-    "sözle",
-    "sürdü",
-    "süreç",
-    "tepki",
-    "tesli",
-    "trump",
-    "tören",
-    "ulusl",
-    "utanç",
-    "uygul",
-    "veric",
-    "veril",
-    "yaptı",
-    "yargı",
-    "ödülü"
-   ],
-   "at": "2026-12-10T18:04:04.417622+00:00"
-  },
-  {
-   "fp": [
     "eğiti",
     "gövde",
     "indi",
@@ -12379,6 +12313,37 @@
     "yan"
    ],
    "at": "2026-12-12T05:58:01.585852+00:00"
+  },
+  {
+   "fp": [
+    "altın",
+    "fiyat"
+   ],
+   "tok": [
+    "altın",
+    "aralı",
+    "bin",
+    "cumar",
+    "durum",
+    "fiyat",
+    "gram",
+    "görür",
+    "günce",
+    "günü",
+    "harek",
+    "ise",
+    "işlem",
+    "liste",
+    "piyas",
+    "satış",
+    "seviy",
+    "takib",
+    "yakın",
+    "yarım",
+    "yatır",
+    "çeyre"
+   ],
+   "at": "2026-12-12T06:10:32.695663+00:00"
   }
  ],
  "posted": [
@@ -15210,20 +15175,10 @@
   "935ca59dcb": 1,
   "305a286d16": 1,
   "71ed79a27b": 2,
-  "2b0ff99b99": 2,
-  "29abe593f7": 1,
-  "8b08d0ee8a": 1
+  "29abe593f7": 2,
+  "8b08d0ee8a": 2
  },
  "fail_log": [
-  "2026-12-12T03:39 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:39 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:39 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:39 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: metin çok kısa, bağlam yok",
-  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: cümle yarım kalmış: '— Araştırmacılara göre tek bir'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T03:43 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:43 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
   "2026-12-12T03:43 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
   "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
   "2026-12-12T03:43 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
@@ -15254,7 +15209,16 @@
   "2026-12-12T05:54 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
   "2026-12-12T05:58 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
   "2026-12-12T05:58 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
-  "2026-12-12T05:58 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı"
+  "2026-12-12T05:58 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Altın piyasasında cumartesi hareketliliği: İşte güncel satış -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Ahmet Hakan: Tarihte görülmüş en kötü istifa metinleri liste -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı",
+  "2026-12-12T06:10 Murat Ağırel: 'İtfaiye görevinin kamu görevlileri eliyle yür -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
