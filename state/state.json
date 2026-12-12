@@ -11181,6 +11181,62 @@
     "üzeri"
    ],
    "at": "2026-12-12T00:33:33.961945+00:00"
+  },
+  {
+   "fp": [
+    "alışk",
+    "damak",
+    "denge",
+    "hemen",
+    "refle",
+    "tadı",
+    "tamam",
+    "tatlı",
+    "yemek",
+    "yönel"
+   ],
+   "tok": [
+    "alışk",
+    "ana",
+    "arayı",
+    "açlık",
+    "açısı",
+    "ağızd",
+    "bakıl",
+    "besle",
+    "bitiş",
+    "bitti",
+    "damak",
+    "denge",
+    "değil",
+    "duyus",
+    "dönüş",
+    "fizik",
+    "halde",
+    "hemen",
+    "istek",
+    "kalan",
+    "kapan",
+    "kişid",
+    "lokma",
+    "mühür",
+    "nered",
+    "notay",
+    "otoma",
+    "pek",
+    "refle",
+    "ritüe",
+    "tabak",
+    "tadı",
+    "tamam",
+    "tatlı",
+    "tepki",
+    "yemek",
+    "yemeğ",
+    "yönel",
+    "zaman"
+   ],
+   "at": "2026-12-12T00:50:00.498710+00:00"
   }
  ],
  "posted": [
@@ -14015,20 +14071,10 @@
   "df36a597ea": 1,
   "19a4c1d777": 2,
   "8b5d42060b": 2,
-  "f7e9e52864": 2,
-  "ac97fc597e": 1,
-  "868bcdd485": 1
+  "ac97fc597e": 2,
+  "868bcdd485": 2
  },
  "fail_log": [
-  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:43 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:47 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
-  "2026-12-11T23:47 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:47 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:47 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:47 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:47 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:47 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
   "2026-12-11T23:50 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:50 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:50 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
@@ -14059,7 +14105,16 @@
   "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
   "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
   "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: cümle yarım kalmış: 'tematikçiler, bu sınırlamaların bilimsel'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı"
+  "2026-12-12T00:46 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
