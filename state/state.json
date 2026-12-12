@@ -2,56 +2,6 @@
  "seen": [
   {
    "fp": [
-    "aile",
-    "bakan",
-    "hizme",
-    "perso",
-    "sosya",
-    "şartl"
-   ],
-   "tok": [
-    "aile",
-    "alım",
-    "alımı",
-    "alına",
-    "aralı",
-    "başla",
-    "başvu",
-    "branş",
-    "dağıl",
-    "devle",
-    "ekran",
-    "gün",
-    "hak",
-    "hizme",
-    "ilanı",
-    "işe",
-    "kadro",
-    "kamu",
-    "kanun",
-    "kapsa",
-    "kaç",
-    "kişil",
-    "neler",
-    "perso",
-    "saat",
-    "sahip",
-    "sayıl",
-    "sosya",
-    "sürec",
-    "süres",
-    "terci",
-    "yapab",
-    "yerle",
-    "yürüt",
-    "zaman",
-    "üzeri",
-    "şartl"
-   ],
-   "at": "2026-12-11T11:41:03.919623+00:00"
-  },
-  {
-   "fp": [
     "grubu",
     "günde",
     "mecli",
@@ -12449,20 +12399,66 @@
     "ziyar"
    ],
    "at": "2026-12-12T23:37:17.669575+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "asker",
+    "bursa",
+    "düşer",
+    "helik",
+    "kurta",
+    "uçuru",
+    "vatan",
+    "yaral"
+   ],
+   "tok": [
+    "ait",
+    "alara",
+    "arazi",
+    "asker",
+    "balab",
+    "bağlı",
+    "bursa",
+    "bölge",
+    "düşen",
+    "düşer",
+    "ekipl",
+    "gönde",
+    "görün",
+    "hasta",
+    "hava",
+    "helik",
+    "ilçes",
+    "kalan",
+    "komut",
+    "koşul",
+    "kurta",
+    "kuvve",
+    "mahsu",
+    "mevki",
+    "milli",
+    "neden",
+    "nın",
+    "olay",
+    "payla",
+    "savun",
+    "tahli",
+    "ulaşt",
+    "uçuru",
+    "vatan",
+    "yaşan",
+    "yıldı",
+    "zorlu",
+    "çalış",
+    "çevre",
+    "şehir",
+    "şelal"
+   ],
+   "at": "2026-12-12T23:49:52.769278+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d78b89ee2a",
-   "post_id": "529346797199852_1497212172518490",
-   "title": "Bütçede KÖİ karadeliği: 18 hastaneye 559,1 milyar TL",
-   "at": "2026-12-11T03:30:36.787752+00:00",
-   "yazim": "claude",
-   "metin": "Sağlık Bakanlığı bütçesi Meclis'ten geçti; 18 şehir hastanesine 2027-2029 arasında 559,1 milyar TL aktarılacak.\n\n— Hastaneler KÖİ modeliyle inşa edildi. Sağlık Bakanlığı bütçesinin her 100 lirasından 8 lirası bu hastanelerin müteahhitlerine ayrılıyor.\n— Bütçe AKP ve MHP oylarıyla Meclis Genel Kurulu'ndan geçti.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/butcede-koi-karadeligi-18-hastaneye-559-1-milyar-tl-751336"
-   ]
-  },
   {
    "id": "5a3bdb2478",
    "post_id": "529346797199852_1497221112517596",
@@ -15026,6 +15022,19 @@
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/amasya/cumhurbaskanligina-cevdet-yilmaz-vekalet-edecek-3506193",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/erdogan-abd-ye-gidiyor-cumhurbaskanligi-na-cevdet-yilmaz-vekalet-edecek-2564433",
     "Yeni Şafak: https://www.yenisafak.com/gundem/erdogan-abdye-gidiyor-cumhurbaskanligina-cevdet-yilmaz-vekalet-edecek-4882495"
+   ]
+  },
+  {
+   "id": "e7da4fd4d2",
+   "post_id": "529346797199852_1499291555643885",
+   "title": "Bursa'da uçurumdan düşerek yaralanan 2 vatandaş askeri helikopterle kurtarıldı",
+   "at": "2026-12-12T23:49:52.769278+00:00",
+   "yazim": "claude",
+   "metin": "Bursa'nın Yıldırım ilçesinde uçurumdan düşen 2 kişi askeri helikopterle kurtarıldı.\n\nOlay Balaban Şelalesi mevkisinde yaşandı. Zorlu arazi koşulları nedeniyle Hava Kuvvetleri Komutanlığına bağlı bir helikopter bölgeye gönderildi.\n\n— Ekipler yaralı iki kişiyi helikoptere alarak Bursa Şehir Hastanesi'ne ulaştırdı.\n— Milli Savunma Bakanlığı, kurtarma ve tahliye çalışmasına ait görüntüleri paylaştı.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/ankara/bursada-ucurumdan-duserek-yaralanan-2-vatandas-askeri-helikopterle-kurtarildi-3506187",
+    "Sözcü: https://www.sozcu.com.tr/bursa-da-ucurumdan-duserek-yaralanan-2-vatandas-askeri-helikopterle-kurtarildi-p389090",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/selalede-mahsur-kalan-iki-yaraliyi-askeri-helikopter-kurtardi-4882488"
    ]
   }
  ],
