@@ -2,44 +2,6 @@
  "seen": [
   {
    "fp": [
-    "7",
-    "opera",
-    "tutuk",
-    "uyuşt"
-   ],
-   "tok": [
-    "adli",
-    "alany",
-    "antal",
-    "arama",
-    "ardın",
-    "bulun",
-    "düzen",
-    "ekipl",
-    "emniy",
-    "esrar",
-    "gram",
-    "ilçes",
-    "işlem",
-    "kaldı",
-    "kulla",
-    "makam",
-    "narko",
-    "nın",
-    "odada",
-    "odası",
-    "otel",
-    "oteld",
-    "otele",
-    "sevk",
-    "ticar",
-    "uyuşt",
-    "önlem"
-   ],
-   "at": "2026-12-11T08:16:30.789360+00:00"
-  },
-  {
-   "fp": [
     "amode",
     "dario",
     "dergi",
@@ -12313,20 +12275,59 @@
     "şirke"
    ],
    "at": "2026-12-12T20:04:03.837168+00:00"
+  },
+  {
+   "fp": [
+    "maçtı",
+    "zor"
+   ],
+   "tok": [
+    "aldık",
+    "ardın",
+    "atabi",
+    "açıkç",
+    "biz",
+    "bugün",
+    "buldu",
+    "bunu",
+    "dolay",
+    "eyüps",
+    "fazla",
+    "gabri",
+    "galat",
+    "galib",
+    "gol",
+    "golün",
+    "hava",
+    "iyi",
+    "kendi",
+    "konuş",
+    "lık",
+    "maçtı",
+    "nasıl",
+    "net",
+    "nhaga",
+    "nın",
+    "olmad",
+    "ona",
+    "planı",
+    "rakib",
+    "renat",
+    "sara",
+    "savun",
+    "sonra",
+    "teşek",
+    "vardı",
+    "yapıy",
+    "yıldı",
+    "zor",
+    "çözec",
+    "şartl"
+   ],
+   "at": "2026-12-12T20:17:14.892481+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "44a44537ea",
-   "post_id": "529346797199852_1497074119198962",
-   "title": "Kilis’in ilk tescillisi oldu: Gaziantep’ten farklı yapılıyor, incecik hamurun içi süslenerek yapılıyor",
-   "at": "2026-12-11T00:01:56.570477+00:00",
-   "yazim": "claude",
-   "metin": "Kilis katmeri, Kilis adına tescillenen ilk tatlı oldu.\n\nGaziantep katmeriyle sık sık kıyaslanan tatlı, zar gibi açılan hamurun taze kaymakla buluşmasıyla hazırlanıyor.\n\n— Tatlıyı üç kuşaktır süren bir aile yapıyor. Usta Uğur Bekan, dedesinden ve babasından devraldığı geleneği sürdürüyor.\n\n— Tatlının hafif yapısı, ağır olmayan şerbet kıvamı ve tazeliğiyle Gaziantep katmerinden ayrıldığı belirtiliyor.\n\n— Yılın her mevsimi satılıyor, ama hava soğuyunca talep rekorlara ulaşıyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/kilisin-ilk-tescillisi-oldu-gaziantepten-farkli-yapiliyor-incecik-2089461"
-   ]
-  },
   {
    "id": "5a53d357b4",
    "post_id": "529346797199852_1497081525864888",
@@ -14886,6 +14887,18 @@
    "sources": [
     "Diken: https://www.diken.com.tr/julian-assange-yapay-zeka-sirketleri-abdye-katil-modeller-sagliyor/?utm_source=rss&utm_medium=rss&utm_campaign=julian-assange-yapay-zeka-sirketleri-abdye-katil-modeller-sagliyor"
    ]
+  },
+  {
+   "id": "62993d9f74",
+   "post_id": "529346797199852_1499151028991271",
+   "title": "Gabriel Sara: Çok zor bir maçtı",
+   "at": "2026-12-12T20:17:14.892481+00:00",
+   "yazim": "claude",
+   "metin": "Gabriel Sara, galibiyetin ardından:\n\n“Açıkçası çok zor bir maçtı hava şartlarından dolayı. Rakibimizin de net bir planı vardı. Çok iyi savunma yapıyorlardı. Biz de bunu nasıl çözeceğimizi bulduk ve galibiyet aldık.”\n\n— Sara, Renato Nhaga'nın golünün ardından ona teşekkür etti.\n— Kendisinin de bugün daha fazla gol atabileceğini ama olmadığını söyledi.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/spor/gabriel-sara-hava-sartlarindan-dolayi-zor-bir-macti-3934540",
+    "Sözcü Spor: https://www.sozcu.com.tr/gabriel-sara-cok-zor-bir-macti-p389081"
+   ]
   }
  ],
  "fails": {
@@ -15124,16 +15137,11 @@
   "d26f133533": 1,
   "e686d5c995": 1,
   "ca957b3820": 1,
-  "fa76b2ee07": 1,
-  "e2101e3d4d": 1
+  "fa76b2ee07": 2,
+  "e2101e3d4d": 1,
+  "b355938434": 1
  },
  "fail_log": [
-  "2026-12-12T11:57 Bahçeli'den Siyaset ve Liderlik Okulu'nda dikkat çeken mesaj -> ValueError: yanıt okunamadı",
-  "2026-12-12T11:57 Bahçeli'den Siyaset ve Liderlik Okulu'nda dikkat çeken mesaj -> ValueError: yanıt okunamadı",
-  "2026-12-12T11:57 Bahçeli'den Siyaset ve Liderlik Okulu'nda dikkat çeken mesaj -> ValueError: yanıt okunamadı",
-  "2026-12-12T12:35 Yoksulluğa, işsizliğe, güvencesizliğe, eşitsizliğe karşı: Bi -> ValueError: yanıt okunamadı",
-  "2026-12-12T12:35 Yoksulluğa, işsizliğe, güvencesizliğe, eşitsizliğe karşı: Bi -> ValueError: yanıt okunamadı",
-  "2026-12-12T12:35 Yoksulluğa, işsizliğe, güvencesizliğe, eşitsizliğe karşı: Bi -> ValueError: cümle yarım kalmış: '—'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T14:04 Hatay Meclisi'nde bir garip karar: Erdoğan ve bakanların ism -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T15:47 İşte Diyarbakırlıların en çok sevdiği milletvekili: Anket so -> ValueError: yanıt okunamadı",
   "2026-12-12T15:47 İşte Diyarbakırlıların en çok sevdiği milletvekili: Anket so -> ValueError: yanıt okunamadı",
@@ -15167,7 +15175,13 @@
   "2026-12-12T19:38 10 bin liralık doğalgaz faturası: Eski AK Partili vekilden a -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T19:38 10 bin liralık doğalgaz faturası: Eski AK Partili vekilden a -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T20:04 Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T20:04 Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T20:04 Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T20:17 Tek bir kuruş abonelik ücreti istenmeyecek: Öğrenciler, Goog -> ValueError: yanıt okunamadı",
+  "2026-12-12T20:17 Tek bir kuruş abonelik ücreti istenmeyecek: Öğrenciler, Goog -> ValueError: yanıt okunamadı",
+  "2026-12-12T20:17 Tek bir kuruş abonelik ücreti istenmeyecek: Öğrenciler, Goog -> ValueError: yanıt okunamadı",
+  "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı",
+  "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı",
+  "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
