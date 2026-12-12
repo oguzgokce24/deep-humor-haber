@@ -15089,19 +15089,11 @@
   "258eb90722": 1,
   "935ca59dcb": 1,
   "305a286d16": 1,
-  "933e5e2fe9": 1,
-  "b786d12457": 1
+  "933e5e2fe9": 2,
+  "b786d12457": 2,
+  "a674ca6c2d": 1
  },
  "fail_log": [
-  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
-  "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T02:53 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T02:53 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
@@ -15132,7 +15124,16 @@
   "2026-12-12T03:35 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
   "2026-12-12T03:35 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
   "2026-12-12T03:35 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:35 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı"
+  "2026-12-12T03:35 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 'Ellerim ayaklarım hep buz gibi': Neden, ne yapmalı? -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 Gazze’nin gelecek umudu İMÇ duvarında -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: metin çok kısa, bağlam yok",
+  "2026-12-12T03:39 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: cümle yarım kalmış: '— Araştırmacılara göre tek bir'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
