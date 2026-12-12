@@ -11237,6 +11237,84 @@
     "zaman"
    ],
    "at": "2026-12-12T00:50:00.498710+00:00"
+  },
+  {
+   "fp": [
+    "aydın",
+    "birey",
+    "fevki",
+    "olmak",
+    "olman"
+   ],
+   "tok": [
+    "amorf",
+    "ara",
+    "aydın",
+    "bağım",
+    "birey",
+    "davas",
+    "değil",
+    "dreyf",
+    "duruş",
+    "düşmü",
+    "emile",
+    "entel",
+    "fevki",
+    "insan",
+    "içind",
+    "kifây",
+    "kitle",
+    "muhte",
+    "münev",
+    "olduğ",
+    "olmak",
+    "olman",
+    "peşin",
+    "rûhun",
+    "tabak",
+    "tezah",
+    "yapan",
+    "zola",
+    "çıkma"
+   ],
+   "at": "2026-12-12T00:53:46.167006+00:00"
+  },
+  {
+   "fp": [
+    "kim",
+    "matem",
+    "sakla",
+    "sırla"
+   ],
+   "tok": [
+    "ameri",
+    "araşt",
+    "dayan",
+    "ediyo",
+    "getir",
+    "güven",
+    "hızla",
+    "inter",
+    "ise",
+    "istih",
+    "istiy",
+    "itira",
+    "keşfe",
+    "kim",
+    "matem",
+    "rakip",
+    "sakla",
+    "siste",
+    "sınır",
+    "sırla",
+    "yapay",
+    "yenil",
+    "yönte",
+    "zayıf",
+    "zeka",
+    "şirke"
+   ],
+   "at": "2026-12-12T00:53:59.290787+00:00"
   }
  ],
  "posted": [
@@ -14071,16 +14149,9 @@
   "df36a597ea": 1,
   "19a4c1d777": 2,
   "8b5d42060b": 2,
-  "ac97fc597e": 2,
-  "868bcdd485": 2
+  "a2df97e8dd": 1
  },
  "fail_log": [
-  "2026-12-11T23:50 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:50 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:50 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:50 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:50 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:50 Esra Zaim’den yeni tekli: Sen Gelme Yanıma -> ValueError: yanıt okunamadı",
   "2026-12-12T00:04 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-12T00:04 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-12T00:04 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
@@ -14114,7 +14185,13 @@
   "2026-12-12T00:50 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı"
+  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:54 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:54 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:54 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
