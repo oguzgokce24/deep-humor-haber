@@ -11023,20 +11023,95 @@
     "üzeri"
    ],
    "at": "2026-12-12T00:07:52.479679+00:00"
+  },
+  {
+   "fp": [
+    "21",
+    "aek",
+    "bayra",
+    "grubu",
+    "kaldı",
+    "origi",
+    "redde",
+    "taraf",
+    "yunan"
+   ],
+   "tok": [
+    "aek",
+    "arkas",
+    "atina",
+    "açmad",
+    "bayra",
+    "belir",
+    "bin",
+    "binle",
+    "böyle",
+    "dağıt",
+    "depla",
+    "dikka",
+    "etkil",
+    "eylem",
+    "futbo",
+    "galat",
+    "gazet",
+    "gelen",
+    "geçti",
+    "girdi",
+    "grubu",
+    "grup",
+    "görün",
+    "havay",
+    "ise",
+    "izlen",
+    "kaldı",
+    "kale",
+    "kalkt",
+    "karşı",
+    "kavga",
+    "kez",
+    "kim",
+    "kulüb",
+    "kurul",
+    "ligi",
+    "mario",
+    "maçta",
+    "maçı",
+    "maçın",
+    "medya",
+    "nde",
+    "neden",
+    "nered",
+    "nın",
+    "olay",
+    "olmad",
+    "origi",
+    "oynad",
+    "peki",
+    "redde",
+    "sahib",
+    "solcu",
+    "sonun",
+    "sosya",
+    "stadı",
+    "sözcü",
+    "sözle",
+    "tamam",
+    "taraf",
+    "tarih",
+    "tribü",
+    "video",
+    "yakla",
+    "yunan",
+    "yönet",
+    "çeken",
+    "çekti",
+    "ıliop",
+    "şampi"
+   ],
+   "at": "2026-12-12T00:20:41.834891+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0e8143ce9a",
-   "post_id": "529346797199852_1496005359305838",
-   "title": "Prim günü arttıkça emekli maaşı eriyor: Aynı şartlardaki iki çalışanın aylığı arasında 9 bin 466 TL uçurum",
-   "at": "2026-12-10T00:33:37.426294+00:00",
-   "yazim": "claude",
-   "metin": "Sosyal Güvenlik Kurumu (SGK), emeklilik dilekçe tarihine göre oluşan maaş farkını kapatacak bir çalışma olmadığını bildirdi.\n\nAynı şartlardaki iki sigortalının aylığı arasında 9 bin 466 TL fark oluştu. Fark, prim günü dolmadan dilekçe veren ile 2025'te başvuran arasında çıkıyor.\n\n— 2024'te dilekçe veren bir kişi 40 bin TL aylık alırken, aynı şartlardaki kişi 2025'e kalınca 30 bin 534 TL alıyor.\n— Kamu Denetçiliği Kurumu bu farkın düzeltilmesi için yasal düzenleme önerdi.\n— Meclis'e sunulması beklenen ilave zam teklifinde de bu farkı giderecek bir madde yer almayacağı belirtiliyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/dilekce-tarihine-gore-emekli-maasi-farki-odenecek-mi-emekli-ayligindaki-2089213"
-   ]
-  },
   {
    "id": "97a1db42ad",
    "post_id": "529346797199852_1496013925971648",
@@ -13633,6 +13708,17 @@
    "sources": [
     "ANKA: https://ankahaber.net/haber/kripto-sorusturmasinda-11-kisi-tutuklandi-551f5e58"
    ]
+  },
+  {
+   "id": "54f4a33efc",
+   "post_id": "529346797199852_1498209662418741",
+   "title": "Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK taraftar grubu",
+   "at": "2026-12-12T00:20:41.834891+00:00",
+   "yazim": "claude",
+   "metin": "Galatasaray'ın Şampiyonlar Ligi'nde Atina'da oynadığı AEK maçında, AEK'nın taraftar grubu Original 21 Yunanistan bayrağı kaldırmadı.\n\n— Stadın neredeyse tamamında Yunan bayrakları havaya kalktı, ama kale arkasındaki AEK taraftarları bayrak açmadı.\n\n— Bu görüntü bir gazetecinin çektiği videoyla sosyal medyada binlerce kez izlendi.\n\n— AEK'nın sahibi Marios Iliopoulos'un tribünlere yaklaşık 30 bin Yunan bayrağı dağıttığı belirtildi.\n\n— Grup, 1975'te kurulan ve solcu bir gelenekten gelen bir taraftar grubu. 2008'de kulübün yönetimine de girdi.\n\n— Grup sözcüsü olmadığını söyledi ve \"Eylemlerimiz sözlerimizden daha etkili\" dedi.",
+   "sources": [
+    "BBC Türkçe: https://www.bbc.com/turkce/articles/c6kgr8dgpvlpo?at_medium=RSS&at_campaign=rss"
+   ]
   }
  ],
  "fails": {
@@ -13857,7 +13943,6 @@
  "fail_log": [
   "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
-  "2026-12-11T23:39 T.C. İSTANBUL 27. ASLİYE CEZA MAHKEMESİ -> ValueError: yanıt okunamadı",
   "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
   "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-11T23:43 20 araç birbirine girdi, ortalık savaş alanına döndü: Çok sa -> ValueError: yanıt okunamadı",
@@ -13894,7 +13979,8 @@
   "2026-12-12T00:07 Prof. Dr. Çekin: 'Endoskopi yapmak boyacı küpüne daldırıp çı -> ValueError: yanıt okunamadı",
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı"
+  "2026-12-12T00:07 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
+  "2026-12-12T00:20 Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK tara -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
