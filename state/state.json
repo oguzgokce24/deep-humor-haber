@@ -2,75 +2,6 @@
  "seen": [
   {
    "fp": [
-    "ardın",
-    "chp",
-    "geçir",
-    "hasta",
-    "kaldı",
-    "kalp",
-    "konuş",
-    "krizi",
-    "mecli",
-    "mille",
-    "vekil",
-    "yıldı"
-   ],
-   "tok": [
-    "aldı",
-    "altın",
-    "alınd",
-    "ambul",
-    "anjiy",
-    "araya",
-    "ardın",
-    "aydın",
-    "belir",
-    "bilgi",
-    "bütçe",
-    "chp",
-    "durum",
-    "erdan",
-    "ettik",
-    "fenal",
-    "genel",
-    "geçti",
-    "grup",
-    "görüş",
-    "güven",
-    "hasta",
-    "hüsey",
-    "kaldı",
-    "kalp",
-    "kemal",
-    "kontr",
-    "konuş",
-    "krizi",
-    "kulis",
-    "kurul",
-    "kılıç",
-    "mecli",
-    "mille",
-    "nda",
-    "ndaki",
-    "nde",
-    "rahat",
-    "revir",
-    "sağlı",
-    "sevda",
-    "takip",
-    "tbmm",
-    "tedav",
-    "vekil",
-    "yakın",
-    "yapan",
-    "yaptı",
-    "yıldı",
-    "yılı"
-   ],
-   "at": "2026-12-10T16:10:07.564459+00:00"
-  },
-  {
-   "fp": [
     "galat",
     "istif",
     "kap",
@@ -12381,21 +12312,49 @@
     "öngör"
    ],
    "at": "2026-12-12T03:59:45.889896+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "erkek",
+    "kadın",
+    "katle"
+   ],
+   "tok": [
+    "alınm",
+    "ateşl",
+    "aşama",
+    "birse",
+    "boşan",
+    "cezas",
+    "devam",
+    "dikka",
+    "dün",
+    "ediyo",
+    "erkek",
+    "ettiğ",
+    "haber",
+    "hazal",
+    "ise",
+    "kadın",
+    "katle",
+    "kaya",
+    "kendi",
+    "kopar",
+    "polit",
+    "redde",
+    "silah",
+    "sivas",
+    "tekta",
+    "çekil",
+    "öldür",
+    "ölüml",
+    "önlem"
+   ],
+   "at": "2026-12-12T04:12:40.042845+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c67b5575c0",
-   "post_id": "529346797199852_1496156999290674",
-   "title": "2027 kayıtlardaki en sıcak yıl olabilir",
-   "at": "2026-12-10T04:18:17.784402+00:00",
-   "yazim": "claude",
-   "metin": "İngiltere Meteoroloji Kurumu, 2027'nin 1850'den bu yana tutulan kayıtların en sıcak yılı olmasının \"neredeyse kesin\" olduğunu açıkladı.\n\n— Tahmine göre küresel ortalama sıcaklık, sanayi öncesi seviyelerin 1,7 derece üzerine çıkacak. 2024'te bu fark 1,55 dereceydi.\n— Uzmanlara göre bu artışın neredeyse tamamı atmosferde biriken sera gazlarından kaynaklanıyor.\n— Profesör Adam Scaife, El Nino etkisi hesaba katılmasa bile 2027'nin yine kayıtların en sıcak yılları arasında olacağını söyledi.\n— Newcastle Üniversitesi'nden Profesör Hayley Fowler, 1,5 derecenin üzerinde bir yıldan üç yıl sonra 1,7 derecelik bir yılın ihtimalinin endişe verici olduğunu belirtti.\n\nDunstone'a göre 2026 kasımı, ortalama sıcaklığın sanayi öncesinin 2 derece üzerine çıktığı ilk ay oldu.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/dunya/2027-kayitlardaki-en-sicak-yil-olabilir-966037.html",
-    "Karar: https://www.karar.com/guncel-haberler/2027-kayitlardaki-en-sicak-yil-olabilir-2089221"
-   ]
-  },
   {
    "id": "0e15cebf28",
    "post_id": "529346797199852_1496167035956337",
@@ -14993,6 +14952,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kas-ta-sedir-ormanini-bicip-mermer-ocagi-kuracaklar-751546"
    ]
+  },
+  {
+   "id": "84b32d1627",
+   "post_id": "529346797199852_1498365992403108",
+   "title": "İki kadın daha erkekler tarafından katledildi",
+   "at": "2026-12-12T04:12:40.042845+00:00",
+   "yazim": "claude",
+   "metin": "Dün İstanbul'da, kendisini reddeden bir erkek bir kadını ateşli silahla öldürdü.\n\nSivas'ta ise boşanma aşamasında olduğu erkek, bir kadını ateşli silahla öldürdü.\n\n— Haberde, alınmayan önlemlerin ve cezasızlık politikasının kadınların ölümlerine devam ettiğine dikkat çekiliyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/iki-kadin-daha-erkekler-tarafindan-katledildi-751570"
+   ]
   }
  ],
  "fails": {
@@ -15216,13 +15186,10 @@
   "45b78c9aa5": 1,
   "258eb90722": 1,
   "935ca59dcb": 1,
-  "305a286d16": 1
+  "305a286d16": 1,
+  "71ed79a27b": 1
  },
  "fail_log": [
-  "2026-12-12T03:19 Tandoğan mitingi: Ankara'da yollar ve iki metro istasyonu ka -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
@@ -15258,7 +15225,11 @@
   "2026-12-12T03:43 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
   "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
   "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı"
+  "2026-12-12T03:47 Dünyanın en prestijli şaraplarının arkasındaki beklenmedik m -> ValueError: yanıt okunamadı",
+  "2026-12-12T04:12 Teknoloji tarihinin gizli kahramanları: 'Kod Kraliçeleri' -> ValueError: yanıt okunamadı",
+  "2026-12-12T04:12 Teknoloji tarihinin gizli kahramanları: 'Kod Kraliçeleri' -> ValueError: yanıt okunamadı",
+  "2026-12-12T04:12 Teknoloji tarihinin gizli kahramanları: 'Kod Kraliçeleri' -> ValueError: yanıt okunamadı",
+  "2026-12-12T04:12 İki kadın daha erkekler tarafından katledildi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
