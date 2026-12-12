@@ -12118,6 +12118,90 @@
     "çıkış"
    ],
    "at": "2026-12-12T03:19:19.877355+00:00"
+  },
+  {
+   "fp": [
+    "akp",
+    "iklim",
+    "korku",
+    "nin",
+    "seçim",
+    "strat"
+   ],
+   "tok": [
+    "akp",
+    "birgü",
+    "deniz",
+    "dönmü",
+    "engel",
+    "etmey",
+    "gelme",
+    "genel",
+    "gözü",
+    "güruh",
+    "halkı",
+    "iklim",
+    "iktid",
+    "istif",
+    "itiba",
+    "karşı",
+    "korku",
+    "kurma",
+    "nin",
+    "olama",
+    "parti",
+    "sandı",
+    "seçim",
+    "strat",
+    "telaf",
+    "yardı",
+    "yavuz",
+    "yorum",
+    "çalış",
+    "önüne"
+   ],
+   "at": "2026-12-12T03:31:56.765329+00:00"
+  },
+  {
+   "fp": [
+    "emekç",
+    "memle",
+    "söz",
+    "tando",
+    "şimdi"
+   ],
+   "tok": [
+    "araya",
+    "birli",
+    "bugün",
+    "bütçe",
+    "disk",
+    "emekç",
+    "gelec",
+    "göste",
+    "halk",
+    "insan",
+    "karta",
+    "kasım",
+    "kesk",
+    "kurum",
+    "memle",
+    "muhal",
+    "nin",
+    "söz",
+    "taleb",
+    "tando",
+    "taşın",
+    "tmmob",
+    "toplu",
+    "ttb",
+    "yakın",
+    "yaşam",
+    "yükse",
+    "çağrı",
+    "şimdi"
+   ],
+   "at": "2026-12-12T03:32:02.433636+00:00"
   }
  ],
  "posted": [
@@ -14954,20 +15038,9 @@
   "258eb90722": 1,
   "935ca59dcb": 1,
   "305a286d16": 1,
-  "b4389b8207": 1,
-  "9a35e11a56": 2,
-  "386f08785e": 2
+  "b4389b8207": 2
  },
  "fail_log": [
-  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:54 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:54 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:54 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
   "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
   "2026-12-12T01:11 Sendikalardan okulda hijyen tepkisi: Eğitim ortamını olumsuz -> ValueError: yanıt okunamadı",
   "2026-12-12T01:11 YENİ Parti’den iktidara ‘İsrail’le iletişim kurun’ çağrısı:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -14998,7 +15071,16 @@
   "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:06 Kara deliğe 'stratejik' savunması: Stratejik olarak değerli  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T03:19 Tandoğan mitingi: Ankara'da yollar ve iki metro istasyonu ka -> ValueError: yanıt okunamadı"
+  "2026-12-12T03:19 Tandoğan mitingi: Ankara'da yollar ve iki metro istasyonu ka -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
+  "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
