@@ -12279,21 +12279,70 @@
     "özel"
    ],
    "at": "2026-12-12T15:33:40.711147+00:00"
+  },
+  {
+   "fp": [
+    "açıkl",
+    "büro",
+    "danış",
+    "ten"
+   ],
+   "tok": [
+    "ardın",
+    "başla",
+    "büro",
+    "danış",
+    "den",
+    "deniz",
+    "değil",
+    "emekç",
+    "faali",
+    "fazla",
+    "gelmi",
+    "geçic",
+    "görev",
+    "görün",
+    "günde",
+    "güven",
+    "hakkı",
+    "hakla",
+    "iddia",
+    "ihbar",
+    "ilgil",
+    "istif",
+    "izni",
+    "kamu",
+    "konuy",
+    "koydu",
+    "kıdem",
+    "kısmı",
+    "maaşl",
+    "mille",
+    "parti",
+    "sendi",
+    "sırtı",
+    "tartı",
+    "tazmi",
+    "tbmm",
+    "ten",
+    "vekil",
+    "verdi",
+    "vurgu",
+    "yanıt",
+    "yasal",
+    "yasam",
+    "yavuz",
+    "yoksu",
+    "yük",
+    "zaten",
+    "zongu",
+    "çalış",
+    "öneml"
+   ],
+   "at": "2026-12-12T15:48:04.963397+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "e6a2214336",
-   "post_id": "529346797199852_1496898289216545",
-   "title": "ABD Başkanı Trump'tan Erdoğan'a övgü: Büyük bir hayranıyım",
-   "at": "2026-12-10T19:33:18.749692+00:00",
-   "yazim": "claude",
-   "metin": "ABD Başkanı Trump, S-400 sorusu üzerine:\n\n“Türkiye’nin ve Cumhurbaşkanı Erdoğan’ın büyük hayranıyım.”\n\n— Trump, Türkiye’nin S-400’leri bir ülkeye satması hâlinde yaptırım muafiyeti verilip verilmeyeceği sorusunu böyle yanıtladı.\n— Erdoğan’ın pazartesi Miami’ye geleceğini ve kendisiyle görüşeceğini söyledi.\n— ABD’nin 2020 tarihli yasasına göre Türkiye’nin F-35 alabilmesi için önce S-400’lere sahip olmaması gerekiyor.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/abd-baskani-trump-tan-erdogan-a-ovgu-buyuk-bir-hayraniyim-p388530",
-    "Diken: https://www.diken.com.tr/trumpa-s-400-soruldu-erdoganin-buyuk-hayraniyim-dedi/?utm_source=rss&utm_medium=rss&utm_campaign=trumpa-s-400-soruldu-erdoganin-buyuk-hayraniyim-dedi"
-   ]
-  },
   {
    "id": "e57671a89b",
    "post_id": "529346797199852_1496905969215777",
@@ -14846,6 +14895,18 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/yenidogan-cetesi-davasiyla-gundeme-gelmisti-dev-hastane-700-milyona-2089818"
    ]
+  },
+  {
+   "id": "2f04aa1942",
+   "post_id": "529346797199852_1498929215680119",
+   "title": "Büro İş’ten ‘milletvekili danışmanları’ açıklaması: ‘Faaliyetleri görünmeyen emekçilerdir’",
+   "at": "2026-12-12T15:48:04.963397+00:00",
+   "yazim": "claude",
+   "metin": "Büro İş Sendikası, milletvekili danışmanları için:\n\n“Milletin sırtında bir yük değil, yasama faaliyetlerinin görünmeyen emekçileridir.”\n\n— Sendika, Zonguldak Milletvekili Deniz Yavuzyılmaz'ın danışmanlarıyla ilgili tartışmalara yanıt verdi.\n— Yavuzyılmaz'ın yasal hakkından fazla danışman çalıştırdığı ve danışmanlarının maaşlarına el koyduğu iddia edildi. Yavuzyılmaz bu iddiaların ardından YENİ Parti'den istifa etti.\n— TBMM Başkanlığı konuyla ilgili soruşturma izni verdi.\n— Sendika, danışmanların iş güvencesi, kıdem ve ihbar tazminatı gibi haklardan yoksun çalıştığını vurguladı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/calisma-yasami/buro-is-ten-milletvekili-danismanlari-aciklamasi-faaliyetleri-gorunmeyen-emekcilerdir-2564304",
+    "BirGün: https://www.birgun.net/haber/deniz-yavuzyilmaz-in-istifasiyla-gundeme-gelmisti-buro-is-ten-vekil-danismanlari-aciklamasi-751711"
+   ]
   }
  ],
  "fails": {
@@ -15080,14 +15141,11 @@
   "68a26ae83b": 3,
   "5c15555e05": 1,
   "adcbefa5dc": 1,
-  "4bfde24dd9": 1,
+  "4bfde24dd9": 2,
   "d26f133533": 1,
   "e686d5c995": 1
  },
  "fail_log": [
-  "2026-12-12T06:18 İsmet Özkul: Yatırımların tırmanışa geçeceğini beklemek rüya -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:22 Küba'dan ABD'ye rest: 'Ülkemizi, egemenliğimizi teslim etmey -> ValueError: yanıt okunamadı",
-  "2026-12-12T06:35 Küba'dan ABD'ye rest: 'Ülkemizi, egemenliğimizi teslim etmey -> ValueError: yanıt okunamadı",
   "2026-12-12T07:12 Atama kararları Resmi Gazete'de yayımlandı: Erdoğan'ın yakın -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T08:03 Yeni asgari ücret için takvim işliyor: Gözler salı gününe çe -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T10:09 Eyüpspor-Galatasaray maçının VAR hakemi belli oldu -> ValueError: yanıt okunamadı",
@@ -15124,7 +15182,10 @@
   "2026-12-12T15:47 Büro İş’ten ‘milletvekili danışmanları’ açıklaması: ‘Faaliye -> ValueError: cümle yarım kalmış: 'güvencesi, kıdem ve ihbar tazminatı gibi'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T15:47 İstanbul Kitap Fuarı kapılarını açtı: Aslan’dan İstanbullula -> ValueError: yanıt okunamadı",
   "2026-12-12T15:47 İstanbul Kitap Fuarı kapılarını açtı: Aslan’dan İstanbullula -> ValueError: yanıt okunamadı",
-  "2026-12-12T15:47 İstanbul Kitap Fuarı kapılarını açtı: Aslan’dan İstanbullula -> ValueError: yanıt okunamadı"
+  "2026-12-12T15:47 İstanbul Kitap Fuarı kapılarını açtı: Aslan’dan İstanbullula -> ValueError: yanıt okunamadı",
+  "2026-12-12T15:48 İşte Diyarbakırlıların en çok sevdiği milletvekili: Anket so -> ValueError: yanıt okunamadı",
+  "2026-12-12T15:48 İşte Diyarbakırlıların en çok sevdiği milletvekili: Anket so -> ValueError: yanıt okunamadı",
+  "2026-12-12T15:48 İşte Diyarbakırlıların en çok sevdiği milletvekili: Anket so -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
