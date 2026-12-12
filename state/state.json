@@ -2,57 +2,6 @@
  "seen": [
   {
    "fp": [
-    "antal",
-    "aranı",
-    "bakan",
-    "eski",
-    "rus",
-    "türki",
-    "yakal",
-    "ınter"
-   ],
-   "tok": [
-    "alany",
-    "alınd",
-    "antal",
-    "aradı",
-    "arana",
-    "aranı",
-    "arkad",
-    "belir",
-    "bulun",
-    "bülte",
-    "düzen",
-    "edile",
-    "ekipl",
-    "emniy",
-    "eski",
-    "evind",
-    "ilçes",
-    "kırmı",
-    "mahal",
-    "mahmu",
-    "mücad",
-    "müdür",
-    "nde",
-    "nün",
-    "nın",
-    "organ",
-    "rus",
-    "rüşve",
-    "sabur",
-    "suçla",
-    "tesli",
-    "vadim",
-    "yolsu",
-    "öğren",
-    "ınter",
-    "şubes"
-   ],
-   "at": "2026-12-11T10:50:02.344263+00:00"
-  },
-  {
-   "fp": [
     "depos",
     "sulta",
     "tekst",
@@ -15248,18 +15197,11 @@
   "b355938434": 1,
   "451ecd7d9d": 2,
   "efe0faa081": 1,
-  "8f5c0b8b64": 1
+  "8f5c0b8b64": 2,
+  "b2940b8f04": 1,
+  "67df882dab": 1
  },
  "fail_log": [
-  "2026-12-12T19:25 Hugh Grant'i aratmadı: Cebelitarık başbakanından dansla veda -> ValueError: yanıt okunamadı",
-  "2026-12-12T19:25 Hugh Grant'i aratmadı: Cebelitarık başbakanından dansla veda -> ValueError: yanıt okunamadı",
-  "2026-12-12T19:25 Hugh Grant'i aratmadı: Cebelitarık başbakanından dansla veda -> ValueError: yanıt okunamadı",
-  "2026-12-12T19:38 10 bin liralık doğalgaz faturası: Eski AK Partili vekilden a -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T19:38 10 bin liralık doğalgaz faturası: Eski AK Partili vekilden a -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T20:04 Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T20:04 Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T20:17 Tek bir kuruş abonelik ücreti istenmeyecek: Öğrenciler, Goog -> ValueError: yanıt okunamadı",
-  "2026-12-12T20:17 Tek bir kuruş abonelik ücreti istenmeyecek: Öğrenciler, Goog -> ValueError: yanıt okunamadı",
   "2026-12-12T20:17 Tek bir kuruş abonelik ücreti istenmeyecek: Öğrenciler, Goog -> ValueError: yanıt okunamadı",
   "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı",
   "2026-12-12T20:17 İsrail'in bir başka savaş cephesi: Wikipedia -> ValueError: yanıt okunamadı",
@@ -15290,7 +15232,16 @@
   "2026-12-12T22:26 Haydarpaşa’da 13 yıllık sessizlik bozuldu: Söğütlüçeşme’den  -> ValueError: yanıt okunamadı",
   "2026-12-12T22:38 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
   "2026-12-12T22:38 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
-  "2026-12-12T22:38 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı"
+  "2026-12-12T22:38 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
+  "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
