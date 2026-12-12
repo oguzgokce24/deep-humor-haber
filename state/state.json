@@ -11838,20 +11838,103 @@
     "yönel"
    ],
    "at": "2026-12-12T02:27:55.423879+00:00"
+  },
+  {
+   "fp": [
+    "181",
+    "aile",
+    "dayan",
+    "dolul",
+    "mahku",
+    "yüzde",
+    "yılı"
+   ],
+   "tok": [
+    "aile",
+    "ailel",
+    "boyut",
+    "cezae",
+    "dayan",
+    "diyar",
+    "dolul",
+    "hakkı",
+    "ihlal",
+    "karşı",
+    "kentl",
+    "mahku",
+    "nakil",
+    "nde",
+    "oranl",
+    "saygı",
+    "sorun",
+    "talep",
+    "tipi",
+    "tırma",
+    "ulaşt",
+    "urfa",
+    "yakın",
+    "yüzde",
+    "yılı",
+    "öğren"
+   ],
+   "at": "2026-12-12T02:40:20.016069+00:00"
+  },
+  {
+   "fp": [
+    "demok",
+    "görev",
+    "iade",
+    "iktid",
+    "işlem",
+    "parça",
+    "seçme"
+   ],
+   "tok": [
+    "adımı",
+    "ahmet",
+    "beled",
+    "belir",
+    "bulma",
+    "büyük",
+    "demok",
+    "dikka",
+    "diye",
+    "dönmü",
+    "ederk",
+    "edile",
+    "ekrem",
+    "erdoğ",
+    "görev",
+    "görme",
+    "hukuk",
+    "iade",
+    "ibb",
+    "iktid",
+    "imamo",
+    "ise",
+    "işlem",
+    "keyfi",
+    "mardi",
+    "muhal",
+    "niçin",
+    "parça",
+    "seçme",
+    "sorar",
+    "sordu",
+    "stand",
+    "talim",
+    "teşek",
+    "uygul",
+    "yeter",
+    "çekiy",
+    "çekti",
+    "çifte",
+    "özer"
+   ],
+   "at": "2026-12-12T02:40:37.269764+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "97f2d1f8ec",
-   "post_id": "529346797199852_1496095642630143",
-   "title": "BM'den \"ekonomik şiddet\" uyarısı: \"Kadın cinayetlerinin öncülü, ayrı suç sayılmalı\"",
-   "at": "2026-12-10T02:49:13.129946+00:00",
-   "yazim": "claude",
-   "metin": "BM'nin 2026 yılı kadına yönelik şiddet karar taslağında, ekonomik şiddet kadın cinayetlerinin öncülü olarak gösterildi.\n\n— Taslakta ekonomik şiddet ve istismarın kadın cinayetlerine doğrudan zemin hazırladığı vurgulandı.\n— Devletlere bu tür kontrol davranışlarını ayrı bir suç olarak tanımlama çağrısı yapıldı.\n— Dijital takip ve yapay zeka manipülasyonlarına karşı teknoloji platformlarının da yükümlülük altına alınması istendi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/bm-den-ekonomik-siddet-uyarisi-kadin-cinayetlerinin-onculu-ayri-suc-sayilmali-751140"
-   ]
-  },
   {
    "id": "da26315f30",
    "post_id": "529346797199852_1496104672629240",
@@ -14450,6 +14533,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/sansur-dur-durak-bilmiyor-iki-ajansa-daha-erisim-engeli-751562"
    ]
+  },
+  {
+   "id": "ca8dc9f4b6",
+   "post_id": "529346797199852_1498303095742731",
+   "title": "İktidardan seçmeli göreve iade: \"Demokrasi parça parça işlemez\"",
+   "at": "2026-12-12T02:40:37.269764+00:00",
+   "yazim": "claude",
+   "metin": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi. Türk bu adımı yeterli bulmadığını söyledi ve Cumhurbaşkanı Erdoğan'a teşekkür etti.\n\nMuhalefet ise iktidarın çifte standart uyguladığına dikkat çekiyor.\n\n— Tutuklu İBB Başkanı Ekrem İmamoğlu, “Ahmet Özer niçin görevine dönmüyor? Keyfilik mi, talimat mı?” diye sordu.\n— Ahmet Özer ise “Demokrasi ve hukuk parça parça işlemez” dedi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/iktidardan-secmeli-goreve-iade-demokrasi-parca-parca-islemez-751560"
+   ]
   }
  ],
  "fails": {
@@ -14673,13 +14767,10 @@
   "45b78c9aa5": 1,
   "258eb90722": 1,
   "935ca59dcb": 1,
-  "6d901dca69": 3,
-  "305a286d16": 1
+  "305a286d16": 1,
+  "b4389b8207": 1
  },
  "fail_log": [
-  "2026-12-12T00:20 Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK tara -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:46 Yemekten hemen sonra tatlıya yönelme alışkanlığı: 'Tamamlama -> ValueError: yanıt okunamadı",
   "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
   "2026-12-12T00:46 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
@@ -14716,7 +14807,10 @@
   "2026-12-12T01:49 20. yaşını kutlayan Piramid Sanat’ı Bedri Baykam’la konuştuk -> ValueError: yanıt okunamadı",
   "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-12T02:02 İstanbul'da barınma krizi derinleşiyor: Bir maaş kiraya yetm -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı",
+  "2026-12-12T02:40 İktidar yolsuzlukla, muhalefet çözülmeyle sarsılıyor: Tek ça -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
