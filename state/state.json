@@ -2,42 +2,6 @@
  "seen": [
   {
    "fp": [
-    "galat",
-    "istif",
-    "kap",
-    "yönet"
-   ],
-   "tok": [
-    "aydın",
-    "ayrıl",
-    "bildi",
-    "duyur",
-    "galat",
-    "göre",
-    "görev",
-    "istif",
-    "kamuy",
-    "kap",
-    "kurul",
-    "niyaz",
-    "platf",
-    "sport",
-    "sınai",
-    "ticar",
-    "yaptı",
-    "yatır",
-    "yelke",
-    "yönet",
-    "üst",
-    "üste",
-    "üyeli",
-    "üyesi",
-    "şirke"
-   ],
-   "at": "2026-12-10T16:22:42.536302+00:00"
-  },
-  {
-   "fp": [
     "ahmet",
     "alağa",
     "görev",
@@ -12352,20 +12316,84 @@
     "önlem"
    ],
    "at": "2026-12-12T04:12:40.042845+00:00"
+  },
+  {
+   "fp": [
+    "47",
+    "ayda",
+    "depre",
+    "fayı",
+    "uyarı",
+    "yedis"
+   ],
+   "tok": [
+    "afad",
+    "alper",
+    "ardın",
+    "asıl",
+    "ayda",
+    "bilin",
+    "binal",
+    "bulun",
+    "bölge",
+    "büyük",
+    "ciddi",
+    "depre",
+    "değer",
+    "doç",
+    "etkil",
+    "fayı",
+    "göre",
+    "güçle",
+    "ilçel",
+    "ilçes",
+    "istiy",
+    "kamu",
+    "kayde",
+    "kayıt",
+    "kent",
+    "konut",
+    "kırıl",
+    "munzu",
+    "müdah",
+    "nazım",
+    "nda",
+    "ndaki",
+    "nin",
+    "olabi",
+    "olaca",
+    "olası",
+    "olmad",
+    "ovacı",
+    "polat",
+    "pülüm",
+    "riski",
+    "riskl",
+    "söylü",
+    "sınır",
+    "tunce",
+    "uyarı",
+    "veril",
+    "yalnı",
+    "yansı",
+    "yapıl",
+    "yapıy",
+    "yarat",
+    "yedis",
+    "yenid",
+    "yıkıl",
+    "çağrı",
+    "çevre",
+    "önced",
+    "öncel",
+    "öğret",
+    "ünive",
+    "üyesi"
+   ],
+   "at": "2026-12-12T04:25:14.165939+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0e15cebf28",
-   "post_id": "529346797199852_1496167035956337",
-   "title": "Anaokulunda kan donduran iddia: 5 yaşındaki çocuğun kolunda morluklar oluştu",
-   "at": "2026-12-10T04:31:11.688469+00:00",
-   "yazim": "claude",
-   "metin": "Diyarbakır'ın Kayapınar ilçesindeki bir anaokulunda 5 yaşındaki çocuğun öğretmeni tarafından darbedildiği iddia edildi.\n\nÇocuğunun kolundaki morlukları gören aile, hastaneden darp raporu aldı.\n\n— Aile polise giderek öğretmen hakkında şikayetçi oldu.\n— Şikayetin ardından adli soruşturma başlatıldı.\n— Kayapınar İlçe Milli Eğitim Müdürlüğü de olayla ilgili idari inceleme yürütüyor.",
-   "sources": [
-    "Karar: https://www.karar.com/sehir-haberleri/anaokulunda-kan-donduran-iddia-5-yasindaki-cocugun-kolunda-morluklar-2089224"
-   ]
-  },
   {
    "id": "b7d15ef327",
    "post_id": "529346797199852_1496175362622171",
@@ -14963,6 +14991,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/iki-kadin-daha-erkekler-tarafindan-katledildi-751570"
    ]
+  },
+  {
+   "id": "5e7af4a113",
+   "post_id": "529346797199852_1498373879068986",
+   "title": "Yedisu fayı için korkutan uyarı: Bir ayda 47 deprem",
+   "at": "2026-12-12T04:25:14.165939+00:00",
+   "yazim": "claude",
+   "metin": "Tunceli'nin Ovacık ilçesinde son bir ayda AFAD verilerine göre 47 deprem kaydedildi.\n\n— Munzur Üniversitesi öğretim üyesi Doç. Dr. Alper Polat, bölgedeki asıl büyük riskin Yedisu Fayı'nda olabileceğini söylüyor.\n\n— Polat'a göre Yedisu Fayı'nda olacak bir deprem Ovacık, Pülümür, Nazımiye ve Tunceli merkezde ciddi etkiler yaratabilir.\n\n— Polat, depremin büyüklüğü önceden bilinemese de riskli binaların güçlendirilmesini ya da yıkılıp yeniden yapılmasını istiyor. Kamu binaları ve konutlarda öncelikli müdahale çağrısı yapıyor.",
+   "sources": [
+    "Karar: https://www.karar.com/sehir-haberleri/yedisu-fayi-icin-korkutan-uyari-bir-ayda-47-deprem-2089686"
+   ]
   }
  ],
  "fails": {
@@ -15192,7 +15231,6 @@
  "fail_log": [
   "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:32 AKP'nin seçim stratejisi: Korku iklimi -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:32 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
@@ -15229,7 +15267,8 @@
   "2026-12-12T04:12 Teknoloji tarihinin gizli kahramanları: 'Kod Kraliçeleri' -> ValueError: yanıt okunamadı",
   "2026-12-12T04:12 Teknoloji tarihinin gizli kahramanları: 'Kod Kraliçeleri' -> ValueError: yanıt okunamadı",
   "2026-12-12T04:12 Teknoloji tarihinin gizli kahramanları: 'Kod Kraliçeleri' -> ValueError: yanıt okunamadı",
-  "2026-12-12T04:12 İki kadın daha erkekler tarafından katledildi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T04:12 İki kadın daha erkekler tarafından katledildi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T04:25 Yedisu fayı için korkutan uyarı: Bir ayda 47 deprem -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
