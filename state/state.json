@@ -2,56 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "4",
-    "arda",
-    "art",
-    "bakan",
-    "bolat",
-    "cari",
-    "denge",
-    "dolar",
-    "ekimd",
-    "fazla",
-    "hesab",
-    "işlem",
-    "milya",
-    "verdi"
-   ],
-   "tok": [
-    "arda",
-    "art",
-    "ayı",
-    "bolat",
-    "buna",
-    "cari",
-    "demek",
-    "denge",
-    "değer",
-    "döviz",
-    "dışar",
-    "ekim",
-    "ekimd",
-    "fazla",
-    "giren",
-    "göre",
-    "hesab",
-    "istat",
-    "işlem",
-    "milya",
-    "olmuş",
-    "tcmb",
-    "ten",
-    "verdi",
-    "çıkan",
-    "ödeme",
-    "ülkey",
-    "şimşe"
-   ],
-   "at": "2026-12-11T11:15:21.538332+00:00"
-  },
-  {
-   "fp": [
     "35",
     "abd",
     "abluk",
@@ -12498,20 +12448,57 @@
     "şehir"
    ],
    "at": "2026-12-12T23:11:54.475103+00:00"
+  },
+  {
+   "fp": [
+    "bahçe",
+    "balko",
+    "bağcı",
+    "binan",
+    "kısme",
+    "çöktü"
+   ],
+   "tok": [
+    "alt",
+    "altta",
+    "alınd",
+    "ardın",
+    "bahçe",
+    "balko",
+    "bağcı",
+    "beton",
+    "bina",
+    "binan",
+    "binay",
+    "daire",
+    "ekipl",
+    "gece",
+    "güven",
+    "ilçes",
+    "katlı",
+    "katta",
+    "katın",
+    "kopan",
+    "kısme",
+    "kısmi",
+    "olayı",
+    "parça",
+    "saatl",
+    "tahli",
+    "verdi",
+    "verir",
+    "yaşan",
+    "zarar",
+    "çevre",
+    "çökme",
+    "çöktü",
+    "önlem",
+    "üçünc"
+   ],
+   "at": "2026-12-12T23:24:22.654256+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "cf30ab075d",
-   "post_id": "529346797199852_1497190402520667",
-   "title": "\"Ankara Onkoloji yok edilmesin\": On binlerce kanser hastası tedavisine nerede devam edecek?",
-   "at": "2026-12-11T03:00:54.121402+00:00",
-   "yazim": "claude",
-   "metin": "Ankara Onkoloji Eğitim ve Araştırma Hastanesi'nin Yıldırım Beyazıt Üniversitesi'ne devredileceği iddiası tepki çekiyor. Sağlıkçılar hastanenin yerinde hizmet vermesi için imza kampanyası başlattı.\n\nDr. Bayazıt İlhan:\n\n“Tedavilerde aksama olursa ortaya çıkacak ölümcül sonuçları kim telafi edebilir?”\n\n— Hastane, kanser tedavisinin önemli merkezlerinden biri.\n— Devir iddiası sürerse on binlerce kanser hastasının tedavisinin nerede süreceği belirsiz kalıyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/ankara-onkoloji-yok-edilmesin-on-binlerce-kanser-hastasi-tedavisine-nerede-devam-edecek-751327"
-   ]
-  },
   {
    "id": "d74140c858",
    "post_id": "529346797199852_1497201979186176",
@@ -15070,6 +15057,20 @@
    "metin": "Hatay'ın Arsuz ilçesinde don altında maydanoz hasadı sürüyor; tarlada demeti 7 liraya alıcı buluyor.\n\n— Gözcüler Mahallesi'ndeki 50 dönümlük arazide 10 kişilik ekip şafaktan gün batımına kadar çalışıyor.\n— Maydanozlar elle kesilip demetleniyor, kasalanarak aynı gün Türkiye genelindeki hallere ve pazarlara yola çıkarılıyor.\n— Tarladaki fiyat, nakliye ve satış giderleriyle birlikte büyük şehirlerdeki raflarda belirgin bir fark yaratıyor.\n\nArsuz'da 36 yaşındaki genç çiftçi Feyruz Akçalı:\n\n“Bu iş dededen babaya, babadan bize kaldı. Bizden de çocuklara kalacak.”",
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/pazarda-fiyatini-goren-sasiriyor-ama-tarlada-demeti-7-tl-sabah-donuna-2089862"
+   ]
+  },
+  {
+   "id": "31d8663e5e",
+   "post_id": "529346797199852_1499274948978879",
+   "title": "Bahçelievler'de 6 katlı binanın balkonu kısmen çöktü",
+   "at": "2026-12-12T23:24:22.654256+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Bahçelievler ilçesinde 6 katlı bir binanın üçüncü katındaki dairenin balkonu gece kısmen çöktü.\n\n— Kopan beton parçaları alttaki dairenin balkonuna da zarar verdi.\n— Olayın ardından binanın çevresinde güvenlik önlemi alındı.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/bagcilarda-bir-binanin-balkonu-kismen-coktu-3506180",
+    "Habertürk: https://www.haberturk.com/gundem/bahcelievlerde-balkon-coktu-3934558",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/bagcilarda-balkon-coktu-ekipler-binayi-tahliye-etti-4882448",
+    "BirGün: https://www.birgun.net/haber/bahcelievler-de-6-katli-binanin-balkonu-kismen-coktu-751760"
    ]
   }
  ],
