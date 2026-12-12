@@ -12038,20 +12038,89 @@
     "şehit"
    ],
    "at": "2026-12-12T03:06:41.326669+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "ankar",
+    "istas",
+    "kapat",
+    "metro",
+    "mitin",
+    "tando",
+    "yolla"
+   ],
+   "tok": [
+    "akm",
+    "anado",
+    "anıt",
+    "arası",
+    "asans",
+    "açıla",
+    "bayar",
+    "bazı",
+    "bağla",
+    "başla",
+    "bitti",
+    "bugün",
+    "bulva",
+    "bölüm",
+    "cadde",
+    "celal",
+    "dan",
+    "diken",
+    "disk",
+    "duyul",
+    "düzen",
+    "etkin",
+    "giriş",
+    "halin",
+    "hipod",
+    "hizme",
+    "ihtiy",
+    "istas",
+    "itiba",
+    "kapal",
+    "kapat",
+    "karab",
+    "kazım",
+    "kesk",
+    "keçiö",
+    "kulla",
+    "metro",
+    "meyda",
+    "mitin",
+    "nda",
+    "neden",
+    "nin",
+    "nun",
+    "olaca",
+    "post",
+    "reis",
+    "saat",
+    "sabah",
+    "sürec",
+    "tando",
+    "the",
+    "tmmob",
+    "trafi",
+    "ttb",
+    "turgu",
+    "uygul",
+    "yan",
+    "yapıl",
+    "yenid",
+    "yol",
+    "yolla",
+    "yönlü",
+    "çağrı",
+    "çift",
+    "çıkış"
+   ],
+   "at": "2026-12-12T03:19:19.877355+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "6fba222398",
-   "post_id": "529346797199852_1496123495960691",
-   "title": "Baskılara karşı üniversiteler ayakta: Üç kampüste peş peşe protesto",
-   "at": "2026-12-10T03:27:37.322765+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'daki üç üniversitede peş peşe protesto var: öğrenciler yönetim uygulamalarına tepki gösteriyor.\n\n— İstanbul Üniversitesi Diş Hekimliği mezunlarının diplomaları 5 aydır \"imza\" gerekçesiyle bekletiliyor.\n\n— Galatasaray Üniversitesi'nde öğrenciler, rektör konuşurken VUB kararını protesto etmek için salonu terk etti.\n\n— Boğaziçi Üniversitesi'nde HTŞ yönetiminin kutlanması için açılan bir stant, öğrencilerin müdahalesiyle kaldırıldı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/baskilara-karsi-universiteler-ayakta-uc-kampuste-pes-pese-protesto-751138"
-   ]
-  },
   {
    "id": "2cefc268da",
    "post_id": "529346797199852_1496131905959850",
@@ -14650,6 +14719,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kara-delige-stratejik-savunmasi-stratejik-olarak-degerli-yatirim-751549"
    ]
+  },
+  {
+   "id": "403dcf965e",
+   "post_id": "529346797199852_1498331405739900",
+   "title": "Tandoğan mitingi: Ankara'da yollar ve iki metro istasyonu kapatılıyor",
+   "at": "2026-12-12T03:19:19.877355+00:00",
+   "yazim": "claude",
+   "metin": "Ankara'da bugün Tandoğan Meydanı'nda yapılacak mitingde yollar kapatılacak, bazı metro ve Ankaray istasyonlarının girişleri kullanılamayacak.\n\nMiting saat 13:00'te DİSK, KESK, TMMOB ve TTB'nin çağrısıyla başlayacak. Etkinlik 11:00 ile 16:00 arasında sürecek.\n\n— Anıt Caddesi'nin Turgut Reis Caddesi ile Anadolu Meydanı arasındaki bölümü çift yönlü olarak kapatılabilir.\n— Kazım Karabekir Caddesi'ni Celal Bayar Bulvarı, Hipodrom Caddesi ve İstanbul Caddesi'ne bağlayan yan yollar da ihtiyaç halinde kapatılacak.\n— Yol kapatmaları sabah 06:00'dan itibaren uygulanabilir.\n— M4 Keçiören Metrosu'nun AKM İstasyonu'nun giriş, çıkış ve asansörü ile Ankaray'ın Anadolu Meydanı İstasyonu'nun giriş ve çıkışları 08:30'dan itibaren kapalı olacak.\n— İstasyonlar miting bittikten sonra yeniden hizmete açılacak.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/tandogan-mitingi-ankarada-yollar-ve-iki-metro-istasyonu-kapatiliyor/?utm_source=rss&utm_medium=rss&utm_campaign=tandogan-mitingi-ankarada-yollar-ve-iki-metro-istasyonu-kapatiliyor"
+   ]
   }
  ],
  "fails": {
@@ -14881,7 +14961,6 @@
  "fail_log": [
   "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
   "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
-  "2026-12-12T00:50 Matematiğin sırlarını kim saklayacak? -> ValueError: yanıt okunamadı",
   "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
   "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
   "2026-12-12T00:54 Birey olmak aydın olmanın fevkindedir -> ValueError: yanıt okunamadı",
@@ -14918,7 +14997,8 @@
   "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
   "2026-12-12T03:06 Söz şimdi emekçide: Memleket için Tandoğan'a! -> ValueError: yanıt okunamadı",
-  "2026-12-12T03:06 Kara deliğe 'stratejik' savunması: Stratejik olarak değerli  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-12T03:06 Kara deliğe 'stratejik' savunması: Stratejik olarak değerli  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-12T03:19 Tandoğan mitingi: Ankara'da yollar ve iki metro istasyonu ka -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
