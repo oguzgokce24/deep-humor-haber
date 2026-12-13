@@ -12599,6 +12599,47 @@
     "şunu"
    ],
    "at": "2026-12-13T21:23:47.430966+00:00"
+  },
+  {
+   "fp": [
+    "akla",
+    "duşta",
+    "fikir",
+    "geliy",
+    "iyi",
+    "neden",
+    "nörob"
+   ],
+   "tok": [
+    "akla",
+    "alırk",
+    "anlar",
+    "azald",
+    "belir",
+    "birde",
+    "dağıt",
+    "değil",
+    "diken",
+    "dikka",
+    "duş",
+    "duşta",
+    "düşün",
+    "fikir",
+    "gelen",
+    "geliy",
+    "iyi",
+    "kolay",
+    "meşgu",
+    "neden",
+    "nörob",
+    "parla",
+    "tesad",
+    "unsur",
+    "yarat",
+    "yürür",
+    "zihni"
+   ],
+   "at": "2026-12-13T21:40:19.223547+00:00"
   }
  ],
  "posted": [
@@ -15346,26 +15387,17 @@
   "46a06e1ab8": 1,
   "e1568ae66f": 1,
   "5f97df5bc6": 1,
-  "b4ee1f9e17": 2,
   "420513ece5": 1,
   "db7159e421": 1,
   "4d8c300e85": 1,
   "fc95464623": 1,
   "389bb3f7e4": 1,
   "5f8878f132": 1,
-  "3a3a408d04": 1,
-  "05b52d831a": 1
+  "3a3a408d04": 2,
+  "05b52d831a": 1,
+  "16fc561297": 1
  },
  "fail_log": [
-  "2026-12-13T17:27 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:27 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:27 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:27 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:31 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:31 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:31 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
   "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
   "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
@@ -15396,7 +15428,16 @@
   "2026-12-13T21:36 Nörobilim açıkladı: En iyi fikirler neden duşta akla geliyor -> ValueError: yanıt okunamadı",
   "2026-12-13T21:36 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-13T21:36 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:36 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı"
+  "2026-12-13T21:36 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Nörobilim açıkladı: En iyi fikirler neden duşta akla geliyor -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Nörobilim açıkladı: En iyi fikirler neden duşta akla geliyor -> ValueError: yanıt okunamadı",
+  "2026-12-13T21:40 Nörobilim açıkladı: En iyi fikirler neden duşta akla geliyor -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
