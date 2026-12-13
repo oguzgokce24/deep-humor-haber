@@ -12456,21 +12456,73 @@
     "üzeri"
    ],
    "at": "2026-12-13T00:32:22.612437+00:00"
+  },
+  {
+   "fp": [
+    "balko",
+    "bulun",
+    "karab",
+    "kişi",
+    "yakın",
+    "yaşın",
+    "ölü"
+   ],
+   "tok": [
+    "adam",
+    "adamd",
+    "adamı",
+    "alama",
+    "aland",
+    "apart",
+    "araşt",
+    "balko",
+    "belir",
+    "bulun",
+    "cenaz",
+    "dördü",
+    "dışın",
+    "ekipl",
+    "erler",
+    "evini",
+    "eğiti",
+    "eşini",
+    "gitti",
+    "halde",
+    "harek",
+    "hasta",
+    "ihbar",
+    "itfai",
+    "kaldı",
+    "karab",
+    "katlı",
+    "katta",
+    "katın",
+    "kurtu",
+    "mahal",
+    "merdi",
+    "morga",
+    "morgu",
+    "ndeki",
+    "nın",
+    "orman",
+    "otops",
+    "sağlı",
+    "telef",
+    "ulaşa",
+    "ulaşt",
+    "yakın",
+    "yaşad",
+    "yaşam",
+    "yaşın",
+    "yitir",
+    "yurtt",
+    "öldüğ",
+    "şehir"
+   ],
+   "at": "2026-12-13T00:36:03.070871+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ace340aa4f",
-   "post_id": "529346797199852_1497239489182425",
-   "title": "İşten dönen kocaya kanlı pusu: Eşi ve sevgilisi tutuklandı",
-   "at": "2026-12-11T04:08:50.775009+00:00",
-   "yazim": "claude",
-   "metin": "Aydın'ın Çine ilçesinde işten dönen bir adam av tüfeğiyle vuruldu; eşi ve eşinin sevgilisi tutuklandı.\n\nAğır yaralanan adamın hayati tehlikesinin bulunduğu belirtildi.\n\n— Jandarma, olayın ardından eşiyle ilişki yaşadığı öne sürülen bir erkeği yakaladı. Kadın azmettirmekten gözaltına alındı.\n\n— Şüpheli, öldürmek için ateş etmediğini ileri sürdü. Kullandığı av tüfeği zeytinlikte jandarma tarafından ele geçirildi.\n\n— Adliyeye sevk edilen şüpheli kasten öldürme, kadın ise azmettirme suçlamasıyla tutuklanarak cezaevine gönderildi.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/isten-donen-kocaya-kanli-pusu-esi-ve-sevgilisi-tutuklandi-p388610",
-    "Sözcü Son Dakika: https://www.sozcu.com.tr/isten-donen-kocaya-kanli-pusu-esi-ve-sevgilisi-tutuklandi-p388610"
-   ]
-  },
   {
    "id": "7f91a243f7",
    "post_id": "529346797199852_1497249902514717",
@@ -15037,6 +15089,20 @@
    "sources": [
     "Karar: https://www.karar.com/dunya-haberleri/almanya-neden-gocmen-aliyor-almanya-gocmen-ulkesi-mi-basbakan-merz-daha-2089867"
    ]
+  },
+  {
+   "id": "0774c419aa",
+   "post_id": "529346797199852_1499321825640858",
+   "title": "Karabük'te yakınlarının ulaşamadığı 53 yaşındaki yurttaş balkonunda ölü bulundu",
+   "at": "2026-12-13T00:36:03.070871+00:00",
+   "yazim": "claude",
+   "metin": "Karabük'te yakınlarının haber alamadığı 53 yaşındaki bir adam, yaşadığı apartmanın balkonunda hayatını kaybetmiş halde bulundu.\n\n— Yakınları adamdan haber alamayınca 112'ye ihbarda bulundu.\n— Ekipler Kurtuluş Mahallesi'ndeki dört katlı apartmanın son katına gitti. İtfaiye erleri merdivenle balkona ulaştı.\n— Sağlık ekipleri adamın öldüğünü belirledi. Cenaze otopsi için Karabük Eğitim ve Araştırma Hastanesi morguna kaldırıldı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/karabuk-te-bir-kisi-evinin-balkonunda-olu-bulundu-2564440",
+    "BirGün: https://www.birgun.net/haber/karabuk-te-yakinlarinin-ulasamadigi-53-yasindaki-yurttas-balkonunda-olu-bulundu-751761",
+    "Karar: https://www.karar.com/guncel-haberler/70-yasindaki-kisi-ormanlik-alanda-olu-bulundu-2089864",
+    "Karar: https://www.karar.com/guncel-haberler/karabukte-aci-olay-yakinlarinin-haber-alamadigi-kisi-balkonunda-olu-2089861"
+   ]
   }
  ],
  "fails": {
@@ -15281,12 +15347,9 @@
   "451ecd7d9d": 2,
   "efe0faa081": 1,
   "67df882dab": 2,
-  "0828128d57": 1
+  "0828128d57": 2
  },
  "fail_log": [
-  "2026-12-12T22:51 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
-  "2026-12-12T22:51 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
-  "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
   "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
   "2026-12-12T22:51 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
   "2026-12-12T22:55 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
@@ -15323,7 +15386,10 @@
   "2026-12-13T00:32 Tek tek kağıt torbalara sarılıyor, hasata kadar bekletiliyor -> ValueError: yanıt okunamadı",
   "2026-12-13T00:32 Robot süpürgeyle konuşan başkomiser sahnesinin perde arkası: -> ValueError: yanıt okunamadı",
   "2026-12-13T00:32 Robot süpürgeyle konuşan başkomiser sahnesinin perde arkası: -> ValueError: yanıt okunamadı",
-  "2026-12-13T00:32 Robot süpürgeyle konuşan başkomiser sahnesinin perde arkası: -> ValueError: yanıt okunamadı"
+  "2026-12-13T00:32 Robot süpürgeyle konuşan başkomiser sahnesinin perde arkası: -> ValueError: yanıt okunamadı",
+  "2026-12-13T00:36 Şarlatanlıktan anaakım tedaviye: Kayropraktik hakikaten işe  -> ValueError: yanıt okunamadı",
+  "2026-12-13T00:36 Şarlatanlıktan anaakım tedaviye: Kayropraktik hakikaten işe  -> ValueError: yanıt okunamadı",
+  "2026-12-13T00:36 Şarlatanlıktan anaakım tedaviye: Kayropraktik hakikaten işe  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
