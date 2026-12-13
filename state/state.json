@@ -2,51 +2,6 @@
  "seen": [
   {
    "fp": [
-    "anda",
-    "başka",
-    "beled",
-    "büyük",
-    "dutlu",
-    "istif",
-    "manis",
-    "niyet",
-    "parti",
-    "yok"
-   ],
-   "tok": [
-    "adli",
-    "akp",
-    "anda",
-    "baskı",
-    "beled",
-    "belir",
-    "besim",
-    "büyük",
-    "den",
-    "dosya",
-    "dutlu",
-    "düşün",
-    "etmey",
-    "geçec",
-    "iddia",
-    "isted",
-    "istif",
-    "katıl",
-    "manis",
-    "niyet",
-    "parti",
-    "savcı",
-    "sürek",
-    "topla",
-    "var",
-    "yalan",
-    "yok",
-    "şanta"
-   ],
-   "at": "2026-12-12T05:41:29.912633+00:00"
-  },
-  {
-   "fp": [
     "bilin",
     "iğnel",
     "riskl",
@@ -12612,21 +12567,110 @@
     "üzeri"
    ],
    "at": "2026-12-13T17:35:01.041668+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "alın",
+    "ambar",
+    "bırak",
+    "elma",
+    "fiyat",
+    "karam",
+    "liral",
+    "mahsu",
+    "nin",
+    "tarla",
+    "teriy",
+    "türki",
+    "yarı",
+    "yetiş",
+    "yolda",
+    "çürüy",
+    "üreti"
+   ],
+   "tok": [
+    "almak",
+    "alım",
+    "alın",
+    "alınd",
+    "ambar",
+    "aşan",
+    "bayra",
+    "başın",
+    "bin",
+    "binle",
+    "buluy",
+    "bırak",
+    "cayıp",
+    "dalda",
+    "dalın",
+    "don",
+    "duyur",
+    "düşen",
+    "düşün",
+    "elma",
+    "elman",
+    "elmas",
+    "elmay",
+    "fabri",
+    "fiyat",
+    "geliy",
+    "geril",
+    "geçen",
+    "halde",
+    "hale",
+    "hiç",
+    "kaldı",
+    "kapor",
+    "karam",
+    "kasal",
+    "kilo",
+    "liral",
+    "mahsu",
+    "maliy",
+    "mehme",
+    "meyve",
+    "nakli",
+    "nasıl",
+    "nered",
+    "nin",
+    "odası",
+    "oyunu",
+    "rağme",
+    "rekol",
+    "rekor",
+    "rodu",
+    "satma",
+    "sezon",
+    "suyu",
+    "sözle",
+    "tarla",
+    "teriy",
+    "ton",
+    "tonu",
+    "topla",
+    "tücca",
+    "vazge",
+    "verdi",
+    "veriy",
+    "vurdu",
+    "yakma",
+    "yarı",
+    "yetiş",
+    "yolda",
+    "yüzde",
+    "yüzün",
+    "yıl",
+    "ziraa",
+    "çürüy",
+    "çıkma",
+    "üreti"
+   ],
+   "at": "2026-12-13T17:47:40.937996+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "699c022723",
-   "post_id": "529346797199852_1498044879101886",
-   "title": "Artvin’de kamyon dere yatağına devrildi: Sürücü hayatını kaybetti",
-   "at": "2026-12-11T20:24:01.867740+00:00",
-   "yazim": "claude",
-   "metin": "Artvin'in Ardanuç ilçesinde kamyon dere yatağına devrildi, 61 yaşındaki sürücü hayatını kaybetti.\n\n— Kaza, ilçenin Merkez Mahallesi'nde, sürücünün direksiyon hâkimiyetini kaybetmesi sonucu yaşandı.\n— Kazayı görenlerin ihbarı üzerine polis ve sağlık ekipleri olay yerine gitti, sürücünün öldüğü belirlendi.\n— Olay yeri incelemesinin ardından cenaze Ardanuç Devlet Hastanesi morguna kaldırıldı.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/gundem/artvinde-kamyon-dere-yatagina-devrildi-surucu-hayatini-kaybetti-3934342",
-    "ANKA: https://ankahaber.net/haber/artvin-de-kamyon-dere-yatagina-devrildi-surucu-hayatini-kaybetti-370d8af1"
-   ]
-  },
   {
    "id": "aa91d65ec2",
    "post_id": "529346797199852_1498053535767687",
@@ -15108,6 +15152,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/tbmm-de-gerilim-tirmandi-birlesime-ara-verildi-akp-liler-ile-yeni-partililer-arasinda-liste-tartismasi-2564618"
    ]
+  },
+  {
+   "id": "f468d46589",
+   "post_id": "529346797199852_1500167588889615",
+   "title": "Alın teriyle yetişen mahsul tarlada çürüyor: Türkiye'nin elma ambarı Karaman'da 2 liralık fiyat üreticiyi yarı yolda bıraktı",
+   "at": "2026-12-13T17:47:40.937996+00:00",
+   "yazim": "claude",
+   "metin": "Karaman'da rekor elma rodu tarlada çürüyor, meyve suyu fabrikaları kilo başına 2 TL'ye kadar fiyat veriyor.\n\n— Geçen yıl don yüzünden neredeyse hiç elma çıkmamıştı. Bu sezon 800 bin tonu aşan bir rekolte alındı.\n\n— Tüccarlar kapora verdikleri halde fiyatlar düşünce sözleşmelerden cayıp elma almaktan vazgeçti.\n\n— Karaman Ziraat Odası Başkanı Mehmet Bayram, meyve suyu fabrikalarının alım fiyatının 2 TL'ye kadar gerilediğini duyurdu.\n\n— Bir kilo elmanın toplanması, kasalanması ve nakliyesi 3,5-4 TL'yi buluyor. Bu yüzden üretici için elmayı dalda bırakmak, toplayıp fabrikaya satmaktan daha az maliyetli hale geliyor.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/alin-teriyle-yetisen-mahsul-tarlada-curuyor-turkiyenin-elma-ambari-2089989"
+   ]
   }
  ],
  "fails": {
@@ -15365,12 +15420,10 @@
   "420513ece5": 1,
   "db7159e421": 1,
   "4d8c300e85": 1,
-  "fc95464623": 1
+  "fc95464623": 1,
+  "f398f62c0f": 1
  },
  "fail_log": [
-  "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
   "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
   "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
   "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
@@ -15407,7 +15460,10 @@
   "2026-12-13T17:31 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
   "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
   "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı"
+  "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
