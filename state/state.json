@@ -2,43 +2,6 @@
  "seen": [
   {
    "fp": [
-    "istan",
-    "kız",
-    "tahli",
-    "yangı",
-    "yurdu",
-    "öğren"
-   ],
-   "tok": [
-    "ardın",
-    "belir",
-    "binad",
-    "ekipl",
-    "gönde",
-    "ihbar",
-    "ilçes",
-    "itfai",
-    "kalan",
-    "kız",
-    "mahal",
-    "nde",
-    "olay",
-    "sürdü",
-    "tahli",
-    "yangı",
-    "yerin",
-    "yurdu",
-    "yurtt",
-    "çalış",
-    "çenge",
-    "çıktı",
-    "öğren",
-    "üsküd"
-   ],
-   "at": "2026-12-12T05:28:39.527201+00:00"
-  },
-  {
-   "fp": [
     "anda",
     "başka",
     "beled",
@@ -12438,6 +12401,97 @@
     "üstü"
    ],
    "at": "2026-12-13T17:13:39.862233+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "girem",
+    "herke",
+    "ili",
+    "istan",
+    "kalab",
+    "memle",
+    "neres",
+    "nin",
+    "olaca",
+    "türki",
+    "yaşas"
+   ],
+   "tok": [
+    "alırk",
+    "aralı",
+    "beşin",
+    "bin",
+    "dayan",
+    "derle",
+    "esası",
+    "girem",
+    "göre",
+    "herke",
+    "hesap",
+    "ili",
+    "ise",
+    "kalab",
+    "kayıt",
+    "memle",
+    "neres",
+    "nin",
+    "nüfus",
+    "olaca",
+    "payla",
+    "sırad",
+    "sıray",
+    "tarih",
+    "yaşam",
+    "yaşas",
+    "yer",
+    "yerl",
+    "üçünc",
+    "şanlı"
+   ],
+   "at": "2026-12-13T17:31:14.802726+00:00"
+  },
+  {
+   "fp": [
+    "asker",
+    "hayat",
+    "kaybe"
+   ],
+   "tok": [
+    "adası",
+    "ait",
+    "ardın",
+    "asker",
+    "bandu",
+    "batı",
+    "başla",
+    "deaş",
+    "düşme",
+    "düştü",
+    "endon",
+    "eyale",
+    "gelen",
+    "halep",
+    "helik",
+    "incel",
+    "java",
+    "kazan",
+    "kenti",
+    "meyda",
+    "nda",
+    "nın",
+    "orduy",
+    "patla",
+    "sonuc",
+    "suriy",
+    "sıras",
+    "tatbi",
+    "terör",
+    "yakın",
+    "yaşam",
+    "yitir"
+   ],
+   "at": "2026-12-13T17:31:25.988426+00:00"
   }
  ],
  "posted": [
@@ -15192,17 +15246,9 @@
   "db7159e421": 1,
   "4d8c300e85": 1,
   "fc95464623": 1,
-  "fe7d97c2cf": 2,
-  "29fa7358a7": 2,
-  "d60cc0c624": 2
+  "fe7d97c2cf": 3
  },
  "fail_log": [
-  "2026-12-13T14:56 İYİ Partili vekil, Meclis'teki konuşmasının ardından kalp sp -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T16:12 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:12 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:12 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
   "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
   "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
   "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
@@ -15236,7 +15282,13 @@
   "2026-12-13T17:27 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
   "2026-12-13T17:27 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
   "2026-12-13T17:27 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
-  "2026-12-13T17:27 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı"
+  "2026-12-13T17:27 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:31 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:31 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:31 İstanbul ilk 2’ye giremedi: Herkes memleketinde yaşasaydı Tü -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı",
+  "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-13T17:31 Endonezya'da askeri helikopter düştü: 6 asker hayatını kaybe -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
