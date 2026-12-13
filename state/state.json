@@ -2,70 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "başka",
-    "beled",
-    "görev",
-    "hüsey",
-    "karak",
-    "tahli",
-    "uzakl",
-    "yakın",
-    "özçel"
-   ],
-   "tok": [
-    "adli",
-    "akp",
-    "ardın",
-    "asliy",
-    "beled",
-    "bırak",
-    "ceza",
-    "darbe",
-    "darp",
-    "devle",
-    "dönüş",
-    "etmiş",
-    "geri",
-    "görev",
-    "hasta",
-    "hüsey",
-    "incel",
-    "isim",
-    "itira",
-    "içişl",
-    "işlem",
-    "karak",
-    "karde",
-    "kavga",
-    "kayıt",
-    "kontr",
-    "kırık",
-    "nde",
-    "ocak",
-    "olay",
-    "sağlı",
-    "serbe",
-    "sıras",
-    "tahli",
-    "tartı",
-    "uzakl",
-    "verdi",
-    "yakın",
-    "yaşan",
-    "yeğen",
-    "çalış",
-    "çekme",
-    "çıkan",
-    "özçel",
-    "üçünü",
-    "şartı",
-    "şikay"
-   ],
-   "at": "2026-12-11T15:57:18.138611+00:00"
-  },
-  {
-   "fp": [
     "galat",
     "sürpr",
     "talip"
@@ -12797,21 +12733,50 @@
     "ülked"
    ],
    "at": "2026-12-13T03:51:47.582892+00:00"
+  },
+  {
+   "fp": [
+    "abd",
+    "açıkl",
+    "dair",
+    "komün",
+    "küba",
+    "müdah",
+    "nden",
+    "olası",
+    "parti",
+    "savun"
+   ],
+   "tok": [
+    "abd",
+    "asker",
+    "belir",
+    "bildi",
+    "dair",
+    "daki",
+    "değiş",
+    "hedef",
+    "karşı",
+    "komit",
+    "komün",
+    "küba",
+    "müdah",
+    "nden",
+    "nin",
+    "olası",
+    "parti",
+    "pcc",
+    "savun",
+    "tehdi",
+    "yönet",
+    "öncel",
+    "ülked",
+    "ülken"
+   ],
+   "at": "2026-12-13T04:04:23.876414+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "bc82b91d04",
-   "post_id": "529346797199852_1497370472502660",
-   "title": "ATM'de unutulan 51 bin lirayı alan şüpheli tutuklandı: \"Parayı sahipsiz sandım\"",
-   "at": "2026-12-11T07:26:01.078813+00:00",
-   "yazim": "claude",
-   "metin": "Adana'nın Seyhan ilçesinde ATM'de unutulan 51 bin 950 lirayı alan 36 yaşındaki bir adam tutuklandı.\n\n— Olay 4 Aralık'ta Fevzipaşa Mahallesi'ndeki bir ATM'de yaşandı. Parasını yatırmak isteyen bir kişi işlem için yan taraftaki cihaza geçince, ilk ATM'de kalan parayı bu adam fark etti.\n— Adam kendi hesabından para çekiyormuş gibi davranarak parayı aldı ve uzaklaştı. Olayı ATM'nin güvenlik kameraları kaydetti.\n— Parasının hesabına geçmediğini gören sahibi bankaya başvurdu. Kamera kayıtlarının incelenmesiyle durum polise bildirildi.\n— Polis yaklaşık 250 saatlik görüntüyü inceleyerek şüpheliyi tespit etti ve operasyonla gözaltına aldı.\n— Sorgusunda parayı “sahipsiz sandım” dediği ve suçunu kabul ettiği belirtildi. Adliyeye sevk edilen adam tutuklanarak cezaevine gönderildi.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/atmde-unutulan-51-bin-950-lirayi-calan-zanli-tutuklandi-966196.html",
-    "Karar: https://www.karar.com/guncel-haberler/atmde-unutulan-51-bin-lirayi-alan-supheli-tutuklandi-parayi-sahipsiz-2089499"
-   ]
-  },
   {
    "id": "fa14cf78b6",
    "post_id": "529346797199852_1497378395835201",
@@ -15357,6 +15322,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/65-ulke-katildi-turkiye-zirveye-oturdu-en-iyi-turizm-koyu-turkiyeden-2089873"
    ]
+  },
+  {
+   "id": "66bea5cb1e",
+   "post_id": "529346797199852_1499477912291916",
+   "title": "Küba Komünist Partisi'nden olası ABD müdahelesine dair 'savunma' açıklaması",
+   "at": "2026-12-13T04:04:23.876414+00:00",
+   "yazim": "claude",
+   "metin": "Küba Komünist Partisi, ABD'nin olası askeri müdahalesi tehdidi karşısında ülkenin önceliğinin \"savunma\" olduğunu bildirdi.\n\nParti Merkez Komitesi'nin açıklamasında, bu tehditlerin Küba'daki yönetimi değiştirmeyi hedeflediği belirtildi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/kuba-komunist-partisi-nden-olasi-abd-mudahelesine-dair-savunma-aciklamasi-751769"
+   ]
   }
  ],
  "fails": {
@@ -15600,12 +15576,10 @@
   "b355938434": 1,
   "451ecd7d9d": 2,
   "efe0faa081": 1,
-  "67df882dab": 2
+  "67df882dab": 2,
+  "98c333f089": 1
  },
  "fail_log": [
-  "2026-12-13T03:15 Safranbolu’da ‘bağımsız gençler’ buluşması: Bağımlılıklara k -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:15 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:15 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
   "2026-12-13T03:15 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
   "2026-12-13T03:27 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
   "2026-12-13T03:27 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
@@ -15642,7 +15616,10 @@
   "2026-12-13T03:39 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
   "2026-12-13T03:39 43. Tüyap Uluslararası İstanbul Kitap Fuarı Onur Yazarı Lati -> ValueError: yanıt okunamadı",
   "2026-12-13T03:51 65 ülke katıldı Türkiye zirveye oturdu: En iyi turizm köyü T -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T03:51 65 ülke katıldı Türkiye zirveye oturdu: En iyi turizm köyü T -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-13T03:51 65 ülke katıldı Türkiye zirveye oturdu: En iyi turizm köyü T -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-13T04:04 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:04 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:04 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
