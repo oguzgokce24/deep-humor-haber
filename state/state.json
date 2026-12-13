@@ -2,37 +2,6 @@
  "seen": [
   {
    "fp": [
-    "altın",
-    "fiyat"
-   ],
-   "tok": [
-    "altın",
-    "aralı",
-    "bin",
-    "cumar",
-    "durum",
-    "fiyat",
-    "gram",
-    "görür",
-    "günce",
-    "günü",
-    "harek",
-    "ise",
-    "işlem",
-    "liste",
-    "piyas",
-    "satış",
-    "seviy",
-    "takib",
-    "yakın",
-    "yarım",
-    "yatır",
-    "çeyre"
-   ],
-   "at": "2026-12-12T06:10:32.695663+00:00"
-  },
-  {
-   "fp": [
     "10",
     "ahmet",
     "gireb",
@@ -12645,22 +12614,68 @@
     "şerid"
    ],
    "at": "2026-12-13T18:00:19.901402+00:00"
+  },
+  {
+   "fp": [
+    "den",
+    "hayat",
+    "kabak",
+    "trt"
+   ],
+   "tok": [
+    "ait",
+    "anima",
+    "bazı",
+    "başla",
+    "den",
+    "denet",
+    "dijit",
+    "dolaş",
+    "edili",
+    "film",
+    "filmi",
+    "frans",
+    "göre",
+    "görün",
+    "hazır",
+    "hesab",
+    "hiçbi",
+    "hukuk",
+    "ilgil",
+    "isiml",
+    "isviç",
+    "içere",
+    "kabak",
+    "kamuo",
+    "kanal",
+    "kendi",
+    "medya",
+    "olmad",
+    "olmuş",
+    "ortak",
+    "platf",
+    "resmi",
+    "sahne",
+    "sosya",
+    "süreç",
+    "tabii",
+    "telev",
+    "temiz",
+    "tespi",
+    "trt",
+    "vazge",
+    "versi",
+    "yanıl",
+    "yayım",
+    "yayın",
+    "çıkar",
+    "önces",
+    "üzeri"
+   ],
+   "at": "2026-12-13T18:12:58.740079+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "80ec17eb5f",
-   "post_id": "529346797199852_1498062472433460",
-   "title": "Beşiktaş’ta sakatlık kabusu sürüyor: Trossard ve Ndidi’den kötü haber",
-   "at": "2026-12-11T20:49:12.444616+00:00",
-   "yazim": "claude",
-   "metin": "Beşiktaş, Leandro Trossard ve Wilfred Ndidi'nin uyluk arka adalelerinde gerilme olduğunu açıkladı.\n\n— Trossard, Bayer Leverkusen maçının ilk yarısında yaralanmış ve maça devam edememişti.\n— Ndidi'nin uyluk ağrısı nedeniyle yapılan MR'da da sağ uyluk arka adalesinde gerilme ve ödem görüldü.\n— Dusan Vlahovic, Amir Murillo ve Emmanuel Agbadou da sakatlık nedeniyle takımdan uzak. Teknik direktör Vincenzo Italiano'nun kadro planı zorlaştı.\n— İki oyuncunun sahalardan ne kadar uzak kalacağı açıklanmadı.",
-   "sources": [
-    "Habertürk: https://www.haberturk.com/spor/besiktas-tan-sakatlik-aciklamasi-leandro-trossard-ve-wilfred-ndidi-3934343",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/mr-sonuclarini-duyurdu-besiktas-tan-trossard-ve-ndidi-icin-sakatlik-aciklamasi-2564168",
-    "Karar: https://www.karar.com/spor-haberleri/besiktasta-sakatlik-kabusu-suruyor-trossard-ve-ndididen-kotu-haber-2089678"
-   ]
-  },
   {
    "id": "011e6c79a6",
    "post_id": "529346797199852_1498073675765673",
@@ -15139,6 +15154,18 @@
     "Karar: https://www.karar.com/dunya-haberleri/israilin-gazzedeki-saldirilarinda-830dan-fazla-filistinli-ogretmen-2089974",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/son-dakika-turkiye-ve-7-ulke-israili-en-guclu-sekilde-kinadi-7721028"
    ]
+  },
+  {
+   "id": "6cca8071c5",
+   "post_id": "529346797199852_1500188735554167",
+   "title": "Sosyal medyada gündem olmuştu: TRT'den 'Kabakçığın Hayatı' açıklaması",
+   "at": "2026-12-13T18:12:58.740079+00:00",
+   "yazim": "claude",
+   "metin": "TRT, sosyal medyada dolaşan 'Kabakçığın Hayatı' animasyonunun görüntülerinin kendi yayınına ait olmadığını açıkladı.\n\n— Film 2016'da İsviçre-Fransa ortaklığında hazırlandı. TRT'ye göre bazı sahneler yayın öncesi denetimde tespit edilip çıkarıldı.\n\n— Kanal, bu sahneleri içeren hiçbir versiyonun televizyonda ya da dijital platform tabii'de yayımlanmadığını söyledi.\n\n— Filmin temiz versiyonunun da yayımlanmasından vazgeçildi. Sahneler üzerinden kamuoyunu yanıltanlar hakkında hukuki süreç başlatılacak.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/trt-den-kabakcigin-hayati-animasyon-filmiyle-ilgili-aciklama-p389317",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/sosyal-medyada-gundem-olmustu-trt-den-kabakcigin-hayati-aciklamasi-2564626"
+   ]
   }
  ],
  "fails": {
@@ -15397,12 +15424,9 @@
   "db7159e421": 1,
   "4d8c300e85": 1,
   "fc95464623": 1,
-  "f398f62c0f": 1
+  "f398f62c0f": 2
  },
  "fail_log": [
-  "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
   "2026-12-13T16:15 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
   "2026-12-13T16:15 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
   "2026-12-13T16:15 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
@@ -15439,7 +15463,10 @@
   "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
   "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
   "2026-12-13T17:47 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
-  "2026-12-13T18:00 İsrail'in Gazze'deki saldırılarında 830'dan fazla Filistinli -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-13T18:00 İsrail'in Gazze'deki saldırılarında 830'dan fazla Filistinli -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-13T18:13 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
+  "2026-12-13T18:13 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı",
+  "2026-12-13T18:13 Endonezya'da askeri helikopterin düşmesi sonucu 6 personel ö -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
