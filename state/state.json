@@ -2,52 +2,6 @@
  "seen": [
   {
    "fp": [
-    "biçip",
-    "kaş",
-    "kurac",
-    "merme",
-    "ocağı",
-    "orman",
-    "sedir"
-   ],
-   "tok": [
-    "antal",
-    "aralı",
-    "ardıç",
-    "ağacı",
-    "bin",
-    "biçip",
-    "bölge",
-    "durdu",
-    "görüş",
-    "günde",
-    "idk",
-    "ilçes",
-    "kaş",
-    "kesec",
-    "kesil",
-    "kurac",
-    "mahal",
-    "merme",
-    "müdür",
-    "ndeki",
-    "nün",
-    "nın",
-    "ocağı",
-    "olums",
-    "orman",
-    "proje",
-    "sedir",
-    "topla",
-    "yapıl",
-    "yenid",
-    "çamlı",
-    "öngör"
-   ],
-   "at": "2026-12-12T03:59:45.889896+00:00"
-  },
-  {
-   "fp": [
     "2",
     "erkek",
     "kadın",
@@ -15206,18 +15160,12 @@
   "420513ece5": 1,
   "db7159e421": 1,
   "4d8c300e85": 1,
-  "fc95464623": 1
+  "fc95464623": 1,
+  "8e52b9fbce": 1,
+  "6bf3ecbf5e": 1,
+  "1829b7710e": 1
  },
  "fail_log": [
-  "2026-12-13T06:04 Profesör Öztaş: Mide botoksunda yüzde 2 kilo kaybı zor görül -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:04 Zeynep Aktaş: Para TL'de bekliyor -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:04 Zeynep Aktaş: Para TL'de bekliyor -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
-  "2026-12-13T06:08 Ferhat Ünlü: Taze istihbarat, gizli bilgidir -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:08 Ferhat Ünlü: Taze istihbarat, gizli bilgidir -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:08 Ferhat Ünlü: Taze istihbarat, gizli bilgidir -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:08 Profesör Öztaş: Mide botoksunda yüzde 2 kilo kaybı zor görül -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:33 Resmi Gazete'de yayımlandı: Malttan üretilen biralara vergi  -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T07:11 Ünlü yorumcudan Eyüpspor'a sert eleştiri: 'Ligin dengesi de  -> ValueError: yanıt okunamadı",
   "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
   "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
   "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
@@ -15248,7 +15196,16 @@
   "2026-12-13T11:08 Özel, Gülşah Durbay'ı anarken gözyaşlarını tutamadı: Ama köt -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T11:08 Özel, Gülşah Durbay'ı anarken gözyaşlarını tutamadı: Ama köt -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T12:37 Barcelona'dan Vlahovic açıklaması: Ekibimiz sürekli çalışıyo -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T14:56 İYİ Partili vekil, Meclis'teki konuşmasının ardından kalp sp -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-13T14:56 İYİ Partili vekil, Meclis'teki konuşmasının ardından kalp sp -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-13T16:12 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
