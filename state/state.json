@@ -2,62 +2,6 @@
  "seen": [
   {
    "fp": [
-    "11",
-    "15",
-    "16",
-    "49",
-    "5",
-    "dolan",
-    "gözal",
-    "harek",
-    "ilde",
-    "lik",
-    "merke",
-    "mersi",
-    "milya",
-    "opera",
-    "para",
-    "sivas",
-    "tutuk"
-   ],
-   "tok": [
-    "adli",
-    "alına",
-    "ardın",
-    "banka",
-    "belir",
-    "bulma",
-    "bırak",
-    "dolan",
-    "düzen",
-    "edili",
-    "hacmi",
-    "harek",
-    "hesap",
-    "ifade",
-    "işlem",
-    "kontr",
-    "lik",
-    "liral",
-    "mersi",
-    "milya",
-    "para",
-    "serbe",
-    "sine",
-    "sivas",
-    "sürül",
-    "tespi",
-    "uygul",
-    "vaadi",
-    "vatan",
-    "yakla",
-    "yatır",
-    "öne"
-   ],
-   "at": "2026-12-11T18:29:42.796652+00:00"
-  },
-  {
-   "fp": [
     "basıl",
     "cimer",
     "evim",
@@ -12860,22 +12804,53 @@
     "çalış"
    ],
    "at": "2026-12-13T06:21:06.244362+00:00"
+  },
+  {
+   "fp": [
+    "artış",
+    "biral",
+    "gazet",
+    "maltt",
+    "resmi",
+    "vergi",
+    "yayım",
+    "üreti"
+   ],
+   "tok": [
+    "artır",
+    "artış",
+    "asgar",
+    "biral",
+    "bırak",
+    "değiş",
+    "gazet",
+    "girdi",
+    "ise",
+    "lirad",
+    "liray",
+    "maktu",
+    "maltt",
+    "oranı",
+    "resmi",
+    "sabit",
+    "tutar",
+    "tüket",
+    "uygul",
+    "vergi",
+    "yakla",
+    "yapıl",
+    "yayım",
+    "yükse",
+    "yürür",
+    "çıkar",
+    "ötv",
+    "özel",
+    "üreti"
+   ],
+   "at": "2026-12-13T06:33:54.169455+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1adc4d4af5",
-   "post_id": "529346797199852_1497455725827468",
-   "title": "Demiryol-İş’ten vergide adalet eylemi: İki maaşımız vergiye gidiyor",
-   "at": "2026-12-11T09:33:14.572426+00:00",
-   "yazim": "claude",
-   "metin": "Halkapınar'da iş bırakan demiryolu işçileri, vergi için:\n\n“Yılda 12 ay çalışıp 10 ay maaş alıyoruz. İki maaşımız vergiye gidiyor.”\n\n— İzmir'de Demiryol-İş işçileri, TÜRK-İŞ'in \"Vergide Adalet İstiyoruz\" kampanyası kapsamında Halkapınar Loko Bakım Atölye Müdürlüğü önünde 1 saat iş bıraktı.\n\n— Sendika, artan gelir vergisi kesintilerinin ücretleri erittiğini savunuyor. İlk vergi diliminin üst sınırının 190 bin liradan en az 750 bin liraya çıkarılmasını istiyor.\n\n— Eskişehir'de Türk Harb-İş işçileri de aynı talebi yükseltti. Şube Başkanı Hasan Atak, yıl içinde ücretlerin vergi kesintileriyle eridiğini söyledi.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/cumhuriyet-in-egesi/demiryol-is-ten-vergide-adalet-eylemi-iki-maasimiz-vergiye-gidiyor-2563998",
-    "ANKA: https://ankahaber.net/haber/eskisehir-de-savunma-sanayi-iscilerinden-vergide-adalet-eylemi-393911d1",
-    "BirGün: https://www.birgun.net/haber/eskisehir-de-savunma-sanayi-iscilerinden-vergide-adalet-eylemi-751409"
-   ]
-  },
   {
    "id": "d452fcf035",
    "post_id": "529346797199852_1497465115826529",
@@ -15398,6 +15373,17 @@
    "sources": [
     "Karar: https://www.karar.com/dunya-haberleri/arastirma-gazzedeki-gazetecilerin-yuzde-89u-arsivlerini-veya-2089877"
    ]
+  },
+  {
+   "id": "7b210bc531",
+   "post_id": "529346797199852_1499587642280943",
+   "title": "Resmi Gazete'de yayımlandı: Malttan üretilen biralara vergi artışı",
+   "at": "2026-12-13T06:33:54.169455+00:00",
+   "yazim": "claude",
+   "metin": "Malttan üretilen biralarda özel tüketim vergisinin asgari tutarı artırıldı.\n\n— Cumhurbaşkanı Kararı Resmi Gazete'de yayımlanarak yürürlüğe girdi.\n\n— Asgari maktu vergi tutarı 14,49 liradan yaklaşık 17,83 liraya yükseltildi.\n\n— Vergi oranında ise değişiklik yapılmadı.",
+   "sources": [
+    "Karar: https://www.karar.com/ekonomi-haberleri/resmi-gazetede-yayimlandi-malttan-uretilen-biralara-vergi-artisi-2089881"
+   ]
   }
  ],
  "fails": {
@@ -15651,7 +15637,6 @@
  },
  "fail_log": [
   "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: yanıt okunamadı",
-  "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: yanıt okunamadı",
   "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: cümle yarım kalmış: ' iki yıldır yeni icra gelmediğini anlatt'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T04:31 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
   "2026-12-13T04:31 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
@@ -15689,7 +15674,8 @@
   "2026-12-13T06:08 Ferhat Ünlü: Taze istihbarat, gizli bilgidir -> ValueError: yanıt okunamadı",
   "2026-12-13T06:08 Ferhat Ünlü: Taze istihbarat, gizli bilgidir -> ValueError: yanıt okunamadı",
   "2026-12-13T06:08 Ferhat Ünlü: Taze istihbarat, gizli bilgidir -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:08 Profesör Öztaş: Mide botoksunda yüzde 2 kilo kaybı zor görül -> ValueError: yanıt okunamadı"
+  "2026-12-13T06:08 Profesör Öztaş: Mide botoksunda yüzde 2 kilo kaybı zor görül -> ValueError: yanıt okunamadı",
+  "2026-12-13T06:33 Resmi Gazete'de yayımlandı: Malttan üretilen biralara vergi  -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
