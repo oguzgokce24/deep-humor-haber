@@ -12711,6 +12711,61 @@
     "ülken"
    ],
    "at": "2026-12-13T04:04:23.876414+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "araba",
+    "bulab",
+    "deniz",
+    "ediyo",
+    "fark",
+    "gizle",
+    "gözle",
+    "içine",
+    "misin",
+    "sadec",
+    "salya",
+    "saniy",
+    "yükse"
+   ],
+   "tok": [
+    "algın",
+    "araba",
+    "bulab",
+    "bulma",
+    "davet",
+    "deniz",
+    "dikka",
+    "dolma",
+    "dolu",
+    "ediyo",
+    "fark",
+    "gizle",
+    "görse",
+    "gözle",
+    "harcı",
+    "illüz",
+    "içine",
+    "karma",
+    "misaf",
+    "misin",
+    "olanl",
+    "optik",
+    "sadec",
+    "sahip",
+    "sakla",
+    "salya",
+    "saniy",
+    "sayfa",
+    "süre",
+    "sınır",
+    "yeten",
+    "yükse",
+    "zorla",
+    "üstün"
+   ],
+   "at": "2026-12-13T04:20:27.006383+00:00"
   }
  ],
  "posted": [
@@ -15514,20 +15569,10 @@
   "451ecd7d9d": 2,
   "efe0faa081": 1,
   "67df882dab": 2,
-  "98c333f089": 2,
-  "d94550e753": 1,
-  "bdce774c72": 1
+  "d94550e753": 2,
+  "bdce774c72": 2
  },
  "fail_log": [
-  "2026-12-13T03:27 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Tarihi kırılma -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:31 Tarihi kırılma -> ValueError: yanıt okunamadı",
   "2026-12-13T03:31 Tarihi kırılma -> ValueError: yanıt okunamadı",
   "2026-12-13T03:35 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
   "2026-12-13T03:35 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
@@ -15558,7 +15603,16 @@
   "2026-12-13T04:17 Fatih Akın’ın doğaüstü aşk filmi ‘Hayalet Şarkısı’ gösterimd -> ValueError: yanıt okunamadı",
   "2026-12-13T04:17 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı",
   "2026-12-13T04:17 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı",
-  "2026-12-13T04:17 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı"
+  "2026-12-13T04:17 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Fatih Akın’ın doğaüstü aşk filmi ‘Hayalet Şarkısı’ gösterimd -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Fatih Akın’ın doğaüstü aşk filmi ‘Hayalet Şarkısı’ gösterimd -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Fatih Akın’ın doğaüstü aşk filmi ‘Hayalet Şarkısı’ gösterimd -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:20 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
