@@ -12794,22 +12794,85 @@
     "şiirl"
    ],
    "at": "2026-12-13T04:24:12.896171+00:00"
+  },
+  {
+   "fp": [
+    "atmay",
+    "başla",
+    "depar",
+    "düdük",
+    "galat",
+    "kare",
+    "konuş",
+    "maçın",
+    "sonun"
+   ],
+   "tok": [
+    "acele",
+    "arkad",
+    "atmay",
+    "ayrıl",
+    "başla",
+    "başın",
+    "bekle",
+    "bitiş",
+    "boyun",
+    "depar",
+    "depla",
+    "dikka",
+    "dondu",
+    "doğru",
+    "düdük",
+    "düdüğ",
+    "ekran",
+    "ettiğ",
+    "eyüps",
+    "galat",
+    "galib",
+    "gitti",
+    "göste",
+    "hafta",
+    "harek",
+    "hava",
+    "hem",
+    "hızlı",
+    "ifade",
+    "kalec",
+    "kare",
+    "karşı",
+    "konuş",
+    "koştu",
+    "koşul",
+    "kutla",
+    "lig",
+    "maç",
+    "maçın",
+    "mağlu",
+    "neden",
+    "odası",
+    "sahad",
+    "sonun",
+    "soyun",
+    "soğuk",
+    "süper",
+    "süren",
+    "takım",
+    "taraf",
+    "trend",
+    "tribü",
+    "uğurc",
+    "vakit",
+    "yağmu",
+    "çakır",
+    "çalın",
+    "çekti",
+    "çıkma",
+    "üşüye"
+   ],
+   "at": "2026-12-13T04:31:33.677732+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "fa14cf78b6",
-   "post_id": "529346797199852_1497378395835201",
-   "title": "Türkiye'den 10 köy dünyanın \"En İyi Turizm Köyleri\" arasına girdi",
-   "at": "2026-12-11T07:38:39.468652+00:00",
-   "yazim": "claude",
-   "metin": "Muğla'nın Eski Datça köyü, Birleşmiş Milletler Turizm'in \"En İyi Turizm Köyleri\" listesine girdi.\n\nProgramın 2026 sonuçları Arjantin'in başkenti Buenos Aires'te açıklandı. Türkiye'den toplam 10 köy listede yer alıyor.\n\n— Tunceli'nin Ziyaret Köyü, gelişim alanlarında ilerlemesi için İyileştirme Programı'na kabul edildi.\n— Mardin'in Anıtlı ve Antalya'nın Kale Üçağız köyleri bu programdan geçtikten sonra unvan kazanmıştı.\n— Program 2021'de başladı ve ilk yıl Nevşehir'in Mustafapaşa ve Sakarya'nın Taraklı köyleri unvan almıştı.\n\nKültür ve Turizm Bakanı Mehmet Nuri Ersoy, gelişmeyi sosyal medya hesabından duyurdu ve başarıda emeği geçenleri tebrik etti.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/kultur-sanat/bakan-ersoydan-mugla-mujdesi-eski-datca-dunyanin-en-iyi-turizm-koyleri-arasinda-3505414",
-    "Habertürk: https://www.haberturk.com/yasam/bakan-ersoy-dan-mugla-mujdesi-eski-datca-dunyanin-en-iyi-turizm-koyleri-arasinda-3934133",
-    "Karar: https://www.karar.com/guncel-haberler/turkiyeden-10-koy-dunyanin-en-iyi-turizm-koyleri-arasina-girdi-2089511"
-   ]
-  },
   {
    "id": "89889996c0",
    "post_id": "529346797199852_1497386035834437",
@@ -15353,6 +15416,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kuba-komunist-partisi-nden-olasi-abd-mudahelesine-dair-savunma-aciklamasi-751769"
    ]
+  },
+  {
+   "id": "8b2ce7e54d",
+   "post_id": "529346797199852_1499497185623322",
+   "title": "Galatasaray maçının sonundaki bu kare çok konuşuldu: Son düdükle depar atmaya başladı",
+   "at": "2026-12-13T04:31:33.677732+00:00",
+   "yazim": "claude",
+   "metin": "Galatasaray maçının son düdüğü çalınca kaleci Uğurcan Çakır, takım arkadaşlarından ayrılıp doğrudan soyunma odasına koştu.\n\n— Galibiyet kutlamasını beklemeyen Çakır'ın bu hızlı hareketi hem tribünlerin hem de ekran başındaki taraftarların dikkatini çekti.\n\n— Sahadan bu kadar aceleyle çıkmasının nedeni olarak hava koşulları gösteriliyor. Maç boyunca süren dondurucu soğuk ve yağmur nedeniyle üşüyen kalecinin vakit kaybetmeden soyunma odasına gittiği ifade edildi.",
+   "sources": [
+    "Sözcü Spor: https://www.sozcu.com.tr/galatasaray-macinin-sonundaki-bu-kare-cok-konusuldu-son-dudukle-depar-atmaya-basladi-p389114"
+   ]
   }
  ],
  "fails": {
@@ -15598,12 +15672,10 @@
   "efe0faa081": 1,
   "67df882dab": 2,
   "4a71b104bd": 2,
-  "94c0112aee": 1
+  "94c0112aee": 1,
+  "16b8146b74": 1
  },
  "fail_log": [
-  "2026-12-13T03:39 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:39 43. Tüyap Uluslararası İstanbul Kitap Fuarı Onur Yazarı Lati -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:51 65 ülke katıldı Türkiye zirveye oturdu: En iyi turizm köyü T -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T03:51 65 ülke katıldı Türkiye zirveye oturdu: En iyi turizm köyü T -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T04:04 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı",
   "2026-12-13T04:04 Sadece Yüksek IQ'lu Gözler Fark Ediyor: Salyangoz Denizi İçi -> ValueError: yanıt okunamadı",
@@ -15640,7 +15712,10 @@
   "2026-12-13T04:28 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı",
   "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: yanıt okunamadı",
   "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: yanıt okunamadı",
-  "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: cümle yarım kalmış: ' iki yıldır yeni icra gelmediğini anlatt'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: cümle yarım kalmış: ' iki yıldır yeni icra gelmediğini anlatt'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-13T04:31 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:31 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:31 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
