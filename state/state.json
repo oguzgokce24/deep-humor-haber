@@ -2,84 +2,6 @@
  "seen": [
   {
    "fp": [
-    "3",
-    "6",
-    "astra",
-    "bırak",
-    "gerid",
-    "gpt",
-    "opena",
-    "rakip",
-    "tanıt"
-   ],
-   "tok": [
-    "abone",
-    "amira",
-    "anali",
-    "anlam",
-    "anthr",
-    "apı",
-    "aralı",
-    "astra",
-    "başar",
-    "başla",
-    "bench",
-    "biri",
-    "birli",
-    "bugün",
-    "bırak",
-    "chatg",
-    "claud",
-    "değiş",
-    "doğru",
-    "edebi",
-    "elde",
-    "fiyat",
-    "geliş",
-    "gemis",
-    "gerid",
-    "girdi",
-    "googl",
-    "gpt",
-    "güçlü",
-    "itiba",
-    "işley",
-    "kadem",
-    "kayıt",
-    "kodla",
-    "maliy",
-    "model",
-    "opena",
-    "opus",
-    "oranı",
-    "rakip",
-    "saatl",
-    "ses",
-    "stand",
-    "sunul",
-    "tanıt",
-    "termi",
-    "testi",
-    "testl",
-    "token",
-    "ulaşt",
-    "video",
-    "yakla",
-    "yapay",
-    "yayım",
-    "yazıl",
-    "yüzde",
-    "zeka",
-    "çalış",
-    "çıktı",
-    "ücret",
-    "üçte",
-    "şirke"
-   ],
-   "at": "2026-12-11T21:02:47.952189+00:00"
-  },
-  {
-   "fp": [
     "23",
     "cumhu",
     "dönem",
@@ -12777,23 +12699,53 @@
     "ıtama"
    ],
    "at": "2026-12-13T08:57:29.300693+00:00"
+  },
+  {
+   "fp": [
+    "beşik",
+    "gazia",
+    "konuk",
+    "olaca",
+    "yarın"
+   ],
+   "tok": [
+    "agbad",
+    "beyaz",
+    "beşik",
+    "depla",
+    "edece",
+    "eksik",
+    "forma",
+    "gazia",
+    "giyem",
+    "hafta",
+    "ise",
+    "kapan",
+    "karşı",
+    "konuk",
+    "lig",
+    "maçın",
+    "muril",
+    "ndidi",
+    "noksa",
+    "nun",
+    "olaca",
+    "oyunc",
+    "sakat",
+    "siyah",
+    "süper",
+    "sürüy",
+    "tedav",
+    "tross",
+    "vlaho",
+    "yarın",
+    "yıldı",
+    "çıkac"
+   ],
+   "at": "2026-12-13T09:10:29.066833+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "558dbdc227",
-   "post_id": "529346797199852_1497573675815673",
-   "title": "Türkçe büyük dil modeli \"Bilge\" kullanıma sunuldu",
-   "at": "2026-12-11T12:06:34.230837+00:00",
-   "yazim": "claude",
-   "metin": "TÜBİTAK BİLGEM'in geliştirdiği Türkçe büyük dil modeli BİLGE, 11 Aralık'ta kullanıma sunuldu.\n\n— Modeller bilge.gov.tr adresindeki \"Açık Modellerimiz\" bölümünden, kurum bilgisi istenmeden indirilebiliyor.\n\n— Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkçeye özel modellerin bir kelimeyi ortalama 1,4 parçada işlediğini, yabancı modellerin ise 3 parçaya böldüğünü söyledi. Bu fark maliyeti ve enerji tüketimini yarı yarıya düşürüyor.\n\n— Hassas veriler yurt dışındaki sunuculara gönderilmeden kurum içinde işlenebilecek. Kamu, savunma, finans ve sağlık gibi alanlar hedefleniyor.\n\n— Ailede 1 milyar ve 9 milyar parametreli modellerin yanında 27 milyar parametreli iki model var. Geliştiriciler bu modellerin üzerine kendi uygulamalarını kurabiliyor.\n\n— 13 Haziran 2027'de daha yüksek kapasiteli yeni modelin açılması hedefleniyor.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/gundem/turkiyenin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-966236.html",
-    "CNN Türk: https://www.cnnturk.com/otomobil/audinin-buyuk-suvu-q7-ucuncu-nesliyle-turkiyede-3505629",
-    "Yeni Şafak: https://www.yenisafak.com/video/teknoloji/turkiyenin-yapay-zekasi-bilge-kullanima-sunuldu-iste-ozellikleri-4882133",
-    "Karar: https://www.karar.com/teknoloji-haberleri/turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-2089560"
-   ]
-  },
   {
    "id": "f8bf50c5f4",
    "post_id": "529346797199852_1497585042481203",
@@ -15285,6 +15237,20 @@
    "sources": [
     "Karar: https://www.karar.com/dunya-haberleri/israilde-ben-gvire-polis-mudahalesi-tazyikli-sudan-etkilendi-2089911",
     "Hürriyet Anasayfa: https://www.hurriyet.com.tr/dunya/israili-felc-etme-tehdidi-ben-gvire-tazyikli-suyla-mudahale-netanyahu-destekcileri-sokaga-dokuldu-43412435"
+   ]
+  },
+  {
+   "id": "8e1b0579dd",
+   "post_id": "529346797199852_1499710415601999",
+   "title": "Beşiktaş, Gaziantep FK deplasmanına eksiklerle çıkacak",
+   "at": "2026-12-13T09:10:29.066833+00:00",
+   "yazim": "claude",
+   "metin": "Beşiktaş, Süper Lig'in 15. haftasının kapanış maçında Gaziantep FK deplasmanına eksiklerle çıkacak.\n\n— Trossard, Ndidi ve Agbadou bu karşılaşmada forma giyemeyecek.\n\n— Vlahovic ile Murillo'nun sakatlıklarının tedavisi sürüyor.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/spor/besiktas-super-ligde-yarin-gaziantep-fkye-konuk-olacak/4157223",
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/gaziantep/gaziantep-fk-yarin-besiktasi-konuk-edecek-3506297",
+    "CNN Türk: https://www.cnnturk.com/spor/futbol/besiktas-5-yildiz-oyuncusundan-noksan-gaziantep-fkya-konuk-olacak-3506258",
+    "BirGün: https://www.birgun.net/haber/besiktas-gaziantep-fk-deplasmanina-eksiklerle-cikacak-751788"
    ]
   }
  ],
