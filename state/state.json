@@ -12809,20 +12809,59 @@
     "üzeri"
    ],
    "at": "2026-12-13T23:27:34.769695+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "2",
+    "aydın",
+    "bıçak",
+    "kavga",
+    "polis",
+    "yaral"
+   ],
+   "tok": [
+    "alaad",
+    "aldı",
+    "ambul",
+    "arası",
+    "atatü",
+    "aydın",
+    "bıçak",
+    "devam",
+    "diğer",
+    "dönüş",
+    "ediyo",
+    "efele",
+    "genç",
+    "grup",
+    "hasta",
+    "husum",
+    "ilçed",
+    "ilçes",
+    "kaldı",
+    "kavga",
+    "kent",
+    "kısa",
+    "meyda",
+    "nda",
+    "olay",
+    "saat",
+    "sözlü",
+    "süred",
+    "sürüy",
+    "sıral",
+    "tartı",
+    "tedav",
+    "yaşan",
+    "yaşın",
+    "çelik",
+    "çıkan"
+   ],
+   "at": "2026-12-13T23:40:26.670885+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "3c3d6def4d",
-   "post_id": "529346797199852_1498311502408557",
-   "title": "Emeklilik hayal oldu: 60'ından sonra iş bekleyen binlerce yurttaş İŞKUR kapısında",
-   "at": "2026-12-12T02:53:16.844897+00:00",
-   "yazim": "claude",
-   "metin": "İŞKUR kayıtlarına göre 60 yaş ve üzeri 31 bin 601 kişi iş arıyor.\n\n— Bunların 8 bin 741'i 65 yaşın üzerinde.\n\n— Bu rakamlar, emeklilik çağını geçenlerin de iş aramak zorunda olduğunu gösteriyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/emeklilik-hayal-oldu-60-indan-sonra-is-bekleyen-binlerce-yurttas-iskur-kapisinda-751551"
-   ]
-  },
   {
    "id": "d2d9b726cf",
    "post_id": "529346797199852_1498321965740844",
@@ -15319,6 +15358,18 @@
    "sources": [
     "Karar: https://www.karar.com/saglik-haberleri/demans-nasil-onlenir-alzheimer-hastaligindan-nasil-korunulur-hangi-2090021"
    ]
+  },
+  {
+   "id": "4d5192b2a8",
+   "post_id": "529346797199852_1500416278864746",
+   "title": "Aydın’da bıçaklı kavga: 1 kişi öldü, 1’i polis 2 kişi yaralandı",
+   "at": "2026-12-13T23:40:26.670885+00:00",
+   "yazim": "claude",
+   "metin": "Aydın'ın Efeler ilçesinde husumetli iki grup arasında çıkan bıçaklı kavgada 24 yaşındaki bir genç hayatını kaybetti.\n\nOlay, saat 23.00 sıralarında ilçedeki Atatürk Kent Meydanı'nda yaşandı. Sözlü tartışma kısa sürede bıçaklı kavgaya dönüştü.\n\n— Kavgada 1'i polis 2 kişi yaralandı.\n— Yaralılar ambulansla hastaneye kaldırıldı. Polis ve diğer yaralının tedavisi sürüyor.\n— Polis iki şüpheliyi gözaltına aldı. Soruşturma devam ediyor.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/gundem/aydin-da-bicakli-kavga-1-olu-1-i-polis-2-yarali-3934716",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/aydin-da-bicakli-kavga-1-kisi-oldu-1-i-polis-2-kisi-yaralandi-2564681"
+   ]
   }
  ],
  "fails": {
@@ -15580,12 +15631,10 @@
   "5f8878f132": 1,
   "05b52d831a": 1,
   "16fc561297": 2,
-  "d7e5d2c474": 2
+  "d7e5d2c474": 2,
+  "153ebd8884": 1
  },
  "fail_log": [
-  "2026-12-13T20:45 Antakya’da depremzedelerden protesto: “Evler teslim edilmede -> ValueError: yanıt okunamadı",
-  "2026-12-13T20:45 Antakya’da depremzedelerden protesto: “Evler teslim edilmede -> ValueError: cümle yarım kalmış: '— Yüzde 74 peşin ödeme indirimin'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T20:58 Demiryollarında kazaları bitiren şaşırtıcı yöntem: Rayları b -> ValueError: yanıt okunamadı",
   "2026-12-13T20:58 Demiryollarında kazaları bitiren şaşırtıcı yöntem: Rayları b -> ValueError: yanıt okunamadı",
   "2026-12-13T20:58 Demiryollarında kazaları bitiren şaşırtıcı yöntem: Rayları b -> ValueError: yanıt okunamadı",
   "2026-12-13T21:36 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
@@ -15622,7 +15671,10 @@
   "2026-12-13T23:02 Fırsatçılar yine iş başında: 10 TL’lik çubuk krakerin fiyatı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T23:02 Fırsatçılar yine iş başında: 10 TL’lik çubuk krakerin fiyatı -> ValueError: yanıt okunamadı",
   "2026-12-13T23:27 Demans vakalarının yüzde 45'i yaşam tarzından kaynaklanıyor: -> ValueError: yanıt okunamadı",
-  "2026-12-13T23:27 Demans vakalarının yüzde 45'i yaşam tarzından kaynaklanıyor: -> ValueError: cümle yarım kalmış: 'nde 2 dakikalık yoğun hareket bile riski'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-13T23:27 Demans vakalarının yüzde 45'i yaşam tarzından kaynaklanıyor: -> ValueError: cümle yarım kalmış: 'nde 2 dakikalık yoğun hareket bile riski'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-13T23:40 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
+  "2026-12-13T23:40 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
+  "2026-12-13T23:40 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
