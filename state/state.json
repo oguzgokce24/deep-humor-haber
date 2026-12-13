@@ -2,60 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bulun",
-    "cesed",
-    "manis"
-   ],
-   "tok": [
-    "adli",
-    "alanı",
-    "ardın",
-    "belir",
-    "bildi",
-    "bulun",
-    "cenaz",
-    "cesed",
-    "durum",
-    "ekipl",
-    "garda",
-    "garın",
-    "genç",
-    "gönde",
-    "gören",
-    "harek",
-    "ilçes",
-    "incel",
-    "kapla",
-    "kesin",
-    "kontr",
-    "kurum",
-    "manis",
-    "neden",
-    "nın",
-    "olaca",
-    "olay",
-    "otops",
-    "saatl",
-    "sabah",
-    "savcı",
-    "sağlı",
-    "sonuc",
-    "sır",
-    "tren",
-    "turgu",
-    "tıp",
-    "volka",
-    "yaptı",
-    "yatan",
-    "yaşın",
-    "yerin",
-    "yükle",
-    "ölüm"
-   ],
-   "at": "2026-12-12T11:26:31.322722+00:00"
-  },
-  {
-   "fp": [
     "13",
     "buluş",
     "garı",
@@ -12776,20 +12722,96 @@
     "üreti"
    ],
    "at": "2026-12-13T23:14:39.021882+00:00"
+  },
+  {
+   "fp": [
+    "45",
+    "azalt",
+    "deman",
+    "kayna",
+    "merdi",
+    "riski",
+    "tarzı",
+    "vakal",
+    "yarı",
+    "yarıy",
+    "yaşam",
+    "yüzde",
+    "çıkma"
+   ],
+   "tok": [
+    "aktiv",
+    "alışv",
+    "araşt",
+    "azalt",
+    "ağır",
+    "beyin",
+    "bile",
+    "bilek",
+    "bilim",
+    "bin",
+    "buldu",
+    "daki",
+    "dakik",
+    "deman",
+    "düzen",
+    "düşür",
+    "egzer",
+    "etmen",
+    "günde",
+    "günlü",
+    "harek",
+    "hong",
+    "incel",
+    "ingil",
+    "insan",
+    "ivmeö",
+    "kapsa",
+    "kayde",
+    "kayna",
+    "kong",
+    "koruy",
+    "koydu",
+    "merdi",
+    "oranı",
+    "orta",
+    "ortay",
+    "pekin",
+    "poşet",
+    "riski",
+    "sağlı",
+    "spor",
+    "süren",
+    "takip",
+    "takıl",
+    "tarzı",
+    "taşım",
+    "tutma",
+    "vakal",
+    "vakas",
+    "veril",
+    "vurgu",
+    "yalnı",
+    "yapma",
+    "yarı",
+    "yarıy",
+    "yaşam",
+    "yaşlı",
+    "yerin",
+    "yetiş",
+    "yoğun",
+    "yönte",
+    "yürüt",
+    "yüzde",
+    "yıllı",
+    "çalış",
+    "çıkma",
+    "üzeri"
+   ],
+   "at": "2026-12-13T23:27:34.769695+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ca8dc9f4b6",
-   "post_id": "529346797199852_1498303095742731",
-   "title": "İktidardan seçmeli göreve iade: \"Demokrasi parça parça işlemez\"",
-   "at": "2026-12-12T02:40:37.269764+00:00",
-   "yazim": "claude",
-   "metin": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi. Türk bu adımı yeterli bulmadığını söyledi ve Cumhurbaşkanı Erdoğan'a teşekkür etti.\n\nMuhalefet ise iktidarın çifte standart uyguladığına dikkat çekiyor.\n\n— Tutuklu İBB Başkanı Ekrem İmamoğlu, “Ahmet Özer niçin görevine dönmüyor? Keyfilik mi, talimat mı?” diye sordu.\n— Ahmet Özer ise “Demokrasi ve hukuk parça parça işlemez” dedi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/iktidardan-secmeli-goreve-iade-demokrasi-parca-parca-islemez-751560"
-   ]
-  },
   {
    "id": "3c3d6def4d",
    "post_id": "529346797199852_1498311502408557",
@@ -15286,6 +15308,17 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/karekodlu-plaka-zorunlu-mu-mevcut-arac-plakalari-degisecek-mi-yeni-2090024"
    ]
+  },
+  {
+   "id": "ba2870a2cf",
+   "post_id": "529346797199852_1500407765532264",
+   "title": "Demans vakalarının yüzde 45'i yaşam tarzından kaynaklanıyor: Merdiven çıkmak riski yarı yarıya azaltıyor",
+   "at": "2026-12-13T23:27:34.769695+00:00",
+   "yazim": "claude",
+   "metin": "Pekin ve Hong Kong'daki araştırmacılar, günde 5 dakika süren yoğun hareketin demans riskini yarı yarıya azalttığını buldu.\n\n— Çalışmada, düzenli spor yapmayan 31 bin 733 orta yaşlı İngiliz yetişkinin bileklerine takılan ivmeölçer verileri incelendi.\n\n— Yedi yıllık takipte 280 demans vakası kaydedildi.\n\n— Günde yalnızca 2 dakikalık yoğun hareket bile riski yüzde 30 oranında düşürdü.\n\n— Araştırmacılar, bu yöntemin düzenli egzersizin yerini tutmayacağını vurguladı.",
+   "sources": [
+    "Karar: https://www.karar.com/saglik-haberleri/demans-nasil-onlenir-alzheimer-hastaligindan-nasil-korunulur-hangi-2090021"
+   ]
   }
  ],
  "fails": {
@@ -15550,8 +15583,6 @@
   "d7e5d2c474": 2
  },
  "fail_log": [
-  "2026-12-13T19:17 Evinin önüne çağırıp öldürdüler: 2 şüpheli tutuklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T20:20 Nano Banana, üçüncü nesille baştan aşağı yenilendi: Artık ne -> ValueError: yanıt okunamadı",
   "2026-12-13T20:45 Antakya’da depremzedelerden protesto: “Evler teslim edilmede -> ValueError: yanıt okunamadı",
   "2026-12-13T20:45 Antakya’da depremzedelerden protesto: “Evler teslim edilmede -> ValueError: cümle yarım kalmış: '— Yüzde 74 peşin ödeme indirimin'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T20:58 Demiryollarında kazaları bitiren şaşırtıcı yöntem: Rayları b -> ValueError: yanıt okunamadı",
@@ -15589,7 +15620,9 @@
   "2026-12-13T22:23 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: yanıt okunamadı",
   "2026-12-13T22:36 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: yanıt okunamadı",
   "2026-12-13T23:02 Fırsatçılar yine iş başında: 10 TL’lik çubuk krakerin fiyatı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T23:02 Fırsatçılar yine iş başında: 10 TL’lik çubuk krakerin fiyatı -> ValueError: yanıt okunamadı"
+  "2026-12-13T23:02 Fırsatçılar yine iş başında: 10 TL’lik çubuk krakerin fiyatı -> ValueError: yanıt okunamadı",
+  "2026-12-13T23:27 Demans vakalarının yüzde 45'i yaşam tarzından kaynaklanıyor: -> ValueError: yanıt okunamadı",
+  "2026-12-13T23:27 Demans vakalarının yüzde 45'i yaşam tarzından kaynaklanıyor: -> ValueError: cümle yarım kalmış: 'nde 2 dakikalık yoğun hareket bile riski'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
