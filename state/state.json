@@ -15597,15 +15597,10 @@
   "451ecd7d9d": 2,
   "efe0faa081": 1,
   "67df882dab": 2,
-  "4a71b104bd": 1
+  "4a71b104bd": 2,
+  "94c0112aee": 1
  },
  "fail_log": [
-  "2026-12-13T03:35 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:39 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:39 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:39 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:39 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:39 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
   "2026-12-13T03:39 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
   "2026-12-13T03:39 43. Tüyap Uluslararası İstanbul Kitap Fuarı Onur Yazarı Lati -> ValueError: yanıt okunamadı",
   "2026-12-13T03:51 65 ülke katıldı Türkiye zirveye oturdu: En iyi turizm köyü T -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15639,7 +15634,13 @@
   "2026-12-13T04:24 Ulu önder Gazi Mustafa Kemal Atatürk’ün Bilecik’e gelişi can -> ValueError: yanıt okunamadı",
   "2026-12-13T04:24 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı",
   "2026-12-13T04:24 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı",
-  "2026-12-13T04:24 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı"
+  "2026-12-13T04:24 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:28 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:28 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:28 Gerze Belediye Başkanı Osman Belovacıklı Cumhuriyet’e konuşt -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: yanıt okunamadı",
+  "2026-12-13T04:28 Göreve geldiklerinden beri kredi kullanmadıklarını belirten  -> ValueError: cümle yarım kalmış: ' iki yıldır yeni icra gelmediğini anlatt'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
