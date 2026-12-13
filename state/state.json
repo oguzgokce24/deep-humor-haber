@@ -12672,24 +12672,72 @@
     "şubat"
    ],
    "at": "2026-12-13T10:30:05.706381+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "fener",
+    "futbo",
+    "kadro",
+    "maçı",
+    "trabz",
+    "önces"
+   ],
+   "tok": [
+    "almad",
+    "alınm",
+    "asens",
+    "ağrıl",
+    "dev",
+    "enfek",
+    "evind",
+    "fener",
+    "forma",
+    "futbo",
+    "giyem",
+    "grip",
+    "hafta",
+    "hakan",
+    "ise",
+    "isim",
+    "istiy",
+    "kadro",
+    "kala",
+    "kayıp",
+    "kazan",
+    "laciv",
+    "lig",
+    "lukak",
+    "marco",
+    "maç",
+    "maça",
+    "maçta",
+    "maçı",
+    "maçın",
+    "mert",
+    "neden",
+    "nin",
+    "nun",
+    "oynan",
+    "romel",
+    "saaat",
+    "sakat",
+    "sarı",
+    "süper",
+    "sürme",
+    "trabz",
+    "trend",
+    "yanda",
+    "yer",
+    "yok",
+    "çıkar",
+    "önces",
+    "öğren"
+   ],
+   "at": "2026-12-13T10:43:06.895163+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b7c6168f36",
-   "post_id": "529346797199852_1497654212474286",
-   "title": "MEB açıkladı: Öğretmenlerin mazeret tayini başvuruları 21 Aralık’ta başlayacak",
-   "at": "2026-12-11T13:36:16.519060+00:00",
-   "yazim": "claude",
-   "metin": "Milli Eğitim Bakanlığı, mazeret nedeniyle yer değiştirmek isteyen öğretmenler için 2027 takvimini açıkladı.\n\nAile birliği, sağlık ve can güvenliği gibi mazeretleri olan kadrolu öğretmenler başvuru yapabilecek. Ön başvurular 21-30 Aralık 2026 arasında alınacak.\n\n— İl içi tercihler 5-6 Ocak 2027'de, atamalar 7 Ocak'ta yapılacak.\n— İller arası tercihler 12-18 Ocak 2027'de, atamalar 19 Ocak'ta yapılacak.\n— Başvurular mebbis.meb.gov.tr ve personel.meb.gov.tr üzerinden elektronik olarak yapılacak.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/gundem/ogretmenlerin-mazerete-bagli-yer-degistirme-basvurulari-basliyor-966263.html",
-    "NTV: https://www.ntv.com.tr/turkiye/galeri-ogretmenlerin-2027-il-ici-ve-il-disi-yer-degistirme-basvurulari-ne-zaman-meb-takvimi-duyurdu-1755043",
-    "Sözcü: https://www.sozcu.com.tr/meb-acikladi-ogretmenlerin-mazeret-tayini-basvurulari-21-aralikta-baslayacak-p388838",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/son-dakika-meb-acikladi-ogretmenlerin-mazerete-bagli-tayin-takvimi-belli-oldu-2564084",
-    "Karar: https://www.karar.com/guncel-haberler/meb-duyurdu-15-bin-ogretmen-adayi-icin-basvurular-basladi-iste-basvuru-2089613"
-   ]
-  },
   {
    "id": "0d8f5e3ed9",
    "post_id": "529346797199852_1497665642473143",
@@ -15161,6 +15209,19 @@
     "CNN Türk: https://www.cnnturk.com/egitim/somestr-tatili-ne-zaman-2027-somestr-tatiline-kac-gun-kaldi-somestr-tatili-ne-zaman-kac-gun-surecek-3499272",
     "NTV: https://www.ntv.com.tr/turkiye/galeri-ramazan-ayi-baslangic-tarihi-2027-ramazan-ayi-ne-zaman-hangi-ayda-basliyor-bayram-tatili-kac-gun-1755287"
    ]
+  },
+  {
+   "id": "ccde60775c",
+   "post_id": "529346797199852_1499782072261500",
+   "title": "Trabzonspor maçı öncesi... Fenerbahçe'de 2 futbolcu kadroya alınmadı",
+   "at": "2026-12-13T10:43:06.895163+00:00",
+   "yazim": "claude",
+   "metin": "Fenerbahçe'de Romelu Lukaku ve Mert Hakan Yandaş, Trabzonspor maçının kadrosuna alınmadı.\n\n— Lukaku'nun ağrıları, Mert Hakan Yandaş'ın ise grip enfeksiyonu olduğu öğrenildi.\n— Marco Asensio da sakatlığı nedeniyle bu maçta forma giyemeyecek.\n— Maç, Trendyol Süper Lig'in 15. haftasında Fenerbahçe'nin evinde oynanacak.\n— Sarı-lacivertliler, kazanarak kayıpsız sürmek istiyor.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/spor/futbol/fenerbahcede-trabzonspor-maci-oncesi-iki-isim-kadrodan-cikarildi-3506326",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/trabzonspor-maci-oncesi-fenerbahce-de-2-futbolcu-kadroya-alinmadi-2564514",
+    "Sözcü Spor: https://www.sozcu.com.tr/dev-maca-saaatler-kala-fenerbahcede-sok-iki-futbolcu-kadroda-yok-p389228"
+   ]
   }
  ],
  "fails": {
@@ -15419,8 +15480,6 @@
   "db7159e421": 1
  },
  "fail_log": [
-  "2026-12-13T06:01 Profesör Öztaş: Mide botoksunda yüzde 2 kilo kaybı zor görül -> ValueError: yanıt okunamadı",
-  "2026-12-13T06:01 Profesör Öztaş: Mide botoksunda yüzde 2 kilo kaybı zor görül -> ValueError: yanıt okunamadı",
   "2026-12-13T06:01 Yıldıray Oğur: Bir bürokratın eşinin şirket ortaklığını öğre -> ValueError: yanıt okunamadı",
   "2026-12-13T06:01 Yıldıray Oğur: Bir bürokratın eşinin şirket ortaklığını öğre -> ValueError: yanıt okunamadı",
   "2026-12-13T06:01 Yıldıray Oğur: Bir bürokratın eşinin şirket ortaklığını öğre -> ValueError: yanıt okunamadı",
@@ -15458,7 +15517,9 @@
   "2026-12-13T09:35 Hayvanat bahçesinden kaçan kaplan günler sonra yakalandı: Gü -> ValueError: yanıt okunamadı",
   "2026-12-13T09:35 Hayvanat bahçesinden kaçan kaplan günler sonra yakalandı: Gü -> ValueError: yanıt okunamadı",
   "2026-12-13T09:35 Hayvanat bahçesinden kaçan kaplan günler sonra yakalandı: Gü -> ValueError: yanıt okunamadı",
-  "2026-12-13T10:17 ABD'li profesörden otomotiv dünyasını sarsacak açıklama: Ame -> ValueError: yanıt okunamadı"
+  "2026-12-13T10:17 ABD'li profesörden otomotiv dünyasını sarsacak açıklama: Ame -> ValueError: yanıt okunamadı",
+  "2026-12-13T10:43 Trabzonspor maçı öncesi... Fenerbahçe'de 2 futbolcu kadroya  -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-13T10:43 Trabzonspor maçı öncesi... Fenerbahçe'de 2 futbolcu kadroya  -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
