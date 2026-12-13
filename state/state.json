@@ -2,60 +2,6 @@
  "seen": [
   {
    "fp": [
-    "dere",
-    "devri",
-    "hayat",
-    "kamyo",
-    "kaybe",
-    "sürüc",
-    "yatağ"
-   ],
-   "tok": [
-    "ardan",
-    "ardın",
-    "artvi",
-    "belir",
-    "besim",
-    "cenaz",
-    "dere",
-    "devle",
-    "devri",
-    "direk",
-    "ekipl",
-    "gelen",
-    "gitti",
-    "gören",
-    "hasta",
-    "hâkim",
-    "ihbar",
-    "ilçen",
-    "ilçes",
-    "incel",
-    "kaldı",
-    "kamyo",
-    "kazay",
-    "mahal",
-    "merca",
-    "meyda",
-    "morgu",
-    "nde",
-    "olay",
-    "sağlı",
-    "sonuc",
-    "sürüc",
-    "yatağ",
-    "yaşam",
-    "yaşan",
-    "yaşın",
-    "yeri",
-    "yerin",
-    "yitir",
-    "öldüğ"
-   ],
-   "at": "2026-12-11T20:24:01.867740+00:00"
-  },
-  {
-   "fp": [
     "abd",
     "islam",
     "merke",
@@ -12698,6 +12644,40 @@
     "ürünl"
    ],
    "at": "2026-12-13T08:15:30.505519+00:00"
+  },
+  {
+   "fp": [
+    "9",
+    "galib",
+    "hasre",
+    "maça",
+    "sivas",
+    "çıktı"
+   ],
+   "tok": [
+    "aldı",
+    "beyaz",
+    "fatih",
+    "galib",
+    "hasre",
+    "karag",
+    "kırmı",
+    "lig",
+    "maça",
+    "maçın",
+    "mağlu",
+    "puan",
+    "sahas",
+    "sivas",
+    "topla",
+    "yalnı",
+    "yedin",
+    "yenil",
+    "çıktı",
+    "üst",
+    "üste"
+   ],
+   "at": "2026-12-13T08:28:11.207098+00:00"
   }
  ],
  "posted": [
@@ -15463,15 +15443,11 @@
   "92331684ad": 2,
   "a5445b0e1b": 1,
   "553224bcd3": 1,
-  "46a06e1ab8": 1
+  "46a06e1ab8": 1,
+  "e1568ae66f": 1,
+  "5f97df5bc6": 1
  },
  "fail_log": [
-  "2026-12-13T04:57 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
-  "2026-12-13T04:57 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
-  "2026-12-13T04:57 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
-  "2026-12-13T05:10 'Yerim dar' diyene kedi, köpek kiralayan uygulama -> ValueError: yanıt okunamadı",
-  "2026-12-13T05:10 'Yerim dar' diyene kedi, köpek kiralayan uygulama -> ValueError: yanıt okunamadı",
-  "2026-12-13T05:10 'Yerim dar' diyene kedi, köpek kiralayan uygulama -> ValueError: yanıt okunamadı",
   "2026-12-13T05:10 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
   "2026-12-13T05:10 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
   "2026-12-13T05:10 Bitkiler de sesi algılıyor: Müzik zevkleri çok farklı -> ValueError: yanıt okunamadı",
@@ -15505,7 +15481,13 @@
   "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
   "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
   "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
-  "2026-12-13T07:25 Netflix'in ilk CEO'su Marc Randolph anlattı: Neredeyse Netfl -> ValueError: yanıt okunamadı"
+  "2026-12-13T07:25 Netflix'in ilk CEO'su Marc Randolph anlattı: Neredeyse Netfl -> ValueError: yanıt okunamadı",
+  "2026-12-13T08:28 Biran Damla Yılmaz’dan itiraf: Öldürseniz aynı projeye girme -> ValueError: yanıt okunamadı",
+  "2026-12-13T08:28 Biran Damla Yılmaz’dan itiraf: Öldürseniz aynı projeye girme -> ValueError: yanıt okunamadı",
+  "2026-12-13T08:28 Biran Damla Yılmaz’dan itiraf: Öldürseniz aynı projeye girme -> ValueError: yanıt okunamadı",
+  "2026-12-13T08:28 Babacan Anadolu turuna çıkıyor: İlk durağı Denizli -> ValueError: yanıt okunamadı",
+  "2026-12-13T08:28 Babacan Anadolu turuna çıkıyor: İlk durağı Denizli -> ValueError: yanıt okunamadı",
+  "2026-12-13T08:28 Babacan Anadolu turuna çıkıyor: İlk durağı Denizli -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
