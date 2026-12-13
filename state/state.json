@@ -2,51 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "ajans",
-    "bilmi",
-    "dur",
-    "durak",
-    "engel",
-    "erişi",
-    "sansü"
-   ],
-   "tok": [
-    "ajans",
-    "aynı",
-    "basın",
-    "başla",
-    "bilmi",
-    "diğer",
-    "dur",
-    "durak",
-    "dönem",
-    "engel",
-    "erişi",
-    "gazet",
-    "getir",
-    "güven",
-    "hesap",
-    "iktid",
-    "itira",
-    "kendi",
-    "kıska",
-    "mezop",
-    "nın",
-    "onlar",
-    "sansü",
-    "siber",
-    "sürer",
-    "taleb",
-    "welat",
-    "yanda",
-    "yaşam",
-    "yönel"
-   ],
-   "at": "2026-12-12T02:27:55.423879+00:00"
-  },
-  {
-   "fp": [
     "181",
     "aile",
     "dayan",
@@ -12548,20 +12503,58 @@
     "üzeri"
    ],
    "at": "2026-12-13T14:18:59.693405+00:00"
+  },
+  {
+   "fp": [
+    "61",
+    "bölge",
+    "etkil",
+    "fethi",
+    "güven",
+    "kişi",
+    "tahli",
+    "taşkı"
+   ],
+   "tok": [
+    "afad",
+    "alınd",
+    "ardın",
+    "açtı",
+    "bildi",
+    "bölge",
+    "can",
+    "duyur",
+    "edile",
+    "ekipl",
+    "etkil",
+    "fethi",
+    "gelen",
+    "gönde",
+    "güven",
+    "ihbar",
+    "ilçes",
+    "kaybı",
+    "meyda",
+    "muğla",
+    "neden",
+    "nın",
+    "olayd",
+    "sağan",
+    "sevk",
+    "tahli",
+    "taşkı",
+    "yağış",
+    "yaşan",
+    "yere",
+    "yol",
+    "çalış",
+    "çıkar",
+    "şidde"
+   ],
+   "at": "2026-12-13T14:31:26.259515+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "4310e0fca0",
-   "post_id": "529346797199852_1497899809116393",
-   "title": "MHP'den gazetecileri ilgilendiren RTÜK teklifi: \"Dijital platformlar üzerindeki denetim artırılsın\"",
-   "at": "2026-12-11T17:26:15.660599+00:00",
-   "yazim": "claude",
-   "metin": "MHP Genel Başkan Yardımcısı İsmail Özdemir, dijital platformların RTÜK denetimine alınmasını ve sokak röportajı yapanlara basın kartı şartı getirilmesini önerdi.\n\n— Özdemir, TBMM Genel Kurulu'ndaki konuşmasında dijital medyanın millî güvenlik açısından denetlenmesi gerektiğini savundu.\n— Basın kartı olmayanların sokak röportajı yapmasına izin verilmemesini istedi.\n— Yabancı dijital platformlara uygulanan vergilerin artırılmasını ve bu mecralara reklam harcamalarının sınırlandırılmasını da önerdi.\n— Bağımsız gazetecilerin BAĞ-KUR kapsamındaki mağduriyetlerinin giderilmesinin önemli olduğunu belirtti.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/mhpden-gazetecileri-ilgilendiren-rtuk-teklifi-dijital-platformlar-2089659"
-   ]
-  },
   {
    "id": "345f27d508",
    "post_id": "529346797199852_1497911185781922",
@@ -15027,6 +15020,19 @@
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/ankara/ankara-uluslararasi-ogrenciler-ikamet-izni-uzatma-islemlerini-cep-telefonundan-yapabilecek-3506457",
     "Sabah: https://www.sabah.com.tr/gundem/2026/12/13/bakan-ciftci-uluslararasi-ogrenciler-ikamet-izni-uzatma-islemlerini-cep-telefonundan-yapabilecek",
     "Sözcü: https://www.sozcu.com.tr/bakan-ciftci-acikladi-ogrenci-ikamet-izni-basvurularinda-gocbil-donemi-p389260"
+   ]
+  },
+  {
+   "id": "d0b2fe8891",
+   "post_id": "529346797199852_1499985388907835",
+   "title": "Fethiye'de şiddetli yağış: Taşkından etkilenen 61 kişi tahliye edildi",
+   "at": "2026-12-13T14:31:26.259515+00:00",
+   "yazim": "claude",
+   "metin": "Muğla'nın Fethiye ilçesinde etkili olan sağanak taşkınlara yol açtı, 61 kişi tahliye edildi.\n\nAFAD, olayda can kaybı ya da yaralanma yaşanmadığını duyurdu.\n\n— AFAD'a gelen 80 ihbarın ardından ekipler bölgeye gönderildi.\n— Ekipler, taşkından etkilenen 61 kişiyi güvenli bir yere çıkardı.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/fethiyede-taskin-61-kisi-ekiplerce-guvenli-bolgeye-alindi-966415.html",
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/ankara/fethiyede-taskindan-etkilenen-61-kisi-guvenli-bolgelere-tahliye-edildi-3506440",
+    "BirGün: https://www.birgun.net/haber/fethiye-de-siddetli-yagis-taskindan-etkilenen-61-kisi-tahliye-edildi-751835"
    ]
   }
  ],
