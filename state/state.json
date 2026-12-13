@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bağlı",
-    "başla",
-    "başvu",
-    "değiş",
-    "duyur",
-    "mazer",
-    "meb",
-    "takvi",
-    "tayin",
-    "yer",
-    "öğret"
-   ],
-   "tok": [
-    "adayı",
-    "aile",
-    "alına",
-    "aralı",
-    "arası",
-    "atama",
-    "bağlı",
-    "başla",
-    "başlı",
-    "başvu",
-    "bin",
-    "birli",
-    "can",
-    "değiş",
-    "duyur",
-    "dışı",
-    "elekt",
-    "eğiti",
-    "gov",
-    "görev",
-    "güven",
-    "iller",
-    "istey",
-    "içi",
-    "kadro",
-    "kayıt",
-    "kurum",
-    "mazer",
-    "meb",
-    "mebbi",
-    "milli",
-    "neden",
-    "ocak",
-    "perso",
-    "resmi",
-    "sağlı",
-    "takvi",
-    "tatil",
-    "tayin",
-    "terci",
-    "yapab",
-    "yapan",
-    "yapıl",
-    "yarıy",
-    "yer",
-    "zaman",
-    "öğret",
-    "üzeri"
-   ],
-   "at": "2026-12-11T13:36:16.519060+00:00"
-  },
-  {
-   "fp": [
     "diplo",
     "hayat",
     "istan",
@@ -12514,20 +12448,74 @@
     "şikây"
    ],
    "at": "2026-12-13T01:26:36.802415+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "halde",
+    "işsiz",
+    "kişi",
+    "milyo",
+    "resmi",
+    "sayıl"
+   ],
+   "tok": [
+    "aktif",
+    "arama",
+    "atıl",
+    "ayınd",
+    "başla",
+    "bin",
+    "dayan",
+    "dev",
+    "dışın",
+    "ekim",
+    "eylül",
+    "geniş",
+    "gerek",
+    "geril",
+    "grubu",
+    "göre",
+    "gücü",
+    "gücün",
+    "hafta",
+    "halde",
+    "iken",
+    "ini",
+    "ise",
+    "isted",
+    "istey",
+    "içind",
+    "işe",
+    "işsiz",
+    "kadın",
+    "kalıy",
+    "kapsa",
+    "karşı",
+    "kişil",
+    "oluşt",
+    "oranı",
+    "potan",
+    "rakam",
+    "resmi",
+    "sayıl",
+    "sayıs",
+    "seviy",
+    "sınıf",
+    "tanım",
+    "tüik",
+    "ulaşt",
+    "veril",
+    "yakla",
+    "yükse",
+    "yüzde",
+    "çalış",
+    "şartl"
+   ],
+   "at": "2026-12-13T01:39:18.950493+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "30edef3dfc",
-   "post_id": "529346797199852_1497291912510516",
-   "title": "Aydın’da 8 bin dönümde kollar sıvandı: Üstleri tek tek termal örtüyle kapatılıyor",
-   "at": "2026-12-11T05:31:24.428023+00:00",
-   "yazim": "claude",
-   "metin": "Aydın'ın Efeler ilçesinde 8 bin dönümlük enginar bahçeleri, zirai don riskine karşı tek tek termal örtüyle kapatılıyor.\n\n— Gölhisar Mahallesi'nde yoğunlaşan bahçelerde çiftçiler hasata ara verip koruma çalışmasına başladı.\n— Bitkilerin dış yaprakları göbek kısmında toplanıp lastikle sabitleniyor, ardından özel termal örtüyle kapatılıyor.\n— Üretici Dilayda Bilge, geçen yıl alınan önlemlerle ürünün bir kısmını kurtardıklarını, ancak genç başların soğuktan zarar gördüğünü söyledi.\n— Bilge'ye göre enginar sıfırın altına düşünce hızla bozuluyor; içi karardığı için ne sofrada ne pazarda tüketilebiliyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/aydinda-8-bin-donumde-kollar-sivandi-ustleri-tek-tek-termal-ortuyle-2089479"
-   ]
-  },
   {
    "id": "e4a2ace92a",
    "post_id": "529346797199852_1497299679176406",
@@ -15092,6 +15080,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/elektronik-kelepceye-ragmen-can-guvenliginden-endise-ediyor-sabiha-nin-mucadelesi-suruyor-2564431"
    ]
+  },
+  {
+   "id": "2c3e87cb87",
+   "post_id": "529346797199852_1499364615636579",
+   "title": "5,5 milyon kişi işsiz olduğu halde resmi olarak işsiz sayılmıyor",
+   "at": "2026-12-13T01:39:18.950493+00:00",
+   "yazim": "claude",
+   "metin": "Türkiye'de çalışmak isteyen yaklaşık 5,5 milyon kişi, resmi işsizlik rakamının dışında kalıyor.\n\n— Bu kişilerin yüzde 61'i kadın.\n— TÜİK'in Ekim verilerine göre resmi olarak 2 milyon 937 bin kişi işsiz sayıldı ve işsizlik oranı yüzde 8,3 oldu.\n— Resmi işsiz sayılmak için son dört haftada aktif iş aramak ve iki hafta içinde işe başlayabilmek gerekiyor. Bu şartları karşılayamayanlar \"potansiyel iş gücü\" olarak sınıflandırılıyor.\n— Daha geniş kapsamlı \"atıl iş gücü\" oranı Eylül'de yüzde 31,2 iken Ekim'de yüzde 31,6'ya yükseldi.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/tuik-issizlik-orani-yuzde-kac-kimler-issiz-sayiliyor-genis-tanimli-2089869"
+   ]
   }
  ],
  "fails": {
@@ -15335,12 +15334,10 @@
   "b355938434": 1,
   "451ecd7d9d": 2,
   "efe0faa081": 1,
-  "67df882dab": 2
+  "67df882dab": 2,
+  "79775b73b9": 1
  },
  "fail_log": [
-  "2026-12-12T22:55 Türkiye'nin duygusal haritası çıkarıldı: Toplumsal güven yüz -> ValueError: yanıt okunamadı",
-  "2026-12-12T22:55 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
-  "2026-12-12T22:55 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: yanıt okunamadı",
   "2026-12-12T22:55 Pazarda fiyatını gören şaşırıyor ama tarlada demeti 7 TL: Sa -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-12T22:55 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
   "2026-12-12T22:55 Vahşi yaşam komedi ödülü: 'Sincap aniden baykuşun kafasına a -> ValueError: yanıt okunamadı",
@@ -15377,7 +15374,10 @@
   "2026-12-13T00:48 Şarlatanlıktan anaakım tedaviye: Kayropraktik hakikaten işe  -> ValueError: yanıt okunamadı",
   "2026-12-13T00:48 Şarlatanlıktan anaakım tedaviye: Kayropraktik hakikaten işe  -> ValueError: yanıt okunamadı",
   "2026-12-13T00:48 Şarlatanlıktan anaakım tedaviye: Kayropraktik hakikaten işe  -> ValueError: yanıt okunamadı",
-  "2026-12-13T01:01 Bu bölümleri okurken bir kez daha düşünün: TÜİK açıkladı, ço -> ValueError: yanıt okunamadı"
+  "2026-12-13T01:01 Bu bölümleri okurken bir kez daha düşünün: TÜİK açıkladı, ço -> ValueError: yanıt okunamadı",
+  "2026-12-13T01:39 Safranbolu’da ‘bağımsız gençler’ buluşması: Bağımlılıklara k -> ValueError: yanıt okunamadı",
+  "2026-12-13T01:39 Safranbolu’da ‘bağımsız gençler’ buluşması: Bağımlılıklara k -> ValueError: yanıt okunamadı",
+  "2026-12-13T01:39 Safranbolu’da ‘bağımsız gençler’ buluşması: Bağımlılıklara k -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
