@@ -12656,6 +12656,59 @@
     "ücret"
    ],
    "at": "2026-12-13T03:15:06.791493+00:00"
+  },
+  {
+   "fp": [
+    "afetl",
+    "artır",
+    "dikka",
+    "hazır",
+    "kapas",
+    "karşı",
+    "sağlı",
+    "siste",
+    "uzman",
+    "çekti",
+    "önces",
+    "önemi",
+    "şart"
+   ],
+   "tok": [
+    "acil",
+    "afetl",
+    "artan",
+    "artır",
+    "bülen",
+    "derne",
+    "dikka",
+    "erbil",
+    "eğiti",
+    "gerek",
+    "hasta",
+    "hazır",
+    "kapas",
+    "karşı",
+    "kriz",
+    "mobil",
+    "otomo",
+    "prof",
+    "sağlı",
+    "servi",
+    "siste",
+    "tanı",
+    "tıp",
+    "uzman",
+    "vurgu",
+    "yapıl",
+    "yönel",
+    "yükün",
+    "çalış",
+    "çekti",
+    "önces",
+    "önemi",
+    "şart"
+   ],
+   "at": "2026-12-13T03:31:27.207947+00:00"
   }
  ],
  "posted": [
@@ -15468,20 +15521,11 @@
   "451ecd7d9d": 2,
   "efe0faa081": 1,
   "67df882dab": 2,
-  "83fa70d034": 2,
-  "ae1ebe578a": 1,
-  "cec99f98db": 1
+  "ae1ebe578a": 2,
+  "cec99f98db": 1,
+  "f5aa3ba45b": 1
  },
  "fail_log": [
-  "2026-12-13T03:03 Lüks otomobil önündeki araca çarptı: 7 yaralı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-13T03:03 Görünürlük azaldı, yoksulluk ve emek sömürüsü derinleşti -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:03 Görünürlük azaldı, yoksulluk ve emek sömürüsü derinleşti -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:03 Görünürlük azaldı, yoksulluk ve emek sömürüsü derinleşti -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:03 Ankara’nın ayazını emeğin dayanışması ısıttı -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:03 Ankara’nın ayazını emeğin dayanışması ısıttı -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:03 Ankara’nın ayazını emeğin dayanışması ısıttı -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:07 Lüks otomobil önündeki araca çarptı: 7 yaralı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-13T03:07 Lüks otomobil önündeki araca çarptı: 7 yaralı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-13T03:07 Lüks otomobil önündeki araca çarptı: 7 yaralı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-13T03:07 Görünürlük azaldı, yoksulluk ve emek sömürüsü derinleşti -> ValueError: yanıt okunamadı",
   "2026-12-13T03:07 Görünürlük azaldı, yoksulluk ve emek sömürüsü derinleşti -> ValueError: yanıt okunamadı",
@@ -15512,7 +15556,16 @@
   "2026-12-13T03:27 Tarihi kırılma -> ValueError: yanıt okunamadı",
   "2026-12-13T03:27 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
   "2026-12-13T03:27 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
-  "2026-12-13T03:27 Norveç’in kumbarası -> ValueError: yanıt okunamadı"
+  "2026-12-13T03:27 Norveç’in kumbarası -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Okumaya değer üç kitap eleştirisi -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Uzmanlar afetlere karşı sağlık sistemlerinde kapasite artırı -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Tarihi kırılma -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Tarihi kırılma -> ValueError: yanıt okunamadı",
+  "2026-12-13T03:31 Tarihi kırılma -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
