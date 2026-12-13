@@ -2,46 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "erkek",
-    "kadın",
-    "katle"
-   ],
-   "tok": [
-    "alınm",
-    "ateşl",
-    "aşama",
-    "birse",
-    "boşan",
-    "cezas",
-    "devam",
-    "dikka",
-    "dün",
-    "ediyo",
-    "erkek",
-    "ettiğ",
-    "haber",
-    "hazal",
-    "ise",
-    "kadın",
-    "katle",
-    "kaya",
-    "kendi",
-    "kopar",
-    "polit",
-    "redde",
-    "silah",
-    "sivas",
-    "tekta",
-    "çekil",
-    "öldür",
-    "ölüml",
-    "önlem"
-   ],
-   "at": "2026-12-12T04:12:40.042845+00:00"
-  },
-  {
-   "fp": [
     "47",
     "ayda",
     "depre",
@@ -15161,20 +15121,11 @@
   "db7159e421": 1,
   "4d8c300e85": 1,
   "fc95464623": 1,
-  "8e52b9fbce": 1,
-  "6bf3ecbf5e": 1,
-  "1829b7710e": 1
+  "8e52b9fbce": 2,
+  "6bf3ecbf5e": 2,
+  "1829b7710e": 2
  },
  "fail_log": [
-  "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
-  "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
-  "2026-12-13T07:25 Ece Moray en büyük korkusunu anlattı: Küçük bir otelde yaşam -> ValueError: yanıt okunamadı",
-  "2026-12-13T07:25 Netflix'in ilk CEO'su Marc Randolph anlattı: Neredeyse Netfl -> ValueError: yanıt okunamadı",
-  "2026-12-13T08:28 Biran Damla Yılmaz’dan itiraf: Öldürseniz aynı projeye girme -> ValueError: yanıt okunamadı",
-  "2026-12-13T08:28 Biran Damla Yılmaz’dan itiraf: Öldürseniz aynı projeye girme -> ValueError: yanıt okunamadı",
-  "2026-12-13T08:28 Biran Damla Yılmaz’dan itiraf: Öldürseniz aynı projeye girme -> ValueError: yanıt okunamadı",
-  "2026-12-13T08:28 Babacan Anadolu turuna çıkıyor: İlk durağı Denizli -> ValueError: yanıt okunamadı",
-  "2026-12-13T08:28 Babacan Anadolu turuna çıkıyor: İlk durağı Denizli -> ValueError: yanıt okunamadı",
   "2026-12-13T08:28 Babacan Anadolu turuna çıkıyor: İlk durağı Denizli -> ValueError: yanıt okunamadı",
   "2026-12-13T08:32 Biran Damla Yılmaz’dan itiraf: Öldürseniz aynı projeye girme -> ValueError: yanıt okunamadı",
   "2026-12-13T09:35 Nörobilim açıkladı: En iyi fikirler neden duşta akla geliyor -> ValueError: yanıt okunamadı",
@@ -15205,7 +15156,16 @@
   "2026-12-13T16:12 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
   "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
   "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
-  "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı"
+  "2026-12-13T16:12 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Mete Kaan Kaynar yazdı: Gülünecek bir mevzu: Agnès’in taşı,  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Murat Ülker, merhum annesinin sözüyle anlattı: El eliyle tut -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı",
+  "2026-12-13T16:15 Sağlığa Evet Derneği: Tütün tekellerinin hedefi çocuklar ve  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
