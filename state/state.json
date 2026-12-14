@@ -13850,6 +13850,80 @@
     "zeyne"
    ],
    "at": "2026-12-14T05:07:05.045922+00:00"
+  },
+  {
+   "fp": [
+    "biz",
+    "dışar",
+    "fikre",
+    "ilkiz",
+    "içeri",
+    "çiğde"
+   ],
+   "tok": [
+    "appea",
+    "bakıy",
+    "biris",
+    "biz",
+    "diken",
+    "dışar",
+    "fikre",
+    "first",
+    "hapis",
+    "hür",
+    "ilkiz",
+    "içeri",
+    "kapat",
+    "linka",
+    "mater",
+    "olanl",
+    "post",
+    "sadec",
+    "site",
+    "the",
+    "çiğde"
+   ],
+   "at": "2026-12-14T05:10:42.116034+00:00"
+  },
+  {
+   "fp": [
+    "atmos",
+    "endiş",
+    "girdi",
+    "iktid",
+    "karaa",
+    "musta",
+    "olmal",
+    "seçim",
+    "statü",
+    "verme",
+    "öcala",
+    "ülke"
+   ],
+   "tok": [
+    "atmos",
+    "demok",
+    "diken",
+    "endiş",
+    "girdi",
+    "hukuk",
+    "iktid",
+    "karaa",
+    "musta",
+    "olmal",
+    "post",
+    "seçim",
+    "statü",
+    "the",
+    "vardı",
+    "verme",
+    "zarur",
+    "çoğal",
+    "çözüm",
+    "öcala",
+    "ülke"
+   ],
+   "at": "2026-12-14T05:10:49.012938+00:00"
   }
  ],
  "posted": [
@@ -16626,19 +16700,9 @@
   "f4ee355b1b": 1,
   "f168e29da8": 1,
   "6e91a27289": 1,
-  "35f3f6ed91": 2,
-  "eef995c447": 2
+  "7e06e8281c": 1
  },
  "fail_log": [
-  "2026-12-14T04:48 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:48 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:48 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:52 Çin'de 5,8 büyüklüğünde deprem: 14 kişi hayatını kaybetti -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:52 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:52 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:52 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:56 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:56 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
   "2026-12-14T04:56 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
   "2026-12-14T04:56 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
   "2026-12-14T04:56 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
@@ -16669,7 +16733,16 @@
   "2026-12-14T05:07 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
   "2026-12-14T05:07 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
   "2026-12-14T05:07 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:07 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı"
+  "2026-12-14T05:07 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Tezcan Karakuş Candan: Yonca Apartmanı yıkım tehdidi altında -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Tezcan Karakuş Candan: Yonca Apartmanı yıkım tehdidi altında -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:10 Tezcan Karakuş Candan: Yonca Apartmanı yıkım tehdidi altında -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
