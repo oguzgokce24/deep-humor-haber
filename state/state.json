@@ -2,47 +2,6 @@
  "seen": [
   {
    "fp": [
-    "abd",
-    "açıkl",
-    "dair",
-    "komün",
-    "küba",
-    "müdah",
-    "nden",
-    "olası",
-    "parti",
-    "savun"
-   ],
-   "tok": [
-    "abd",
-    "asker",
-    "belir",
-    "bildi",
-    "dair",
-    "daki",
-    "değiş",
-    "hedef",
-    "karşı",
-    "komit",
-    "komün",
-    "küba",
-    "müdah",
-    "nden",
-    "nin",
-    "olası",
-    "parti",
-    "pcc",
-    "savun",
-    "tehdi",
-    "yönet",
-    "öncel",
-    "ülked",
-    "ülken"
-   ],
-   "at": "2026-12-13T04:04:23.876414+00:00"
-  },
-  {
-   "fp": [
     "5",
     "araba",
     "bulab",
@@ -14738,20 +14697,61 @@
     "ülkem"
    ],
    "at": "2026-12-14T15:59:07.604065+00:00"
+  },
+  {
+   "fp": [
+    "6",
+    "8",
+    "kablo",
+    "lik",
+    "milyo",
+    "opera",
+    "tutuk"
+   ],
+   "tok": [
+    "adli",
+    "aksu",
+    "antal",
+    "bakır",
+    "belir",
+    "bırak",
+    "demir",
+    "değer",
+    "döşem",
+    "düzen",
+    "ekipl",
+    "hırsı",
+    "inşaa",
+    "kablo",
+    "kepez",
+    "kesme",
+    "kilog",
+    "kişil",
+    "kontr",
+    "kulla",
+    "lik",
+    "makas",
+    "nokta",
+    "otomo",
+    "satan",
+    "sattı",
+    "serbe",
+    "serik",
+    "ton",
+    "yapım",
+    "yol",
+    "zaman",
+    "çalan",
+    "çalar",
+    "çaldı",
+    "çalıp",
+    "çalış",
+    "şartı"
+   ],
+   "at": "2026-12-14T16:11:58.345974+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ab8c46c5e3",
-   "post_id": "529346797199852_1499034805669560",
-   "title": "Fatih Terim’in efsane repliği resmen tescillendi! \"What can ı do sometimes?\" artık hukuki koruma altında",
-   "at": "2026-12-12T17:43:44.737708+00:00",
-   "yazim": "claude",
-   "metin": "Fatih Terim'in \"What can I do sometimes?\" (Bazen ne yapabilirim?) repliği marka olarak tescil edildi.\n\n— Terim bu sözü EURO 2008 elemelerinde Yunanistan maçının ardından İngilizce basın toplantısında söylemişti.\n— Tescille birlikte cümlenin tekstilden oyuncağa, hediyelik eşyadan reklamlara kadar izinsiz kullanımı engellenecek.\n— Terim, Galatasaray'a dönüşünün yıl dönümünde sosyal medyadan aynı sözü paylaşarak esprili bir gönderme yapmıştı.",
-   "sources": [
-    "Karar: https://www.karar.com/hayat-haberleri/fatih-terimin-efsane-repligi-resmen-tescillendi-what-can-i-do-sometimes-2089828"
-   ]
-  },
   {
    "id": "2ae3f7e7c0",
    "post_id": "529346797199852_1499044575668583",
@@ -17271,6 +17271,18 @@
     "Yeni Şafak: https://www.yenisafak.com/gundem/abdullah-kigili-kimdir-kac-yasinda-nereli-4882858",
     "Karar: https://www.karar.com/guncel-haberler/abdullah-kigili-son-yolculuguna-ugurlandi-2090215"
    ]
+  },
+  {
+   "id": "47f4c2860a",
+   "post_id": "529346797199852_1501163982123309",
+   "title": "6.8 milyon TL'lik kablo çaldılar: Operasyonla yakalanan 6 kişi tutuklandı",
+   "at": "2026-12-14T16:11:58.345974+00:00",
+   "yazim": "claude",
+   "metin": "Antalya'da yol ve inşaat çalışmalarından bakır kablo çalan 10 şüpheli operasyonla yakalandı, 6'sı tutuklandı.\n\n— Şüpheliler, değeri 6,8 milyon TL olan 1,5 ton bakır kabloyu çalıp sattıkları belirlenen kişiler.\n— Jandarma, Serik, Aksu, Döşemealtı ve Kepez'de 16 noktaya eş zamanlı operasyon düzenledi.\n— Operasyonda 1 ton 573 kilogram bakır kablo, 4 demir kesme makası ve 4 araç ele geçirildi.\n— Şüphelilerden 4'ü adli kontrol şartıyla serbest bırakıldı.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/antalyada-6-8-milyon-tllik-kablo-hirsizligi-operasyonunda-6-tutuklama-43414210",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/6-8-milyon-tl-lik-kablo-caldilar-operasyonla-yakalanan-6-kisi-tutuklandi-2564922"
+   ]
   }
  ],
  "fails": {
@@ -17545,15 +17557,11 @@
   "17ae4b8c51": 1,
   "0950c3c469": 1,
   "903941b73a": 2,
-  "595b389e0f": 1
+  "595b389e0f": 1,
+  "07c24258bd": 1,
+  "7374e6633c": 1
  },
  "fail_log": [
-  "2026-12-14T06:08 Aydın’daki bu mahalle adeta \"Küçük Türkiye\"! Tam 67 farklı i -> ValueError: yanıt okunamadı",
-  "2026-12-14T06:08 Aydın’daki bu mahalle adeta \"Küçük Türkiye\"! Tam 67 farklı i -> ValueError: yanıt okunamadı",
-  "2026-12-14T06:08 Avrupa'nın en etkileyici tren rotaları: 2027 tatilleri için  -> ValueError: yanıt okunamadı",
-  "2026-12-14T06:08 Avrupa'nın en etkileyici tren rotaları: 2027 tatilleri için  -> ValueError: yanıt okunamadı",
-  "2026-12-14T06:08 Avrupa'nın en etkileyici tren rotaları: 2027 tatilleri için  -> ValueError: yanıt okunamadı",
-  "2026-12-14T06:12 Aydın’daki bu mahalle adeta \"Küçük Türkiye\"! Tam 67 farklı i -> ValueError: yanıt okunamadı",
   "2026-12-14T06:12 Aydın’daki bu mahalle adeta \"Küçük Türkiye\"! Tam 67 farklı i -> ValueError: yanıt okunamadı",
   "2026-12-14T06:12 Aydın’daki bu mahalle adeta \"Küçük Türkiye\"! Tam 67 farklı i -> ValueError: yanıt okunamadı",
   "2026-12-14T06:12 Avrupa'nın en etkileyici tren rotaları: 2027 tatilleri için  -> ValueError: yanıt okunamadı",
@@ -17587,7 +17595,13 @@
   "2026-12-14T15:08 Ali Ağaoğlu 72 yaşında 6. kez baba oldu! ABD’de dünyaya gele -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-14T15:08 Ali Ağaoğlu 72 yaşında 6. kez baba oldu! ABD’de dünyaya gele -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-14T15:08 Ali Ağaoğlu 72 yaşında 6. kez baba oldu! ABD’de dünyaya gele -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-14T15:59 Abdullah Kiğılı son yolculuğuna uğurlandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-14T15:59 Abdullah Kiğılı son yolculuğuna uğurlandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-14T16:12 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
+  "2026-12-14T16:12 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
+  "2026-12-14T16:12 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
+  "2026-12-14T16:12 ACLED: Sivil altyapıya saldırılar katlandı, 2027'den umudu k -> ValueError: yanıt okunamadı",
+  "2026-12-14T16:12 ACLED: Sivil altyapıya saldırılar katlandı, 2027'den umudu k -> ValueError: yanıt okunamadı",
+  "2026-12-14T16:12 ACLED: Sivil altyapıya saldırılar katlandı, 2027'den umudu k -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
