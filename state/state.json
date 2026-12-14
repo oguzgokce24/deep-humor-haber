@@ -13958,6 +13958,27 @@
     "şansa"
    ],
    "at": "2026-12-14T05:18:36.709470+00:00"
+  },
+  {
+   "fp": [
+    "arthu",
+    "beyaz",
+    "hepsi",
+    "mille",
+    "oyunu",
+    "oğlum",
+    "perde"
+   ],
+   "tok": [
+    "arthu",
+    "beyaz",
+    "hepsi",
+    "mille",
+    "oyunu",
+    "oğlum",
+    "perde"
+   ],
+   "at": "2026-12-14T05:22:13.745237+00:00"
   }
  ],
  "posted": [
@@ -16734,19 +16755,10 @@
   "f4ee355b1b": 1,
   "f168e29da8": 1,
   "6e91a27289": 1,
-  "91fc1e3485": 2,
-  "60e06a135b": 1
+  "60e06a135b": 2,
+  "175ba0f799": 1
  },
  "fail_log": [
-  "2026-12-14T05:03 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:03 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:03 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:03 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:03 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:03 Mustafa Karaalioğlu: Ülke seçim atmosferine girdiği için Öca -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:07 Zeynep Gürcanlı: Türkiye'nin yeni ekonomik ve güvenlik mimar -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:07 Zeynep Gürcanlı: Türkiye'nin yeni ekonomik ve güvenlik mimar -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:07 Zeynep Gürcanlı: Türkiye'nin yeni ekonomik ve güvenlik mimar -> ValueError: yanıt okunamadı",
   "2026-12-14T05:07 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
   "2026-12-14T05:07 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
   "2026-12-14T05:07 Fikret İlkiz: Çiğdem içeride, biz dışarıda! -> ValueError: yanıt okunamadı",
@@ -16777,7 +16789,16 @@
   "2026-12-14T05:18 Arthur Miller’ın “Hepsi Oğlumdu” oyunu beyaz perdede -> ValueError: yanıt okunamadı",
   "2026-12-14T05:18 Tezcan Karakuş Candan: Yonca Apartmanı yıkım tehdidi altında -> ValueError: yanıt okunamadı",
   "2026-12-14T05:18 Tezcan Karakuş Candan: Yonca Apartmanı yıkım tehdidi altında -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:18 Tezcan Karakuş Candan: Yonca Apartmanı yıkım tehdidi altında -> ValueError: yanıt okunamadı"
+  "2026-12-14T05:18 Tezcan Karakuş Candan: Yonca Apartmanı yıkım tehdidi altında -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Köye dönmeye hiç niyeti yoktu: Üniversitede ikram ettiği inc -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Köye dönmeye hiç niyeti yoktu: Üniversitede ikram ettiği inc -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Köye dönmeye hiç niyeti yoktu: Üniversitede ikram ettiği inc -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Arthur Miller’ın “Hepsi Oğlumdu” oyunu beyaz perdede -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Arthur Miller’ın “Hepsi Oğlumdu” oyunu beyaz perdede -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Arthur Miller’ın “Hepsi Oğlumdu” oyunu beyaz perdede -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:22 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
