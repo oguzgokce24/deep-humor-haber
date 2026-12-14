@@ -12880,20 +12880,125 @@
     "özel"
    ],
    "at": "2026-12-14T00:56:12.351879+00:00"
+  },
+  {
+   "fp": [
+    "20",
+    "5",
+    "arıla",
+    "açılm",
+    "bal",
+    "derec",
+    "doğal",
+    "eksi",
+    "kar",
+    "kara",
+    "kovan",
+    "mesai",
+    "oluyo",
+    "sapla",
+    "telef",
+    "önü"
+   ],
+   "tok": [
+    "arıcı",
+    "arıla",
+    "aylık",
+    "açılm",
+    "bal",
+    "başla",
+    "derec",
+    "doğal",
+    "eksi",
+    "kar",
+    "kara",
+    "kovan",
+    "mesai",
+    "nöbet",
+    "oluyo",
+    "sapla",
+    "soğuk",
+    "sürek",
+    "telef",
+    "temiz",
+    "çıkıp",
+    "önler",
+    "önü",
+    "ırnak"
+   ],
+   "at": "2026-12-14T00:59:54.851623+00:00"
+  },
+  {
+   "fp": [
+    "400",
+    "bilmi",
+    "caydı",
+    "den",
+    "emir",
+    "erdoğ",
+    "kimi",
+    "ler",
+    "ortad",
+    "parti",
+    "sizi",
+    "tepki",
+    "trump"
+   ],
+   "tok": [
+    "abd",
+    "adım",
+    "akp",
+    "alına",
+    "aralı",
+    "atmay",
+    "beyaz",
+    "bilmi",
+    "caydı",
+    "den",
+    "donal",
+    "elden",
+    "emir",
+    "erdoğ",
+    "ettiğ",
+    "geri",
+    "grup",
+    "göste",
+    "günde",
+    "hatır",
+    "hava",
+    "kabul",
+    "kimi",
+    "konus",
+    "ler",
+    "leri",
+    "milya",
+    "murat",
+    "nin",
+    "ortad",
+    "parti",
+    "recep",
+    "saray",
+    "savun",
+    "sayın",
+    "sesle",
+    "siste",
+    "sizi",
+    "söyle",
+    "sözle",
+    "tayyi",
+    "taşıy",
+    "tbmm",
+    "tepki",
+    "tesli",
+    "trump",
+    "yönel",
+    "çıkar",
+    "ödene"
+   ],
+   "at": "2026-12-14T01:00:09.498977+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "5e7af4a113",
-   "post_id": "529346797199852_1498373879068986",
-   "title": "Yedisu fayı için korkutan uyarı: Bir ayda 47 deprem",
-   "at": "2026-12-12T04:25:14.165939+00:00",
-   "yazim": "claude",
-   "metin": "Tunceli'nin Ovacık ilçesinde son bir ayda AFAD verilerine göre 47 deprem kaydedildi.\n\n— Munzur Üniversitesi öğretim üyesi Doç. Dr. Alper Polat, bölgedeki asıl büyük riskin Yedisu Fayı'nda olabileceğini söylüyor.\n\n— Polat'a göre Yedisu Fayı'nda olacak bir deprem Ovacık, Pülümür, Nazımiye ve Tunceli merkezde ciddi etkiler yaratabilir.\n\n— Polat, depremin büyüklüğü önceden bilinemese de riskli binaların güçlendirilmesini ya da yıkılıp yeniden yapılmasını istiyor. Kamu binaları ve konutlarda öncelikli müdahale çağrısı yapıyor.",
-   "sources": [
-    "Karar: https://www.karar.com/sehir-haberleri/yedisu-fayi-icin-korkutan-uyari-bir-ayda-47-deprem-2089686"
-   ]
-  },
   {
    "id": "0a0b80bf55",
    "post_id": "529346797199852_1498382182401489",
@@ -15395,6 +15500,17 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/transfar-chemicals-kimin-cinli-dev-turkiyede-nereye-fabrika-acti-2090029"
    ]
+  },
+  {
+   "id": "f5774e2f2a",
+   "post_id": "529346797199852_1500474088858965",
+   "title": "YENİ Partili Emir'den Erdoğan'a 'S-400' tepkisi: 'S-400’ler kimi caydırdı bilmiyoruz ama Trump’ın sizi caydırdığı ortada'",
+   "at": "2026-12-14T01:00:09.498977+00:00",
+   "yazim": "claude",
+   "metin": "YENİ Parti Grup Başkanvekili Murat Emir, Trump'ın S-400 açıklaması üzerine Erdoğan'a seslendi:\n\n“S-400’ler kimi caydırdı bilmiyoruz ama Trump’ın sizi caydırdığı ortada Sayın Erdoğan!”\n\n— Trump, 1 Aralık'ta Beyaz Saray'da Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini söyledi.\n— Erdoğan, 2019'da TBMM'de S-400 konusunda geri adım atmayacaklarını söylemişti.\n— Emir, S-400 için yapılan 2,5 milyar dolarlık sözleşmeyi ve teslim alınamayan F-35'ler için ödenen 1,4 milyar doları hatırlattı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/yeni-partili-emir-den-erdogan-a-s-400-tepkisi-s-400-ler-kimi-caydirdi-bilmiyoruz-ama-trump-in-sizi-caydirdigi-ortada-2564683"
+   ]
   }
  ],
  "fails": {
@@ -15654,17 +15770,10 @@
   "fc95464623": 1,
   "389bb3f7e4": 1,
   "5f8878f132": 1,
-  "05b52d831a": 2,
   "d7e5d2c474": 2,
-  "093f64a3ed": 1
+  "093f64a3ed": 2
  },
  "fail_log": [
-  "2026-12-13T21:40 Nörobilim açıkladı: En iyi fikirler neden duşta akla geliyor -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:40 Nörobilim açıkladı: En iyi fikirler neden duşta akla geliyor -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:57 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:57 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:57 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:57 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
   "2026-12-13T21:57 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
   "2026-12-13T21:57 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
   "2026-12-13T22:10 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: cümle yarım kalmış: ' satışı kapsamında hibe edildiğini öne s'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15698,7 +15807,13 @@
   "2026-12-14T00:56 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-14T00:56 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-14T00:56 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
+  "2026-12-14T00:56 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:00 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:00 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:00 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
