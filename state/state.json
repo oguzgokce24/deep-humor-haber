@@ -12931,23 +12931,67 @@
     "ölenl"
    ],
    "at": "2026-12-14T02:55:18.326592+00:00"
+  },
+  {
+   "fp": [
+    "başla",
+    "gazze",
+    "imaj",
+    "katli",
+    "sürüy",
+    "tazel"
+   ],
+   "tok": [
+    "ancak",
+    "ardın",
+    "ateşk",
+    "başla",
+    "deki",
+    "devle",
+    "değiş",
+    "durum",
+    "düzel",
+    "dışiş",
+    "eisen",
+    "filis",
+    "gadi",
+    "gazze",
+    "gelen",
+    "görev",
+    "günde",
+    "hüküm",
+    "iddia",
+    "imaj",
+    "imajı",
+    "insan",
+    "israi",
+    "kapat",
+    "kapıy",
+    "katli",
+    "konus",
+    "lapid",
+    "netan",
+    "nitel",
+    "nun",
+    "rağme",
+    "sal",
+    "sonra",
+    "soykı",
+    "sürüy",
+    "tazel",
+    "traje",
+    "ulusl",
+    "yair",
+    "yola",
+    "çalış",
+    "çıktı",
+    "öldür",
+    "ülken"
+   ],
+   "at": "2026-12-14T03:07:56.408110+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d4300cd910",
-   "post_id": "529346797199852_1498473769058997",
-   "title": "Siber saldırılar: ABD'de bir eyalet ilk kez acil durum ilan etti",
-   "at": "2026-12-12T06:47:26.980321+00:00",
-   "yazim": "claude",
-   "metin": "ABD'nin Maryland eyaleti, siber saldırılar nedeniyle acil durum ilan eden ilk eyalet oldu.\n\n— Hafta içinde New Jersey, Texas ve Maryland dahil 17 eyaletin işsizlik sigortası sistemlerine siber saldırı düzenlendi. Yedi eyaletin sistemi çevrimdışı kaldı.\n\n— Saldırının yapay zeka desteğiyle yapıldığı düşünülüyor. Bazı eyaletlerde işsizlik ödeneği başvurusu ve güncellemeleri yapılamıyor.\n\n— Ölmüş kişiler adına başvurular yapıldı, bazı başvuranların e-posta ve banka bilgilerinde alışılmadık değişiklikler görüldü.\n\nVali Moore:\n\n“Karar, eyaletin düzenlemeleri derhal yürürlüğe koymasına, siber güvenlik konusunda uzmanlaşmış Maryland Ulusal Muhafızları dahil kaynakların seferber edilmesine imkan tanıyacak.”\n\nMaryland'in işsizlik sigortası portalı BEACON, verileri korumak için geçici olarak kapatıldı. Moore, Trump yönetiminden de yardım istedi.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/dunya/abdde-maryland-siber-saldirilar-nedeniyle-acil-durum-ilan-etti-966300.html",
-    "Milliyet: https://www.milliyet.com.tr/dunya/son-dakika-abdde-bir-ilk-yetkililer-alarma-gecti-acil-durum-ilan-edildi-7720186",
-    "Diken: https://www.diken.com.tr/siber-saldirilar-abdde-bir-eyalet-ilk-kez-acil-durum-ilan-etti/?utm_source=rss&utm_medium=rss&utm_campaign=siber-saldirilar-abdde-bir-eyalet-ilk-kez-acil-durum-ilan-etti",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/dunya/son-dakika-abdde-bir-ilk-yetkililer-alarma-gecti-acil-durum-ilan-edildi-7720186"
-   ]
-  },
   {
    "id": "a77762adec",
    "post_id": "529346797199852_1498481802391527",
@@ -15445,6 +15489,17 @@
     "Sözcü: https://www.sozcu.com.tr/tekirdagda-otomobil-park-halindeki-tira-carpti-4-olu-1-agir-yarali-p389361",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/tekirdagda-katliam-gibi-kaza-park-halinde-tira-carpti-4-olu-1-yarali-7721146"
    ]
+  },
+  {
+   "id": "1590284f61",
+   "post_id": "529346797199852_1500567478849626",
+   "title": "İmaj tazeleme başladı: Gazze’de katliam sürüyor",
+   "at": "2026-12-14T03:07:56.408110+00:00",
+   "yazim": "claude",
+   "metin": "Netanyahu'nun ardından göreve gelen Gadi Eisenkot hükümeti, İsrail'in uluslararası imajını düzeltmeye çalışıyor; ama Gazze'de saldırılar sürüyor.\n\n— Yeni Dışişleri Bakanı Yair Lapid, Gazze'deki durumu \"insani trajedi\" olarak nitelendirdi.\n\n— Lapid, Filistin devleti konusunda da kapıyı kapattı.\n\n— Hükümet değişmesine ve ateşkese rağmen, iki günde en az 21 Filistinli öldürüldü.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/imaj-tazeleme-basladi-gazzede-katliam-suruyor-751881"
+   ]
   }
  ],
  "fails": {
@@ -15713,7 +15768,6 @@
  "fail_log": [
   "2026-12-14T00:56 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
   "2026-12-14T00:56 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
   "2026-12-14T00:56 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-14T00:56 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-14T00:56 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
@@ -15750,7 +15804,8 @@
   "2026-12-14T02:29 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-14T02:42 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-14T02:42 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-14T02:42 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-14T02:42 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T03:08 İmaj tazeleme başladı: Gazze’de katliam sürüyor -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
