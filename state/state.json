@@ -14750,6 +14750,43 @@
     "önünd"
    ],
    "at": "2026-12-14T22:00:07.256367+00:00"
+  },
+  {
+   "fp": [
+    "artuk",
+    "cenne",
+    "göz",
+    "kamaş",
+    "kent",
+    "mardi",
+    "nun",
+    "saklı",
+    "taş",
+    "vahas",
+    "yemye"
+   ],
+   "tok": [
+    "artuk",
+    "bekle",
+    "cenne",
+    "doğal",
+    "durak",
+    "görül",
+    "göz",
+    "güzel",
+    "kamaş",
+    "kent",
+    "keşfe",
+    "mardi",
+    "nun",
+    "saklı",
+    "taş",
+    "vahas",
+    "yarde",
+    "yemye",
+    "şelal"
+   ],
+   "at": "2026-12-14T22:16:35.116761+00:00"
   }
  ],
  "posted": [
@@ -17560,20 +17597,10 @@
   "3b94a9d69e": 2,
   "5c570996aa": 2,
   "6f5fcd1afd": 2,
-  "486990f310": 2,
-  "2d49fb34af": 1,
-  "3c072c2869": 1
+  "2d49fb34af": 2,
+  "3c072c2869": 2
  },
  "fail_log": [
-  "2026-12-14T17:54 Kültürpark Platformu'ndan \"Basmane Çukuru\" ihalesine tepki -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:54 Türkiye’nin Gidişatı (27): Siyasette transfer sezonu kapanmı -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:54 Türkiye’nin Gidişatı (27): Siyasette transfer sezonu kapanmı -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:54 Türkiye’nin Gidişatı (27): Siyasette transfer sezonu kapanmı -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:54 Doğal gaz faturalarında gizli yük: Limitin altında kalsanız  -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:54 Doğal gaz faturalarında gizli yük: Limitin altında kalsanız  -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:54 Doğal gaz faturalarında gizli yük: Limitin altında kalsanız  -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:58 Kültürpark Platformu'ndan \"Basmane Çukuru\" ihalesine tepki -> ValueError: yanıt okunamadı",
-  "2026-12-14T17:58 Kültürpark Platformu'ndan \"Basmane Çukuru\" ihalesine tepki -> ValueError: yanıt okunamadı",
   "2026-12-14T17:58 Kültürpark Platformu'ndan \"Basmane Çukuru\" ihalesine tepki -> ValueError: yanıt okunamadı",
   "2026-12-14T17:58 Türkiye’nin Gidişatı (27): Siyasette transfer sezonu kapanmı -> ValueError: yanıt okunamadı",
   "2026-12-14T17:58 Türkiye’nin Gidişatı (27): Siyasette transfer sezonu kapanmı -> ValueError: yanıt okunamadı",
@@ -17604,7 +17631,16 @@
   "2026-12-14T22:13 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-14T22:13 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-14T22:13 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-14T22:13 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
+  "2026-12-14T22:13 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-14T22:17 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
+  "2026-12-14T22:17 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
+  "2026-12-14T22:17 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
+  "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: yanıt okunamadı",
+  "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T22:17 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-14T22:17 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-14T22:17 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
