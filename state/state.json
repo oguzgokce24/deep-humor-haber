@@ -2,50 +2,6 @@
  "seen": [
   {
    "fp": [
-    "artış",
-    "biral",
-    "gazet",
-    "maltt",
-    "resmi",
-    "vergi",
-    "yayım",
-    "üreti"
-   ],
-   "tok": [
-    "artır",
-    "artış",
-    "asgar",
-    "biral",
-    "bırak",
-    "değiş",
-    "gazet",
-    "girdi",
-    "ise",
-    "lirad",
-    "liray",
-    "maktu",
-    "maltt",
-    "oranı",
-    "resmi",
-    "sabit",
-    "tutar",
-    "tüket",
-    "uygul",
-    "vergi",
-    "yakla",
-    "yapıl",
-    "yayım",
-    "yükse",
-    "yürür",
-    "çıkar",
-    "ötv",
-    "özel",
-    "üreti"
-   ],
-   "at": "2026-12-13T06:33:54.169455+00:00"
-  },
-  {
-   "fp": [
     "200",
     "444",
     "995",
@@ -14590,20 +14546,73 @@
     "çıkmı"
    ],
    "at": "2026-12-14T18:24:09.955213+00:00"
+  },
+  {
+   "fp": [
+    "82",
+    "kadın",
+    "yaşın"
+   ],
+   "tok": [
+    "acil",
+    "bakıc",
+    "belir",
+    "bildi",
+    "buldu",
+    "bulun",
+    "cenaz",
+    "devle",
+    "doç",
+    "duman",
+    "durum",
+    "ekipl",
+    "elekt",
+    "etkil",
+    "evde",
+    "eve",
+    "evind",
+    "facia",
+    "girdi",
+    "halde",
+    "harek",
+    "hasta",
+    "ilçes",
+    "kablo",
+    "kadın",
+    "kaldı",
+    "kalem",
+    "kesin",
+    "kütah",
+    "makbu",
+    "morgu",
+    "musta",
+    "neden",
+    "nın",
+    "olayı",
+    "otops",
+    "sonuc",
+    "sürüy",
+    "tavşa",
+    "tespi",
+    "yalnı",
+    "yandı",
+    "yangı",
+    "yanma",
+    "yapıl",
+    "yatal",
+    "yaşay",
+    "yaşın",
+    "çağrı",
+    "çıkan",
+    "ölüm",
+    "üzere",
+    "ısıtı",
+    "şenol"
+   ],
+   "at": "2026-12-14T18:36:58.717352+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1ffbcfbeaa",
-   "post_id": "529346797199852_1499131195659921",
-   "title": "1 Ocak'ta başlıyor: Denetim ekipleri evinize polis eşliğinde gelebilir",
-   "at": "2026-12-12T19:51:11.858013+00:00",
-   "yazim": "claude",
-   "metin": "Bina Kimlik Sertifikası alan binalar 1 Ocak 2027'den itibaren 5 yılda bir zorunlu denetimden geçecek.\n\nDenetimi, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın görevlendirdiği yapı denetim kuruluşları yapacak. Amaç, kolon kesme ve duvar yıkma gibi taşıyıcı sisteme yönelik müdahaleleri önleyerek deprem güvenliğini korumak.\n\n— Denetçiler kat sayısını, taban alanını, dış cephe çıkmalarını ve bodrum ile zemin katındaki kolonları kontrol edecek.\n— Binanın fiili kullanım amacının resmi evraklarla uyuşup uyuşmadığına da bakılacak.\n— Usulsüzlükler fotoğraf ve videolu delillerle raporlanacak. Belediye ya da valilik, yıkım, mühürleme ya da güçlendirme işlemini başlatacak.\n— Denetim ekibi tehdit edilir ya da şiddete uğrarsa inceleme kolluk kuvvetleri eşliğinde sürdürülecek.\n— Yönetmelik taslağı, 2021'den itibaren iskan izni alan yeni binaları kapsıyor.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/binalara-5-yilda-bir-zorunlu-denetim-ne-zaman-basliyor-5-yilda-bir-2089840"
-   ]
-  },
   {
    "id": "9850b1f573",
    "post_id": "529346797199852_1499141168992257",
@@ -17118,6 +17127,18 @@
     "Habertürk: https://www.haberturk.com/spor/trabzonspor-da-salah-gelismesi-tedavi-icin-ingiltere-ye-gidiyor-3934948",
     "Sözcü Spor: https://www.sozcu.com.tr/trabzonspora-salahtan-kotu-haber-kontrol-icin-ingiltereye-gidiyor-p389627"
    ]
+  },
+  {
+   "id": "dde72e2f3a",
+   "post_id": "529346797199852_1501292548777119",
+   "title": "Kütahya’da ısıtıcı faciası: 82 yaşındaki yatalak kadın hayatını kaybetti",
+   "at": "2026-12-14T18:36:58.717352+00:00",
+   "yazim": "claude",
+   "metin": "Kütahya'nın Tavşanlı ilçesinde evde çıkan yangında dumandan etkilenen 82 yaşındaki yalnız yaşayan bir kadın hayatını kaybetti.\n\n— Bakıcısı eve girdiğinde kadını hareketsiz halde buldu ve durumu 112 Acil Çağrı Merkezi'ne bildirdi.\n— Ekipler evde elektrikli ısıtıcının kablosunun yandığını tespit etti.\n— Cenaze, kesin ölüm nedenini belirlemek için otopsi yapılmak üzere Tavşanlı Doç. Dr. Mustafa Kalemli Devlet Hastanesi morguna kaldırıldı.\n— Olayın nedenini belirlemek için soruşturma sürüyor.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/kutahya-da-isitici-faciasi-82-yasindaki-yatalak-kadin-hayatini-kaybetti-p389633",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/82-yasindaki-kadin-evinde-olu-bulundu-2564925"
+   ]
   }
  ],
  "fails": {
@@ -17396,12 +17417,10 @@
   "07c24258bd": 2,
   "7374e6633c": 2,
   "3b94a9d69e": 2,
-  "5c570996aa": 2
+  "5c570996aa": 2,
+  "6f5fcd1afd": 1
  },
  "fail_log": [
-  "2026-12-14T15:08 Ali Ağaoğlu 72 yaşında 6. kez baba oldu! ABD’de dünyaya gele -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-14T15:59 Abdullah Kiğılı son yolculuğuna uğurlandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-14T16:12 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
   "2026-12-14T16:12 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
   "2026-12-14T16:12 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
   "2026-12-14T16:12 ACLED: Sivil altyapıya saldırılar katlandı, 2027'den umudu k -> ValueError: yanıt okunamadı",
@@ -17438,7 +17457,10 @@
   "2026-12-14T18:24 Kültürpark Platformu'ndan \"Basmane Çukuru\" ihalesine tepki -> ValueError: yanıt okunamadı",
   "2026-12-14T18:24 Kültürpark Platformu'ndan \"Basmane Çukuru\" ihalesine tepki -> ValueError: yanıt okunamadı",
   "2026-12-14T18:24 Kültürpark Platformu'ndan \"Basmane Çukuru\" ihalesine tepki -> ValueError: yanıt okunamadı",
-  "2026-12-14T18:24 Trabzonspor'a Salah'tan kötü haber: Tedavi için gidiyor -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-14T18:24 Trabzonspor'a Salah'tan kötü haber: Tedavi için gidiyor -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-14T18:37 The Guardian yapay zekaya imanı Kubrick'ten ilhamla anlattı: -> ValueError: yanıt okunamadı",
+  "2026-12-14T18:37 The Guardian yapay zekaya imanı Kubrick'ten ilhamla anlattı: -> ValueError: yanıt okunamadı",
+  "2026-12-14T18:37 The Guardian yapay zekaya imanı Kubrick'ten ilhamla anlattı: -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
