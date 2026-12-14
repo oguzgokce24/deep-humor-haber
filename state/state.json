@@ -2,48 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "5",
-    "binad",
-    "bursa",
-    "duman",
-    "etkil",
-    "katlı",
-    "kişi",
-    "yangı",
-    "çıkan"
-   ],
-   "tok": [
-    "alevl",
-    "apart",
-    "binad",
-    "binan",
-    "bursa",
-    "daire",
-    "duman",
-    "edere",
-    "ekipl",
-    "etkil",
-    "gelen",
-    "hatay",
-    "ilçes",
-    "itfai",
-    "katlı",
-    "katın",
-    "müdah",
-    "nın",
-    "olay",
-    "söndü",
-    "yangı",
-    "yerin",
-    "yıldı",
-    "çıkan",
-    "üncü"
-   ],
-   "at": "2026-12-13T07:37:25.917841+00:00"
-  },
-  {
-   "fp": [
     "3",
     "6",
     "750",
@@ -14643,23 +14601,57 @@
     "ülkel"
    ],
    "at": "2026-12-14T19:27:47.224014+00:00"
+  },
+  {
+   "fp": [
+    "6",
+    "cumhu",
+    "felak",
+    "finla",
+    "içind",
+    "yapay",
+    "yaşan",
+    "zeka"
+   ],
+   "tok": [
+    "alexa",
+    "arası",
+    "belir",
+    "birli",
+    "felak",
+    "finla",
+    "g20",
+    "gelec",
+    "güven",
+    "isted",
+    "içind",
+    "karşı",
+    "kayna",
+    "kontr",
+    "konuş",
+    "küres",
+    "lider",
+    "model",
+    "nde",
+    "riske",
+    "siber",
+    "stubb",
+    "yapay",
+    "yapıl",
+    "yaşan",
+    "yüzün",
+    "zeka",
+    "zirve",
+    "çağrı",
+    "çıkan",
+    "öngör",
+    "önümü",
+    "ülkel"
+   ],
+   "at": "2026-12-14T19:40:14.178136+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "f7d72688e5",
-   "post_id": "529346797199852_1499177672321940",
-   "title": "Almanya’da AfD’ye karşı 40’tan fazla kentte protesto: 130 bin kişi sokağa çıktı",
-   "at": "2026-12-12T20:55:23.161125+00:00",
-   "yazim": "claude",
-   "metin": "Almanya'nın 40'tan fazla kentinde, aşırı sağcı AfD'ye karşı yaklaşık 130 bin kişi sokağa çıktı.\n\n— Protestolar, AfD'li Ulrich Siegmund'un Saksonya-Anhalt eyalet başbakanı seçilmesinin ardından düzenlendi.\n\n— Göstericiler, demokratik partilerin AfD ile iş birliğini reddetmesini ve partinin kapatılması için hukuki sürecin başlatılmasını istedi.\n\n— En kalabalık gösteriler Hamburg ve Berlin'de yapıldı. Organizatörlere göre her iki kentte de yaklaşık 30 bin kişi yürüdü.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/almanyada-yaklasik-130-bin-kisi-afdnin-yasaklanmasi-icin-gosteri-duzenledi/4157054",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/dunya/almanya-da-afd-ye-karsi-40-tan-fazla-kentte-protesto-130-bin-kisi-sokaga-cikti-2564415",
-    "BirGün: https://www.birgun.net/haber/almanya-da-on-binlerden-fasist-afd-ye-karsi-protesto-751745",
-    "Diken: https://www.diken.com.tr/almanyada-afd-protestosu-130-bini-askin-kisi-sokakta/?utm_source=rss&utm_medium=rss&utm_campaign=almanyada-afd-protestosu-130-bini-askin-kisi-sokakta"
-   ]
-  },
   {
    "id": "a20c024617",
    "post_id": "529346797199852_1499187028987671",
@@ -17179,6 +17171,18 @@
     "Habertürk: https://www.haberturk.com/dunya/cin-devlet-baskani-si-den-kuresel-buyume-vurgusu-3934949",
     "Karar: https://www.karar.com/dunya-haberleri/cin-devlet-baskani-si-kuresel-ekonomik-buyume-icin-kapsayici-bir-ortama-2090229"
    ]
+  },
+  {
+   "id": "56cb9cf721",
+   "post_id": "529346797199852_1501341025438938",
+   "title": "Finlandiya Cumhurbaşkanı Stubb: 6 ay içinde yapay zeka felaketi yaşanabilir",
+   "at": "2026-12-14T19:40:14.178136+00:00",
+   "yazim": "claude",
+   "metin": "Finlandiya Cumhurbaşkanı Alexander Stubb, önümüzdeki 6 ay içinde \"yapay zeka felaketi\" yaşanabileceğini söyledi.\n\nG20 Liderler Zirvesi'nde konuşan Stubb, bu felaketin siber saldırılar ya da kontrolden çıkan yapay zeka modelleri yüzünden yaşanabileceğini belirtti.\n\n— Stubb, bu riske karşı ülkeler arasında küresel iş birliği yapılmasını istedi.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/finlandiya-cumhurbaskani-6-ay-icinde-bir-yapay-zeka-felaketi-yasanabilecegini-soyledi/4158822",
+    "BirGün: https://www.birgun.net/haber/finlandiya-cumhurbaskani-stubb-6-ay-icinde-yapay-zeka-felaketi-yasanabilir-752028"
+   ]
   }
  ],
  "fails": {
@@ -17461,7 +17465,6 @@
   "6f5fcd1afd": 2
  },
  "fail_log": [
-  "2026-12-14T16:12 ACLED: Sivil altyapıya saldırılar katlandı, 2027'den umudu k -> ValueError: yanıt okunamadı",
   "2026-12-14T16:24 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
   "2026-12-14T16:24 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
   "2026-12-14T16:24 Gürkan Çakıroğlu yazdı: Bal ve Buğz -> ValueError: yanıt okunamadı",
@@ -17500,7 +17503,8 @@
   "2026-12-14T18:49 The Guardian yapay zekaya imanı Kubrick'ten ilhamla anlattı: -> ValueError: yanıt okunamadı",
   "2026-12-14T18:49 The Guardian yapay zekaya imanı Kubrick'ten ilhamla anlattı: -> ValueError: yanıt okunamadı",
   "2026-12-14T18:49 The Guardian yapay zekaya imanı Kubrick'ten ilhamla anlattı: -> ValueError: yanıt okunamadı",
-  "2026-12-14T19:02 Aliyev'den G20'de Trump'a teşekkür: Davet edilmek bizim için -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-14T19:02 Aliyev'den G20'de Trump'a teşekkür: Davet edilmek bizim için -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-14T19:40 Finlandiya Cumhurbaşkanı Stubb: 6 ay içinde yapay zeka felak -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
