@@ -2,77 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bakan",
-    "cadde",
-    "erdoğ",
-    "hatay",
-    "veril"
-   ],
-   "tok": [
-    "abdul",
-    "adı",
-    "adını",
-    "akp",
-    "aldı",
-    "alına",
-    "antak",
-    "ayrım",
-    "bazı",
-    "bağla",
-    "beled",
-    "birbi",
-    "bulva",
-    "büyük",
-    "cadde",
-    "daki",
-    "depre",
-    "değiş",
-    "erdoğ",
-    "garip",
-    "göre",
-    "habib",
-    "hatay",
-    "ibrah",
-    "ikinc",
-    "ilçes",
-    "ise",
-    "isiml",
-    "ismi",
-    "kabin",
-    "kavşa",
-    "kilom",
-    "konut",
-    "kurum",
-    "köprü",
-    "kıbrı",
-    "kırık",
-    "mecli",
-    "murat",
-    "nde",
-    "necca",
-    "nın",
-    "orman",
-    "parti",
-    "recep",
-    "stady",
-    "tarım",
-    "tayyi",
-    "tesis",
-    "uralo",
-    "uzana",
-    "verdi",
-    "veril",
-    "yol",
-    "yolu",
-    "yumak",
-    "yıl",
-    "çevre",
-    "çeşit"
-   ],
-   "at": "2026-12-12T14:04:16.734145+00:00"
-  },
-  {
-   "fp": [
     "fabri",
     "iyi",
     "mühür",
@@ -13026,20 +12955,68 @@
     "şifac"
    ],
    "at": "2026-12-14T02:03:51.389517+00:00"
+  },
+  {
+   "fp": [
+    "birik",
+    "dan",
+    "fon",
+    "gitti",
+    "karta",
+    "mağdu",
+    "ortad",
+    "sesle",
+    "sorum",
+    "yok"
+   ],
+   "tok": [
+    "alama",
+    "anapa",
+    "atan",
+    "attı",
+    "binle",
+    "birik",
+    "birli",
+    "burad",
+    "dair",
+    "dan",
+    "düzen",
+    "eksik",
+    "enfla",
+    "ettil",
+    "farkı",
+    "fon",
+    "geri",
+    "gitti",
+    "göste",
+    "hüküm",
+    "hırsı",
+    "ilçes",
+    "isted",
+    "istif",
+    "karta",
+    "mağdu",
+    "mitin",
+    "nered",
+    "ortad",
+    "paral",
+    "sesle",
+    "sloga",
+    "sorum",
+    "talep",
+    "tepki",
+    "vurgu",
+    "yatır",
+    "yetki",
+    "yok",
+    "yurtt",
+    "ödend",
+    "ödenm"
+   ],
+   "at": "2026-12-14T02:16:52.509600+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "666dfabebe",
-   "post_id": "529346797199852_1498426562397051",
-   "title": "Manisa Büyükşehir Belediye Başkanı Dutlulu: Şu anda partiden istifa niyetim yok",
-   "at": "2026-12-12T05:41:29.912633+00:00",
-   "yazim": "claude",
-   "metin": "Manisa Büyükşehir Belediye Başkanı Besim Dutlulu, AKP'ye geçeceği iddialarını yalanladı.\n\n— Dutlulu, şu an Yeni Parti'den istifa etmeyi düşünmediğini söyledi.\n— Partisinin toplantısına katılmadı.\n— Savcılıkların belediyeden sürekli dosya istediğini belirten Dutlulu, “Şantaj yok ama adli baskı var” dedi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/manisa-buyuksehir-belediye-baskani-dutlulu-su-anda-partiden-istifa-niyetim-yok-751601"
-   ]
-  },
   {
    "id": "5d75bfbcc8",
    "post_id": "529346797199852_1498438699062504",
@@ -15539,6 +15516,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/dava-3-yil-sonra-acildi-sifacilik-adi-altinda-cocuk-istismari-751867"
    ]
+  },
+  {
+   "id": "096503bb69",
+   "post_id": "529346797199852_1500529398853434",
+   "title": "Birikimler gitti, sorumlular ortada yok: Fon mağdurları Kartal'dan seslendi",
+   "at": "2026-12-14T02:16:52.509600+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Kartal ilçesinde fon vurgunu mağdurları miting düzenledi, binlerce yatırımcı birikimlerinin geri ödenmesini istedi.\n\n— Yatırımcılar \"Mağdurlar burada, hırsızlar nerede?\" ve \"Hükümet istifa\" sloganları attı.\n— Anaparalarının enflasyon farkıyla birlikte eksiksiz ödenmesini talep ettiler.\n— Mağdurlar, yetkililerin paralarının ödendiğine dair açıklamalarına da tepki gösterdi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/birikimler-gitti-sorumlular-ortada-yok-fon-magdurlari-kartal-dan-seslendi-751874"
+   ]
   }
  ],
  "fails": {
@@ -15801,15 +15789,11 @@
   "d7e5d2c474": 2,
   "093f64a3ed": 2,
   "6fffb46e07": 2,
-  "a6af8c2a6b": 2
+  "a6af8c2a6b": 2,
+  "859b923021": 1,
+  "096c347363": 1
  },
  "fail_log": [
-  "2026-12-13T23:40 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
-  "2026-12-13T23:40 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
-  "2026-12-13T23:40 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:05 Asya Yakası'nın kalbinde büyük dönüşüm: Kadıköy Meydanı kesi -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:18 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:18 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
   "2026-12-14T00:18 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
   "2026-12-14T00:18 MasterChef Türkiye'de 13 Aralık'ta kim elendi? MasterChef'te -> ValueError: yanıt okunamadı",
   "2026-12-14T00:31 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
@@ -15843,7 +15827,13 @@
   "2026-12-14T01:38 Çalışmak yoksulluktan kurtarmıyor: Aileler ihtiyaçları arası -> ValueError: yanıt okunamadı",
   "2026-12-14T01:38 Çalışmak yoksulluktan kurtarmıyor: Aileler ihtiyaçları arası -> ValueError: yanıt okunamadı",
   "2026-12-14T01:38 Çalışmak yoksulluktan kurtarmıyor: Aileler ihtiyaçları arası -> ValueError: yanıt okunamadı",
-  "2026-12-14T01:38 ADD Başkanı Hüsnü Bozkurt, TBMM Başkanı Kurtulmuş’u, Vahdett -> ValueError: cümle yarım kalmış: '— Vahdettin, Millî Müc'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-14T01:38 ADD Başkanı Hüsnü Bozkurt, TBMM Başkanı Kurtulmuş’u, Vahdett -> ValueError: cümle yarım kalmış: '— Vahdettin, Millî Müc'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-14T02:16 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T02:16 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T02:16 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T02:16 Eğitim-İş Meclis'in önünden seslendi: Saraya, tarikata, rant -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-14T02:16 Eğitim-İş Meclis'in önünden seslendi: Saraya, tarikata, rant -> ValueError: yanıt okunamadı",
+  "2026-12-14T02:16 Eğitim-İş Meclis'in önünden seslendi: Saraya, tarikata, rant -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
