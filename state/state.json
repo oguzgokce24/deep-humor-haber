@@ -2,48 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "otomo",
-    "yaral",
-    "çarpı"
-   ],
-   "tok": [
-    "aldı",
-    "ambul",
-    "ardın",
-    "başla",
-    "cadde",
-    "ekipl",
-    "görev",
-    "güven",
-    "hasta",
-    "ilgil",
-    "ilçes",
-    "incel",
-    "itfai",
-    "kaldı",
-    "karta",
-    "kavşa",
-    "kazay",
-    "müdah",
-    "olay",
-    "otomo",
-    "savru",
-    "sağlı",
-    "sevk",
-    "sivas",
-    "sürüc",
-    "tabel",
-    "yerin",
-    "yön",
-    "çarpt",
-    "çarpı",
-    "önlem"
-   ],
-   "at": "2026-12-12T13:00:57.136436+00:00"
-  },
-  {
-   "fp": [
     "000",
     "2",
     "800",
@@ -12996,20 +12954,83 @@
     "ödene"
    ],
    "at": "2026-12-14T01:00:09.498977+00:00"
+  },
+  {
+   "fp": [
+    "2027",
+    "aile",
+    "bakan",
+    "bütçe",
+    "eğiti",
+    "genel",
+    "hizme",
+    "kabul",
+    "kurul",
+    "milli",
+    "sosya",
+    "tbmm",
+    "yılı"
+   ],
+   "tok": [
+    "aile",
+    "alama",
+    "bin",
+    "bütçe",
+    "dışiş",
+    "emekl",
+    "eğiti",
+    "fon",
+    "geldi",
+    "genel",
+    "grup",
+    "görüş",
+    "günde",
+    "hazin",
+    "hizme",
+    "ifade",
+    "ise",
+    "istif",
+    "iyi",
+    "kabul",
+    "kapsa",
+    "krizi",
+    "kurul",
+    "liran",
+    "maliy",
+    "mehme",
+    "milli",
+    "milya",
+    "nda",
+    "ndaki",
+    "net",
+    "parti",
+    "sayıs",
+    "sosya",
+    "tamam",
+    "tasfi",
+    "tbmm",
+    "trily",
+    "turha",
+    "tutar",
+    "ulaşı",
+    "una",
+    "yanda",
+    "yaptı",
+    "yatır",
+    "yüzde",
+    "yılı",
+    "çalış",
+    "çağrı",
+    "çağır",
+    "çömez",
+    "ödend",
+    "öte",
+    "şimşe"
+   ],
+   "at": "2026-12-14T01:13:11.363272+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0a0b80bf55",
-   "post_id": "529346797199852_1498382182401489",
-   "title": "İstanbul'da ilçelere göre kira fiyatları belli oldu: Bakırköy, Kadıköy ve Beşiktaş'ı geride bıraktı",
-   "at": "2026-12-12T04:37:45.374917+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da en pahalı kira Bakırköy'de: aylık ortalama 100 bin TL.\n\n— Sarıyer 85 bin TL ile ikinci, Kadıköy 76 bin TL ile üçüncü sırada yer aldı.\n\n— Beşiktaş 75 bin TL, Zeytinburnu 70 bin TL ile listeyi takip etti.\n\n— En ucuz kiralar 30 bin TL ile Esenyurt ve Arnavutköy'de görüldü.\n\n— 39 ilçeyi kapsayan araştırmada, en yüksek ve en düşük ilçe arasındaki fark 70 bin TL olarak kaydedildi.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/istanbulda-ilcelere-gore-kira-fiyatlari-belli-oldu-bakirkoy-kadikoy-2089688"
-   ]
-  },
   {
    "id": "450d321fda",
    "post_id": "529346797199852_1498390995733941",
@@ -15511,6 +15532,19 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/yeni-partili-emir-den-erdogan-a-s-400-tepkisi-s-400-ler-kimi-caydirdi-bilmiyoruz-ama-trump-in-sizi-caydirdigi-ortada-2564683"
    ]
+  },
+  {
+   "id": "54b2a138bc",
+   "post_id": "529346797199852_1500482385524802",
+   "title": "TBMM’de Dışişleri ile Hazine ve Maliye Bakanlıklarının bütçeleri kabul edildi",
+   "at": "2026-12-14T01:13:11.363272+00:00",
+   "yazim": "claude",
+   "metin": "TBMM Genel Kurulu, Dışişleri Bakanlığının ve Hazine ve Maliye Bakanlığının 2027 bütçelerini kabul etti.\n\n— Dışişleri Bakanlığının 2027 bütçesi 64 milyar 400 milyon lira oldu.\n\n— Hazine ve Maliye Bakanlığının 2027 bütçesi 11 trilyon 395 milyar lira oldu.\n\n— Görüşmelerde fon krizi de gündeme geldi. Bakan Mehmet Şimşek, tasfiye kapsamında 200 milyar liranın ödendiğini ve yatırımcıların yüzde 99'una ulaşıldığını söyledi.\n\n— İYİ Parti Grup Başkanvekili Turhan Çömez ise Şimşek'e istifa çağrısı yaptı.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/gundem/aile-ve-sosyal-hizmetler-ile-milli-egitim-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-966442.html",
+    "Sabah: https://www.sabah.com.tr/gundem/2026/12/13/aile-ve-sosyal-hizmetler-ile-milli-egitim-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/tbmm-de-disisleri-ile-hazine-ve-maliye-bakanliklarinin-butceleri-kabul-edildi-2564652"
+   ]
   }
  ],
  "fails": {
@@ -15771,15 +15805,11 @@
   "389bb3f7e4": 1,
   "5f8878f132": 1,
   "d7e5d2c474": 2,
-  "093f64a3ed": 2
+  "093f64a3ed": 2,
+  "6fffb46e07": 1,
+  "a6af8c2a6b": 1
  },
  "fail_log": [
-  "2026-12-13T21:57 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:57 Ev fiyatına köy satışa çıkardılar: 13 ev, 2 hektarlık ormanı -> ValueError: yanıt okunamadı",
-  "2026-12-13T22:10 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: cümle yarım kalmış: ' satışı kapsamında hibe edildiğini öne s'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T22:10 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T22:10 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: cümle yarım kalmış: '— End'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-13T22:23 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: cümle yarım kalmış: 'çıklamasında satışın bedeli, ödeme koşul'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T22:23 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-13T22:23 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: yanıt okunamadı",
   "2026-12-13T22:36 DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" idd -> ValueError: yanıt okunamadı",
@@ -15813,7 +15843,13 @@
   "2026-12-14T01:00 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı"
+  "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:13 Endemik türler ve ekosistem dengesi av turizminin gölgesinde -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:13 Endemik türler ve ekosistem dengesi av turizminin gölgesinde -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:13 Endemik türler ve ekosistem dengesi av turizminin gölgesinde -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:13 Çalışmak yoksulluktan kurtarmıyor: Aileler ihtiyaçları arası -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:13 Çalışmak yoksulluktan kurtarmıyor: Aileler ihtiyaçları arası -> ValueError: yanıt okunamadı",
+  "2026-12-14T01:13 Çalışmak yoksulluktan kurtarmıyor: Aileler ihtiyaçları arası -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
