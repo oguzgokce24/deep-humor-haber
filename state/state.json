@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "10",
-    "4",
-    "9",
-    "ayda",
-    "dolar",
-    "doğru",
-    "geldi",
-    "milya",
-    "türki",
-    "ulusl",
-    "yatır"
-   ],
-   "tok": [
-    "abd",
-    "alman",
-    "avrup",
-    "ayda",
-    "aylık",
-    "aynı",
-    "ayınd",
-    "azala",
-    "bakıl",
-    "başı",
-    "birle",
-    "birli",
-    "derne",
-    "doğru",
-    "dönem",
-    "ekim",
-    "fazla",
-    "geldi",
-    "gelen",
-    "geril",
-    "geçen",
-    "giriş",
-    "göre",
-    "holla",
-    "izliy",
-    "kazak",
-    "krall",
-    "kıyas",
-    "milya",
-    "ocak",
-    "oluşt",
-    "onu",
-    "perak",
-    "sektö",
-    "serma",
-    "sırad",
-    "ticar",
-    "topta",
-    "udy",
-    "ulusl",
-    "veril",
-    "yased",
-    "yatır",
-    "yüzde",
-    "yılın",
-    "çekiy",
-    "ülkel",
-    "ünü"
-   ],
-   "at": "2026-12-12T12:35:44.262060+00:00"
-  },
-  {
-   "fp": [
     "bahçe",
     "bozma",
     "dönme",
@@ -12885,20 +12819,84 @@
     "ışığı"
    ],
    "at": "2026-12-14T00:31:06.102059+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "aşan",
+    "başla",
+    "ciros",
+    "deki",
+    "dev",
+    "dolar",
+    "fabri",
+    "milya",
+    "türki",
+    "yıllı",
+    "çinli",
+    "üreti"
+   ],
+   "tok": [
+    "aşan",
+    "başla",
+    "belir",
+    "beri",
+    "bin",
+    "chemi",
+    "ciros",
+    "deki",
+    "den",
+    "dev",
+    "devre",
+    "doğru",
+    "fabri",
+    "gebze",
+    "giren",
+    "hedef",
+    "ilçes",
+    "işler",
+    "kapas",
+    "kimya",
+    "kocae",
+    "kurdu",
+    "küres",
+    "kısa",
+    "metre",
+    "milya",
+    "müşte",
+    "nin",
+    "oyunc",
+    "pazar",
+    "planl",
+    "satış",
+    "sağla",
+    "sektö",
+    "süred",
+    "sıra",
+    "taşıd",
+    "tekst",
+    "tesis",
+    "ton",
+    "trans",
+    "ulaşt",
+    "yakla",
+    "yanı",
+    "yapıy",
+    "yatır",
+    "yıllı",
+    "çevre",
+    "çin",
+    "çinli",
+    "ülked",
+    "ülkel",
+    "üreti",
+    "ürün",
+    "şirke"
+   ],
+   "at": "2026-12-14T00:43:41.731962+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "84b32d1627",
-   "post_id": "529346797199852_1498365992403108",
-   "title": "İki kadın daha erkekler tarafından katledildi",
-   "at": "2026-12-12T04:12:40.042845+00:00",
-   "yazim": "claude",
-   "metin": "Dün İstanbul'da, kendisini reddeden bir erkek bir kadını ateşli silahla öldürdü.\n\nSivas'ta ise boşanma aşamasında olduğu erkek, bir kadını ateşli silahla öldürdü.\n\n— Haberde, alınmayan önlemlerin ve cezasızlık politikasının kadınların ölümlerine devam ettiğine dikkat çekiliyor.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/iki-kadin-daha-erkekler-tarafindan-katledildi-751570"
-   ]
-  },
   {
    "id": "5e7af4a113",
    "post_id": "529346797199852_1498373879068986",
@@ -15400,6 +15398,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/emekli-zammi-ne-kadar-olacak-emekliye-seyyanen-zam-gelecek-mi-ssk-ve-2090027"
    ]
+  },
+  {
+   "id": "a258e0a8e2",
+   "post_id": "529346797199852_1500462935526747",
+   "title": "Yıllık cirosu 2 milyar doları aşan Çinli dev, Türkiye'deki yeni fabrikasında üretime başladı",
+   "at": "2026-12-14T00:43:41.731962+00:00",
+   "yazim": "claude",
+   "metin": "Çinli tekstil kimyasalları üreticisi Transfar Chemicals, Kocaeli'nin Gebze ilçesindeki yeni fabrikasında üretime başladı.\n\n— Yaklaşık 5 bin metrekarelik tesisin başlangıç yıllık üretim kapasitesi 6 bin ton olarak belirlendi.\n\n— Şirket 2021'den beri Türkiye'de satış yapıyordu. Bu yatırımla ülkedeki işlerini doğrudan üretime taşıdı.\n\n— Hedef, Türkiye'deki müşterilere daha kısa sürede ürün ulaştırmak. Fabrikanın çevre ülkelerdeki tekstil üreticilerine de ürün sağlaması planlanıyor.",
+   "sources": [
+    "Karar: https://www.karar.com/ekonomi-haberleri/transfar-chemicals-kimin-cinli-dev-turkiyede-nereye-fabrika-acti-2090029"
+   ]
   }
  ],
  "fails": {
@@ -15666,7 +15675,6 @@
  "fail_log": [
   "2026-12-13T21:36 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-13T21:36 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
-  "2026-12-13T21:36 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-13T21:40 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
   "2026-12-13T21:40 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
   "2026-12-13T21:40 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
@@ -15703,7 +15711,8 @@
   "2026-12-14T00:18 MasterChef Türkiye'de 13 Aralık'ta kim elendi? MasterChef'te -> ValueError: yanıt okunamadı",
   "2026-12-14T00:31 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
   "2026-12-14T00:31 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:31 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı"
+  "2026-12-14T00:31 Kapısının önüne duba koyanlar dikkat: 1 yıldan 6 yıla kadar  -> ValueError: yanıt okunamadı",
+  "2026-12-14T00:43 Yıllık cirosu 2 milyar doları aşan Çinli dev, Türkiye'deki y -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
