@@ -14471,6 +14471,42 @@
     "şirke"
    ],
    "at": "2026-12-14T05:43:15.111606+00:00"
+  },
+  {
+   "fp": [
+    "abd",
+    "dan",
+    "diplo",
+    "israi",
+    "tahra",
+    "çağrı"
+   ],
+   "tok": [
+    "abbas",
+    "abd",
+    "asker",
+    "baskı",
+    "başar",
+    "belir",
+    "dan",
+    "diplo",
+    "diyal",
+    "dışiş",
+    "erakç",
+    "göre",
+    "iran",
+    "israi",
+    "müdah",
+    "polit",
+    "savun",
+    "sorun",
+    "tahra",
+    "yaptı",
+    "yolla",
+    "çağrı",
+    "çözül"
+   ],
+   "at": "2026-12-14T05:47:22.600706+00:00"
   }
  ],
  "posted": [
@@ -17247,17 +17283,10 @@
   "f4ee355b1b": 1,
   "175ba0f799": 1,
   "eb20ac4d87": 1,
-  "e134818928": 1,
-  "a255626066": 1
+  "e134818928": 2,
+  "a255626066": 2
  },
  "fail_log": [
-  "2026-12-14T05:22 Arthur Miller’ın “Hepsi Oğlumdu” oyunu beyaz perdede -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:22 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:22 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:22 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:26 Köye dönmeye hiç niyeti yoktu: Üniversitede ikram ettiği inc -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:26 Köye dönmeye hiç niyeti yoktu: Üniversitede ikram ettiği inc -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:26 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
   "2026-12-14T05:26 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
   "2026-12-14T05:26 Barış Terkoğlu: Gelin şu 'Onlar bozuyor' denilen 'kamu düzen -> ValueError: yanıt okunamadı",
   "2026-12-14T05:26 Deniz Ülke Kaynak: Kurumsallığın kaybedilmiş olma­sı Eisenko -> ValueError: yanıt okunamadı",
@@ -17290,7 +17319,14 @@
   "2026-12-14T05:43 ABD bankaları kredi kartı faizi tavanına karşı: Washington k -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-14T05:43 Obezite hangi hastalıkları tetikliyor? İç hastalıkları uzman -> ValueError: yanıt okunamadı",
   "2026-12-14T05:43 Obezite hangi hastalıkları tetikliyor? İç hastalıkları uzman -> ValueError: yanıt okunamadı",
-  "2026-12-14T05:43 Obezite hangi hastalıkları tetikliyor? İç hastalıkları uzman -> ValueError: yanıt okunamadı"
+  "2026-12-14T05:43 Obezite hangi hastalıkları tetikliyor? İç hastalıkları uzman -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:47 Ispanak ve kuzu kulağı demetlerinde gizli tehlike: Zehirli g -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:47 Ispanak ve kuzu kulağı demetlerinde gizli tehlike: Zehirli g -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:47 Ispanak ve kuzu kulağı demetlerinde gizli tehlike: Zehirli g -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:47 Obezite hangi hastalıkları tetikliyor? İç hastalıkları uzman -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:47 Obezite hangi hastalıkları tetikliyor? İç hastalıkları uzman -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:47 Obezite hangi hastalıkları tetikliyor? İç hastalıkları uzman -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:47 Tahran’dan ABD ve İsrail'e diplomasi çağrısı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
