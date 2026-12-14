@@ -13809,6 +13809,76 @@
     "çin"
    ],
    "at": "2026-12-14T04:55:53.539099+00:00"
+  },
+  {
+   "fp": [
+    "adaml",
+    "ahmet",
+    "daval",
+    "etraf",
+    "hakan",
+    "kadın",
+    "olmay",
+    "çevir"
+   ],
+   "tok": [
+    "adaml",
+    "ahmet",
+    "appea",
+    "bırak",
+    "daval",
+    "diken",
+    "edilm",
+    "etraf",
+    "first",
+    "gitme",
+    "hakan",
+    "kadın",
+    "kalıy",
+    "linka",
+    "maruz",
+    "olmay",
+    "post",
+    "site",
+    "sürek",
+    "terk",
+    "the",
+    "çevir"
+   ],
+   "at": "2026-12-14T04:59:47.425981+00:00"
+  },
+  {
+   "fp": [
+    "59",
+    "didem",
+    "eryar",
+    "ortal",
+    "türki",
+    "yaş",
+    "çiftç",
+    "ünlü"
+   ],
+   "tok": [
+    "appea",
+    "didem",
+    "diken",
+    "eryar",
+    "first",
+    "gençl",
+    "gerek",
+    "kalma",
+    "linka",
+    "ortal",
+    "post",
+    "sağla",
+    "site",
+    "tarım",
+    "the",
+    "yaş",
+    "çiftç",
+    "ünlü"
+   ],
+   "at": "2026-12-14T04:59:56.283510+00:00"
   }
  ],
  "posted": [
@@ -16585,19 +16655,9 @@
   "f4ee355b1b": 1,
   "f168e29da8": 1,
   "6e91a27289": 1,
-  "c2dfa00046": 2,
-  "cc7c678926": 2
+  "d8a29c11e3": 1
  },
  "fail_log": [
-  "2026-12-14T04:34 Beşiktaş'ın eski hocası 118 yılın kabusunu yaşadı: Kulüp tar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:34 Beşiktaş'ın eski hocası 118 yılın kabusunu yaşadı: Kulüp tar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:34 Beşiktaş'ın eski hocası 118 yılın kabusunu yaşadı: Kulüp tar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:36 İçine bir şey sığmıyor ama fiyatı dudak uçuklatıyor: Kim Kar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:36 İçine bir şey sığmıyor ama fiyatı dudak uçuklatıyor: Kim Kar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:36 İçine bir şey sığmıyor ama fiyatı dudak uçuklatıyor: Kim Kar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:36 Beşiktaş'ın eski hocası 118 yılın kabusunu yaşadı: Kulüp tar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:36 Beşiktaş'ın eski hocası 118 yılın kabusunu yaşadı: Kulüp tar -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:36 Beşiktaş'ın eski hocası 118 yılın kabusunu yaşadı: Kulüp tar -> ValueError: yanıt okunamadı",
   "2026-12-14T04:36 Derbide çok konuşulan kare: Kimse ne yaptıklarını anlamadı -> ValueError: yanıt okunamadı",
   "2026-12-14T04:36 Derbide çok konuşulan kare: Kimse ne yaptıklarını anlamadı -> ValueError: yanıt okunamadı",
   "2026-12-14T04:36 Derbide çok konuşulan kare: Kimse ne yaptıklarını anlamadı -> ValueError: yanıt okunamadı",
@@ -16628,7 +16688,16 @@
   "2026-12-14T04:56 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
   "2026-12-14T04:56 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
   "2026-12-14T04:56 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
-  "2026-12-14T04:56 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı"
+  "2026-12-14T04:56 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Ahmet Hakan: Etrafını davaları olmayan adamlar, kadınlar çev -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Didem Eryar Ünlü: Türkiye'de çiftçilerin yaş ortalaması 59 -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Zeynep Gürcanlı: Türkiye'nin yeni ekonomik ve güvenlik mimar -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Zeynep Gürcanlı: Türkiye'nin yeni ekonomik ve güvenlik mimar -> ValueError: yanıt okunamadı",
+  "2026-12-14T05:00 Zeynep Gürcanlı: Türkiye'nin yeni ekonomik ve güvenlik mimar -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
