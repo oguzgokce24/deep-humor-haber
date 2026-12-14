@@ -12896,6 +12896,58 @@
     "şimşe"
    ],
    "at": "2026-12-14T03:33:57.020591+00:00"
+  },
+  {
+   "fp": [
+    "denge",
+    "ekosi",
+    "endem",
+    "gölge",
+    "hakkı",
+    "satıl",
+    "turiz",
+    "türle",
+    "yaşam"
+   ],
+   "tok": [
+    "amaçl",
+    "başla",
+    "bilim",
+    "bilsa",
+    "chang",
+    "dayan",
+    "denge",
+    "derne",
+    "değer",
+    "ekosi",
+    "endem",
+    "genel",
+    "gerek",
+    "gölge",
+    "hakkı",
+    "hassa",
+    "hayva",
+    "hekim",
+    "imza",
+    "kampa",
+    "kanat",
+    "karşı",
+    "koruy",
+    "oluşt",
+    "org",
+    "satıl",
+    "serbe",
+    "tehdi",
+    "ticar",
+    "turiz",
+    "türle",
+    "veter",
+    "yaban",
+    "yaşam",
+    "öldür",
+    "üzeri"
+   ],
+   "at": "2026-12-14T03:47:16.602719+00:00"
   }
  ],
  "posted": [
@@ -15664,20 +15716,12 @@
   "5f8878f132": 1,
   "d7e5d2c474": 2,
   "093f64a3ed": 2,
-  "6fffb46e07": 2,
   "a6af8c2a6b": 2,
-  "096c347363": 1
+  "096c347363": 1,
+  "c5653308e6": 1,
+  "72a6ea09ee": 1
  },
  "fail_log": [
-  "2026-12-14T00:56 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 Sonbaharın güzelliği görenleri büyülüyor: Karakaya Baraj Göl -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-14T00:56 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-14T01:00 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-14T01:00 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-14T01:00 Doğal bal için eksi 20 derecede 5 ay kar mesaisi: Kovan önü  -> ValueError: yanıt okunamadı",
   "2026-12-14T01:00 T.C. SAPANCA 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
@@ -15708,7 +15752,16 @@
   "2026-12-14T02:42 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-14T02:42 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-14T02:42 Şirket gözünü verimli topraklara dikti: Sermayeye sondaj kıy -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-14T03:08 İmaj tazeleme başladı: Gazze’de katliam sürüyor -> ValueError: yanıt okunamadı"
+  "2026-12-14T03:08 İmaj tazeleme başladı: Gazze’de katliam sürüyor -> ValueError: yanıt okunamadı",
+  "2026-12-14T03:47 50 yıldır kullanılmayan tarlalar gelir kapısı oldu: Taş nane -> ValueError: yanıt okunamadı",
+  "2026-12-14T03:47 50 yıldır kullanılmayan tarlalar gelir kapısı oldu: Taş nane -> ValueError: yanıt okunamadı",
+  "2026-12-14T03:47 50 yıldır kullanılmayan tarlalar gelir kapısı oldu: Taş nane -> ValueError: yanıt okunamadı",
+  "2026-12-14T03:47 Faşist karanlığa karşı Avrupa'da halk sokakta -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T03:47 Faşist karanlığa karşı Avrupa'da halk sokakta -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-14T03:47 Faşist karanlığa karşı Avrupa'da halk sokakta -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-14T03:47 Endemik türler ve ekosistem dengesi av turizminin gölgesinde -> ValueError: yanıt okunamadı",
+  "2026-12-14T03:47 Endemik türler ve ekosistem dengesi av turizminin gölgesinde -> ValueError: yanıt okunamadı",
+  "2026-12-14T03:47 Endemik türler ve ekosistem dengesi av turizminin gölgesinde -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
