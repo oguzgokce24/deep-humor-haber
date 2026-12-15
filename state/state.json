@@ -2,59 +2,6 @@
  "seen": [
   {
    "fp": [
-    "10",
-    "bina",
-    "boşal",
-    "düzce",
-    "katlı",
-    "kayma",
-    "topra"
-   ],
-   "tok": [
-    "afad",
-    "ardın",
-    "arka",
-    "arkad",
-    "beled",
-    "bina",
-    "binan",
-    "boşal",
-    "bölge",
-    "deste",
-    "diğer",
-    "düzce",
-    "edilm",
-    "ekipl",
-    "evler",
-    "gelen",
-    "gönde",
-    "ihbar",
-    "imar",
-    "incel",
-    "katlı",
-    "kayma",
-    "konur",
-    "kısmı",
-    "meyda",
-    "müdür",
-    "neden",
-    "nin",
-    "oluşt",
-    "otell",
-    "sakin",
-    "tahli",
-    "tedbi",
-    "topra",
-    "valil",
-    "verdi",
-    "yerle",
-    "çoğun",
-    "öğren"
-   ],
-   "at": "2026-12-13T23:52:51.845561+00:00"
-  },
-  {
-   "fp": [
     "alanı",
     "asya",
     "büyük",
@@ -14865,25 +14812,83 @@
     "şartl"
    ],
    "at": "2026-12-15T11:42:50.955054+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "balık",
+    "bebek",
+    "binad",
+    "hasta",
+    "katlı",
+    "kişi",
+    "kurta",
+    "yangı"
+   ],
+   "tok": [
+    "alevl",
+    "apart",
+    "aralı",
+    "arası",
+    "ardın",
+    "balık",
+    "başla",
+    "bebek",
+    "ben",
+    "binad",
+    "binal",
+    "binas",
+    "biri",
+    "birin",
+    "bunla",
+    "büyük",
+    "cadde",
+    "daire",
+    "devle",
+    "duman",
+    "ekipl",
+    "etkil",
+    "gece",
+    "günü",
+    "hasar",
+    "hasta",
+    "ilçes",
+    "incel",
+    "itfai",
+    "kalan",
+    "kaldı",
+    "kares",
+    "katlı",
+    "katın",
+    "kudüs",
+    "kurta",
+    "mahsu",
+    "migda",
+    "müdah",
+    "ndeki",
+    "neden",
+    "olmad",
+    "oluşt",
+    "saatl",
+    "salı",
+    "söndü",
+    "sıçra",
+    "tehli",
+    "var",
+    "yakla",
+    "yanan",
+    "yangı",
+    "yehud",
+    "çevre",
+    "çıkan",
+    "çıkış",
+    "önlen",
+    "öğren"
+   ],
+   "at": "2026-12-15T11:55:39.168817+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "98394adf5a",
-   "post_id": "529346797199852_1499947835578257",
-   "title": "Bakan Uraloğlu duyurdu: Otoyol ve devlet yollarının tamamı trafiğe açık",
-   "at": "2026-12-13T13:53:38.102395+00:00",
-   "yazim": "claude",
-   "metin": "Bakan Uraloğlu, kış şartlarındaki yollar için:\n\n“An itibarıyla otoyol ve devlet yollarımızda ulaşıma kapalı yolumuz bulunmuyor. Tüm yollarımız ağır taşıt trafiğine de açık.”\n\n— İl yollarının tamamına yakını da trafiğe açık.\n— Karayolları Genel Müdürlüğü, 65 bin 368 kilometrelik yol ağını kış programına aldı ve ekipler 7 gün 24 saat görevde.\n— 457 karla mücadele merkezinde 14 bin 303 personel ve 13 bin 256 makine çalışıyor.\n— 830 bin ton tuz ile 11 bin 500 ton kimyasal buz çözücü depolandı.\n— Tipi ve rüzgar nedeniyle zorlaşan kesimlerde 929 kilometre kar siperi yapıldı.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/bakan-uraloglu-kar-nedeniyle-ulasima-kapali-otoyol-ve-devlet-yolu-bulunmadigini-bildirdi/4157409",
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/bakan-uraloglu-otoyol-ve-devlet-yollarimizda-ulasima-kapali-yolumuz-bulunmuyor-966416.html",
-    "Milliyet: https://www.milliyet.com.tr/ekonomi/bakan-uraloglu-kar-nedeniyle-ulasima-kapali-otoyol-ve-devlet-yolu-bulunmadi-7720914",
-    "Sözcü: https://www.sozcu.com.tr/bakan-uraloglu-duyurdu-otoyol-ve-devlet-yollarinin-tamami-trafige-acik-p389272",
-    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/bakan-uraloglu-otoyol-ve-devlet-yollarinin-tamami-trafige-acik-4882621",
-    "Milliyet Son Dakika: https://www.milliyet.com.tr/ekonomi/bakan-uraloglu-kar-nedeniyle-ulasima-kapali-otoyol-ve-devlet-yolu-bulunmadi-7720914"
-   ]
-  },
   {
    "id": "daca7e56e6",
    "post_id": "529346797199852_1499960818910292",
@@ -17450,6 +17455,20 @@
     "CNN Türk: https://www.cnnturk.com/turkiye/tarim-bakanligi-mulakatsiz-personel-alimi-2026-kimler-basvurabilir-basvuru-sartlari-neler-tarim-ve-orman-bakanligi-kpss-ile-3507141",
     "BirGün: https://www.birgun.net/haber/tarim-ve-orman-bakanligi-2026-mulakatsiz-128-personel-alimi-basvurusu-basladi-sartlar-neler-son-basvuru-tarihi-ne-zaman-752172"
    ]
+  },
+  {
+   "id": "00fa54f584",
+   "post_id": "529346797199852_1502002132039494",
+   "title": "Kudüs'te yanan 20 katlı binadan 53 kişi itfaiye tarafından kurtarıldı",
+   "at": "2026-12-15T11:55:39.168817+00:00",
+   "yazim": "claude",
+   "metin": "Balıkesir'in Karesi ilçesinde 3 katlı apartmanın birinci katında çıkan yangında mahsur kalan 9 kişi itfaiye tarafından kurtarıldı.\n\n— Dumandan etkilenen 3 kişi, bunların arasında bir bebek de var, Balıkesir Devlet Hastanesi'ne kaldırıldı. Hayati tehlikeleri olmadığı öğrenildi.\n— Alevlerin çevredeki binalara sıçraması da itfaiye ekipleri tarafından önlendi.\n— Yangın, yaklaşık bir saatlik müdahalenin ardından söndürüldü.\n— Dairede hasar oluştu. Yangının çıkış nedeni için inceleme başlatıldı.",
+   "sources": [
+    "Euronews: https://tr.euronews.com/video/2026/12/15/kuduste-yanan-20-katli-binadan-53-kisi-itfaiye-tarafindan-kurtarildi",
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/balikesirde-3-katli-binada-yangin-9-kisi-kurtarildi-3-kisi-hastanede-43414964",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/balikesir-de-korkutan-yangin-biri-bebek-3-kisi-hastanelik-oldu-2565128",
+    "BirGün: https://www.birgun.net/haber/balikesir-de-3-katli-apartmanda-yangin-1-i-bebek-3-kisi-dumandan-etkilendi-752178"
+   ]
   }
  ],
  "fails": {
@@ -17741,12 +17760,10 @@
   "7f5f371291": 2,
   "ddec5088ec": 1,
   "5b2c98a0b4": 1,
-  "fbccf43d79": 1
+  "fbccf43d79": 1,
+  "a89b5c41a7": 1
  },
  "fail_log": [
-  "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
-  "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
-  "2026-12-15T04:23 Sadece üç malzemeyle yapılıyor, aylarca bozulmadan saklanıyo -> ValueError: yanıt okunamadı",
   "2026-12-15T04:23 Sadece üç malzemeyle yapılıyor, aylarca bozulmadan saklanıyo -> ValueError: yanıt okunamadı",
   "2026-12-15T04:23 Sadece üç malzemeyle yapılıyor, aylarca bozulmadan saklanıyo -> ValueError: yanıt okunamadı",
   "2026-12-15T04:40 Kimsenin yüzüne bakmadığı taşlı araziye 3 bin fide diktiler: -> ValueError: yanıt okunamadı",
@@ -17783,7 +17800,10 @@
   "2026-12-15T10:52 Kaçmak için koştu ama kurtulamadı: Firari hükümlü böyle yaka -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-15T10:52 Kaçmak için koştu ama kurtulamadı: Firari hükümlü böyle yaka -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-15T11:42 Tarım ve Orman Bakanlığı 2026 mülakatsız 128 personel alımı  -> ValueError: yanıt okunamadı",
-  "2026-12-15T11:42 Tarım ve Orman Bakanlığı 2026 mülakatsız 128 personel alımı  -> ValueError: yanıt okunamadı"
+  "2026-12-15T11:42 Tarım ve Orman Bakanlığı 2026 mülakatsız 128 personel alımı  -> ValueError: yanıt okunamadı",
+  "2026-12-15T11:55 Bahçeli'den \"Dünya Türk Dili Ailesi Günü\" mesajı -> ValueError: yanıt okunamadı",
+  "2026-12-15T11:55 Bahçeli'den \"Dünya Türk Dili Ailesi Günü\" mesajı -> ValueError: yanıt okunamadı",
+  "2026-12-15T11:55 Bahçeli'den \"Dünya Türk Dili Ailesi Günü\" mesajı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
