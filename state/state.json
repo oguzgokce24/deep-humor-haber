@@ -2,84 +2,6 @@
  "seen": [
   {
    "fp": [
-    "açık",
-    "bakan",
-    "bulun",
-    "devle",
-    "kapal",
-    "kar",
-    "neden",
-    "otoyo",
-    "tamam",
-    "trafi",
-    "ulaşı",
-    "uralo",
-    "yolla",
-    "yolu"
-   ],
-   "tok": [
-    "abdul",
-    "aldı",
-    "altya",
-    "açık",
-    "ağını",
-    "ağır",
-    "bildi",
-    "bin",
-    "bulun",
-    "buz",
-    "buzla",
-    "depol",
-    "devle",
-    "duyur",
-    "ekipl",
-    "genel",
-    "görev",
-    "gün",
-    "itiba",
-    "kapal",
-    "kapsa",
-    "kar",
-    "karay",
-    "karla",
-    "kesim",
-    "kilom",
-    "kimya",
-    "kış",
-    "makin",
-    "mücad",
-    "müdür",
-    "neden",
-    "otoyo",
-    "perso",
-    "progr",
-    "rüzga",
-    "saat",
-    "siper",
-    "tamam",
-    "taşıt",
-    "tipi",
-    "ton",
-    "trafi",
-    "tuz",
-    "ulaşt",
-    "ulaşı",
-    "uralo",
-    "yakın",
-    "yapıl",
-    "yol",
-    "yolla",
-    "yolu",
-    "yolum",
-    "zorla",
-    "çalış",
-    "çözüc",
-    "şartl"
-   ],
-   "at": "2026-12-13T13:53:38.102395+00:00"
-  },
-  {
-   "fp": [
     "2",
     "antal",
     "arama",
@@ -15034,20 +14956,56 @@
     "çalış"
    ],
    "at": "2026-12-15T01:44:57.453335+00:00"
+  },
+  {
+   "fp": [
+    "adlî",
+    "arama",
+    "değiş",
+    "düzen",
+    "görev",
+    "kollu",
+    "savcı",
+    "yönet"
+   ],
+   "tok": [
+    "adale",
+    "adli",
+    "adlî",
+    "alanl",
+    "arama",
+    "asker",
+    "bilgi",
+    "ceza",
+    "değiş",
+    "düzen",
+    "getir",
+    "görev",
+    "hale",
+    "hazır",
+    "hüküm",
+    "ilişk",
+    "içişl",
+    "işlem",
+    "kanun",
+    "kayıt",
+    "kollu",
+    "kopya",
+    "koyma",
+    "kural",
+    "madde",
+    "mevcu",
+    "muhak",
+    "ndaki",
+    "savcı",
+    "uyuml",
+    "yenid",
+    "yönet"
+   ],
+   "at": "2026-12-15T01:57:37.890615+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "11afe6e511",
-   "post_id": "529346797199852_1499467338959640",
-   "title": "65 ülke katıldı Türkiye zirveye oturdu: En iyi turizm köyü Türkiye’den çıktı",
-   "at": "2026-12-13T03:51:47.582892+00:00",
-   "yazim": "claude",
-   "metin": "Muğla'nın Eski Datça bölgesi, UN Tourism'in \"En İyi Turizm Köyleri Programı\"nda en iyi turizm köyü seçildi.\n\n— Sonuçlar Arjantin'in başkenti Buenos Aires'teki törenle açıklandı ve Eski Datça yüzlerce adayı geride bıraktı.\n\n— Bölgenin taş evleri, dar sokakları ve yerel zanaatları jüride büyük beğeni topladı.\n\n— Aynı törende Tunceli'nin Ziyaret köyü de UN Tourism'in İyileştirme Programı'na kabul edildi.\n\n— Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Eski Datça'nın dünyaya tescillenmesinden gurur duyduklarını söyledi.\n\n— Türkiye'nin dünya çapında tescilli en iyi turizm köyü sayısı 10'a yükseldi.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/65-ulke-katildi-turkiye-zirveye-oturdu-en-iyi-turizm-koyu-turkiyeden-2089873"
-   ]
-  },
   {
    "id": "66bea5cb1e",
    "post_id": "529346797199852_1499477912291916",
@@ -17568,6 +17526,17 @@
     "BirGün: https://www.birgun.net/haber/istanbul-da-otoparkta-patlama-araclarda-hasar-olustu-752071",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/eyupsultanda-otoparkta-patlama-ekipler-harekete-gecti-7721853"
    ]
+  },
+  {
+   "id": "975b32336c",
+   "post_id": "529346797199852_1501581175414923",
+   "title": "Arama yönetmeliğinde değişiklik: Savcı ve adlî kolluğun görevleri düzenlendi",
+   "at": "2026-12-15T01:57:37.890615+00:00",
+   "yazim": "claude",
+   "metin": "Adalet ve İçişleri bakanlıklarının hazırladığı düzenlemeyle askeri alanlarda arama ve el koyma işlemlerine ilişkin kurallar değişti.\n\n— Bilgisayarlarda arama ve kayıtların kopyalanmasını düzenleyen yönetmelik maddesi, Ceza Muhakemesi Kanunu'ndaki hükümlerle uyumlu hale getirildi.\n\n— Değişiklik, savcı ve adli kolluğun görevlerini de yeniden düzenledi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/arama-yonetmeliginde-degisiklik-savci-ve-adli-kollugun-gorevleri-duzenlendi-752070"
+   ]
   }
  ],
  "fails": {
@@ -17849,12 +17818,10 @@
   "5c570996aa": 2,
   "6f5fcd1afd": 2,
   "2dd5743230": 1,
-  "4350aa8d5a": 1
+  "4350aa8d5a": 1,
+  "f93284896e": 1
  },
  "fail_log": [
-  "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-14T22:17 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-14T22:17 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-14T22:17 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-14T22:21 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: yanıt okunamadı",
@@ -17891,7 +17858,10 @@
   "2026-12-15T00:54 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
   "2026-12-15T00:54 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
   "2026-12-15T01:07 Sezon açıldı, köylüler ek gelir için ormanlara koştu: Kilosu -> ValueError: yanıt okunamadı",
-  "2026-12-15T01:32 Şimşek’e göre işçi, çiftçi ve esnafın durumu iyi: Ekonomiye  -> ValueError: cümle yarım kalmış: 'emediği, tarlalarına ve traktörlerine ic'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-15T01:32 Şimşek’e göre işçi, çiftçi ve esnafın durumu iyi: Ekonomiye  -> ValueError: cümle yarım kalmış: 'emediği, tarlalarına ve traktörlerine ic'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-15T01:57 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
+  "2026-12-15T01:57 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
+  "2026-12-15T01:57 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
