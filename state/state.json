@@ -2,70 +2,6 @@
  "seen": [
   {
    "fp": [
-    "açıkl",
-    "besim",
-    "den",
-    "dutlu",
-    "halle",
-    "konuş",
-    "mesel",
-    "özel",
-    "özgür"
-   ],
-   "tok": [
-    "aldık",
-    "almay",
-    "bekle",
-    "beled",
-    "belir",
-    "bende",
-    "besim",
-    "bulun",
-    "büyük",
-    "den",
-    "devam",
-    "değiş",
-    "diye",
-    "dutlu",
-    "ettiğ",
-    "geldi",
-    "geçec",
-    "girme",
-    "görev",
-    "görüş",
-    "hakka",
-    "halle",
-    "hırsı",
-    "iddia",
-    "ilişk",
-    "kalac",
-    "kapat",
-    "konuy",
-    "konuş",
-    "lider",
-    "manis",
-    "medya",
-    "mesel",
-    "nin",
-    "nun",
-    "parti",
-    "sahip",
-    "seçim",
-    "sosya",
-    "vurgu",
-    "yakış",
-    "yazmı",
-    "yönün",
-    "çalış",
-    "çıkma",
-    "özel",
-    "özgür",
-    "üyesi"
-   ],
-   "at": "2026-12-13T11:59:18.360170+00:00"
-  },
-  {
-   "fp": [
     "depos",
     "marke",
     "yangı"
@@ -15013,20 +14949,72 @@
     "öne"
    ],
    "at": "2026-12-14T23:50:19.981709+00:00"
+  },
+  {
+   "fp": [
+    "35",
+    "asans",
+    "boşlu",
+    "düşer",
+    "hayat",
+    "işçi",
+    "kaybe",
+    "yaşın"
+   ],
+   "tok": [
+    "akşam",
+    "araşt",
+    "ardın",
+    "artuk",
+    "asans",
+    "babas",
+    "belir",
+    "boşlu",
+    "cenaz",
+    "demir",
+    "denge",
+    "düşen",
+    "düşer",
+    "düştü",
+    "ekipl",
+    "evli",
+    "eğiti",
+    "gönde",
+    "hasta",
+    "ihbar",
+    "ilçes",
+    "inşaa",
+    "itfai",
+    "işçi",
+    "işçin",
+    "kaldı",
+    "kurta",
+    "mahal",
+    "mardi",
+    "mazlu",
+    "müdah",
+    "nde",
+    "nur",
+    "olay",
+    "otops",
+    "rağme",
+    "saatl",
+    "sağlı",
+    "sırad",
+    "yaptı",
+    "yaşan",
+    "yaşın",
+    "yerin",
+    "çalış",
+    "çevre",
+    "çocuk",
+    "öldüğ",
+    "öğren"
+   ],
+   "at": "2026-12-15T00:03:19.009445+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d28d3e93bd",
-   "post_id": "529346797199852_1499355625637478",
-   "title": "Elektronik kelepçeye rağmen can güvenliğinden endişe ediyor: Sabiha’nın mücadelesi sürüyor",
-   "at": "2026-12-13T01:26:36.802415+00:00",
-   "yazim": "claude",
-   "metin": "Antalya'da boşanma aşamasındaki bir kadın, eşine elektronik kelepçe takılmasına rağmen can güvenliğinden endişe ediyor:\n\n“Korkudan hastaneye bile gidemiyorum. Benim can güvenliğim yok. Bana ne olmasını bekliyorlar?”\n\n— Kadın, eşinin konum bilgilerinin kendisine ulaştırıldığını ve takip edildiğini öne sürüyor. Bu bilgilerin jandarma tarafından paylaşıldığını da iddia ediyor.\n\n— Kadın, eşinin babasının mezarlık ziyaretinde kendisini takip ettiğini belirterek şikâyette bulundu. Savcılık soruşturmada takipsizlik kararı verdi.\n\n— Kadın, şiddet gördüğünü söylediği eşi nedeniyle hukuk mücadelesini sürdürüyor ve yetkililerden önlem alınmasını istiyor.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/elektronik-kelepceye-ragmen-can-guvenliginden-endise-ediyor-sabiha-nin-mucadelesi-suruyor-2564431"
-   ]
-  },
   {
    "id": "2c3e87cb87",
    "post_id": "529346797199852_1499364615636579",
@@ -17535,6 +17523,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/emekli-maaslarina-ne-kadar-zam-gelecek-ssk-ve-bag-kur-emeklisi-yuzde-2090260"
    ]
+  },
+  {
+   "id": "8205f3c6fd",
+   "post_id": "529346797199852_1501506428755731",
+   "title": "35 yaşındaki işçi asansör boşluğuna düşerek hayatını kaybetti",
+   "at": "2026-12-15T00:03:19.009445+00:00",
+   "yazim": "claude",
+   "metin": "Mardin'in Artuklu ilçesinde bir inşaatta asansör boşluğuna düşen 35 yaşındaki işçi hayatını kaybetti.\n\nAkşam saatlerinde Nur Mahallesi'nde yaşanan kazada, çevredekilerin 112'ye yaptığı ihbarın ardından sağlık ve itfaiye ekipleri olay yerine gönderildi. Müdahaleye rağmen işçinin öldüğü belirlendi.\n\n— Çalıştığı sırada dengesini kaybeden işçinin asansör boşluğuna düştüğü öğrenildi.\n— Evli ve bir çocuk babası olan işçinin cenazesi otopsi için Mardin Eğitim ve Araştırma Hastanesi'ne kaldırıldı.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/35-yasindaki-isci-asansor-bosluguna-duserek-hayatini-kaybetti-2090262"
+   ]
   }
  ],
  "fails": {
@@ -17815,15 +17814,11 @@
   "3b94a9d69e": 2,
   "5c570996aa": 2,
   "6f5fcd1afd": 2,
-  "2dd5743230": 1
+  "2dd5743230": 1,
+  "4350aa8d5a": 1,
+  "dc2507023c": 1
  },
  "fail_log": [
-  "2026-12-14T20:56 MHP’li üyeden DEM Partili belediye başkanına destek: Hoşyarı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-14T22:00 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
-  "2026-12-14T22:00 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
-  "2026-12-14T22:00 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
-  "2026-12-14T22:13 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
-  "2026-12-14T22:13 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
   "2026-12-14T22:13 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
   "2026-12-14T22:13 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: yanıt okunamadı",
   "2026-12-14T22:13 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: yanıt okunamadı",
@@ -17857,7 +17852,13 @@
   "2026-12-14T23:50 Bergüzar Korel “Hatırladıkça” ile sahnede -> ValueError: yanıt okunamadı",
   "2026-12-14T23:50 Bergüzar Korel “Hatırladıkça” ile sahnede -> ValueError: yanıt okunamadı",
   "2026-12-14T23:50 Yüksek prim ödeyen emekliler için dengeleri değiştirecek for -> ValueError: yanıt okunamadı",
-  "2026-12-14T23:50 Yüksek prim ödeyen emekliler için dengeleri değiştirecek for -> ValueError: yanıt okunamadı"
+  "2026-12-14T23:50 Yüksek prim ödeyen emekliler için dengeleri değiştirecek for -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:03 Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul  -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:03 Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul  -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:03 Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul  -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:03 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:03 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:03 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
