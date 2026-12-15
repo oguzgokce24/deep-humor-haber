@@ -2,71 +2,6 @@
  "seen": [
   {
    "fp": [
-    "15",
-    "kadık",
-    "taraf",
-    "trabz",
-    "yıl"
-   ],
-   "tok": [
-    "aldı",
-    "arada",
-    "ardın",
-    "bekle",
-    "bin",
-    "bordo",
-    "bırak",
-    "depla",
-    "erdi",
-    "eşliğ",
-    "fener",
-    "galib",
-    "geldi",
-    "geniş",
-    "gitti",
-    "güven",
-    "hafta",
-    "ilçes",
-    "kadık",
-    "kalkm",
-    "karşı",
-    "lig",
-    "mavil",
-    "maçta",
-    "maçı",
-    "merte",
-    "otobü",
-    "reis",
-    "seris",
-    "sezon",
-    "sona",
-    "stada",
-    "süper",
-    "takım",
-    "taraf",
-    "thoma",
-    "topla",
-    "trabz",
-    "trend",
-    "tribü",
-    "yakla",
-    "yalnı",
-    "yasağ",
-    "yerle",
-    "yönet",
-    "yıl",
-    "yılla",
-    "yıllı",
-    "çalış",
-    "çıkar",
-    "önlem",
-    "üst",
-    "üste"
-   ],
-   "at": "2026-12-13T15:21:40.748668+00:00"
-  },
-  {
-   "fp": [
     "1",
     "5",
     "anne",
@@ -15106,21 +15041,69 @@
     "ürete"
    ],
    "at": "2026-12-15T03:12:23.882651+00:00"
+  },
+  {
+   "fp": [
+    "dan",
+    "danış",
+    "ehliy",
+    "engel",
+    "kamu",
+    "mimar",
+    "odası",
+    "reddi",
+    "savun",
+    "varlı",
+    "yargı"
+   ],
+   "tok": [
+    "alanl",
+    "alanı",
+    "ancak",
+    "arama",
+    "arazi",
+    "açtığ",
+    "açılm",
+    "başvu",
+    "bulun",
+    "damar",
+    "dan",
+    "danış",
+    "daral",
+    "davad",
+    "davay",
+    "deki",
+    "ehliy",
+    "engel",
+    "gerek",
+    "göste",
+    "hak",
+    "hasta",
+    "kadık",
+    "kalp",
+    "kamu",
+    "kamus",
+    "karşı",
+    "koşuy",
+    "mesle",
+    "mimar",
+    "nın",
+    "odala",
+    "odanı",
+    "odası",
+    "redde",
+    "reddi",
+    "savun",
+    "sonuç",
+    "tmmob",
+    "varlı",
+    "yargı",
+    "özell"
+   ],
+   "at": "2026-12-15T03:25:03.634005+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2e6b73c979",
-   "post_id": "529346797199852_1499535632286144",
-   "title": "Akdeniz'de 4,1 büyüklüğünde deprem",
-   "at": "2026-12-13T05:22:39.417023+00:00",
-   "yazim": "claude",
-   "metin": "Akdeniz'de 4,1 büyüklüğünde bir deprem oldu, çevre il ve ilçelerde de hissedildi.\n\n— AFAD verilerine göre sarsıntı 13 Aralık 2026 Pazar günü saat 07.35'te kaydedildi.\n— Merkez üssü Akdeniz olarak belirlendi ve deprem yerin yaklaşık 25 kilometre derinliğinde gerçekleşti.\n— İlk belirlemelere göre herhangi bir olumsuzluk yaşanmadı.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/turkiye/akdenizde-4-1-buyuklugunde-deprem-3506196",
-    "Sözcü: https://www.sozcu.com.tr/akdeniz-de-4-1-buyuklugunde-deprem-p389120"
-   ]
-  },
   {
    "id": "da356abc8f",
    "post_id": "529346797199852_1499544995618541",
@@ -17640,6 +17623,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/degeri-uretenin-payi-budandi-asgari-ucretin-milli-gelirdeki-payi-12-eylul-seviyesine-indi-752040"
    ]
+  },
+  {
+   "id": "2ffbb410aa",
+   "post_id": "529346797199852_1501642478742126",
+   "title": "Kamu varlıklarını savunmaya yargı engeli: Danıştay’dan Mimarlar Odası'na 'ehliyet' reddi",
+   "at": "2026-12-15T03:25:03.634005+00:00",
+   "yazim": "claude",
+   "metin": "Danıştay, Kadıköy'deki Koşuyolu Kalp ve Damar Hastanesi arazisinin özelleştirilmesine karşı TMMOB Mimarlar Odası'nın açtığı davayı reddetti.\n\nMahkeme, odanın bu davada \"dava ehliyeti\" bulunmadığı gerekçesini gösterdi.\n\n— Dava, hastane arazisinin özelleştirilmesine karşı açılmıştı.\n— Meslek odaları, kamusal alanların özelleştirilmesine karşı yargıya başvuruyor, ancak bu dava dava ehliyeti gerekçesiyle sonuçlanmadı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/kamu-varliklarini-savunmaya-yargi-engeli-danistaydan-mimarlar-odasi-na-ehliyet-reddi-752036"
+   ]
   }
  ],
  "fails": {
@@ -17924,12 +17918,10 @@
   "4350aa8d5a": 1,
   "f93284896e": 1,
   "f93255dce9": 2,
-  "785b1ff365": 1
+  "785b1ff365": 1,
+  "62eeeb322e": 1
  },
  "fail_log": [
-  "2026-12-15T02:23 Eğitimde kimin dili değerli: Göçmen çocukların dilleri yok s -> ValueError: yanıt okunamadı",
-  "2026-12-15T02:36 Eğitimde kimin dili değerli: Göçmen çocukların dilleri yok s -> ValueError: yanıt okunamadı",
-  "2026-12-15T02:36 Eğitimde kimin dili değerli: Göçmen çocukların dilleri yok s -> ValueError: yanıt okunamadı",
   "2026-12-15T02:36 Eğitimde kimin dili değerli: Göçmen çocukların dilleri yok s -> ValueError: yanıt okunamadı",
   "2026-12-15T02:36 YENİ Parti’de gündem fon: Fon heyetinin dosyası hazır -> ValueError: yanıt okunamadı",
   "2026-12-15T02:36 YENİ Parti’de gündem fon: Fon heyetinin dosyası hazır -> ValueError: yanıt okunamadı",
@@ -17966,7 +17958,10 @@
   "2026-12-15T03:12 Muhalefetin yolu sokakta buluştu: 29 Kasım ve 12 Aralık miti -> ValueError: yanıt okunamadı",
   "2026-12-15T03:12 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı",
   "2026-12-15T03:12 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:12 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı"
+  "2026-12-15T03:12 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı",
+  "2026-12-15T03:25 ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet ha -> ValueError: yanıt okunamadı",
+  "2026-12-15T03:25 ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet ha -> ValueError: yanıt okunamadı",
+  "2026-12-15T03:25 ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet ha -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
