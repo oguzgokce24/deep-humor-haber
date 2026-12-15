@@ -2,69 +2,6 @@
  "seen": [
   {
    "fp": [
-    "adana",
-    "arası",
-    "duvar",
-    "fabri",
-    "feci",
-    "genç",
-    "işçi",
-    "sıkış",
-    "vinç",
-    "çimen",
-    "ölüm"
-   ],
-   "tok": [
-    "adana",
-    "adli",
-    "arası",
-    "bakım",
-    "belir",
-    "cesed",
-    "cinay",
-    "duvar",
-    "ekipl",
-    "emniy",
-    "fabri",
-    "feci",
-    "genç",
-    "gezer",
-    "gönde",
-    "götür",
-    "ihbar",
-    "ilçes",
-    "itfai",
-    "işçi",
-    "kemer",
-    "kontr",
-    "kurum",
-    "morgu",
-    "nin",
-    "olay",
-    "platf",
-    "saat",
-    "sağlı",
-    "sıkış",
-    "sırad",
-    "sıral",
-    "takıl",
-    "tıp",
-    "vince",
-    "vinç",
-    "vinçl",
-    "yapan",
-    "yaptı",
-    "yaşan",
-    "yaşın",
-    "yüreğ",
-    "çalış",
-    "çimen",
-    "ölüm"
-   ],
-   "at": "2026-12-13T15:46:55.235167+00:00"
-  },
-  {
-   "fp": [
     "2",
     "beşik",
     "bitir",
@@ -15054,24 +14991,61 @@
     "şubat"
    ],
    "at": "2026-12-15T03:37:33.770959+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "3",
+    "71",
+    "buğda",
+    "koruy",
+    "liral",
+    "milya",
+    "stokl",
+    "tmo",
+    "yılda",
+    "çalın"
+   ],
+   "tok": [
+    "altın",
+    "antep",
+    "arası",
+    "bin",
+    "buğda",
+    "depod",
+    "depol",
+    "döşen",
+    "eksil",
+    "gazia",
+    "kaybo",
+    "konya",
+    "koruy",
+    "liral",
+    "mahsu",
+    "mardi",
+    "milya",
+    "muş",
+    "nin",
+    "ofisi",
+    "ortay",
+    "stokl",
+    "straf",
+    "taki",
+    "tmo",
+    "ton",
+    "topra",
+    "yanıl",
+    "yılda",
+    "yılla",
+    "çalın",
+    "çıktı",
+    "ölçüm",
+    "özel"
+   ],
+   "at": "2026-12-15T03:50:30.305389+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c7021f14e0",
-   "post_id": "529346797199852_1499553668951007",
-   "title": "Rize'de patlama: 1 kişi hayatını kaybetti",
-   "at": "2026-12-13T05:48:14.688319+00:00",
-   "yazim": "claude",
-   "metin": "Rize'de bir kereste fabrikasının fırın bölümünde patlama oldu, 1 kişi hayatını kaybetti.\n\n— Olay Deniz Mahallesi Şeyh Şamil Caddesi'ndeki özel bir kereste fabrikasında yaşandı. Patlamanın nedeni henüz belli değil.\n— Olay yerine gelen sağlık ekipleri, fabrikada bulunan bir kişinin öldüğünü belirledi.\n— Patlamanın şiddeti çevredeki binaları da sarstı. Uykudan panikle sokağa çıkan mahalle sakinleri ilk anda deprem olduğunu sandı.",
-   "sources": [
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/rizede-gece-yarisi-siddetli-patlama-kereste-fabrikasinda-can-kaybi-43412349",
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/rize/rizede-kereste-fabrikasindaki-patlama-ani-kamerada-1-olu-3506199",
-    "Sözcü: https://www.sozcu.com.tr/rizede-patlama-1-kisi-hayatini-kaybetti-p389127",
-    "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/rizenin-ardesen-ilcesinde-kereste-fabrikasinda-patlama-1-olu-4882511",
-    "Hürriyet Anasayfa: https://www.hurriyet.com.tr/gundem/rizede-gece-yarisi-siddetli-patlama-kereste-fabrikasinda-can-kaybi-43412349"
-   ]
-  },
   {
    "id": "ad05ac7217",
    "post_id": "529346797199852_1499568982282809",
@@ -17588,6 +17562,17 @@
     "TRT Haber: https://www.trthaber.com/haber/dunya/abdde-24-eyaletten-spor-bahislerine-iliskin-duzenlemenin-engellenmesi-icin-dava-966553.html",
     "BirGün: https://www.birgun.net/haber/abd-de-spor-bahisleri-duzenlemesine-karsi-dava-24-eyalet-harekete-gecti-752073"
    ]
+  },
+  {
+   "id": "c1ba92a771",
+   "post_id": "529346797199852_1501660002073707",
+   "title": "Üç yılda 2,71 milyar liralık buğday çalındı: TMO stoklarını koruyamıyor",
+   "at": "2026-12-15T03:50:30.305389+00:00",
+   "yazim": "claude",
+   "metin": "Üç yılda 2,71 milyar liralık buğday kayboldu. Toprak Mahsulleri Ofisi'nin (TMO) Konya, Mardin, Gaziantep ve Muş'taki depolarında 2023-2026 yılları arasında 164 bin 165 ton buğday eksildi.\n\n— Son olarak Muş'taki özel bir depoda, ölçümleri yanıltmak için buğdayın altına strafor döşendiği ortaya çıktı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/uc-yilda-2-71-milyar-liralik-bugday-calindi-tmo-stoklarini-koruyamiyor-752039"
+   ]
   }
  ],
  "fails": {
@@ -17873,12 +17858,10 @@
   "f93284896e": 1,
   "f93255dce9": 2,
   "785b1ff365": 1,
-  "62eeeb322e": 1
+  "62eeeb322e": 1,
+  "08a8a163cb": 1
  },
  "fail_log": [
-  "2026-12-15T02:36 Eğitimde kimin dili değerli: Göçmen çocukların dilleri yok s -> ValueError: yanıt okunamadı",
-  "2026-12-15T02:36 YENİ Parti’de gündem fon: Fon heyetinin dosyası hazır -> ValueError: yanıt okunamadı",
-  "2026-12-15T02:36 YENİ Parti’de gündem fon: Fon heyetinin dosyası hazır -> ValueError: yanıt okunamadı",
   "2026-12-15T02:36 YENİ Parti’de gündem fon: Fon heyetinin dosyası hazır -> ValueError: yanıt okunamadı",
   "2026-12-15T02:48 YENİ Parti’de gündem fon: Fon heyetinin dosyası hazır -> ValueError: yanıt okunamadı",
   "2026-12-15T02:48 YENİ Parti’de gündem fon: Fon heyetinin dosyası hazır -> ValueError: yanıt okunamadı",
@@ -17915,7 +17898,10 @@
   "2026-12-15T03:12 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı",
   "2026-12-15T03:25 ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet ha -> ValueError: yanıt okunamadı",
   "2026-12-15T03:25 ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet ha -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:25 ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet ha -> ValueError: yanıt okunamadı"
+  "2026-12-15T03:25 ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet ha -> ValueError: yanıt okunamadı",
+  "2026-12-15T03:50 Babadan kalma ahırı üretim tesisine dönüştürdü: eksi 20 dere -> ValueError: yanıt okunamadı",
+  "2026-12-15T03:50 Babadan kalma ahırı üretim tesisine dönüştürdü: eksi 20 dere -> ValueError: yanıt okunamadı",
+  "2026-12-15T03:50 Babadan kalma ahırı üretim tesisine dönüştürdü: eksi 20 dere -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
