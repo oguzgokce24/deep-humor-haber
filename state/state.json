@@ -2,53 +2,6 @@
  "seen": [
   {
    "fp": [
-    "depos",
-    "marke",
-    "yangı"
-   ],
-   "tok": [
-    "ait",
-    "ardın",
-    "belir",
-    "cadde",
-    "depo",
-    "depod",
-    "depos",
-    "değil",
-    "ekipl",
-    "gördü",
-    "henüz",
-    "incel",
-    "itfai",
-    "içind",
-    "kapat",
-    "kazan",
-    "kimse",
-    "kısa",
-    "marke",
-    "müdah",
-    "neden",
-    "netli",
-    "olay",
-    "sarıy",
-    "sağlı",
-    "sevk",
-    "söndü",
-    "süred",
-    "trafi",
-    "yangı",
-    "yerin",
-    "zarar",
-    "zeker",
-    "zinci",
-    "çıkan",
-    "ölmed",
-    "ürünl"
-   ],
-   "at": "2026-12-13T12:11:53.626674+00:00"
-  },
-  {
-   "fp": [
     "den",
     "ilişk",
     "isten",
@@ -15012,20 +14965,51 @@
     "öğren"
    ],
    "at": "2026-12-15T00:03:19.009445+00:00"
+  },
+  {
+   "fp": [
+    "başka",
+    "ceo",
+    "compa",
+    "cumhu",
+    "erdoğ",
+    "farle",
+    "ford",
+    "jim",
+    "kabul",
+    "miami",
+    "motor",
+    "yönet"
+   ],
+   "tok": [
+    "abd",
+    "bulun",
+    "ceo",
+    "compa",
+    "erdoğ",
+    "farle",
+    "ford",
+    "g20",
+    "gerçe",
+    "jim",
+    "kabul",
+    "katıl",
+    "kenti",
+    "lider",
+    "miami",
+    "motor",
+    "nin",
+    "recep",
+    "tayyi",
+    "yönet",
+    "zirve",
+    "üst",
+    "üzere"
+   ],
+   "at": "2026-12-15T00:16:05.593384+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2c3e87cb87",
-   "post_id": "529346797199852_1499364615636579",
-   "title": "5,5 milyon kişi işsiz olduğu halde resmi olarak işsiz sayılmıyor",
-   "at": "2026-12-13T01:39:18.950493+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'de çalışmak isteyen yaklaşık 5,5 milyon kişi, resmi işsizlik rakamının dışında kalıyor.\n\n— Bu kişilerin yüzde 61'i kadın.\n— TÜİK'in Ekim verilerine göre resmi olarak 2 milyon 937 bin kişi işsiz sayıldı ve işsizlik oranı yüzde 8,3 oldu.\n— Resmi işsiz sayılmak için son dört haftada aktif iş aramak ve iki hafta içinde işe başlayabilmek gerekiyor. Bu şartları karşılayamayanlar \"potansiyel iş gücü\" olarak sınıflandırılıyor.\n— Daha geniş kapsamlı \"atıl iş gücü\" oranı Eylül'de yüzde 31,2 iken Ekim'de yüzde 31,6'ya yükseldi.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/tuik-issizlik-orani-yuzde-kac-kimler-issiz-sayiliyor-genis-tanimli-2089869"
-   ]
-  },
   {
    "id": "f62ab7619b",
    "post_id": "529346797199852_1499375505635490",
@@ -17534,6 +17518,22 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/35-yasindaki-isci-asansor-bosluguna-duserek-hayatini-kaybetti-2090262"
    ]
+  },
+  {
+   "id": "532ec12115",
+   "post_id": "529346797199852_1501514582088249",
+   "title": "Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul etti",
+   "at": "2026-12-15T00:16:05.593384+00:00",
+   "yazim": "claude",
+   "metin": "Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul etti.\n\nKabul, Erdoğan'ın G20 Liderler Zirvesi'ne katılmak için bulunduğu ABD'nin Miami kentinde gerçekleşti.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-ford-motor-company-baskani-ve-ust-yoneticisi-farleyi-kabul-etti/4159192",
+    "TRT Haber: https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-ford-yoneticilerini-kabul-etti-966548.html",
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-ford-motor-company-baskani-farleyi-kabul-etti-43414421",
+    "Milliyet: https://www.milliyet.com.tr/gundem/erdogan-miamide-ford-ceosu-jim-farleyi-kabul-etti-7721850",
+    "CNN Türk: https://www.cnnturk.com/dunya/erdogan-miamide-ford-ceosu-jim-farleyi-kabul-etti-3507028",
+    "Habertürk: https://www.haberturk.com/dunya/cumhurbaskani-erdogan-ford-ceo-su-jim-farley-i-kabul-etti-3934988"
+   ]
   }
  ],
  "fails": {
@@ -17819,8 +17819,6 @@
   "dc2507023c": 1
  },
  "fail_log": [
-  "2026-12-14T22:13 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
-  "2026-12-14T22:13 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: yanıt okunamadı",
   "2026-12-14T22:13 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: yanıt okunamadı",
   "2026-12-14T22:13 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-14T22:13 T.C. TEKMAN ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
@@ -17858,7 +17856,9 @@
   "2026-12-15T00:03 Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul  -> ValueError: yanıt okunamadı",
   "2026-12-15T00:03 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
   "2026-12-15T00:03 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
-  "2026-12-15T00:03 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı"
+  "2026-12-15T00:03 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:16 Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul  -> ValueError: yanıt okunamadı",
+  "2026-12-15T00:16 Cumhurbaşkanı Erdoğan, Ford Başkanı Farley'i Miami'de kabul  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
