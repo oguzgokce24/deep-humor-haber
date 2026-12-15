@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "açıkl",
-    "reis",
-    "tan",
-    "thoma"
-   ],
-   "tok": [
-    "ardın",
-    "arka",
-    "belir",
-    "benze",
-    "bitir",
-    "bitmi",
-    "bordo",
-    "bulun",
-    "ceza",
-    "dakik",
-    "depla",
-    "direk",
-    "ettik",
-    "fener",
-    "galib",
-    "gelen",
-    "gol",
-    "golü",
-    "hafta",
-    "ikinc",
-    "iyi",
-    "kabul",
-    "kontr",
-    "lig",
-    "ligde",
-    "mavil",
-    "maç",
-    "maçlı",
-    "maçın",
-    "mağlu",
-    "olmad",
-    "oyunu",
-    "reis",
-    "sahas",
-    "salah",
-    "savun",
-    "seris",
-    "süper",
-    "süreç",
-    "tan",
-    "tekni",
-    "thoma",
-    "topar",
-    "trabz",
-    "trend",
-    "yarıd",
-    "yedik",
-    "yenil"
-   ],
-   "at": "2026-12-13T19:04:15.299951+00:00"
-  },
-  {
-   "fp": [
     "2",
     "evini",
     "tutuk",
@@ -15125,23 +15066,69 @@
     "üreti"
    ],
    "at": "2026-12-15T07:03:25.706879+00:00"
+  },
+  {
+   "fp": [
+    "15",
+    "konya",
+    "otomo",
+    "servi",
+    "var",
+    "yaral",
+    "çarpı",
+    "öğren"
+   ],
+   "tok": [
+    "ambul",
+    "ardın",
+    "başla",
+    "dolu",
+    "ekipl",
+    "emirg",
+    "eğiti",
+    "feci",
+    "gelen",
+    "giden",
+    "hasta",
+    "ilgil",
+    "ilçes",
+    "incel",
+    "ise",
+    "kaldı",
+    "kara",
+    "karap",
+    "kazay",
+    "konya",
+    "mahal",
+    "meyda",
+    "müdah",
+    "nden",
+    "nın",
+    "okul",
+    "okula",
+    "olay",
+    "otomo",
+    "saatl",
+    "sabah",
+    "sayıd",
+    "sağlı",
+    "servi",
+    "sevk",
+    "sonuc",
+    "sürüc",
+    "taşım",
+    "taşıy",
+    "var",
+    "yerin",
+    "yeşil",
+    "yolun",
+    "çarpı",
+    "öğren"
+   ],
+   "at": "2026-12-15T07:16:21.984202+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8e1b0579dd",
-   "post_id": "529346797199852_1499710415601999",
-   "title": "Beşiktaş, Gaziantep FK deplasmanına eksiklerle çıkacak",
-   "at": "2026-12-13T09:10:29.066833+00:00",
-   "yazim": "claude",
-   "metin": "Beşiktaş, Süper Lig'in 15. haftasının kapanış maçında Gaziantep FK deplasmanına eksiklerle çıkacak.\n\n— Trossard, Ndidi ve Agbadou bu karşılaşmada forma giyemeyecek.\n\n— Vlahovic ile Murillo'nun sakatlıklarının tedavisi sürüyor.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/spor/besiktas-super-ligde-yarin-gaziantep-fkye-konuk-olacak/4157223",
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/gaziantep/gaziantep-fk-yarin-besiktasi-konuk-edecek-3506297",
-    "CNN Türk: https://www.cnnturk.com/spor/futbol/besiktas-5-yildiz-oyuncusundan-noksan-gaziantep-fkya-konuk-olacak-3506258",
-    "BirGün: https://www.birgun.net/haber/besiktas-gaziantep-fk-deplasmanina-eksiklerle-cikacak-751788"
-   ]
-  },
   {
    "id": "2bc6820ea7",
    "post_id": "529346797199852_1499719638934410",
@@ -17665,6 +17652,22 @@
     "Habertürk: https://www.haberturk.com/ekonomi/yeni-euro-banknotlari-nasil-olacak-iste-secilen-tasarim-3934999",
     "BirGün: https://www.birgun.net/haber/euro-banknotlari-degisiyor-yeni-tasarim-belli-oldu-752087",
     "Karar: https://www.karar.com/dunya-haberleri/yeni-euro-banknotlarinin-tasarimi-belli-oldu-ilk-kullanim-2030da-2090313"
+   ]
+  },
+  {
+   "id": "301d35dbfa",
+   "post_id": "529346797199852_1501797775393263",
+   "title": "Konya'da öğrenci servisi ile otomobil çarpıştı: 13'ü öğrenci 15 yaralı",
+   "at": "2026-12-15T07:16:21.984202+00:00",
+   "yazim": "claude",
+   "metin": "Konya'nın Karapınar ilçesinde öğrenci servisi ile bir otomobil çarpıştı, 15 kişi yaralandı.\n\nKaza sabah saatlerinde Karapınar-Emirgazi kara yolunda oldu. Yaralıların 13'ü servisteki öğrenciler, 2'si ise sürücüler.\n\n— Servis, Yeşilyurt Mahallesi'nden Karapınar'a taşımalı eğitimle okula giden öğrencileri taşıyordu.\n— Olay yerine sağlık ekipleri ve jandarma sevk edildi. Yaralılar ilk müdahalenin ardından ambulanslarla hastanelere kaldırıldı.\n— Jandarma kazayla ilgili inceleme başlattı.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/konyada-ogrenci-servisi-ile-otomobil-carpisti-13u-ogrenci-15-yarali-966593.html",
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/konyada-okul-servisi-ile-otomobil-carpisti-15-yarali-43414543",
+    "Milliyet: https://www.milliyet.com.tr/gundem/konyada-ogrenci-servisi-ile-arac-carpisti-cok-sayida-yarali-var-7721934",
+    "Sözcü: https://www.sozcu.com.tr/ogrenci-dolu-servis-otomobille-carpisti-15-yarali-p389719",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sabah-saatlerinde-feci-kaza-ogrenci-servisi-ve-arac-carpisti-15-yarali-var-2565030",
+    "BirGün: https://www.birgun.net/haber/konya-da-ogrenci-servisi-ile-otomobil-carpisti-15-yarali-752095"
    ]
   }
  ],
