@@ -15124,6 +15124,61 @@
     "yurtt"
    ],
    "at": "2026-12-15T04:19:57.001152+00:00"
+  },
+  {
+   "fp": [
+    "12",
+    "15",
+    "2026",
+    "durum",
+    "hava"
+   ],
+   "tok": [
+    "akden",
+    "aralı",
+    "artış",
+    "batı",
+    "birka",
+    "bugün",
+    "bulut",
+    "bölge",
+    "derec",
+    "doğu",
+    "durum",
+    "etkil",
+    "fırtı",
+    "geldi",
+    "genel",
+    "göste",
+    "günce",
+    "hava",
+    "hortu",
+    "ise",
+    "kar",
+    "kesim",
+    "kuvve",
+    "meteo",
+    "mgm",
+    "müdür",
+    "nasıl",
+    "nden",
+    "olaca",
+    "olurk",
+    "pek",
+    "rapor",
+    "sağan",
+    "sel",
+    "siste",
+    "sıcak",
+    "tahmi",
+    "tipi",
+    "uyarı",
+    "yağış",
+    "yoğun",
+    "yurt",
+    "yükse"
+   ],
+   "at": "2026-12-15T04:23:32.131227+00:00"
   }
  ],
  "posted": [
@@ -17936,21 +17991,12 @@
   "6f5fcd1afd": 2,
   "2dd5743230": 1,
   "4350aa8d5a": 1,
-  "f93284896e": 1,
+  "f93284896e": 2,
   "f93255dce9": 2,
   "62eeeb322e": 1,
-  "78e55f532d": 2
+  "1b64c011ec": 1
  },
  "fail_log": [
-  "2026-12-15T03:05 Muhalefetin yolu sokakta buluştu: 29 Kasım ve 12 Aralık miti -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Çöken şehircilik politikalarıdır: Sorun teknik değil, rant o -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Çöken şehircilik politikalarıdır: Sorun teknik değil, rant o -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Çöken şehircilik politikalarıdır: Sorun teknik değil, rant o -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Halkın parasıyla maden şirketi PR'ı: 'Kalkınma' kılıfıyla ma -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Halkın parasıyla maden şirketi PR'ı: 'Kalkınma' kılıfıyla ma -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Halkın parasıyla maden şirketi PR'ı: 'Kalkınma' kılıfıyla ma -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Muhalefetin yolu sokakta buluştu: 29 Kasım ve 12 Aralık miti -> ValueError: yanıt okunamadı",
-  "2026-12-15T03:08 Muhalefetin yolu sokakta buluştu: 29 Kasım ve 12 Aralık miti -> ValueError: yanıt okunamadı",
   "2026-12-15T03:08 Muhalefetin yolu sokakta buluştu: 29 Kasım ve 12 Aralık miti -> ValueError: yanıt okunamadı",
   "2026-12-15T03:12 Muhalefetin yolu sokakta buluştu: 29 Kasım ve 12 Aralık miti -> ValueError: yanıt okunamadı",
   "2026-12-15T03:12 Muhalefetin yolu sokakta buluştu: 29 Kasım ve 12 Aralık miti -> ValueError: yanıt okunamadı",
@@ -17981,7 +18027,16 @@
   "2026-12-15T04:19 Babadan kalma ahırı üretim tesisine dönüştürdü: eksi 20 dere -> ValueError: yanıt okunamadı",
   "2026-12-15T04:19 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı",
   "2026-12-15T04:19 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı",
-  "2026-12-15T04:19 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı"
+  "2026-12-15T04:19 Yandaş yine üç maymunu oynadı: Binlerce fon mağdurunun mitin -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Bugün hava nasıl olacak? MGM 15 Aralık 2026 güncel hava duru -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Bugün hava nasıl olacak? MGM 15 Aralık 2026 güncel hava duru -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Bugün hava nasıl olacak? MGM 15 Aralık 2026 güncel hava duru -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Sadece üç malzemeyle yapılıyor, aylarca bozulmadan saklanıyo -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Sadece üç malzemeyle yapılıyor, aylarca bozulmadan saklanıyo -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:23 Sadece üç malzemeyle yapılıyor, aylarca bozulmadan saklanıyo -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
