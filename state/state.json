@@ -2,57 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bazı",
-    "diyar",
-    "iptal",
-    "sefer",
-    "sis",
-    "uçak",
-    "yoğun"
-   ],
-   "tok": [
-    "azalt",
-    "bazı",
-    "bağla",
-    "diyar",
-    "dörtl",
-    "düşme",
-    "düştü",
-    "düşük",
-    "etkil",
-    "görüş",
-    "haval",
-    "hızda",
-    "ikaz",
-    "ilerl",
-    "ilçel",
-    "iptal",
-    "itiba",
-    "kayap",
-    "lamba",
-    "mesaf",
-    "metre",
-    "ndaki",
-    "neden",
-    "riski",
-    "saatl",
-    "sabah",
-    "sefer",
-    "sis",
-    "sur",
-    "sürüc",
-    "uçak",
-    "uçuşl",
-    "yakar",
-    "yeniş",
-    "yer",
-    "yoğun",
-    "yuttu"
-   ],
-   "at": "2026-12-14T07:06:30.433642+00:00"
-  },
-  {
-   "fp": [
     "satıl",
     "yenid",
     "çetes"
@@ -12458,21 +12407,70 @@
     "önünd"
    ],
    "at": "2026-12-15T18:57:01.845494+00:00"
+  },
+  {
+   "fp": [
+    "arkad",
+    "başla",
+    "büyük",
+    "ilgil",
+    "ilişk",
+    "ingil",
+    "nin",
+    "notuy",
+    "putin",
+    "soruş",
+    "sızan",
+    "trump"
+   ],
+   "tok": [
+    "abd",
+    "arkad",
+    "basın",
+    "başla",
+    "bitir",
+    "büyük",
+    "chris",
+    "daki",
+    "devle",
+    "donal",
+    "edile",
+    "engel",
+    "erdir",
+    "göre",
+    "hüküm",
+    "iddia",
+    "ilgil",
+    "ilişk",
+    "ingil",
+    "işare",
+    "nin",
+    "notta",
+    "notun",
+    "notuy",
+    "putin",
+    "rusya",
+    "savaş",
+    "sona",
+    "sürül",
+    "sızan",
+    "sızdı",
+    "sızma",
+    "trump",
+    "turne",
+    "ukray",
+    "vladi",
+    "washi",
+    "yakın",
+    "yazdı",
+    "yazıl",
+    "çabal",
+    "öne"
+   ],
+   "at": "2026-12-15T19:10:12.152632+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b6dc11c395",
-   "post_id": "529346797199852_1500329458873428",
-   "title": "Bakan Tekin eleştirilere yanıt verdi: 'Sizi rahatsız etmeye devam edeceğiz'",
-   "at": "2026-12-13T21:23:47.430966+00:00",
-   "yazim": "claude",
-   "metin": "Milli Eğitim Bakanı Yusuf Tekin, eğitim politikalarını eleştirenlere seslendi:\n\n“Bundan rahatsız olanlara da şunu söylüyorum: Sizi rahatsız etmeye devam edeceğiz.”\n\n— Tekin, TBMM Genel Kurulu'nda 2027 yılı bütçe görüşmelerinde konuştu ve Türkiye Yüzyılı Maarif Modeli'ni savundu.\n\n— Yeni müfredatın milli ve manevi değerleri temel aldığını söyleyen Tekin, beceri temelli eğitime geçildiğini ve öğrencilerin bilgi yükünün azaltıldığını belirtti.\n\n— Tekin, müfredat değişikliklerine yönelik eleştirilere yanıt verirken çocukların becerilerinin geliştirilmesine ve \"mavi vatan\", \"gök vatan\" gibi kavramların coğrafya dersine eklenmesine itiraz edilip edilmediğini sordu.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/bakan-tekin-elestirilere-yanit-verdi-sizi-rahatsiz-etmeye-devam-edecegiz-2564679",
-    "BirGün: https://www.birgun.net/haber/egitim-politikalarina-yonelik-elestirilere-yanit-veren-tekin-sizi-rahatsiz-etmeye-devam-edecegiz-751865"
-   ]
-  },
   {
    "id": "d634e3f4c0",
    "post_id": "529346797199852_1500341812205526",
@@ -15040,6 +15038,17 @@
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/agri/agrida-es-zamanli-tefecilik-operasyonunda-5-zanli-yakalandi-3507583",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/agri-da-tefeci-operasyon-5-gozalti-2565213"
    ]
+  },
+  {
+   "id": "08e4a39bd8",
+   "post_id": "529346797199852_1502404498665924",
+   "title": "İngiltere, İngiliz Büyükelçi'nin Trump-Putin arkadaşlığına ilişkin sızan notuyla ilgili soruşturma başlattı",
+   "at": "2026-12-15T19:10:12.152632+00:00",
+   "yazim": "claude",
+   "metin": "İngiltere hükümeti, Washington Büyükelçisi Christian Turner'ın yazdığı iddia edilen bir notun basına sızmasıyla ilgili soruşturma başlattı.\n\n— Nottaki iddiaya göre, ABD Başkanı Donald Trump'ın Rusya Devlet Başkanı Vladimir Putin ile olan yakın ilişkisi Ukrayna'daki savaşı bitirme çabalarını engelliyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/ingiltere-ingiliz-buyukelci-nin-trump-putin-arkadasligina-iliskin-sizan-notuyla-ilgili-sorusturma-baslatti-752252"
+   ]
   }
  ],
  "fails": {
@@ -15337,12 +15346,10 @@
   "67d01f476e": 3,
   "e7ef297a6a": 1,
   "01afce4384": 1,
-  "ba0dfe090b": 1
+  "ba0dfe090b": 1,
+  "6d57f5a842": 1
  },
  "fail_log": [
-  "2026-12-15T05:09 Güntekin Onay: Beşiktaş ne zamanki çift santrfora döndü, çöz -> ValueError: yanıt okunamadı",
-  "2026-12-15T05:09 Güntekin Onay: Beşiktaş ne zamanki çift santrfora döndü, çöz -> ValueError: yanıt okunamadı",
-  "2026-12-15T05:47 Tam bir şifa deposu: Zamanı gelmişken sakın kaçırmayın, günd -> ValueError: yanıt okunamadı",
   "2026-12-15T05:47 Tam bir şifa deposu: Zamanı gelmişken sakın kaçırmayın, günd -> ValueError: yanıt okunamadı",
   "2026-12-15T05:47 Tam bir şifa deposu: Zamanı gelmişken sakın kaçırmayın, günd -> ValueError: yanıt okunamadı",
   "2026-12-15T05:47 Balkon ve bahçe sahipleri yoğun ilgi gösteriyor: Belediye se -> ValueError: yanıt okunamadı",
@@ -15379,7 +15386,10 @@
   "2026-12-15T17:28 Şile'de kalker ocağının büyütülme planına tepki: Kuzey Orman -> ValueError: yanıt okunamadı",
   "2026-12-15T17:28 Şile'de kalker ocağının büyütülme planına tepki: Kuzey Orman -> ValueError: yanıt okunamadı",
   "2026-12-15T18:05 Ayşegül Ovalıoğlu ilk kez konuştu: AKP’ye geçeceği iddiası d -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-15T18:19 Almanya'da AfD'li eyalet başkanından toplu sınır dışı planı: -> ValueError: yanıt okunamadı"
+  "2026-12-15T18:19 Almanya'da AfD'li eyalet başkanından toplu sınır dışı planı: -> ValueError: yanıt okunamadı",
+  "2026-12-15T19:10 Ruhsatsız silah operasyonu: 4 şüpheliden 2’si tutuklandı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-15T19:10 Ruhsatsız silah operasyonu: 4 şüpheliden 2’si tutuklandı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-15T19:10 Ruhsatsız silah operasyonu: 4 şüpheliden 2’si tutuklandı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
