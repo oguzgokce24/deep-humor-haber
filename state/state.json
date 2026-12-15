@@ -15080,20 +15080,113 @@
     "ünlü"
    ],
    "at": "2026-12-15T04:40:21.894537+00:00"
+  },
+  {
+   "fp": [
+    "1",
+    "3",
+    "300",
+    "arazi",
+    "bakma",
+    "bin",
+    "bitki",
+    "dikti",
+    "döndü",
+    "fide",
+    "kazan",
+    "kaş",
+    "kimse",
+    "rakım",
+    "susuz",
+    "taşlı",
+    "yetiş",
+    "yüzün"
+   ],
+   "tok": [
+    "alan",
+    "antal",
+    "arazi",
+    "açılı",
+    "bakma",
+    "bağlı",
+    "bekle",
+    "beled",
+    "bildi",
+    "bin",
+    "birli",
+    "bitki",
+    "biçme",
+    "boş",
+    "büyük",
+    "dekar",
+    "dikil",
+    "dikti",
+    "duran",
+    "duruy",
+    "döndü",
+    "dönüş",
+    "fide",
+    "fidel",
+    "fides",
+    "geliş",
+    "harca",
+    "hedef",
+    "ilçes",
+    "ise",
+    "istey",
+    "itiba",
+    "kazan",
+    "kaş",
+    "kimse",
+    "kuru",
+    "kıraç",
+    "kırsa",
+    "lavan",
+    "mahal",
+    "mesai",
+    "metre",
+    "muhta",
+    "nasuh",
+    "nasıl",
+    "nde",
+    "ndeki",
+    "nın",
+    "onarı",
+    "otlar",
+    "rakım",
+    "susuz",
+    "süred",
+    "tam",
+    "tarım",
+    "taşlı",
+    "temiz",
+    "topra",
+    "turiz",
+    "uzun",
+    "uçucu",
+    "verim",
+    "verme",
+    "yaban",
+    "yalnı",
+    "yağa",
+    "yenid",
+    "yetiş",
+    "yeşil",
+    "yorul",
+    "yüzün",
+    "yılda",
+    "yılla",
+    "çeşid",
+    "çiçeğ",
+    "üreti",
+    "ürünü",
+    "üçünc",
+    "ınter"
+   ],
+   "at": "2026-12-15T04:56:40.855715+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c8ba8a3e6b",
-   "post_id": "529346797199852_1499597745613266",
-   "title": "Fon vurgunu: 444 bin 995 kişiye 200 milyar lira ödendi",
-   "at": "2026-12-13T06:46:26.913713+00:00",
-   "yazim": "claude",
-   "metin": "Fon vurgununda tasfiye kapsamında 444 bin 995 yatırımcıya toplam 200 milyar lira ödendi.\n\nHazine ve Maliye Bakanı Mehmet Şimşek, ödemelerin 123 fonda yapıldığını TBMM Genel Kurulu'ndaki bütçe sunumunda açıkladı.\n\n— Yatırımcıların yüzde 90'ı net yatırım tutarını ya da ödeme tarihinden bir gün önceki portföy değerini aldı.\n— Net tutarın tamamını alamayan 46 bin 211 yatırımcı var.\n— Soruşturmada tutuklu sayısı 30 Kasım itibarıyla 140'a çıktı.\n— Eski bakan Fatma Betül Sayan Kaya 6 Kasım'da tutuklanmış, 24 Kasım'da adli kontrolle serbest bırakılmıştı.",
-   "sources": [
-    "Diken: https://www.diken.com.tr/fon-vurgunu-444-bin-995-kisiye-200-milyar-lira-odendi/?utm_source=rss&utm_medium=rss&utm_campaign=fon-vurgunu-444-bin-995-kisiye-200-milyar-lira-odendi"
-   ]
-  },
   {
    "id": "80ecfd1a67",
    "post_id": "529346797199852_1499606848945689",
@@ -17610,6 +17703,17 @@
    "sources": [
     "Karar: https://www.karar.com/hayat-haberleri/yillardir-icinde-neler-yasamis-hakan-altun-saglik-sorunlarini-ilk-kez-2090274"
    ]
+  },
+  {
+   "id": "3a787c54ad",
+   "post_id": "529346797199852_1501705398735834",
+   "title": "Kimsenin yüzüne bakmadığı taşlı araziye 3 bin fide diktiler: Kaş’ta 1.300 rakımda susuz yetişen bitki kazanca döndü",
+   "at": "2026-12-15T04:56:40.855715+00:00",
+   "yazim": "claude",
+   "metin": "Kaş'ta 1.300 metre rakımlı kıraç bir araziye 3 bin lavanta fidesi dikildi.\n\n— Yeşilbarak Mahallesi'ndeki 8 dekarlık alan yıllardır boş duruyordu. Muhtar Nasuh Onarıcı, otları biçmekten yorulduklarını belediyeye bildirmişti.\n\n— Antalya Büyükşehir Belediyesi, az su isteyen Intermedia çeşidiyle bu toprağı yeniden tarıma kazandırmayı hedefliyor.\n\n— Fidelerin üçüncü yıldan itibaren tam verim vermesi bekleniyor. Ürünün uçucu yağa, kuru çiçeğe ya da kırsal turizme nasıl dönüşeceği ise bitkiler geliştikten sonra belediyeyle birlikte kararlaştırılacak.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/kimsenin-yuzune-bakmadigi-tasli-araziye-3-bin-fide-diktiler-kasta-1-300-2090275"
+   ]
   }
  ],
  "fails": {
@@ -17897,13 +18001,10 @@
   "62eeeb322e": 1,
   "1b64c011ec": 1,
   "c880cde654": 2,
-  "f1f0fc9343": 1,
+  "f1f0fc9343": 2,
   "eeabe5e112": 1
  },
  "fail_log": [
-  "2026-12-15T03:50 Babadan kalma ahırı üretim tesisine dönüştürdü: eksi 20 dere -> ValueError: yanıt okunamadı",
-  "2026-12-15T04:16 Bugün hava nasıl olacak? MGM 15 Aralık 2026 güncel hava duru -> ValueError: yanıt okunamadı",
-  "2026-12-15T04:16 Bugün hava nasıl olacak? MGM 15 Aralık 2026 güncel hava duru -> ValueError: yanıt okunamadı",
   "2026-12-15T04:16 Bugün hava nasıl olacak? MGM 15 Aralık 2026 güncel hava duru -> ValueError: yanıt okunamadı",
   "2026-12-15T04:16 Babadan kalma ahırı üretim tesisine dönüştürdü: eksi 20 dere -> ValueError: yanıt okunamadı",
   "2026-12-15T04:16 Babadan kalma ahırı üretim tesisine dönüştürdü: eksi 20 dere -> ValueError: yanıt okunamadı",
@@ -17940,7 +18041,10 @@
   "2026-12-15T04:53 Kimsenin yüzüne bakmadığı taşlı araziye 3 bin fide diktiler: -> ValueError: yanıt okunamadı",
   "2026-12-15T04:53 İrem Derici’den yapay zekalı paylaşım: Nesrin Cavadzade’nin  -> ValueError: yanıt okunamadı",
   "2026-12-15T04:53 İrem Derici’den yapay zekalı paylaşım: Nesrin Cavadzade’nin  -> ValueError: yanıt okunamadı",
-  "2026-12-15T04:53 İrem Derici’den yapay zekalı paylaşım: Nesrin Cavadzade’nin  -> ValueError: yanıt okunamadı"
+  "2026-12-15T04:53 İrem Derici’den yapay zekalı paylaşım: Nesrin Cavadzade’nin  -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:56 Güntekin Onay: Beşiktaş ne zamanki çift santrfora döndü, çöz -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:56 Güntekin Onay: Beşiktaş ne zamanki çift santrfora döndü, çöz -> ValueError: yanıt okunamadı",
+  "2026-12-15T04:56 Güntekin Onay: Beşiktaş ne zamanki çift santrfora döndü, çöz -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
