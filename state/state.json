@@ -2,55 +2,6 @@
  "seen": [
   {
    "fp": [
-    "255",
-    "alaca",
-    "başka",
-    "güven",
-    "perso",
-    "siber",
-    "sözle"
-   ],
-   "tok": [
-    "adayl",
-    "alaca",
-    "alıml",
-    "alımı",
-    "alına",
-    "aralı",
-    "aranı",
-    "avuka",
-    "başvu",
-    "büro",
-    "daki",
-    "deste",
-    "diyet",
-    "doldu",
-    "genel",
-    "gov",
-    "görev",
-    "güven",
-    "kariy",
-    "korum",
-    "mühen",
-    "olma",
-    "perso",
-    "siber",
-    "sözle",
-    "tekni",
-    "temsi",
-    "teşki",
-    "vatan",
-    "yapac",
-    "yapıl",
-    "yaşın",
-    "üzere",
-    "üzeri",
-    "şartl"
-   ],
-   "at": "2026-12-13T22:10:22.439992+00:00"
-  },
-  {
-   "fp": [
     "acı",
     "kurta",
     "yangı"
@@ -15015,21 +14966,60 @@
     "ücret"
    ],
    "at": "2026-12-15T10:01:22.146687+00:00"
+  },
+  {
+   "fp": [
+    "fırtı",
+    "geliy",
+    "istan",
+    "uyarı",
+    "valil"
+   ],
+   "tok": [
+    "akşam",
+    "aralı",
+    "batı",
+    "batıs",
+    "bekle",
+    "bugün",
+    "deniz",
+    "duyur",
+    "esmes",
+    "etkil",
+    "etkis",
+    "fırtı",
+    "geliy",
+    "günü",
+    "hızla",
+    "itiba",
+    "karad",
+    "karşı",
+    "kilom",
+    "kuvve",
+    "kuzey",
+    "marma",
+    "olmas",
+    "olmay",
+    "rüzga",
+    "saat",
+    "saatl",
+    "saatt",
+    "tedbi",
+    "uyard",
+    "uyarı",
+    "valil",
+    "verdi",
+    "veril",
+    "yarın",
+    "yurtt",
+    "çarşa",
+    "çağır",
+    "öngör"
+   ],
+   "at": "2026-12-15T10:13:56.878173+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "41039097da",
-   "post_id": "529346797199852_1499856265587414",
-   "title": "Zekeriyaköy'de market deposunda yangın: Cadde trafiğe kapatıldı",
-   "at": "2026-12-13T12:11:53.626674+00:00",
-   "yazim": "claude",
-   "metin": "Zekeriyaköy'de bir market deposunda çıkan yangın, itfaiye ekiplerinin müdahalesiyle kısa sürede söndürüldü.\n\nYangının nedeni henüz belli değil. İncelemelerin ardından netlik kazanacağı belirtildi. Olay yerine itfaiye ve sağlık ekipleri sevk edildi, cadde de trafiğe kapatıldı.\n\nYangında kimse ölmedi ya da yaralanmadı. Depo ve içindeki ürünler zarar gördü.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/sariyerde-zincir-marketin-deposunda-cikan-yangin-sonduruldu-3506350",
-    "Sözcü: https://www.sozcu.com.tr/zekeriyakoyde-market-deposunda-yangin-cadde-trafige-kapatildi-p389236"
-   ]
-  },
   {
    "id": "bd0b52ed55",
    "post_id": "529346797199852_1499866562253051",
@@ -17588,6 +17578,22 @@
     "Habertürk: https://www.haberturk.com/gundem/tanju-ozcan-in-nefret-ve-ayrimcilik-davasinda-karar-istinaf-beraati-onadi-3935104",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/tanju-ozcan-in-beraat-karari-istinafta-onandi-2565089",
     "Karar: https://www.karar.com/guncel-haberler/tanju-ozcan-hakkinda-istinaftan-karar-beraati-hukuka-uygun-bulundu-2090386"
+   ]
+  },
+  {
+   "id": "e9fd0ff871",
+   "post_id": "529346797199852_1501922945380746",
+   "title": "Son dakika... İstanbul Valiliği, Marmara için saat verdi: Kuvvetli fırtına geliyor!",
+   "at": "2026-12-15T10:13:56.878173+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul Valiliği, bugün akşam saatlerinden itibaren Marmara ve Batı Karadeniz'in batısında fırtına beklendiğini duyurdu ve yurttaşları tedbirli olmaya çağırdı.\n\n— Rüzgarın kuzey ve kuzeydoğudan 6-8 kuvvetinde, saatte 50-75 kilometre hızla esmesi bekleniyor.\n\n— Fırtınanın yarın, 16 Aralık Çarşamba günü etkisini kaybetmesi öngörülüyor.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/istanbul-valiliginden-firtina-uyarisi/4159571",
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/istanbul-valiliginden-firtina-uyarisi-966625.html",
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/istanbul-valiliginden-firtina-uyarisi-3507286",
+    "Habertürk: https://www.haberturk.com/gundem/istanbul-valiligi-uyardi-marmara-ya-aksam-saatlerinde-firtina-geliyor-3935119",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/son-dakika-istanbul-valiligi-marmara-icin-saat-verdi-kuvvetli-firtina-geliyor-2565107",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/istanbul-valiliginden-firtina-uyarisi-4883064"
    ]
   }
  ],
