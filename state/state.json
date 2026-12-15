@@ -2,69 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "eskiş",
-    "zinci"
-   ],
-   "tok": [
-    "ait",
-    "arası",
-    "arkad",
-    "aynı",
-    "ağır",
-    "bariy",
-    "başla",
-    "belir",
-    "biri",
-    "bulun",
-    "duran",
-    "durum",
-    "ekipl",
-    "erkek",
-    "eskiş",
-    "gelen",
-    "genç",
-    "gül",
-    "hafif",
-    "kadın",
-    "karay",
-    "karış",
-    "kazas",
-    "kazay",
-    "kenar",
-    "kontr",
-    "nda",
-    "nin",
-    "nun",
-    "olay",
-    "otomo",
-    "savru",
-    "sağlı",
-    "serha",
-    "suv",
-    "sürüc",
-    "sıras",
-    "ticar",
-    "trafi",
-    "tuzla",
-    "var",
-    "yaşın",
-    "yerin",
-    "yol",
-    "yolcu",
-    "yolu",
-    "yönde",
-    "zinci",
-    "çalış",
-    "çarpm",
-    "çarpt",
-    "çevre",
-    "çocuk"
-   ],
-   "at": "2026-12-13T13:02:43.970662+00:00"
-  },
-  {
-   "fp": [
     "döndü",
     "galat",
     "geliş",
@@ -15059,20 +14996,87 @@
     "öğren"
    ],
    "at": "2026-12-15T00:54:29.624668+00:00"
+  },
+  {
+   "fp": [
+    "100",
+    "300",
+    "arası",
+    "açıld",
+    "gelir",
+    "kilos",
+    "koştu",
+    "köylü",
+    "orman",
+    "satıy",
+    "sezon"
+   ],
+   "tok": [
+    "akın",
+    "alıcı",
+    "arası",
+    "ayı",
+    "açıld",
+    "bayra",
+    "başla",
+    "buluy",
+    "bölge",
+    "dağla",
+    "den",
+    "dikka",
+    "doldu",
+    "erzak",
+    "evde",
+    "evler",
+    "gelen",
+    "gelir",
+    "harek",
+    "hasat",
+    "hem",
+    "ihtiy",
+    "ila",
+    "ilçes",
+    "ise",
+    "kanlı",
+    "kaz",
+    "kesta",
+    "kilos",
+    "koştu",
+    "köyle",
+    "köylü",
+    "köyün",
+    "kışlı",
+    "manta",
+    "nda",
+    "nin",
+    "orman",
+    "otomo",
+    "sakin",
+    "satıl",
+    "satıy",
+    "seviy",
+    "sezon",
+    "topla",
+    "toplu",
+    "var",
+    "vatan",
+    "yassı",
+    "yaşın",
+    "yemek",
+    "yerin",
+    "yoğun",
+    "yurtt",
+    "yöre",
+    "çanak",
+    "çekti",
+    "çevre",
+    "çeşit",
+    "ürün"
+   ],
+   "at": "2026-12-15T01:06:57.985136+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "5247e37c27",
-   "post_id": "529346797199852_1499411285631912",
-   "title": "Kulüp başkanına saldırıda eski başkan dahil 3 şüpheli tutuklandı",
-   "at": "2026-12-13T02:37:52.775385+00:00",
-   "yazim": "claude",
-   "metin": "Denizli İdmanyurdu 1959 Spor Kulübü Başkanı Mustafa Gölcü'ye yapılan saldırıda eski başkan dahil 3 şüpheli tutuklandı.\n\n— Gölcü, kurusıkı tabancayla başından darbedildi.\n\n— Şüpheliler arasında kulübün eski başkanı da yer alıyor. Bu durum olayın kulüp içindeki çekişmelerle bağlantılı olup olmadığı sorusunu akla getiriyor.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/kulup-baskanina-saldirida-eski-baskan-dahil-3-supheli-tutuklandi-p389108"
-   ]
-  },
   {
    "id": "c26fd9f0e2",
    "post_id": "529346797199852_1499420448964329",
@@ -17588,6 +17592,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/cide-bartin-yolunda-heyelan-yolun-yarisi-denize-kaydi-2565003"
    ]
+  },
+  {
+   "id": "0bf8f1a4dd",
+   "post_id": "529346797199852_1501547738751600",
+   "title": "Sezon açıldı, köylüler ek gelir için ormanlara koştu: Kilosunu 100-300 TL arası satıyorlar",
+   "at": "2026-12-15T01:06:57.985136+00:00",
+   "yazim": "claude",
+   "metin": "Çanakkale'nin Bayramiç ilçesindeki Kaz Dağları'nda kestane ve mantar sezonu açıldı, ormanlara yoğun bir akın var.\n\nYöre sakinleri ve çevre köylerden gelen toplayıcılar hem evlerinin ihtiyacı hem de ek gelir için ürün topluyor.\n\n— Kestane 200 ila 300 TL arasında alıcı buluyor.\n— Kanlıca mantarı ile ayı mantarı kilosu 100 TL'den satılıyor.\n— Yassıbağ köyünden 57 yaşında bir yurttaş, mantarı evde yemek için topladığını söyledi ve bölgede her yerin araçla dolduğuna dikkat çekti.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/kaz-daglarinda-hangi-mantarlar-toplaniyor-canakkale-kestane-ve-ayi-2090265"
+   ]
   }
  ],
  "fails": {
@@ -17872,7 +17887,6 @@
   "4350aa8d5a": 1
  },
  "fail_log": [
-  "2026-12-14T22:17 Taş kent Mardin’in yemyeşil vahası: Artuklu’nun saklı cennet -> ValueError: yanıt okunamadı",
   "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: yanıt okunamadı",
   "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-14T22:17 Fon krizi domino etkisi yaptı: Kasalarda para kalmadı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -17911,7 +17925,8 @@
   "2026-12-15T00:41 YENİ Parti Isparta İl Başkanı Karaca : Bakan \"Suyunuz A1\" de -> ValueError: cümle yarım kalmış: '— Kar'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-15T00:54 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
   "2026-12-15T00:54 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
-  "2026-12-15T00:54 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı"
+  "2026-12-15T00:54 YENİ Parti Trabzon İl Başkanı Mustafa Bak’tan TRT dizisine t -> ValueError: yanıt okunamadı",
+  "2026-12-15T01:07 Sezon açıldı, köylüler ek gelir için ormanlara koştu: Kilosu -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
