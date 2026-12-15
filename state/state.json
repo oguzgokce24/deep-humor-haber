@@ -2,56 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "2",
-    "aydın",
-    "bıçak",
-    "kavga",
-    "polis",
-    "yaral"
-   ],
-   "tok": [
-    "alaad",
-    "aldı",
-    "ambul",
-    "arası",
-    "atatü",
-    "aydın",
-    "bıçak",
-    "devam",
-    "diğer",
-    "dönüş",
-    "ediyo",
-    "efele",
-    "genç",
-    "grup",
-    "hasta",
-    "husum",
-    "ilçed",
-    "ilçes",
-    "kaldı",
-    "kavga",
-    "kent",
-    "kısa",
-    "meyda",
-    "nda",
-    "olay",
-    "saat",
-    "sözlü",
-    "süred",
-    "sürüy",
-    "sıral",
-    "tartı",
-    "tedav",
-    "yaşan",
-    "yaşın",
-    "çelik",
-    "çıkan"
-   ],
-   "at": "2026-12-13T23:40:26.670885+00:00"
-  },
-  {
-   "fp": [
     "10",
     "bina",
     "boşal",
@@ -14844,23 +14794,80 @@
     "şubat"
    ],
    "at": "2026-12-15T11:30:07.490351+00:00"
+  },
+  {
+   "fp": [
+    "2026",
+    "alımı",
+    "bakan",
+    "başvu",
+    "mülak",
+    "neler",
+    "orman",
+    "perso",
+    "tarım",
+    "şartl"
+   ],
+   "tok": [
+    "adayl",
+    "alaca",
+    "alıml",
+    "alımı",
+    "alıyo",
+    "atanm",
+    "avuka",
+    "açtığ",
+    "başla",
+    "başvu",
+    "büro",
+    "deste",
+    "ekran",
+    "engel",
+    "eski",
+    "farkl",
+    "görev",
+    "günde",
+    "hekim",
+    "hüküm",
+    "ilan",
+    "ilanı",
+    "istey",
+    "işkur",
+    "işçi",
+    "kadro",
+    "kamuy",
+    "kapıs",
+    "kariy",
+    "kimle",
+    "kpss",
+    "lisan",
+    "lise",
+    "mezun",
+    "mühen",
+    "mülak",
+    "nasıl",
+    "neler",
+    "orman",
+    "perso",
+    "sözle",
+    "sürec",
+    "tarih",
+    "tarım",
+    "taşra",
+    "tcdd",
+    "teşki",
+    "unvan",
+    "veter",
+    "yapıl",
+    "yer",
+    "zaman",
+    "üzere",
+    "şartl"
+   ],
+   "at": "2026-12-15T11:42:50.955054+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "cfa9c6ec01",
-   "post_id": "529346797199852_1499935878912786",
-   "title": "İstanbul'da 15 bin kiralık sosyal konut projesi: Başvuru şartları ve ilçe dağılımı belli oldu",
-   "at": "2026-12-13T13:41:01.463269+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da 15 bin sosyal konut kiralık olarak verilecek; ilk etapta 1.071 konut 12 ilçeye dağıtılacak.\n\nTürkiye'de ilk kez uygulanacak bu modelde hak sahipleri konutta 3 yıl boyunca oturabilecek.\n\n— İlk etap için başvurular 14-25 Eylül 2026 tarihlerinde alındı. Kalan konutların takvimini TOKİ açıklayacak.\n— Başlangıç kira bedeli 10 bin TL olacak. Tutar dairenin büyüklüğüne göre değişecek.\n— İlk yıl kiraya zam yok. Sonraki yıllarda TÜFE'nin 12 aylık ortalaması uygulanacak.\n— Başvuru için 18 yaşını doldurmuş ve evli olmak, İstanbul'da en az bir yıldır ikamet etmek gerekiyor. Hane gelirinin aylık ortalaması 100 bin TL'yi geçmemeli.\n— Çocuklu aileler ve genç çiftler öncelikli gruplar arasında.",
-   "sources": [
-    "CNN Türk: https://www.cnnturk.com/turkiye/2027-aile-bakanligi-personel-alimi-aile-ve-sosyal-hizmetler-bakanligi-7-bin-personel-alimi-yapacak-basvurular-ne-zaman-iste-basvuru-3506422",
-    "Habertürk: https://www.haberturk.com/bilgi/foto/genclik-ve-spor-bakanligi-personel-alimi-basvurusu-basladi-kpss-siz-genclik-ve-spor-bakanligi-personel-alimi-basvurusu-nasil-yapilir-sartlari-nelerdir-3934142",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/tarim-ve-orman-bakanligi-sozlesmeli-personel-alimi-basvurulari-ne-zaman-tarim-ve-orman-bakanligi-sozlesmeli-personel-alimi-basvuru-sartlari-neler-2564519",
-    "Karar: https://www.karar.com/ekonomi-haberleri/istanbulda-15-bin-kiralik-sosyal-konut-projesi-basvuru-sartlari-ve-2089946"
-   ]
-  },
   {
    "id": "98394adf5a",
    "post_id": "529346797199852_1499947835578257",
@@ -17430,6 +17437,19 @@
     "TRT Haber: https://www.trthaber.com/haber/dunya/soykirimci-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-2-filistinli-hayatini-kaybetti-966628.html",
     "Karar: https://www.karar.com/dunya-haberleri/iran-abd-ve-israil-saldirilarinda-347-cocuk-hayatini-kaybetti-2090416"
    ]
+  },
+  {
+   "id": "7a3222a3db",
+   "post_id": "529346797199852_1501991698707204",
+   "title": "Tarım ve Orman Bakanlığı 2026 mülakatsız 128 personel alımı başvurusu başladı! Şartlar neler, son başvuru tarihi ne zaman?",
+   "at": "2026-12-15T11:42:50.955054+00:00",
+   "yazim": "claude",
+   "metin": "Tarım ve Orman Bakanlığı mülakatsız 128 sözleşmeli personel alacak ve başvurular başladı.\n\n— Alımlar bakanlığın taşra teşkilatında görevlendirilmek üzere yapılacak.\n— Kadrolarda veteriner hekim, mühendis, avukat, büro ve destek personeli gibi farklı unvanlar yer alıyor.\n— İlan, lise, ön lisans ve lisans mezunu adayların gündeminde.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/turkiye/tcdd-personel-alimi-2026-iskur-basvurusu-nasil-yapilir-tcdd-engelli-ve-eski-hukumlu-isci-alimi-basvuru-sartlari-neler-3506798",
+    "CNN Türk: https://www.cnnturk.com/turkiye/tarim-bakanligi-mulakatsiz-personel-alimi-2026-kimler-basvurabilir-basvuru-sartlari-neler-tarim-ve-orman-bakanligi-kpss-ile-3507141",
+    "BirGün: https://www.birgun.net/haber/tarim-ve-orman-bakanligi-2026-mulakatsiz-128-personel-alimi-basvurusu-basladi-sartlar-neler-son-basvuru-tarihi-ne-zaman-752172"
+   ]
   }
  ],
  "fails": {
@@ -17724,8 +17744,6 @@
   "fbccf43d79": 1
  },
  "fail_log": [
-  "2026-12-15T04:23 Bugün hava nasıl olacak? MGM 15 Aralık 2026 güncel hava duru -> ValueError: yanıt okunamadı",
-  "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
   "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
   "2026-12-15T04:23 Öyle bir apartman düşünün ki tramvay önünde 4 kez dursun: Dü -> ValueError: yanıt okunamadı",
   "2026-12-15T04:23 Sadece üç malzemeyle yapılıyor, aylarca bozulmadan saklanıyo -> ValueError: yanıt okunamadı",
@@ -17763,7 +17781,9 @@
   "2026-12-15T08:45 Dünyaca ünlü keman sanatçısı Bursa’da sahne alacak -> ValueError: yanıt okunamadı",
   "2026-12-15T10:52 Kaçmak için koştu ama kurtulamadı: Firari hükümlü böyle yaka -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-15T10:52 Kaçmak için koştu ama kurtulamadı: Firari hükümlü böyle yaka -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-15T10:52 Kaçmak için koştu ama kurtulamadı: Firari hükümlü böyle yaka -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-15T10:52 Kaçmak için koştu ama kurtulamadı: Firari hükümlü böyle yaka -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-15T11:42 Tarım ve Orman Bakanlığı 2026 mülakatsız 128 personel alımı  -> ValueError: yanıt okunamadı",
+  "2026-12-15T11:42 Tarım ve Orman Bakanlığı 2026 mülakatsız 128 personel alımı  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
