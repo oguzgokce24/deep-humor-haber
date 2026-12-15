@@ -2,41 +2,6 @@
  "seen": [
   {
    "fp": [
-    "6",
-    "asker",
-    "endon",
-    "helik",
-    "perso",
-    "öldü"
-   ],
-   "tok": [
-    "asker",
-    "batı",
-    "bulun",
-    "cava",
-    "donny",
-    "duyur",
-    "düşen",
-    "düşme",
-    "düştü",
-    "endon",
-    "eyale",
-    "helik",
-    "kuvve",
-    "perso",
-    "pramo",
-    "silah",
-    "sonuc",
-    "sözcü",
-    "sının",
-    "tnı",
-    "ulusa",
-    "yaptı"
-   ],
-   "at": "2026-12-13T18:25:43.884766+00:00"
-  },
-  {
-   "fp": [
     "3",
     "gördü",
     "heyel",
@@ -15134,21 +15099,55 @@
     "şöyle"
    ],
    "at": "2026-12-15T06:13:01.863534+00:00"
+  },
+  {
+   "fp": [
+    "835",
+    "işten",
+    "çıkar"
+   ],
+   "tok": [
+    "abd",
+    "aldı",
+    "aylar",
+    "bekle",
+    "bildi",
+    "boein",
+    "deste",
+    "devin",
+    "duyur",
+    "etkil",
+    "eyale",
+    "gelec",
+    "gerçe",
+    "geçiş",
+    "gün",
+    "hakla",
+    "havac",
+    "işten",
+    "işçi",
+    "işçil",
+    "kariy",
+    "kıyım",
+    "ocak",
+    "sunac",
+    "tesis",
+    "uçak",
+    "washi",
+    "yan",
+    "yapıl",
+    "yıl",
+    "çalış",
+    "çıkar",
+    "önced",
+    "üreti",
+    "şirke",
+    "şubat"
+   ],
+   "at": "2026-12-15T06:25:45.628799+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c0e43eee12",
-   "post_id": "529346797199852_1499663315606709",
-   "title": "Bir sigara grubuna zam geldi: İşte yeni fiyatlar",
-   "at": "2026-12-13T08:15:30.505519+00:00",
-   "yazim": "claude",
-   "metin": "Philip Morris'in sigara markalarına zam geldi, grubun en pahalı sigarası artık 145 lira.\n\n— Parliament, Marlboro, Muratti, Lark, Chesterfield ve L&M markalarında fiyatlar 5 ile 10 lira arasında arttı.\n\n— Çoğu üründe zam 5 lira oldu. Parliament Aqua Blue Slims ve L&M'de zam 10 lira.\n\n— Yeni fiyatlar 13 Aralık 2026 Pazar gününden itibaren geçerli. Zammı Tekel Bayileri Platformu Başkanı Özgür Aybaş duyurdu.\n\n— Kıyılmış tütün Marlboro Roll 50 da 10 lira zamla 160 liraya yükseldi.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/bir-sigara-grubuna-zam-geldi-iste-yeni-fiyatlar-2089899",
-    "Diken: https://www.diken.com.tr/bir-sigara-grubuna-zam-26/?utm_source=rss&utm_medium=rss&utm_campaign=bir-sigara-grubuna-zam-26"
-   ]
-  },
   {
    "id": "29f19e6448",
    "post_id": "529346797199852_1499680785604962",
@@ -17666,6 +17665,18 @@
     "Habertürk: https://www.haberturk.com/saglik/son-dakika-bakan-gurlek-ten-hukuka-aykiri-cerrahi-mudahalelere-yonlendirmeye-gozalti-aciklamasi-3935012",
     "Sözcü: https://www.sozcu.com.tr/sahte-saglik-raporu-ile-cinsiyet-degistirdiler-13-ildeki-operasyonlarda-39-kisi-gozaltina-alindi-p389702",
     "Yeni Şafak: https://www.yenisafak.com/gundem/sahte-saglik-raporuyla-25-cinsiyet-degistirme-ameliyati-yapildi-39-kisi-gozaltina-alindi-4882995"
+   ]
+  },
+  {
+   "id": "71f1e49560",
+   "post_id": "529346797199852_1501765202063187",
+   "title": "ABD'de işçi kıyımı: Boeing, 835 kişiyi işten çıkaracak",
+   "at": "2026-12-15T06:25:45.628799+00:00",
+   "yazim": "claude",
+   "metin": "ABD'li uçak üreticisi Boeing, Washington eyaletindeki tesislerinde çalışan 835 kişiyi işten çıkaracak.\n\n— İşten çıkarmalar gelecek yıl ocak ve şubat aylarında yapılacak.\n\n— Etkilenecek çalışanlara en az 60 gün önceden bildirim yapılacak.\n\n— Şirket, işçilere kariyer geçiş desteği ve yan haklar sunacağını duyurdu.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/ekonomi/havacilik-devi-boeing-den-isten-cikarma-karari-835-calisani-etkileyecek-3935001",
+    "BirGün: https://www.birgun.net/haber/abd-de-isci-kiyimi-boeing-835-kisiyi-isten-cikaracak-752082"
    ]
   }
  ],
