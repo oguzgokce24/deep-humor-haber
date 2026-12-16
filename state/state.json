@@ -2,57 +2,6 @@
  "seen": [
   {
    "fp": [
-    "beyoğ",
-    "bina",
-    "ekipl",
-    "metru",
-    "nda",
-    "olay",
-    "yerin",
-    "çalış",
-    "çöktü"
-   ],
-   "tok": [
-    "arama",
-    "başla",
-    "beyoğ",
-    "bilgi",
-    "bina",
-    "binan",
-    "bulun",
-    "edild",
-    "ekipl",
-    "enkaz",
-    "geldi",
-    "ihbar",
-    "ilçes",
-    "itfai",
-    "içeri",
-    "içind",
-    "kalan",
-    "katlı",
-    "kısmı",
-    "mahal",
-    "mahsu",
-    "metru",
-    "meyda",
-    "nda",
-    "nde",
-    "olay",
-    "sağlı",
-    "sevk",
-    "sürüy",
-    "yerin",
-    "çalış",
-    "çukur",
-    "çökme",
-    "çöktü",
-    "çıkar"
-   ],
-   "at": "2026-12-15T10:52:18.393391+00:00"
-  },
-  {
-   "fp": [
     "arana",
     "firar",
     "hüküm",
@@ -12403,20 +12352,78 @@
     "ürünü"
    ],
    "at": "2026-12-16T22:42:38.309878+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "9",
+    "diren",
+    "gözal",
+    "günlü",
+    "işçi",
+    "işçil",
+    "müdah",
+    "polis",
+    "vesuv",
+    "yaral"
+   ],
+   "tok": [
+    "alınd",
+    "alını",
+    "aralı",
+    "ardın",
+    "bağlı",
+    "birle",
+    "boyun",
+    "bulun",
+    "dair",
+    "darbe",
+    "diren",
+    "disk",
+    "diğer",
+    "durdu",
+    "fabri",
+    "gebze",
+    "gelme",
+    "görüş",
+    "gündü",
+    "günlü",
+    "günün",
+    "hakkı",
+    "hakla",
+    "ilçes",
+    "içind",
+    "işten",
+    "işver",
+    "işçi",
+    "işçil",
+    "işçiy",
+    "kocae",
+    "konud",
+    "metal",
+    "müdah",
+    "nin",
+    "sendi",
+    "sosya",
+    "sunma",
+    "sözle",
+    "sürdü",
+    "tekli",
+    "topla",
+    "toplu",
+    "vesuv",
+    "yedin",
+    "zorla",
+    "çalış",
+    "çıkar",
+    "ücret",
+    "üreti",
+    "üyesi"
+   ],
+   "at": "2026-12-16T22:55:18.423448+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c1ba92a771",
-   "post_id": "529346797199852_1501660002073707",
-   "title": "Üç yılda 2,71 milyar liralık buğday çalındı: TMO stoklarını koruyamıyor",
-   "at": "2026-12-15T03:50:30.305389+00:00",
-   "yazim": "claude",
-   "metin": "Üç yılda 2,71 milyar liralık buğday kayboldu. Toprak Mahsulleri Ofisi'nin (TMO) Konya, Mardin, Gaziantep ve Muş'taki depolarında 2023-2026 yılları arasında 164 bin 165 ton buğday eksildi.\n\n— Son olarak Muş'taki özel bir depoda, ölçümleri yanıltmak için buğdayın altına strafor döşendiği ortaya çıktı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/uc-yilda-2-71-milyar-liralik-bugday-calindi-tmo-stoklarini-koruyamiyor-752039"
-   ]
-  },
   {
    "id": "cf194403f8",
    "post_id": "529346797199852_1501669038739470",
@@ -15017,6 +15024,17 @@
    "metin": "Antalya'nın Serik ilçesinde eski aşçı Mehmet Gül, babasıyla serada çilek yetiştirip kilosunu 280 TL'den satıyor.\n\n— Altı yıl önce aşçılığı bırakan Gül, babası Bayram Gül ile Çakallık Mahallesi'ndeki serada üretime başladı.\n— Ekim ayında diktikleri çilekleri Kasım ayında hasat etmeye başladılar.\n— Gül, fiyatların 2025 yılına göre daha iyi olduğunu söyledi.\n— Soğuk hava nedeniyle olgunlaşma biraz gecikti, ama sezonun genel olarak iyi ilerlediğini belirtti.\n— Baba Bayram Gül, çilek toplamanın yorucu olduğunu ve işin büyük kısmını artık oğluna devrettiğini anlattı.",
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/asciligi-birakti-baba-meslegine-omuz-verdi-serikte-yetistiriyor-2090779"
+   ]
+  },
+  {
+   "id": "a4d7ef6b18",
+   "post_id": "529346797199852_1503603038546070",
+   "title": "Vesuvius işçilerinin 9 günlük direnişine polis müdahalesi: 9 işçi gözaltında, 3 işçi yaralı",
+   "at": "2026-12-16T22:55:18.423448+00:00",
+   "yazim": "claude",
+   "metin": "Kocaeli'nin Gebze ilçesindeki Vesuvius fabrikasında 9 gündür direniş sürdüren işçilere polis müdahale etti; 9 işçi gözaltına alındı, 3 işçi yaralandı.\n\n— Birleşik Metal-İş üyesi 64 işçi, toplu iş sözleşmesi görüşmelerinde ücret ve sosyal haklara dair teklif gelmemesi üzerine 8 Aralık'ta üretimi durdurmuştu.\n\n— Beş toplantı boyunca işveren bu konuda bir teklif sunmamıştı.\n\n— İşveren direnişin yedinci gününde önce 19 işçiyi işten çıkardı, ardından fabrikadaki diğer sendikalı işçileri de işten çıkardı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/vesuvius-iscilerinin-9-gunluk-direnisine-polis-mudahalesi-9-isci-gozaltinda-3-isci-yarali-752485"
    ]
   }
  ],
