@@ -2,80 +2,6 @@
  "seen": [
   {
    "fp": [
-    "6",
-    "ali",
-    "ağaoğ",
-    "baba",
-    "kez"
-   ],
-   "tok": [
-    "abd",
-    "ailen",
-    "ali",
-    "altın",
-    "anne",
-    "annel",
-    "ağaoğ",
-    "ağırl",
-    "baba",
-    "bebek",
-    "bebeğ",
-    "belir",
-    "bige",
-    "birin",
-    "boyun",
-    "den",
-    "doğum",
-    "doğur",
-    "durum",
-    "dönme",
-    "dünya",
-    "erkek",
-    "eşi",
-    "geldi",
-    "gelen",
-    "getir",
-    "hazır",
-    "insan",
-    "isim",
-    "isiml",
-    "ismin",
-    "iyi",
-    "kenti",
-    "kez",
-    "kilog",
-    "koydu",
-    "miami",
-    "minik",
-    "miss",
-    "model",
-    "mutlu",
-    "müjde",
-    "ncı",
-    "nin",
-    "olman",
-    "oğlun",
-    "oğull",
-    "santi",
-    "sağlı",
-    "sevin",
-    "tanın",
-    "turke",
-    "verdi",
-    "yaptı",
-    "yaşar",
-    "yaşın",
-    "yaşıy",
-    "yıldı",
-    "çift",
-    "çifti",
-    "çocuk",
-    "öğren"
-   ],
-   "at": "2026-12-14T15:20:38.015377+00:00"
-  },
-  {
-   "fp": [
     "2",
     "baba",
     "polis",
@@ -12592,21 +12518,59 @@
     "zorun"
    ],
    "at": "2026-12-16T03:15:45.635017+00:00"
+  },
+  {
+   "fp": [
+    "harca",
+    "kırdı",
+    "rekor",
+    "yardı",
+    "yerin",
+    "yoksu",
+    "çözüm"
+   ],
+   "tok": [
+    "alana",
+    "altın",
+    "aynı",
+    "ayrıl",
+    "ayınd",
+    "buna",
+    "bütçe",
+    "harca",
+    "iktid",
+    "kalıy",
+    "karşı",
+    "kırdı",
+    "mevcu",
+    "milya",
+    "mücad",
+    "nın",
+    "olurk",
+    "polit",
+    "progr",
+    "rakam",
+    "rekor",
+    "seviy",
+    "sosya",
+    "tamam",
+    "ulaşt",
+    "veril",
+    "yansı",
+    "yardı",
+    "yerin",
+    "yoksu",
+    "yönet",
+    "yılın",
+    "çözme",
+    "çözüm",
+    "çıktı",
+    "öngör"
+   ],
+   "at": "2026-12-16T03:28:23.084375+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0e51eaa6c1",
-   "post_id": "529346797199852_1500725072167200",
-   "title": "Trump: Eisenkot ile Netanyahu'nun İran konusundaki görüşleri benzer",
-   "at": "2026-12-14T08:11:00.703266+00:00",
-   "yazim": "claude",
-   "metin": "ABD Başkanı Trump, İsrail'in yeni Başbakanı Gadi Eisenkot'un İran konusundaki görüşlerinin selefi Binyamin Netanyahu'nunkine benzediğini söyledi.\n\n— Trump, Miami'deki G20 Liderler Zirvesi sırasında gazetecilerin sorularını yanıtladı.\n\n— İsrail'in İran'a saldırıp saldırmayacağı sorulduğunda Trump, bunun İsrail'e kalmış bir karar olduğunu söyledi. İran'ın ekonomik ve askeri kapasitesinin ciddi biçimde zayıfladığını savundu.\n\n— Trump, İran'a yönelik saldırılara kısıtlama getiren savunma bütçesini veto etmesi gerektiğini düşündüğünü belirtti.\n\n— Demokratları eleştiren Trump, “Savaşı kaybetmemizin tek yolu, Demokratların onu bitirmenize izin vermeyeceğiz demesi olur.” dedi.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/trump-eisenkot-ile-selefi-netanyahunun-iran-konusundaki-goruslerinin-benzer-oldugunu-belirtti/4157887",
-    "Karar: https://www.karar.com/dunya-haberleri/trump-eisenkot-ile-netanyahunun-iran-konusundaki-gorusleri-benzer-2090098"
-   ]
-  },
   {
    "id": "a5b88bdbb8",
    "post_id": "529346797199852_1500733438833030",
@@ -15159,6 +15123,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/merkez-bankasi-ndan-kredi-duzenlemesi-zorunlu-karsilik-uygulamasi-uzatildi-752282"
    ]
+  },
+  {
+   "id": "881aa585cb",
+   "post_id": "529346797199852_1502729761966731",
+   "title": "Yoksulluğa çözüm yerine yardım: Harcamalar rekor kırdı",
+   "at": "2026-12-16T03:28:23.084375+00:00",
+   "yazim": "claude",
+   "metin": "Yoksulluk ve sosyal yardım harcamaları rekor seviyeye çıktı.\n\n— 2025 yılında bu alana 359 milyar TL harcanmıştı. 2026'nın ilk 11 ayında harcama 510,3 milyar TL'ye ulaştı.\n\n— 2027 bütçesinde aynı program için 345,2 milyar TL ayrılması öngörülüyor. Bu rakam, mevcut harcamanın altında kalıyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/yoksulluga-cozum-yerine-yardim-harcamalar-rekor-kirdi-752283"
+   ]
   }
  ],
  "fails": {
@@ -15464,8 +15439,6 @@
   "d1a331a1be": 1
  },
  "fail_log": [
-  "2026-12-16T00:16 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
-  "2026-12-16T00:16 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
   "2026-12-16T00:29 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
   "2026-12-16T00:29 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
   "2026-12-16T00:29 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
@@ -15503,7 +15476,9 @@
   "2026-12-16T03:03 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
   "2026-12-16T03:15 Yoksulluğa çözüm yerine yardım: Harcamalar rekor kırdı -> ValueError: yanıt okunamadı",
   "2026-12-16T03:15 Yoksulluğa çözüm yerine yardım: Harcamalar rekor kırdı -> ValueError: yanıt okunamadı",
-  "2026-12-16T03:15 Yoksulluğa çözüm yerine yardım: Harcamalar rekor kırdı -> ValueError: yanıt okunamadı"
+  "2026-12-16T03:15 Yoksulluğa çözüm yerine yardım: Harcamalar rekor kırdı -> ValueError: yanıt okunamadı",
+  "2026-12-16T03:28 Yoksulluğa çözüm yerine yardım: Harcamalar rekor kırdı -> ValueError: yanıt okunamadı",
+  "2026-12-16T03:28 Yoksulluğa çözüm yerine yardım: Harcamalar rekor kırdı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
