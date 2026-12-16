@@ -2,50 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "2",
-    "2026",
-    "2027",
-    "dönem",
-    "ortak",
-    "sınav",
-    "yazıl",
-    "zaman"
-   ],
-   "tok": [
-    "başla",
-    "bitec",
-    "dönem",
-    "eğiti",
-    "genel",
-    "göre",
-    "ikinc",
-    "ise",
-    "matem",
-    "meb",
-    "milli",
-    "ocak",
-    "okul",
-    "ortak",
-    "oyss",
-    "sınav",
-    "sınıf",
-    "takvi",
-    "tamam",
-    "tarih",
-    "türkç",
-    "yapıl",
-    "yazıl",
-    "yılı",
-    "yılın",
-    "zaman",
-    "öğret",
-    "ülke"
-   ],
-   "at": "2026-12-15T10:39:22.205835+00:00"
-  },
-  {
-   "fp": [
     "beyoğ",
     "bina",
     "ekipl",
@@ -12336,21 +12292,120 @@
     "ötv"
    ],
    "at": "2026-12-16T22:29:35.336141+00:00"
+  },
+  {
+   "fp": [
+    "aksin",
+    "aksu",
+    "başar",
+    "coşku",
+    "dan",
+    "işçi",
+    "korkm",
+    "mektu",
+    "sınıf"
+   ],
+   "tok": [
+    "aksin",
+    "aksu",
+    "başar",
+    "bulun",
+    "cezae",
+    "coşku",
+    "dan",
+    "deki",
+    "gönde",
+    "işçi",
+    "korkm",
+    "marma",
+    "medya",
+    "mektu",
+    "nden",
+    "siliv",
+    "sınıf"
+   ],
+   "at": "2026-12-16T22:42:30.214592+00:00"
+  },
+  {
+   "fp": [
+    "280",
+    "aşçıl",
+    "baba",
+    "bırak",
+    "kilos",
+    "mesle",
+    "omuz",
+    "satıy",
+    "serik",
+    "verdi",
+    "yetiş"
+   ],
+   "tok": [
+    "anlat",
+    "antal",
+    "artık",
+    "ayınd",
+    "aşçı",
+    "aşçıl",
+    "baba",
+    "babas",
+    "bayra",
+    "başla",
+    "belir",
+    "biraz",
+    "büyük",
+    "bırak",
+    "den",
+    "devre",
+    "dikti",
+    "ekim",
+    "eski",
+    "etmey",
+    "fiyat",
+    "gecik",
+    "genel",
+    "göre",
+    "gül",
+    "hasat",
+    "hava",
+    "ilerl",
+    "ilçes",
+    "iyi",
+    "işin",
+    "kasım",
+    "kilos",
+    "kısmı",
+    "mahal",
+    "mehme",
+    "mesle",
+    "ndeki",
+    "neden",
+    "nın",
+    "olgun",
+    "omuz",
+    "oğlun",
+    "satıy",
+    "serad",
+    "serik",
+    "sezon",
+    "soğuk",
+    "teki",
+    "topla",
+    "verdi",
+    "yaşay",
+    "yetiş",
+    "yoruc",
+    "yıl",
+    "yılın",
+    "çakal",
+    "çilek",
+    "üreti",
+    "ürünü"
+   ],
+   "at": "2026-12-16T22:42:38.309878+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "9e05b82735",
-   "post_id": "529346797199852_1501650895407951",
-   "title": "ABD'de spor bahisleri düzenlemesine karşı dava: 24 eyalet harekete geçti",
-   "at": "2026-12-15T03:37:33.770959+00:00",
-   "yazim": "claude",
-   "metin": "ABD'de 24 eyaletin başsavcıları, spor bahislerinin tahmin piyasaları üzerinden yürütülmesini düzenleyen federal kurala karşı dava açtı.\n\n— Düzenlemenin 8 Şubat 2027'de yürürlüğe girmesi planlanıyor.\n— Başsavcılara göre düzenleme, eyaletlerin bu alandaki denetim yetkisini ortadan kaldırabilir.\n— Davayla, düzenlemenin yürürlüğe girmesinin engellenmesi isteniyor.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/dunya/abdde-24-eyaletten-spor-bahislerine-iliskin-duzenlemenin-engellenmesi-icin-dava-966553.html",
-    "BirGün: https://www.birgun.net/haber/abd-de-spor-bahisleri-duzenlemesine-karsi-dava-24-eyalet-harekete-gecti-752073"
-   ]
-  },
   {
    "id": "c1ba92a771",
    "post_id": "529346797199852_1501660002073707",
@@ -14952,6 +15007,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/yeni-partili-arslan-dan-akaryakitta-otv-tepkisi-zammi-vatandas-oduyor-da-dustugunde-neden-indirimin-karsiligi-yine-vergi-olarak-aliniyor-2565623"
    ]
+  },
+  {
+   "id": "5b5091dec5",
+   "post_id": "529346797199852_1503595641880143",
+   "title": "Aşçılığı bıraktı baba mesleğine omuz verdi: Serik’te yetiştiriyor, kilosunu 280 TL’ye satıyor!",
+   "at": "2026-12-16T22:42:38.309878+00:00",
+   "yazim": "claude",
+   "metin": "Antalya'nın Serik ilçesinde eski aşçı Mehmet Gül, babasıyla serada çilek yetiştirip kilosunu 280 TL'den satıyor.\n\n— Altı yıl önce aşçılığı bırakan Gül, babası Bayram Gül ile Çakallık Mahallesi'ndeki serada üretime başladı.\n— Ekim ayında diktikleri çilekleri Kasım ayında hasat etmeye başladılar.\n— Gül, fiyatların 2025 yılına göre daha iyi olduğunu söyledi.\n— Soğuk hava nedeniyle olgunlaşma biraz gecikti, ama sezonun genel olarak iyi ilerlediğini belirtti.\n— Baba Bayram Gül, çilek toplamanın yorucu olduğunu ve işin büyük kısmını artık oğluna devrettiğini anlattı.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/asciligi-birakti-baba-meslegine-omuz-verdi-serikte-yetistiriyor-2090779"
+   ]
   }
  ],
  "fails": {
@@ -15114,12 +15180,9 @@
   "5ff025ec49": 1,
   "033f787911": 1,
   "1926d9bd73": 1,
-  "161d58c908": 3
+  "33b45aa290": 1
  },
  "fail_log": [
-  "2026-12-16T17:49 Transatlantik: Netanyahusuz İsrail | F-35’ler bu sefer geliy -> ValueError: yanıt okunamadı",
-  "2026-12-16T17:49 Transatlantik: Netanyahusuz İsrail | F-35’ler bu sefer geliy -> ValueError: yanıt okunamadı",
-  "2026-12-16T17:49 Transatlantik: Netanyahusuz İsrail | F-35’ler bu sefer geliy -> ValueError: yanıt okunamadı",
   "2026-12-16T18:52 CPJ: Türkiye ve İsrail 'devlet karşıtı' suçlamayla aynı sayı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-16T20:21 Prens Harry'nin ailesiyle sarayda bir gece kalma talebi redd -> ValueError: yanıt okunamadı",
   "2026-12-16T20:21 Prens Harry'nin ailesiyle sarayda bir gece kalma talebi redd -> ValueError: yanıt okunamadı",
@@ -15156,7 +15219,10 @@
   "2026-12-16T22:12 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
   "2026-12-16T22:16 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
   "2026-12-16T22:16 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:16 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı"
+  "2026-12-16T22:16 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
