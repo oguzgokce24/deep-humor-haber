@@ -2,95 +2,6 @@
  "seen": [
   {
    "fp": [
-    "4",
-    "abd",
-    "cumhu",
-    "edile",
-    "helik",
-    "iade",
-    "iha",
-    "kolom",
-    "saldı",
-    "şüphe"
-   ],
-   "tok": [
-    "abd",
-    "abela",
-    "adale",
-    "adım",
-    "anlaş",
-    "arena",
-    "atmam",
-    "barış",
-    "batı",
-    "bağla",
-    "başla",
-    "bedel",
-    "bile",
-    "bloku",
-    "bulac",
-    "canci",
-    "demir",
-    "diken",
-    "düzen",
-    "edile",
-    "eski",
-    "espri",
-    "etmiş",
-    "farc",
-    "fbı",
-    "gerek",
-    "geri",
-    "giriş",
-    "grupl",
-    "gusta",
-    "göste",
-    "helik",
-    "iade",
-    "iades",
-    "iha",
-    "insan",
-    "jacob",
-    "kampa",
-    "karşı",
-    "kenti",
-    "kolom",
-    "kurdu",
-    "masum",
-    "müzak",
-    "nun",
-    "nın",
-    "olmas",
-    "pasto",
-    "petro",
-    "polit",
-    "post",
-    "redde",
-    "saniy",
-    "selef",
-    "sesle",
-    "seçim",
-    "silah",
-    "sizi",
-    "sonla",
-    "suika",
-    "süreç",
-    "the",
-    "trump",
-    "vaat",
-    "vatan",
-    "yumru",
-    "yönet",
-    "ödete",
-    "ölümü",
-    "örgüt",
-    "üyele",
-    "ıvan"
-   ],
-   "at": "2026-12-15T05:34:56.573598+00:00"
-  },
-  {
-   "fp": [
     "avrup",
     "basın",
     "büyük",
@@ -12256,20 +12167,40 @@
     "çatla"
    ],
    "at": "2026-12-16T17:24:01.437873+00:00"
+  },
+  {
+   "fp": [
+    "4",
+    "balık",
+    "büyük",
+    "depre"
+   ],
+   "tok": [
+    "acil",
+    "afad",
+    "afet",
+    "balık",
+    "belir",
+    "büyük",
+    "depre",
+    "derin",
+    "durum",
+    "duyur",
+    "geldi",
+    "göre",
+    "ilçes",
+    "kilom",
+    "meyda",
+    "sarsı",
+    "sındı",
+    "yerin",
+    "yönet",
+    "ölçül"
+   ],
+   "at": "2026-12-16T17:36:33.259393+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "78f5ed04d7",
-   "post_id": "529346797199852_1501452278761146",
-   "title": "Yılbaşı öncesi uyuşturucu sevkiyatına darbe: 9 şüpheli tutuklandı",
-   "at": "2026-12-14T22:33:38.482380+00:00",
-   "yazim": "claude",
-   "metin": "İzmir'in Karaburun ilçesinde 429 kilogram skunk uyuşturucu ele geçirildi, 9 şüpheli tutuklandı.\n\n— 13 Aralık'ta devriye gezen jandarma ekipleri, Gönsüz Koyu'nda kuma saplanmış bir pikap ile karaya oturmuş Yunanistan bayraklı bir tekne fark etti.\n— Şüpheliler olay yerinden uzaklaşmaya çalışırken yakalandı. Aramada 21 valizde uyuşturucu bulundu.\n— Tutuklananlar arasında teknenin Rus uyruklu kaptanı da var. Diğer şüphelilerin Türk vatandaşı olduğu belirtildi.\n— Uyuşturucunun Yunanistan'dan getirildiği ve yılbaşı öncesinde piyasaya sürülmek istendiği öne sürüldü.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/uyusturucu-yuklu-tekne-karaya-oturdu-9-supheli-tutuklandi-p389655"
-   ]
-  },
   {
    "id": "b6b7e22e14",
    "post_id": "529346797199852_1501459735427067",
@@ -14844,6 +14775,22 @@
     "Sözcü: https://www.sozcu.com.tr/facianin-esiginden-donuldu-6-katli-bina-muhurlendi-p390221",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/yikim-calismasi-sirasinda-zarar-gordu-6-katli-bina-tahliye-edilip-muhurlendi-2565534",
     "Yeni Şafak: https://www.yenisafak.com/galeri/gundem/sultangazide-kentsel-donusum-faciasi-yikim-sirasinda-6-katli-bina-hasar-gordu-4883496"
+   ]
+  },
+  {
+   "id": "7b7777da39",
+   "post_id": "529346797199852_1503379515235089",
+   "title": "Son dakika... Balıkesir'de 4 büyüklüğünde deprem",
+   "at": "2026-12-16T17:36:33.259393+00:00",
+   "yazim": "claude",
+   "metin": "Balıkesir'in Sındırgı ilçesinde 4 büyüklüğünde deprem meydana geldi.\n\n— AFAD'ın duyurduğuna göre depremin büyüklüğü 4,0 olarak ölçüldü.\n— Sarsıntının merkezi yerin 7 kilometre derinliğinde belirlendi.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/balikesirde-4-buyuklugunde-deprem/4161699",
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/balikesirde-4-buyuklugunde-deprem-966816.html",
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/son-dakika-balikesirde-4-0-buyuklugunde-deprem-43416579",
+    "CNN Türk: https://www.cnnturk.com/turkiye/son-dakika-balikesir-sindirgida-4-buyuklugunde-deprem-3508082",
+    "NTV: https://www.ntv.com.tr/turkiye/balikesirde-4-buyuklugunde-deprem-1755849",
+    "Habertürk: https://www.haberturk.com/gundem/son-dakika-sindirgi-da-4-buyuklugunde-deprem-3935498"
    ]
   }
  ],
