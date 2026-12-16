@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "4",
-    "59",
-    "adana",
-    "dalto",
-    "gözal",
-    "ilde",
-    "merke",
-    "opera",
-    "suç",
-    "yakal",
-    "yönel",
-    "zanlı",
-    "örgüt",
-    "şüphe"
-   ],
-   "tok": [
-    "adana",
-    "adres",
-    "adı",
-    "altın",
-    "alınd",
-    "arası",
-    "ayrı",
-    "başla",
-    "belir",
-    "bilin",
-    "bomba",
-    "ceza",
-    "dalto",
-    "düzen",
-    "dışın",
-    "ettik",
-    "eylem",
-    "gerçe",
-    "harek",
-    "insan",
-    "isted",
-    "işlet",
-    "kamuo",
-    "kasım",
-    "para",
-    "patla",
-    "silah",
-    "sokak",
-    "suç",
-    "sürüy",
-    "taban",
-    "talep",
-    "talim",
-    "temmu",
-    "tespi",
-    "tüfeğ",
-    "vergi",
-    "yapım",
-    "yurt",
-    "yönel",
-    "yönet",
-    "zanlı",
-    "çalış",
-    "çocuk",
-    "örgüt"
-   ],
-   "at": "2026-12-15T08:07:34.247217+00:00"
-  },
-  {
-   "fp": [
     "5",
     "aynı",
     "daire",
@@ -12194,20 +12128,62 @@
     "özel"
    ],
    "at": "2026-12-16T19:56:24.437037+00:00"
+  },
+  {
+   "fp": [
+    "14",
+    "ankar",
+    "ego",
+    "feci",
+    "hafri",
+    "kamyo",
+    "kaza",
+    "otobü",
+    "yaral",
+    "çarpı"
+   ],
+   "tok": [
+    "ambul",
+    "ayrım",
+    "bağlı",
+    "beled",
+    "büyük",
+    "ego",
+    "ekipl",
+    "elmad",
+    "feci",
+    "geldi",
+    "gelen",
+    "genel",
+    "gölba",
+    "gönde",
+    "güzer",
+    "hafri",
+    "hasta",
+    "ihbar",
+    "itfai",
+    "kaldı",
+    "kamyo",
+    "kayak",
+    "meyda",
+    "müdür",
+    "olay",
+    "otobü",
+    "sayıd",
+    "sağlı",
+    "var",
+    "yakup",
+    "yerin",
+    "yol",
+    "yolu",
+    "çalış",
+    "çarpı",
+    "çevre"
+   ],
+   "at": "2026-12-16T20:08:58.216491+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0bf8f1a4dd",
-   "post_id": "529346797199852_1501547738751600",
-   "title": "Sezon açıldı, köylüler ek gelir için ormanlara koştu: Kilosunu 100-300 TL arası satıyorlar",
-   "at": "2026-12-15T01:06:57.985136+00:00",
-   "yazim": "claude",
-   "metin": "Çanakkale'nin Bayramiç ilçesindeki Kaz Dağları'nda kestane ve mantar sezonu açıldı, ormanlara yoğun bir akın var.\n\nYöre sakinleri ve çevre köylerden gelen toplayıcılar hem evlerinin ihtiyacı hem de ek gelir için ürün topluyor.\n\n— Kestane 200 ila 300 TL arasında alıcı buluyor.\n— Kanlıca mantarı ile ayı mantarı kilosu 100 TL'den satılıyor.\n— Yassıbağ köyünden 57 yaşında bir yurttaş, mantarı evde yemek için topladığını söyledi ve bölgede her yerin araçla dolduğuna dikkat çekti.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/kaz-daglarinda-hangi-mantarlar-toplaniyor-canakkale-kestane-ve-ayi-2090265"
-   ]
-  },
   {
    "id": "51734b71e6",
    "post_id": "529346797199852_1501555485417492",
@@ -14794,6 +14770,22 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/hakkari-de-okullara-kar-engeli-egitime-bir-gun-ara-2565592",
     "Yeni Şafak: https://www.yenisafak.com/gundem/hakkaride-17-aralik-persembe-gunu-okullar-tatil-mi-hangi-ilcelerde-egitime-ara-verildi-4883518",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/gundem/yogun-kar-nedeniyle-hakkaride-egitimi-ara-verildi-7723294"
+   ]
+  },
+  {
+   "id": "62f5928d2c",
+   "post_id": "529346797199852_1503493361890371",
+   "title": "Ankara'da EGO otobüsü ile hafriyat kamyonu çarpıştı: Çok sayıda yaralı var",
+   "at": "2026-12-16T20:08:58.216491+00:00",
+   "yazim": "claude",
+   "metin": "Ankara'da Elmadağ Yolu-Gölbaşı yol ayrımında EGO otobüsü ile hafriyat kamyonu çarpıştı, 14 kişi yaralandı.\n\n— Yaralılar ambulanslarla çevredeki hastanelere kaldırıldı.\n\n— Kaza, Yakupabdal-Elmadağ Kayak Merkezi güzergahında çalışan Ankara Büyükşehir Belediyesi'ne bağlı EGO otobüsünde meydana geldi.\n\n— İhbar üzerine sağlık, polis ve itfaiye ekipleri olay yerine gönderildi.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
+    "Milliyet: https://www.milliyet.com.tr/gundem/ankarada-feci-kaza-ego-otobusu-ile-hafriyat-kamyonu-carpisti-14-yarali-7723297",
+    "Habertürk: https://www.haberturk.com/gundem/ankara-da-ego-otobusu-ile-hafriyat-kamyonu-carpisti-14-yarali-3935551",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ankara-da-ego-otobusu-ile-hafriyat-kamyonu-carpisti-cok-sayida-yarali-var-2565601",
+    "Yeni Şafak: https://www.yenisafak.com/video/gundem/ankarada-belediye-otobusu-ile-hafriyat-kamyonu-carpisti-kazada-14-kisi-yaralandi-4883519",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/ankarada-ego-otobusu-hafriyat-kamyonuyla-carpisti-14-yarali-4883511"
    ]
   }
  ],
