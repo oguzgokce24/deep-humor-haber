@@ -2,64 +2,6 @@
  "seen": [
   {
    "fp": [
-    "soğuk",
-    "tarih",
-    "verdi"
-   ],
-   "tok": [
-    "akom",
-    "altın",
-    "aralı",
-    "arası",
-    "başla",
-    "bekle",
-    "bitec",
-    "bırak",
-    "derec",
-    "dondu",
-    "düşük",
-    "genel",
-    "gökyü",
-    "göre",
-    "güneş",
-    "günü",
-    "günün",
-    "hafta",
-    "hava",
-    "havay",
-    "itiba",
-    "kapsa",
-    "kesim",
-    "kuzey",
-    "meteo",
-    "mevsi",
-    "müdür",
-    "norma",
-    "olaca",
-    "pazar",
-    "perşe",
-    "rapor",
-    "seyre",
-    "soğuk",
-    "sürec",
-    "sıcak",
-    "tahmi",
-    "tarih",
-    "verdi",
-    "yayım",
-    "yağış",
-    "yerin",
-    "yurt",
-    "yükse",
-    "zaman",
-    "çarşa",
-    "çoğun",
-    "üzeri"
-   ],
-   "at": "2026-12-15T06:38:18.377690+00:00"
-  },
-  {
-   "fp": [
     "1",
     "2",
     "6",
@@ -12218,20 +12160,60 @@
     "öğren"
    ],
    "at": "2026-12-16T18:27:26.404444+00:00"
+  },
+  {
+   "fp": [
+    "cumhu",
+    "dan",
+    "dönem",
+    "düşük",
+    "göre",
+    "harca",
+    "oranı",
+    "savun",
+    "yapıl",
+    "yardı",
+    "yılma",
+    "öncek"
+   ],
+   "tok": [
+    "araya",
+    "ayrıl",
+    "başba",
+    "bürok",
+    "bütçe",
+    "dan",
+    "durum",
+    "dönem",
+    "düşük",
+    "eskis",
+    "getir",
+    "göre",
+    "harca",
+    "hüküm",
+    "ister",
+    "karşı",
+    "koord",
+    "oranı",
+    "payla",
+    "payıy",
+    "savun",
+    "siste",
+    "söyle",
+    "topla",
+    "yapı",
+    "yapıl",
+    "yapıs",
+    "yardı",
+    "yürüt",
+    "yılma",
+    "öncek",
+    "üst"
+   ],
+   "at": "2026-12-16T18:40:06.540801+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "ebdf3952ac",
-   "post_id": "529346797199852_1501490588757315",
-   "title": "Cemil Tugay’dan \"Basmane Çukuru\" açıklaması: Bu şehrin hakkını korumak için bütün haklarımı kullanacağım",
-   "at": "2026-12-14T23:37:27.352910+00:00",
-   "yazim": "claude",
-   "metin": "Cemil Tugay, Konak'taki Basmane Çukuru için:\n\n“Bir kuruş harcamayacağız. Bir kuruş harcamayacağız. Bize orada 20 katlı, 21 katlı, altında üç tane bodrum katı olan, otoparkı olan bir binayı cebimizden bir kuruş almadan bize yapıp verecekler.”\n\n— Tugay, arazinin tapusunun belediyeye verileceğinin bir garantisi olmadığını söyledi.\n— Belediye, bu süreçte ciddi bir mali yükümlülük üstleniyor. Anlaşmaya göre yeni hizmet binasını yapacak olan karşı taraf.\n— Bina tamamlanınca Kültürpark'taki 27 dönümlük hollerin bulunduğu alan yeşil alana dönüştürülecek.",
-   "sources": [
-    "ANKA: https://ankahaber.net/haber/cemil-tugay-dan-basmane-cukuru-aciklamasi-bu-sehrin-hakkini-korumak-icin-butun-haklarimi-kullanacagim-a778f40e"
-   ]
-  },
   {
    "id": "c12e4f9baf",
    "post_id": "529346797199852_1501498385423202",
@@ -14813,6 +14795,17 @@
     "Hürriyet: https://www.hurriyet.com.tr/gundem/malatyada-feci-kaza-otomobil-istinat-duvarina-carpti-2-olu-4-yarali-43416651",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/bingol-mus-karayolunda-feci-kaza-yolcu-otobusu-ile-otomobil-carpisti-1-olu-1-i-agir-5-yarali-2565509",
     "ANKA: https://ankahaber.net/haber/bingol-mus-karayolunda-otobus-ile-otomobil-carpisti-1-olu-5-yarali-e876ffc4"
+   ]
+  },
+  {
+   "id": "f501da29e4",
+   "post_id": "529346797199852_1503426671897040",
+   "title": "Cumhurbaşkanı Yardımcısı Yılmaz'dan harcama savunması: \"Önceki döneme göre çok daha düşük bir harcama oranıyla harcama yapılıyor\"",
+   "at": "2026-12-16T18:40:06.540801+00:00",
+   "yazim": "claude",
+   "metin": "Cumhurbaşkanı Yardımcısı Yılmaz, harcamalar için:\n\n“Bu iki merkez koordinasyon yapısı, yürütmedeki en üst bürokratik yapı bir araya getirildiği durumda eskisine göre çok daha düşük bir harcama oranıyla harcamaların yapıldığını söylemek isterim.”\n\n— Yılmaz, önceki dönemde Cumhurbaşkanlığına ve Başbakanlığa bütçeden ayrılan payları, Cumhurbaşkanlığı Hükümet Sistemi dönemindeki Cumhurbaşkanlığı payıyla karşılaştırdı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/cumhurbaskani-yardimcisi-yilmaz-dan-harcama-savunmasi-onceki-doneme-gore-cok-daha-dusuk-bir-harcama-oraniyla-harcama-yapiliyor-752449"
    ]
   }
  ],
