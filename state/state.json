@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "acı",
-    "antal",
-    "berat",
-    "birin",
-    "bulun",
-    "cesed",
-    "dan",
-    "derey",
-    "düşen",
-    "karde"
-   ],
-   "tok": [
-    "acı",
-    "afad",
-    "akut",
-    "antal",
-    "ara",
-    "arama",
-    "aranı",
-    "atlad",
-    "başla",
-    "berat",
-    "birin",
-    "bulma",
-    "bulun",
-    "cesed",
-    "dan",
-    "debis",
-    "deres",
-    "derey",
-    "diğer",
-    "düşen",
-    "düşmü",
-    "ekipl",
-    "geldi",
-    "havan",
-    "ihh",
-    "ilçes",
-    "karde",
-    "kurta",
-    "neden",
-    "nın",
-    "olay",
-    "sabah",
-    "sağlı",
-    "serik",
-    "sürdü",
-    "sürüy",
-    "tekke",
-    "ulaşı",
-    "veril",
-    "yakan",
-    "yağış",
-    "yaşın",
-    "yenid",
-    "yükse",
-    "yürek",
-    "çalış",
-    "çocuğ",
-    "öğren"
-   ],
-   "at": "2026-12-14T12:36:32.840547+00:00"
-  },
-  {
-   "fp": [
     "enerj",
     "ingil",
     "rusya",
@@ -12468,20 +12402,96 @@
     "önlem"
    ],
    "at": "2026-12-16T00:29:01.321328+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "başla",
+    "dönüş",
+    "etapl",
+    "haval",
+    "kapas",
+    "milyo",
+    "nda",
+    "yolcu",
+    "yıllı",
+    "çıkac",
+    "çıldı"
+   ],
+   "tok": [
+    "abdul",
+    "altya",
+    "apron",
+    "aydın",
+    "başla",
+    "bin",
+    "binas",
+    "bunun",
+    "bölge",
+    "daki",
+    "deste",
+    "dev",
+    "dönüş",
+    "edile",
+    "etapl",
+    "etapt",
+    "geniş",
+    "göre",
+    "havac",
+    "haval",
+    "hazır",
+    "hedef",
+    "ihale",
+    "ikinc",
+    "imzal",
+    "inşa",
+    "iyile",
+    "kapas",
+    "kapsa",
+    "kurul",
+    "malze",
+    "metre",
+    "nda",
+    "nun",
+    "nın",
+    "olaca",
+    "olmak",
+    "oluşa",
+    "oluşu",
+    "payla",
+    "pist",
+    "plana",
+    "proje",
+    "saha",
+    "sahad",
+    "sözle",
+    "sürüy",
+    "tamam",
+    "termi",
+    "tesis",
+    "topla",
+    "ulaşt",
+    "uralo",
+    "yapıl",
+    "yatır",
+    "yolcu",
+    "yolu",
+    "yıllı",
+    "zemin",
+    "çalış",
+    "çevre",
+    "çıkac",
+    "çıkar",
+    "çıldı",
+    "üstya",
+    "üzere",
+    "şanti",
+    "şimdi"
+   ],
+   "at": "2026-12-16T00:41:54.194585+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "1590284f61",
-   "post_id": "529346797199852_1500567478849626",
-   "title": "İmaj tazeleme başladı: Gazze’de katliam sürüyor",
-   "at": "2026-12-14T03:07:56.408110+00:00",
-   "yazim": "claude",
-   "metin": "Netanyahu'nun ardından göreve gelen Gadi Eisenkot hükümeti, İsrail'in uluslararası imajını düzeltmeye çalışıyor; ama Gazze'de saldırılar sürüyor.\n\n— Yeni Dışişleri Bakanı Yair Lapid, Gazze'deki durumu \"insani trajedi\" olarak nitelendirdi.\n\n— Lapid, Filistin devleti konusunda da kapıyı kapattı.\n\n— Hükümet değişmesine ve ateşkese rağmen, iki günde en az 21 Filistinli öldürüldü.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/imaj-tazeleme-basladi-gazzede-katliam-suruyor-751881"
-   ]
-  },
   {
    "id": "dd9d5c68a5",
    "post_id": "529346797199852_1500577315515309",
@@ -15058,6 +15068,17 @@
    "sources": [
     "Sözcü: https://www.sozcu.com.tr/sinopta-kacak-sigara-operasyonu-3-gozalti-p389965"
    ]
+  },
+  {
+   "id": "700be91255",
+   "post_id": "529346797199852_1502609908645383",
+   "title": "Çıldır Havalimanı'nda iki etaplı dönüşüm başladı: Yıllık kapasite 2 milyon yolcuya çıkacak",
+   "at": "2026-12-16T00:41:54.194585+00:00",
+   "yazim": "claude",
+   "metin": "Aydın'daki Çıldır Havalimanı'nda genişletme için sahada şantiye kuruldu. Havalimanının yıllık yolcu kapasitesi 2 milyona çıkarılacak.\n\n— İhale tamamlandı, altyapı sözleşmesi imzalandı. Şimdi zemin iyileştirme ve malzeme hazırlıkları sürüyor.\n— İlk etapta 2 bin 900 metrelik yeni pist, 200 x 100 metrelik apron ve 8 bin 500 metrelik çevre yolu yapılacak.\n— İkinci etapta toplam 36 bin metrekarelik üstyapı inşa edilecek. Bunun 24 bin metrekaresi yeni terminal binası olacak.\n\nUlaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'nun paylaştığı plana göre proje iki etaptan oluşuyor. Bölgesel bir havacılık merkezi hedefleniyor.",
+   "sources": [
+    "Karar: https://www.karar.com/sehir-haberleri/aydin-cildir-havalimani-ne-zaman-acilacak-yolcu-kapasitesi-kac-olacak-2090535"
+   ]
   }
  ],
  "fails": {
@@ -15358,12 +15379,10 @@
   "ba0dfe090b": 1,
   "6d57f5a842": 2,
   "07ab11a733": 1,
-  "f75bae6610": 1
+  "f75bae6610": 1,
+  "3cd99b31ec": 1
  },
  "fail_log": [
-  "2026-12-15T19:35 Ruhsatsız silah operasyonu: 4 şüpheliden 2’si tutuklandı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-15T19:35 Ruhsatsız silah operasyonu: 4 şüpheliden 2’si tutuklandı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-15T19:35 Ruhsatsız silah operasyonu: 4 şüpheliden 2’si tutuklandı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-15T19:35 Yarın okullar tatil mi? 16 Aralık 2026 Çarşamba hangi illerd -> ValueError: yanıt okunamadı",
   "2026-12-15T19:35 Yarın okullar tatil mi? 16 Aralık 2026 Çarşamba hangi illerd -> ValueError: yanıt okunamadı",
   "2026-12-15T20:01 Ruhsatsız silah operasyonu: 4 şüpheliden 2’si tutuklandı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -15400,7 +15419,10 @@
   "2026-12-16T00:16 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
   "2026-12-16T00:29 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
   "2026-12-16T00:29 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
-  "2026-12-16T00:29 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı"
+  "2026-12-16T00:29 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
+  "2026-12-16T00:41 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
+  "2026-12-16T00:41 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
+  "2026-12-16T00:41 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
