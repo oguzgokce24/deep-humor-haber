@@ -12482,20 +12482,115 @@
     "özel"
    ],
    "at": "2026-12-16T23:34:24.298215+00:00"
+  },
+  {
+   "fp": [
+    "bekli",
+    "büyük",
+    "dayan",
+    "devle",
+    "diyer",
+    "duyur",
+    "kapıd",
+    "kapıy",
+    "otomo",
+    "tehli",
+    "türk",
+    "yumur"
+   ],
+   "tok": [
+    "altın",
+    "arzov",
+    "avrup",
+    "başta",
+    "bekli",
+    "belir",
+    "bulun",
+    "burak",
+    "büyük",
+    "dayan",
+    "devle",
+    "diyer",
+    "duyur",
+    "düzen",
+    "dışın",
+    "fabri",
+    "girdi",
+    "ihtim",
+    "isim",
+    "istih",
+    "kalma",
+    "kapıd",
+    "kapıy",
+    "karşı",
+    "kayma",
+    "kayıp",
+    "made",
+    "nin",
+    "olmak",
+    "otomo",
+    "prof",
+    "risk",
+    "sanay",
+    "söyle",
+    "tehli",
+    "uyarı",
+    "uzman",
+    "yatır",
+    "yaşan",
+    "yumur",
+    "ülkel",
+    "üreti",
+    "üzere"
+   ],
+   "at": "2026-12-16T23:38:29.190461+00:00"
+  },
+  {
+   "fp": [
+    "avans",
+    "belir",
+    "faiz",
+    "oranl",
+    "reesk",
+    "tcmb",
+    "yenid"
+   ],
+   "tok": [
+    "aralı",
+    "avans",
+    "banka",
+    "belir",
+    "dan",
+    "değiş",
+    "faiz",
+    "faizi",
+    "gazet",
+    "geçer",
+    "gidil",
+    "ise",
+    "itiba",
+    "işlem",
+    "kalan",
+    "karşı",
+    "olaca",
+    "oran",
+    "oranl",
+    "oranı",
+    "reesk",
+    "resmi",
+    "senet",
+    "tcmb",
+    "uygul",
+    "vades",
+    "yayım",
+    "yenid",
+    "yüzde",
+    "yıllı"
+   ],
+   "at": "2026-12-16T23:38:45.157860+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "aabf4ad5e0",
-   "post_id": "529346797199852_1501693085403732",
-   "title": "Yıllardır içinde neler yaşamış: Hakan Altun sağlık sorunlarını ilk kez anlattı",
-   "at": "2026-12-15T04:40:21.894537+00:00",
-   "yazim": "claude",
-   "metin": "Arabesk ve fantezi müziğin tanınmış ismi Hakan Altun, yıllardır süren sağlık mücadelesine dair bilinmeyenleri ilk kez bu kadar açık anlattı.\n\n— Önceki akşam İstanbul Kozyatağı'ndaki bir eğlence mekanında sahne alan sanatçı, sahneye çıkmadan önce gazetecilerin sorularını yanıtladı.\n— Altun, 2007'de beyninde tespit edilen tümör nedeniyle zorlu bir ameliyat geçirdiğini hatırlattı.\n— Tedavisinin hâlâ devam ettiğini ve beyin ilaçları kullandığını söyledi: “Tedavim kapsamında hala beyin ilaçları kullanıyorum.”",
-   "sources": [
-    "Karar: https://www.karar.com/hayat-haberleri/yillardir-icinde-neler-yasamis-hakan-altun-saglik-sorunlarini-ilk-kez-2090274"
-   ]
-  },
   {
    "id": "3a787c54ad",
    "post_id": "529346797199852_1501705398735834",
@@ -15097,6 +15192,19 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/hem-fabrikada-calisti-hem-surusune-bakti-6-taneyle-ise-basladi-hedefi-2090789"
    ]
+  },
+  {
+   "id": "ba1b622fa3",
+   "post_id": "529346797199852_1503628035210237",
+   "title": "Son Dakika... TCMB reeskont ve avans faiz oranlarını yeniden belirledi",
+   "at": "2026-12-16T23:38:45.157860+00:00",
+   "yazim": "claude",
+   "metin": "Merkez Bankası reeskont faizini yüzde 36,75, avans faizini yüzde 37,75 olarak belirledi.\n\n— Reeskont faizi, vadesine en çok 3 ay kalan senetler karşılığında yapılan işlemlerde uygulanacak.\n— Avans faizi ise avans işlemlerinde uygulanacak yıllık oran.\n\nYeni oranlar Resmi Gazete'de yayımlandı ve 17 Aralık 2026'dan itibaren geçerli olacak.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/son-dakika-tcmb-reeskont-ve-avans-faiz-oranlarini-yeniden-belirledi-2565618",
+    "BirGün: https://www.birgun.net/haber/tcmb-reeskont-ve-avans-faiz-oranlarinda-degisiklige-gidildi-752484",
+    "Sözcü Son Dakika: https://www.sozcu.com.tr/merkez-bankasi-yeni-faiz-17-aralik-2026-p390251"
+   ]
   }
  ],
  "fails": {
@@ -15259,17 +15367,10 @@
   "5ff025ec49": 1,
   "033f787911": 1,
   "1926d9bd73": 1,
-  "33b45aa290": 2,
   "1f45115372": 1,
-  "276c021767": 1
+  "276c021767": 2
  },
  "fail_log": [
-  "2026-12-16T22:08 İl il dolaşıyor, tüm seramikleri tek tek topluyor: Ayda 55 b -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:08 İl il dolaşıyor, tüm seramikleri tek tek topluyor: Ayda 55 b -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:08 İl il dolaşıyor, tüm seramikleri tek tek topluyor: Ayda 55 b -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:08 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:08 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:08 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
   "2026-12-16T22:12 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
   "2026-12-16T22:12 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
   "2026-12-16T22:12 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
@@ -15303,7 +15404,13 @@
   "2026-12-16T23:34 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
   "2026-12-16T23:34 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
   "2026-12-16T23:34 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı",
-  "2026-12-16T23:34 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
+  "2026-12-16T23:34 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-12-16T23:38 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:38 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:38 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:38 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:38 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:38 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
