@@ -2,73 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "2",
-    "6",
-    "915",
-    "büyük",
-    "darbe",
-    "ele",
-    "geçir",
-    "gümrü",
-    "kilo",
-    "opera",
-    "ton",
-    "uyuşt"
-   ],
-   "tok": [
-    "arası",
-    "ayrı",
-    "bildi",
-    "bulun",
-    "büyük",
-    "darbe",
-    "deki",
-    "dev",
-    "dilek",
-    "ecsta",
-    "edirn",
-    "ekipl",
-    "esrar",
-    "firma",
-    "gelen",
-    "gümrü",
-    "hamza",
-    "ildek",
-    "ise",
-    "kapı",
-    "kapık",
-    "kapıl",
-    "kapıs",
-    "kilo",
-    "kilog",
-    "konte",
-    "kutul",
-    "liman",
-    "madde",
-    "mersi",
-    "muhaf",
-    "ndaki",
-    "nokta",
-    "olmad",
-    "otomo",
-    "prega",
-    "tam",
-    "ticar",
-    "ton",
-    "topla",
-    "tır",
-    "uyarı",
-    "uyuşt",
-    "var",
-    "vermi",
-    "yakla",
-    "çıktı"
-   ],
-   "at": "2026-12-15T06:50:54.714532+00:00"
-  },
-  {
-   "fp": [
     "bankn",
     "euro",
     "tasar"
@@ -12211,20 +12144,84 @@
     "üst"
    ],
    "at": "2026-12-16T18:40:06.540801+00:00"
+  },
+  {
+   "fp": [
+    "aynı",
+    "cpj",
+    "devle",
+    "gazet",
+    "hapse",
+    "israi",
+    "karşı",
+    "sayıd",
+    "suçla",
+    "türki"
+   ],
+   "tok": [
+    "alıyo",
+    "arası",
+    "asya",
+    "avrup",
+    "aynı",
+    "azerb",
+    "basın",
+    "bağla",
+    "başvu",
+    "belar",
+    "cpj",
+    "damga",
+    "devle",
+    "diken",
+    "dördü",
+    "dünya",
+    "faali",
+    "gazet",
+    "genel",
+    "getir",
+    "göre",
+    "güven",
+    "halin",
+    "hapis",
+    "hapse",
+    "iddia",
+    "israi",
+    "itiba",
+    "karşı",
+    "komit",
+    "korum",
+    "kırıl",
+    "mesle",
+    "neden",
+    "nin",
+    "orta",
+    "post",
+    "rapor",
+    "rekor",
+    "rusya",
+    "sayıd",
+    "sayıs",
+    "sayıy",
+    "sekiz",
+    "suç",
+    "suçla",
+    "sık",
+    "sırad",
+    "tan",
+    "tehdi",
+    "terör",
+    "the",
+    "ulusa",
+    "yer",
+    "yılda",
+    "çıktı",
+    "ülke",
+    "ülkel"
+   ],
+   "at": "2026-12-16T18:52:52.829306+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c12e4f9baf",
-   "post_id": "529346797199852_1501498385423202",
-   "title": "Yüksek prim ödeyen emekliler için dengeleri değiştirecek formül masada: Yüzde 15'lik sürpriz",
-   "at": "2026-12-14T23:50:19.981709+00:00",
-   "yazim": "claude",
-   "metin": "Emekli maaşlarında 10 bin-15 bin TL seyyanen zam formülü masadan kalktı, yerine yüzde 5 ila 15 arası refah payı konuşuluyor.\n\n— Sosyal güvenlik uzmanı İsa Karakaş'a göre en güçlü seçenek, SSK ve BAĞ-KUR emeklilerinin yaklaşık yüzde 10'luk artışının üzerine refah payı eklenmesi.\n— Bu gruptaki emekliler için temel artış yaklaşık yüzde 10, memur emekliler için ise yaklaşık yüzde 8 olarak hesaplanıyor.\n— Refah payının oranı ve hangi emekli gruplarını kapsayacağı henüz kesinleşmedi.\n— Yeni düzenlemede maaş tutarının yanında prim gün sayısı ve yaş gibi kriterlerin de hesaba katılması tartışılıyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/emekli-maaslarina-ne-kadar-zam-gelecek-ssk-ve-bag-kur-emeklisi-yuzde-2090260"
-   ]
-  },
   {
    "id": "8205f3c6fd",
    "post_id": "529346797199852_1501506428755731",
@@ -14807,6 +14804,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/cumhurbaskani-yardimcisi-yilmaz-dan-harcama-savunmasi-onceki-doneme-gore-cok-daha-dusuk-bir-harcama-oraniyla-harcama-yapiliyor-752449"
    ]
+  },
+  {
+   "id": "239dcf38e8",
+   "post_id": "529346797199852_1503436018562772",
+   "title": "CPJ: Türkiye ve İsrail 'devlet karşıtı' suçlamayla aynı sayıda gazeteciyi hapsetti",
+   "at": "2026-12-16T18:52:52.829306+00:00",
+   "yazim": "claude",
+   "metin": "CPJ'nin raporuna göre Türkiye, dünyada en çok gazeteci hapseden ilk 10 ülke arasında yer alıyor.\n\n— Hapisteki gazeteci sayısı bir yılda sekizden 13'e çıktı.\n— Dünya genelinde mesleki faaliyetleri nedeniyle hapisteki gazeteci sayısı 341. Rekor 2024'te 385 ile kırılmıştı.\n— CPJ, Türkiye'yi gazeteciliği itibarsızlaştırmak ve suç haline getirmek için terörle bağlantılı suçlamalara sık başvuran ülkeler arasında sayıyor.\n— Avrupa ve Orta Asya'da Rusya, Azerbaycan ve Belarus'tan sonra dördüncü sırada yer alıyor.",
+   "sources": [
+    "Diken: https://www.diken.com.tr/cpj-turkiye-ve-israil-devlet-karsiti-suclamayla-ayni-sayida-gazeteciyi-hapsetti/?utm_source=rss&utm_medium=rss&utm_campaign=cpj-turkiye-ve-israil-devlet-karsiti-suclamayla-ayni-sayida-gazeteciyi-hapsetti"
+   ]
   }
  ],
  "fails": {
@@ -14970,7 +14978,6 @@
   "033f787911": 1
  },
  "fail_log": [
-  "2026-12-16T07:48 İzmir'de 46 kilo 525 gram skunk ele geçirildi: 5 gözaltı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-16T08:01 Caner Cindoruk, “Kurtuluş” filmiyle Cezayir’de En İyi Erkek  -> ValueError: yanıt okunamadı",
   "2026-12-16T08:01 Caner Cindoruk, “Kurtuluş” filmiyle Cezayir’de En İyi Erkek  -> ValueError: yanıt okunamadı",
   "2026-12-16T08:01 Caner Cindoruk, “Kurtuluş” filmiyle Cezayir’de En İyi Erkek  -> ValueError: yanıt okunamadı",
@@ -15009,7 +15016,8 @@
   "2026-12-16T16:21 İsrail'in yerleşim politikası tam gaz: Batı Şeria'da 2 bini  -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-16T17:49 Transatlantik: Netanyahusuz İsrail | F-35’ler bu sefer geliy -> ValueError: yanıt okunamadı",
   "2026-12-16T17:49 Transatlantik: Netanyahusuz İsrail | F-35’ler bu sefer geliy -> ValueError: yanıt okunamadı",
-  "2026-12-16T17:49 Transatlantik: Netanyahusuz İsrail | F-35’ler bu sefer geliy -> ValueError: yanıt okunamadı"
+  "2026-12-16T17:49 Transatlantik: Netanyahusuz İsrail | F-35’ler bu sefer geliy -> ValueError: yanıt okunamadı",
+  "2026-12-16T18:52 CPJ: Türkiye ve İsrail 'devlet karşıtı' suçlamayla aynı sayı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
