@@ -2,53 +2,6 @@
  "seen": [
   {
    "fp": [
-    "arana",
-    "firar",
-    "hüküm",
-    "yakal"
-   ],
-   "tok": [
-    "adli",
-    "altın",
-    "arana",
-    "arası",
-    "araşt",
-    "ardın",
-    "bulun",
-    "böyle",
-    "cezas",
-    "firar",
-    "furka",
-    "geri",
-    "görün",
-    "hapis",
-    "hatay",
-    "hüküm",
-    "ila",
-    "işlem",
-    "jasat",
-    "kalan",
-    "kaçma",
-    "kesin",
-    "komut",
-    "koşar",
-    "koştu",
-    "kurtu",
-    "kâğıt",
-    "makam",
-    "suç",
-    "tesli",
-    "timle",
-    "var",
-    "yürüt",
-    "yıl",
-    "yılın",
-    "üzeri"
-   ],
-   "at": "2026-12-15T11:04:49.482916+00:00"
-  },
-  {
-   "fp": [
     "4",
     "9",
     "ankar",
@@ -12421,20 +12374,83 @@
     "üyesi"
    ],
    "at": "2026-12-16T22:55:18.423448+00:00"
+  },
+  {
+   "fp": [
+    "düşer",
+    "feci",
+    "hayat",
+    "kaybe",
+    "uçuru",
+    "ölüm"
+   ],
+   "tok": [
+    "adam",
+    "adamı",
+    "afad",
+    "aland",
+    "arama",
+    "arazi",
+    "babas",
+    "bot",
+    "bölge",
+    "cenaz",
+    "cesed",
+    "denge",
+    "devle",
+    "düşen",
+    "düşer",
+    "ekipl",
+    "eski",
+    "feci",
+    "giden",
+    "gitti",
+    "hakka",
+    "hasta",
+    "itfai",
+    "kaldı",
+    "karşı",
+    "kent",
+    "kentt",
+    "kilom",
+    "kurta",
+    "kırsa",
+    "kıyıs",
+    "kıyıy",
+    "neden",
+    "nun",
+    "odun",
+    "olay",
+    "otops",
+    "sarp",
+    "suyu",
+    "sürül",
+    "taş",
+    "taşın",
+    "topla",
+    "ulaşı",
+    "umke",
+    "uzakl",
+    "uçuru",
+    "vahap",
+    "yakla",
+    "yardı",
+    "yaşan",
+    "yaşın",
+    "yürüt",
+    "zap",
+    "çalış",
+    "çocuk",
+    "çöplü",
+    "ölüm",
+    "ölümü",
+    "öne",
+    "üzünt"
+   ],
+   "at": "2026-12-16T23:08:17.737663+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "cf194403f8",
-   "post_id": "529346797199852_1501669038739470",
-   "title": "Türkiye’nin süper zekası: 8 yaşında üniversite konuları anlatıyor, ana dili gibi İngilizce konuşuyor",
-   "at": "2026-12-15T04:03:09.804672+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye'de 8 yaşındaki bir ilkokul öğrencisi üniversite matematiğiyle uğraşıyor ve İngilizceyi ana dili gibi konuşuyor.\n\n— WISC-IV zeka testinde 147 puan alan çocuk \"Çok Üstün Zeka\" sınıfında yer alıyor.\n— Yapılan değerlendirmelerde algısal akıl yürütmede yaşıtlarının yüzde 99,9'unu geride bıraktığı belirtildi.\n— Henüz 3 yaşındayken kendi kendine okuma yazmayı söken çocuk, son günlerde Çince öğrenmeye başladı.\n— Tetrasyon, pentasyon gibi üst düzey hiper-işlemler üzerine çalışıyor.\n\nAilesinin anlattığına göre ilkokul müfredatı ona çok kolay geliyor. Zamanının büyük kısmını kendisinden yaşça büyük ablasıyla geometri problemleri çözerek geçiriyor. Annesi, oğlunun zorlu sorularını kontrol etmek için zaman zaman yapay zekadan yardım aldıklarını söyledi.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/turkiyenin-super-zekasi-8-yasinda-universite-konulari-anlatiyor-ana-2090269"
-   ]
-  },
   {
    "id": "16756f6ab7",
    "post_id": "529346797199852_1501685172071190",
@@ -15036,6 +15052,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/vesuvius-iscilerinin-9-gunluk-direnisine-polis-mudahalesi-9-isci-gozaltinda-3-isci-yarali-752485"
    ]
+  },
+  {
+   "id": "ddb19b0437",
+   "post_id": "529346797199852_1503611291878578",
+   "title": "Feci ölüm: Uçurumdan düşerek hayatını kaybetti",
+   "at": "2026-12-16T23:08:17.737663+00:00",
+   "yazim": "claude",
+   "metin": "Hakkari'de odun toplamak için giden 30 yaşındaki bir adam, uçurumdan Zap Suyu'na düşerek hayatını kaybetti.\n\nOlay, kent merkezine yaklaşık 15 kilometre uzaklıktaki eski çöplük bölgesinde yaşandı.\n\n— Adamın dengesini kaybettiği öne sürülüyor.\n— Jandarma, UMKE, AFAD ve itfaiye ekipleri sarp arazide arama kurtarma çalışması yürüttü.\n— Cansız bedene Zap Suyu'nun karşı kıyısında ulaşıldı.\n— Cenaze otopsi için Hakkari Devlet Hastanesi'ne kaldırıldı.\n— Üç çocuk babası adamın ölümü kentte üzüntüye neden oldu.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/feci-olum-ucurumdan-duserek-hayatini-kaybetti-2090787"
+   ]
   }
  ],
  "fails": {
@@ -15198,15 +15225,11 @@
   "5ff025ec49": 1,
   "033f787911": 1,
   "1926d9bd73": 1,
-  "33b45aa290": 1
+  "33b45aa290": 1,
+  "bfd972677f": 1,
+  "1f45115372": 1
  },
  "fail_log": [
-  "2026-12-16T18:52 CPJ: Türkiye ve İsrail 'devlet karşıtı' suçlamayla aynı sayı -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-16T20:21 Prens Harry'nin ailesiyle sarayda bir gece kalma talebi redd -> ValueError: yanıt okunamadı",
-  "2026-12-16T20:21 Prens Harry'nin ailesiyle sarayda bir gece kalma talebi redd -> ValueError: yanıt okunamadı",
-  "2026-12-16T20:47 Gazeteci Bahadır Özgür'e 15 gün arayla ikinci hapis cezası -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-16T20:47 Gazeteci Bahadır Özgür'e 15 gün arayla ikinci hapis cezası -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-16T21:00 Tezgahlarda yerli hamsi bereketi: Fiyatlar 100-150 TL bandın -> ValueError: yanıt okunamadı",
   "2026-12-16T21:00 Tezgahlarda yerli hamsi bereketi: Fiyatlar 100-150 TL bandın -> ValueError: yanıt okunamadı",
   "2026-12-16T21:00 Tezgahlarda yerli hamsi bereketi: Fiyatlar 100-150 TL bandın -> ValueError: yanıt okunamadı",
   "2026-12-16T21:13 Gazeteci Bahadır Özgür'e 15 gün arayla ikinci hapis cezası -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
@@ -15240,7 +15263,13 @@
   "2026-12-16T22:16 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
   "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
   "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı"
+  "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:08 Bu daha başlangıç deyip uyardı: Yapay zekalı korsanlar yakın -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:08 Bu daha başlangıç deyip uyardı: Yapay zekalı korsanlar yakın -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:08 Bu daha başlangıç deyip uyardı: Yapay zekalı korsanlar yakın -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:08 Hem fabrikada çalıştı hem sürüsüne baktı: 6 taneyle işe başl -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:08 Hem fabrikada çalıştı hem sürüsüne baktı: 6 taneyle işe başl -> ValueError: yanıt okunamadı",
+  "2026-12-16T23:08 Hem fabrikada çalıştı hem sürüsüne baktı: 6 taneyle işe başl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
