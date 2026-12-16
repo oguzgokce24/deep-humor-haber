@@ -2,70 +2,6 @@
  "seen": [
   {
    "fp": [
-    "82",
-    "kadın",
-    "yaşın"
-   ],
-   "tok": [
-    "acil",
-    "bakıc",
-    "belir",
-    "bildi",
-    "buldu",
-    "bulun",
-    "cenaz",
-    "devle",
-    "doç",
-    "duman",
-    "durum",
-    "ekipl",
-    "elekt",
-    "etkil",
-    "evde",
-    "eve",
-    "evind",
-    "facia",
-    "girdi",
-    "halde",
-    "harek",
-    "hasta",
-    "ilçes",
-    "kablo",
-    "kadın",
-    "kaldı",
-    "kalem",
-    "kesin",
-    "kütah",
-    "makbu",
-    "morgu",
-    "musta",
-    "neden",
-    "nın",
-    "olayı",
-    "otops",
-    "sonuc",
-    "sürüy",
-    "tavşa",
-    "tespi",
-    "yalnı",
-    "yandı",
-    "yangı",
-    "yanma",
-    "yapıl",
-    "yatal",
-    "yaşay",
-    "yaşın",
-    "çağrı",
-    "çıkan",
-    "ölüm",
-    "üzere",
-    "ısıtı",
-    "şenol"
-   ],
-   "at": "2026-12-14T18:36:58.717352+00:00"
-  },
-  {
-   "fp": [
     "ait",
     "altın",
     "davas",
@@ -12800,23 +12736,44 @@
     "şaşma"
    ],
    "at": "2026-12-16T06:31:38.181139+00:00"
+  },
+  {
+   "fp": [
+    "başla",
+    "dolar",
+    "euro",
+    "güne",
+    "yükse"
+   ],
+   "tok": [
+    "alış",
+    "başla",
+    "belir",
+    "değer",
+    "durum",
+    "döviz",
+    "euro",
+    "euron",
+    "fiyat",
+    "göre",
+    "güne",
+    "günün",
+    "ise",
+    "kapan",
+    "kazan",
+    "kurla",
+    "kuruş",
+    "lirad",
+    "piyas",
+    "satış",
+    "serbe",
+    "yükse",
+    "öncek"
+   ],
+   "at": "2026-12-16T06:44:10.154203+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c7638e8ba3",
-   "post_id": "529346797199852_1500885068817867",
-   "title": "Dünyanın en iyi 50 öğretmeni arasına girdi! Ferda Öğretmen okulunda alkışlarla karşılandı",
-   "at": "2026-12-14T11:20:39.050020+00:00",
-   "yazim": "claude",
-   "metin": "Diyarbakır'ın Kayapınar ilçesindeki Şehit Halit Gülser Kız Anadolu İmam Hatip Lisesi'nde tarih öğretmeni olan Ferda Salık, dünyanın en iyi 50 öğretmeni arasına girdi.\n\n— Salık, İngiltere merkezli Varkey Vakfı'nın UNESCO işbirliğiyle düzenlediği GEMS Education Global Teacher Prize'da 125 ülkeden 20 binden fazla başvuru arasından seçildi.\n— Kız öğrencilerin özgüven kazanmasını ve daha aktif olmasını hedefleyen projeleri, farklı şehir ve ülkelerde uygulanmaya başladı.\n— Okulunda öğrencileri ve öğretmen arkadaşları tarafından alkışlarla karşılandı.\n\nFerda Salık:\n\n“Bana verildiği gibi kız çocuklarına da fırsat verildiğinde kendilerini ve dünyayı değiştirme güçleri var.”",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/dunyanin-en-iyi-50-ogretmeni-arasina-giren-ferda-ogretmenin-basarisi-okulunda-alkislarla-kutlandi-/4158231",
-    "TRT Haber: https://www.trthaber.com/haber/yasam/ferda-ogretmene-okulundan-gurur-dolu-karsilama-966508.html",
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/diyarbakir/dunyanin-en-iyi-50-ogretmeni-arasina-giren-ferda-ogretmenin-basarisi-okulunda-alkislarla-kutlandi-3506783",
-    "Sözcü: https://www.sozcu.com.tr/dunyanin-en-iyi-50-ogretmeni-arasina-girdi-ferda-ogretmen-okulunda-alkislarla-karsilandi-p389527"
-   ]
-  },
   {
    "id": "53641aa5fe",
    "post_id": "529346797199852_1500895605483480",
@@ -15343,6 +15300,18 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/siyaset/son-dakika-kasif-kozinoglu-sorusturmasinda-yeni-gelisme-kurtlar-vadisi-pusu-nun-2-oyuncusu-gozaltina-alindi-2565327",
     "Yeni Şafak: https://www.yenisafak.com/gundem/kozinoglu-sorusturmasinda-flas-gelisme-kurtlar-vadisi-pusunun-iki-ismi-gozaltinda-4883292"
    ]
+  },
+  {
+   "id": "a1fc1cccef",
+   "post_id": "529346797199852_1502862925286748",
+   "title": "Döviz kurlarında son durum: Dolar ve euro güne yükselişle başladı",
+   "at": "2026-12-16T06:44:10.154203+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul serbest piyasasında dolar 51,2840 liradan, euro 55,1290 liradan güne başladı.\n\n— Dolar, önceki günün satış fiyatına göre 2,8 kuruş yükseldi.\n— Euro ise 6,1 kuruş değer kazandı.\n— Doların alış fiyatı 51,2820 lira, euronun alış fiyatı 55,1270 lira olarak belirlendi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/doviz-kurlarinda-son-durum-dolar-ve-euro-gune-yukselisle-basladi-752291",
+    "Karar: https://www.karar.com/ekonomi-haberleri/piyasalarda-dolar-ve-euro-gune-yukselisle-basladi-2090571"
+   ]
   }
  ],
  "fails": {
@@ -15500,7 +15469,6 @@
   "0a15235628": 1
  },
  "fail_log": [
-  "2026-12-16T02:37 Çiftçinin geleceği de karartıldı: Destek yerine vergi yükü -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-16T03:03 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
   "2026-12-16T03:03 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
   "2026-12-16T03:03 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
@@ -15539,7 +15507,8 @@
   "2026-12-16T06:19 Nolan'ın \"The Odyssey\" filmi Oscar kısa listelerinde yedi ka -> ValueError: yanıt okunamadı",
   "2026-12-16T06:19 Nolan'ın \"The Odyssey\" filmi Oscar kısa listelerinde yedi ka -> ValueError: yanıt okunamadı",
   "2026-12-16T06:19 İmamoğlu, komisyona katılmanın şartını açıkladı: Demokratikl -> ValueError: yanıt okunamadı",
-  "2026-12-16T06:19 İmamoğlu, komisyona katılmanın şartını açıkladı: Demokratikl -> ValueError: yanıt okunamadı"
+  "2026-12-16T06:19 İmamoğlu, komisyona katılmanın şartını açıkladı: Demokratikl -> ValueError: yanıt okunamadı",
+  "2026-12-16T06:44 Döviz kurlarında son durum: Dolar ve euro güne yükselişle ba -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
