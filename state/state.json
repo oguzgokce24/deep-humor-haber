@@ -2,86 +2,6 @@
  "seen": [
   {
    "fp": [
-    "300",
-    "6",
-    "akden",
-    "batık",
-    "görün",
-    "keşif",
-    "milli",
-    "neta",
-    "otomo",
-    "stm",
-    "tankı",
-    "uçağı",
-    "şimdi"
-   ],
-   "tok": [
-    "akden",
-    "antal",
-    "asker",
-    "aynı",
-    "batık",
-    "batır",
-    "bölge",
-    "dalış",
-    "deniz",
-    "derin",
-    "geliş",
-    "görev",
-    "görün",
-    "hava",
-    "hizme",
-    "ilçes",
-    "imkan",
-    "imzal",
-    "inebi",
-    "insan",
-    "içi",
-    "katkı",
-    "kaş",
-    "kesin",
-    "keşif",
-    "kuvve",
-    "metre",
-    "milli",
-    "mühen",
-    "nakli",
-    "nde",
-    "neta",
-    "nın",
-    "oluşt",
-    "otomo",
-    "otono",
-    "resif",
-    "saate",
-    "satış",
-    "savun",
-    "sağla",
-    "stm",
-    "sualt",
-    "sözle",
-    "taban",
-    "tamam",
-    "tank",
-    "tankı",
-    "tekno",
-    "tipi",
-    "turiz",
-    "uçak",
-    "uçağı",
-    "yapab",
-    "yapac",
-    "yapay",
-    "yerli",
-    "yurt",
-    "ürett",
-    "şimdi"
-   ],
-   "at": "2026-12-14T14:29:25.246051+00:00"
-  },
-  {
-   "fp": [
     "12",
     "4",
     "aksar",
@@ -12623,21 +12543,69 @@
     "çıkan"
    ],
    "at": "2026-12-16T02:24:50.032737+00:00"
+  },
+  {
+   "fp": [
+    "deste",
+    "gelec",
+    "karar",
+    "vergi",
+    "yerin",
+    "yükü",
+    "çiftç"
+   ],
+   "tok": [
+    "alınd",
+    "artan",
+    "arttı",
+    "aydın",
+    "ayrıl",
+    "ayırd",
+    "bahad",
+    "bazı",
+    "beşte",
+    "biri",
+    "bütçe",
+    "bırak",
+    "deste",
+    "ederk",
+    "ekono",
+    "gelec",
+    "geri",
+    "gübre",
+    "hasat",
+    "iktid",
+    "işçil",
+    "karşı",
+    "kayna",
+    "kdv",
+    "kış",
+    "maliy",
+    "masra",
+    "mazot",
+    "prof",
+    "sebze",
+    "tarla",
+    "tarım",
+    "vergi",
+    "veril",
+    "vurgu",
+    "yalnı",
+    "yasay",
+    "yerin",
+    "yoluy",
+    "yükü",
+    "zarar",
+    "çiftç",
+    "öngör",
+    "ötv",
+    "üreti",
+    "ürünü"
+   ],
+   "at": "2026-12-16T02:37:37.142536+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "26f7f61552",
-   "post_id": "529346797199852_1500686438837730",
-   "title": "Yenidoğan Çetesi'nin merkezi satılıyor: İşte ihale tutarı",
-   "at": "2026-12-14T07:19:38.599473+00:00",
-   "yazim": "claude",
-   "metin": "Yenidoğan soruşturmasında kayyım atanan Özel Reyap İstanbul Hastanesi satışa çıktı.\n\n— Hastanenin muhammen bedeli 700 milyon lira, KDV dahil ödeme 840 milyon liraya ulaşabilecek.\n— İhaleye girmek için 70 milyon lira teminat yatırılması gerekiyor ve teklifler 12 Ocak 2027'ye kadar verilecek.\n— İhale 13 Ocak 2027'de İstanbul Esentepe'deki TMSF konferans salonunda yapılacak.\n\nHastane, 2024'te yürütülen yenidoğan soruşturmasında gündeme gelmişti. İddianamede, hastanenin de aralarında olduğu özel hastanelerin yenidoğan yoğun bakım ünitelerini işlettiği iddia edildi. Fırat Sarı suçlamaları reddediyor ve davanın bir sonraki duruşması 26 Ocak 2027'de yapılacak.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/yenidogan-cetesinin-merkezi-satiliyor-iste-ihale-tutari-2090070",
-    "Diken: https://www.diken.com.tr/yenidogan-cetesi-sorusturmasinda-kayyim-atanmisti-reyap-istanbul-hastanesi-satilik/?utm_source=rss&utm_medium=rss&utm_campaign=yenidogan-cetesi-sorusturmasinda-kayyim-atanmisti-reyap-istanbul-hastanesi-satilik"
-   ]
-  },
   {
    "id": "f39344920b",
    "post_id": "529346797199852_1500696082170099",
@@ -15199,6 +15167,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/saray-ve-bagli-kurumlar-para-yuttu-11-ayda-196-milyar-tl-752274"
    ]
+  },
+  {
+   "id": "67f2fa2837",
+   "post_id": "529346797199852_1502683491971358",
+   "title": "Çiftçinin geleceği de karartıldı: Destek yerine vergi yükü",
+   "at": "2026-12-16T02:37:37.142536+00:00",
+   "yazim": "claude",
+   "metin": "Kış sebzesi üreticileri zarar ederken 2027 bütçesinde tarıma ayrılan kaynak, yasayla öngörülen desteğin yalnızca beşte biri oldu.\n\n— Mazot, gübre ve işçilik maliyetleri arttı. Bazı çiftçiler hasat masrafını karşılayamadığı için ürününü tarlada bıraktı.\n\n— Tarım Ekonomisti Prof. Dr. Bahadır Aydın, verilen desteklerin ÖTV ve KDV yoluyla üreticiden geri alındığını vurguladı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/ciftcinin-gelecegi-de-karartildi-destek-yerine-vergi-yuku-752270"
+   ]
   }
  ],
  "fails": {
@@ -15501,13 +15480,9 @@
   "07ab11a733": 1,
   "f75bae6610": 1,
   "3cd99b31ec": 2,
-  "6b226cf9dd": 1
+  "6b226cf9dd": 2
  },
  "fail_log": [
-  "2026-12-15T23:00 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
-  "2026-12-15T23:00 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
-  "2026-12-15T23:00 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
-  "2026-12-15T23:13 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
   "2026-12-15T23:13 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
   "2026-12-15T23:13 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-12-15T23:13 Prof. Dr. Özlem Baysal’dan kritik uyarı: \"Tahlillerin normal -> ValueError: yanıt okunamadı",
@@ -15543,7 +15518,11 @@
   "2026-12-16T02:12 CHP’de kurultay tarihi yok ama adayı ve tartışması var: Kuru -> ValueError: yanıt okunamadı",
   "2026-12-16T02:12 CHP’de kurultay tarihi yok ama adayı ve tartışması var: Kuru -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-16T02:24 Saray ve bağlı kurumlar para yuttu: 11 ayda 196 milyar TL -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-16T02:24 Saray ve bağlı kurumlar para yuttu: 11 ayda 196 milyar TL -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
+  "2026-12-16T02:24 Saray ve bağlı kurumlar para yuttu: 11 ayda 196 milyar TL -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-16T02:37 Kabuğuyla birlikte yeniyor, kış aylarında şifa dağıtıyor: Ka -> ValueError: yanıt okunamadı",
+  "2026-12-16T02:37 Kabuğuyla birlikte yeniyor, kış aylarında şifa dağıtıyor: Ka -> ValueError: yanıt okunamadı",
+  "2026-12-16T02:37 Kabuğuyla birlikte yeniyor, kış aylarında şifa dağıtıyor: Ka -> ValueError: yanıt okunamadı",
+  "2026-12-16T02:37 Çiftçinin geleceği de karartıldı: Destek yerine vergi yükü -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
