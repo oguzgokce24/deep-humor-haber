@@ -2,52 +2,6 @@
  "seen": [
   {
    "fp": [
-    "24",
-    "abd",
-    "bahis",
-    "dava",
-    "düzen",
-    "eyale",
-    "spor"
-   ],
-   "tok": [
-    "abd",
-    "aland",
-    "açtı",
-    "bahis",
-    "başsa",
-    "belir",
-    "davay",
-    "denet",
-    "düzen",
-    "engel",
-    "eyale",
-    "feder",
-    "geçti",
-    "girme",
-    "göre",
-    "harek",
-    "ilişk",
-    "isted",
-    "isten",
-    "kaldı",
-    "karşı",
-    "kural",
-    "ortad",
-    "piyas",
-    "planl",
-    "spor",
-    "tahmi",
-    "yetki",
-    "yürür",
-    "yürüt",
-    "üzeri",
-    "şubat"
-   ],
-   "at": "2026-12-15T03:37:33.770959+00:00"
-  },
-  {
-   "fp": [
     "2",
     "3",
     "71",
@@ -12388,20 +12342,101 @@
     "ölenl"
    ],
    "at": "2026-12-16T15:29:23.741391+00:00"
+  },
+  {
+   "fp": [
+    "150",
+    "alına",
+    "bbc",
+    "ingil",
+    "sterl"
+   ],
+   "tok": [
+    "ailey",
+    "alaca",
+    "algıs",
+    "almak",
+    "almay",
+    "altın",
+    "alına",
+    "alınm",
+    "amacı",
+    "amaçl",
+    "andy",
+    "anket",
+    "artır",
+    "baden",
+    "başba",
+    "bbc",
+    "bence",
+    "bunu",
+    "burnh",
+    "dan",
+    "den",
+    "değiş",
+    "düzen",
+    "finan",
+    "gelir",
+    "gelme",
+    "geril",
+    "göre",
+    "güven",
+    "haned",
+    "hanel",
+    "ingil",
+    "iplay",
+    "ise",
+    "itiba",
+    "izin",
+    "izley",
+    "işçi",
+    "kemi",
+    "kesin",
+    "korun",
+    "kulla",
+    "lider",
+    "lisan",
+    "manif",
+    "medya",
+    "mevcu",
+    "muhal",
+    "nin",
+    "nitel",
+    "nokta",
+    "parti",
+    "plan",
+    "planl",
+    "planı",
+    "platf",
+    "seçim",
+    "siste",
+    "sosya",
+    "sterl",
+    "sözüy",
+    "tartı",
+    "tepki",
+    "ulusa",
+    "uygul",
+    "vergi",
+    "verme",
+    "yalnı",
+    "yarat",
+    "yayın",
+    "yerin",
+    "yönel",
+    "yüzün",
+    "yıllı",
+    "zorun",
+    "çalış",
+    "çekti",
+    "çeliş",
+    "çöküş",
+    "çıka"
+   ],
+   "at": "2026-12-16T15:42:36.219636+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "42ca8a1ac6",
-   "post_id": "529346797199852_1501375435435497",
-   "title": "Savaş petrolü vurdu, küresel otomotiv pazarı altüst oldu: Çin, elektrikli araç ihracatı rekoru kırdı",
-   "at": "2026-12-14T20:30:37.831443+00:00",
-   "yazim": "claude",
-   "metin": "Çinli üreticiler ekimde yurt dışına 582 bin elektrikli ve hibrit araç sattı; bu, aylık ihracatta tüm zamanların rekoru.\n\nÇin Binek Otomobil Birliği'nin (CPCA) 10 Kasım'da açıkladığı verilere göre elektrikli araç ihracatı yıllık bazda yüzde 144,7 arttı.\n\n— ABD ve İsrail ile İran arasındaki savaşın petrol fiyatlarını sert biçimde yükseltmesi, dünyada insanları akaryakıt yerine elektrikli ve hibrit araçlara yöneltti.\n— Çinli şirketler yıllardır batarya teknolojisine yatırım yapıyordu; bu talep dalgası onlara güçlü bir rekabet avantajı sağladı.\n— Rakama, yurt dışındaki montaj tesislerinde üretilip satılan araçlar da dahil.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/cin-elektrikli-arac-ihracati-ne-kadar-oldu-cinli-ureticiler-yurt-2090240"
-   ]
-  },
   {
    "id": "3b48cd9a9b",
    "post_id": "529346797199852_1501383122101395",
@@ -14957,6 +14992,18 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/dunya/israil-bm-tesisini-yanlislikla-vurdugunu-acikladi-olu-ve-yaralilar-var-2565510",
     "Karar: https://www.karar.com/dunya-haberleri/israilden-bm-itirafi-yanlislikla-tesisini-vurduk-2090751"
    ]
+  },
+  {
+   "id": "1e49a7bd5b",
+   "post_id": "529346797199852_1503286068577767",
+   "title": "İngiltere Başbakan Burnham’dan tartışmalı BBC planı: Her haneden 150 sterlin vergi alınacak",
+   "at": "2026-12-16T15:42:36.219636+00:00",
+   "yazim": "claude",
+   "metin": "İngiltere Başbakanı Andy Burnham, BBC'nin finansmanını değiştirecek planını açıkladı: 2028'den itibaren her haneden yıllık 150 sterlin vergi alınacak.\n\n— Bu vergi, izleyicilerden alınan 180 sterlinlik yayın lisansı ücretinin yerini alacak.\n— Şu an yalnızca canlı yayın izleyenler ya da BBC iPlayer kullananlar ücret ödüyor. Yeni sistemde tüm haneler ödeyecek.\n— Plan, izleyicilerin yayın platformlarına ve sosyal medyaya yönelmesi yüzünden gelir kaybeden BBC'nin finansmanını güvence altına almayı amaçlıyor.\n\nBurnham: “BBC'nin çöküşüne izin vermek, ulusal bir gerileme algısı yaratır; bence bu noktaya kesinlikle gelmemeliyiz.”\n\nMuhalefet lideri Kemi Badenoch ise bunu \"her aileye uygulanan bir TV anket vergisi\" olarak niteledi. Badenoch'a göre vergi, İşçi Partisi'nin 2024 seçim manifestosundaki çalışanlara vergi artırmama sözüyle çelişiyor.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/ingilterede-bbcnin-finansmani-icin-tum-hanelerden-yillik-150-sterlin-alinacak/4161694",
+    "Karar: https://www.karar.com/dunya-haberleri/ingiltere-basbakan-burnhamdan-tartismali-bbc-plani-her-haneden-150-2090720"
+   ]
   }
  ],
  "fails": {
@@ -15117,7 +15164,7 @@
   "3eca56c7d9": 1,
   "6ae7f2027c": 1,
   "5ff025ec49": 1,
-  "cf51d2c807": 1
+  "cf51d2c807": 2
  },
  "fail_log": [
   "2026-12-16T07:22 Türkiye'de bir ilk: Dizi ve film fuarı başlıyor -> ValueError: yanıt okunamadı",
