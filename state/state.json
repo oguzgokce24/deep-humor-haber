@@ -2,79 +2,6 @@
  "seen": [
   {
    "fp": [
-    "buffe",
-    "bırak",
-    "dolar",
-    "milya",
-    "milyo",
-    "ortay",
-    "warre",
-    "çıktı"
-   ],
-   "tok": [
-    "ailes",
-    "aktar",
-    "asist",
-    "ayrıl",
-    "ayrın",
-    "bağla",
-    "bağış",
-    "bill",
-    "bin",
-    "birin",
-    "buffe",
-    "bunun",
-    "bırak",
-    "dair",
-    "daki",
-    "değer",
-    "direk",
-    "durdu",
-    "epste",
-    "eşine",
-    "finan",
-    "gates",
-    "genel",
-    "hayır",
-    "hisse",
-    "ilişk",
-    "kalac",
-    "kişis",
-    "komşu",
-    "kısa",
-    "melin",
-    "milya",
-    "miras",
-    "nebra",
-    "nerey",
-    "nin",
-    "ortay",
-    "serve",
-    "süre",
-    "sınır",
-    "temmu",
-    "uzun",
-    "vakfa",
-    "vakfı",
-    "vasiy",
-    "warre",
-    "yakla",
-    "yanın",
-    "yaptı",
-    "yardı",
-    "yatır",
-    "yaşın",
-    "yerin",
-    "çalış",
-    "çocuğ",
-    "çıktı",
-    "ölen",
-    "şer"
-   ],
-   "at": "2026-12-15T08:58:17.242569+00:00"
-  },
-  {
-   "fp": [
     "27",
     "75",
     "devre",
@@ -12152,20 +12079,79 @@
     "şirke"
    ],
    "at": "2026-12-16T20:47:37.980574+00:00"
+  },
+  {
+   "fp": [
+    "4",
+    "dikka",
+    "ele",
+    "geçir",
+    "güven",
+    "hesab",
+    "istiy",
+    "kural",
+    "para",
+    "whats",
+    "yakın"
+   ],
+   "tok": [
+    "acil",
+    "adıml",
+    "amacı",
+    "asıl",
+    "açılm",
+    "bürün",
+    "dikka",
+    "dolan",
+    "doğru",
+    "edin",
+    "ediyo",
+    "emniy",
+    "etkin",
+    "farkl",
+    "genel",
+    "görün",
+    "günce",
+    "güven",
+    "hesab",
+    "hesap",
+    "ileti",
+    "isted",
+    "istey",
+    "istiy",
+    "karşı",
+    "kayıp",
+    "kendi",
+    "kimli",
+    "kimse",
+    "kodla",
+    "kulla",
+    "kural",
+    "kurum",
+    "maddi",
+    "mesaj",
+    "müdür",
+    "para",
+    "payla",
+    "rehbe",
+    "sahib",
+    "talep",
+    "telef",
+    "teyit",
+    "tutun",
+    "uyard",
+    "whats",
+    "yakın",
+    "yazıl",
+    "yönte",
+    "önlem",
+    "özell",
+    "üzeri"
+   ],
+   "at": "2026-12-16T21:00:34.664396+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "975b32336c",
-   "post_id": "529346797199852_1501581175414923",
-   "title": "Arama yönetmeliğinde değişiklik: Savcı ve adlî kolluğun görevleri düzenlendi",
-   "at": "2026-12-15T01:57:37.890615+00:00",
-   "yazim": "claude",
-   "metin": "Adalet ve İçişleri bakanlıklarının hazırladığı düzenlemeyle askeri alanlarda arama ve el koyma işlemlerine ilişkin kurallar değişti.\n\n— Bilgisayarlarda arama ve kayıtların kopyalanmasını düzenleyen yönetmelik maddesi, Ceza Muhakemesi Kanunu'ndaki hükümlerle uyumlu hale getirildi.\n\n— Değişiklik, savcı ve adli kolluğun görevlerini de yeniden düzenledi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/arama-yonetmeliginde-degisiklik-savci-ve-adli-kollugun-gorevleri-duzenlendi-752070"
-   ]
-  },
   {
    "id": "67746b2e23",
    "post_id": "529346797199852_1501589748747399",
@@ -14759,6 +14745,17 @@
     "CNN Türk: https://www.cnnturk.com/dunya/rekor-uzlasi-googlea-yapay-zeka-nedeniyle-1-milyar-dolarlik-fatura-3508139",
     "BirGün: https://www.birgun.net/haber/google-1-milyar-dolarlik-uzlasmayi-kabul-etti-13-yas-alti-cocuklara-otomatik-yapay-zeka-aramasini-kaldiracak-752473"
    ]
+  },
+  {
+   "id": "b78ddd8278",
+   "post_id": "529346797199852_1503529421886765",
+   "title": "Hesabınızı ele geçirip yakınlarınızdan para istiyorlar: Whatsapp güvenliği için dört kurala dikkat",
+   "at": "2026-12-16T21:00:34.664396+00:00",
+   "yazim": "claude",
+   "metin": "Emniyet Genel Müdürlüğü, WhatsApp hesabı ele geçirilenlerin yakınlarından para isteyen dolandırıcılara karşı uyardı.\n\nDolandırıcılar hesap sahibinin kimliğine bürünüp rehberindeki yakınlara acil para istiyor. Bu mesajlar hesabın asıl sahibinin kendi telefonunda görünmüyor.\n\n— Doğrulama kodlarını kimseyle paylaşmayın.\n— İki adımlı doğrulamayı etkinleştirin.\n— Şüpheli para taleplerini farklı bir iletişim yöntemiyle teyit edin.\n— WhatsApp'ı ve telefonunuzun yazılımını güncel tutun.",
+   "sources": [
+    "Karar: https://www.karar.com/teknoloji-haberleri/whatsapp-dolandiriciligi-nasil-yapilir-mesajla-para-isteyen-2090775"
+   ]
   }
  ],
  "fails": {
@@ -14920,12 +14917,10 @@
   "6ae7f2027c": 1,
   "5ff025ec49": 1,
   "033f787911": 1,
-  "a26222b44e": 1
+  "a26222b44e": 2,
+  "1926d9bd73": 1
  },
  "fail_log": [
-  "2026-12-16T08:01 Türkiye'de bir ilk: Dizi ve film fuarı başlıyor -> ValueError: yanıt okunamadı",
-  "2026-12-16T08:01 Türkiye'de bir ilk: Dizi ve film fuarı başlıyor -> ValueError: yanıt okunamadı",
-  "2026-12-16T08:26 Caner Cindoruk, “Kurtuluş” filmiyle Cezayir’de En İyi Erkek  -> ValueError: yanıt okunamadı",
   "2026-12-16T08:26 Caner Cindoruk, “Kurtuluş” filmiyle Cezayir’de En İyi Erkek  -> ValueError: yanıt okunamadı",
   "2026-12-16T08:26 Caner Cindoruk, “Kurtuluş” filmiyle Cezayir’de En İyi Erkek  -> ValueError: yanıt okunamadı",
   "2026-12-16T08:39 Caner Cindoruk, “Kurtuluş” filmiyle Cezayir’de En İyi Erkek  -> ValueError: yanıt okunamadı",
@@ -14962,7 +14957,10 @@
   "2026-12-16T20:21 Prens Harry'nin ailesiyle sarayda bir gece kalma talebi redd -> ValueError: yanıt okunamadı",
   "2026-12-16T20:21 Prens Harry'nin ailesiyle sarayda bir gece kalma talebi redd -> ValueError: yanıt okunamadı",
   "2026-12-16T20:47 Gazeteci Bahadır Özgür'e 15 gün arayla ikinci hapis cezası -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-16T20:47 Gazeteci Bahadır Özgür'e 15 gün arayla ikinci hapis cezası -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-16T20:47 Gazeteci Bahadır Özgür'e 15 gün arayla ikinci hapis cezası -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-16T21:00 Tezgahlarda yerli hamsi bereketi: Fiyatlar 100-150 TL bandın -> ValueError: yanıt okunamadı",
+  "2026-12-16T21:00 Tezgahlarda yerli hamsi bereketi: Fiyatlar 100-150 TL bandın -> ValueError: yanıt okunamadı",
+  "2026-12-16T21:00 Tezgahlarda yerli hamsi bereketi: Fiyatlar 100-150 TL bandın -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
