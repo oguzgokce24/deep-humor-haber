@@ -2,56 +2,6 @@
  "seen": [
   {
    "fp": [
-    "arazi",
-    "düzen",
-    "girdi",
-    "hazin",
-    "karar",
-    "satış",
-    "yürür"
-   ],
-   "tok": [
-    "alınm",
-    "amacı",
-    "arazi",
-    "belir",
-    "değiş",
-    "doğru",
-    "düzen",
-    "gazet",
-    "geri",
-    "girdi",
-    "gün",
-    "günce",
-    "hazin",
-    "hüküm",
-    "iklim",
-    "ilgil",
-    "ilişk",
-    "istih",
-    "izin",
-    "koşul",
-    "kural",
-    "resmi",
-    "satış",
-    "süres",
-    "taahh",
-    "taşın",
-    "topla",
-    "uyulm",
-    "uzatı",
-    "veril",
-    "yatır",
-    "yayım",
-    "yürür",
-    "yıla",
-    "çevre",
-    "şehir"
-   ],
-   "at": "2026-12-15T01:19:39.969538+00:00"
-  },
-  {
-   "fp": [
     "bakış",
     "durum",
     "ekono",
@@ -12507,20 +12457,76 @@
     "üzeri"
    ],
    "at": "2026-12-16T13:08:33.991861+00:00"
+  },
+  {
+   "fp": [
+    "37",
+    "duyur",
+    "düzen",
+    "göçme",
+    "insan",
+    "içişl",
+    "kaçak",
+    "opera",
+    "yakal",
+    "şanlı",
+    "şüphe"
+   ],
+   "tok": [
+    "amasy",
+    "arazi",
+    "banka",
+    "belir",
+    "bulun",
+    "cihaz",
+    "deste",
+    "dijit",
+    "doküm",
+    "durdu",
+    "duyur",
+    "düzen",
+    "ediyo",
+    "ekipl",
+    "gece",
+    "geçiş",
+    "göre",
+    "görüş",
+    "göçme",
+    "harek",
+    "hava",
+    "hedef",
+    "hesap",
+    "insan",
+    "içind",
+    "içişl",
+    "kayna",
+    "kaçak",
+    "kulla",
+    "liral",
+    "mater",
+    "milya",
+    "motos",
+    "organ",
+    "otomo",
+    "para",
+    "sayıd",
+    "suç",
+    "suçla",
+    "taksi",
+    "terma",
+    "tespi",
+    "ticar",
+    "yönel",
+    "yürüt",
+    "örgüt",
+    "ülkel",
+    "ığdır",
+    "şanlı"
+   ],
+   "at": "2026-12-16T13:21:12.330409+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d4b4335f50",
-   "post_id": "529346797199852_1501269168779457",
-   "title": "Arınç'tan AK Parti'ye fon vurgunu tepkisi: Ahlaki çürümüşlüğün neticesi",
-   "at": "2026-12-14T18:10:56.829685+00:00",
-   "yazim": "claude",
-   "metin": "Eski Başbakan Yardımcısı Bülent Arınç, fon skandalı için:\n\n“Adını sanını duymadığımız, bir deneyimden geçmemiş, herhangi bir sıkıntıdan sonra gelip de bu davanın içerisinde yer almamış, ağzını açıp iki kelime doğruyu konuşmamış adamlar... (...) İşte bir kısmı fonda, bir kısmı başka bir yerde.”\n\n— Arınç, fon skandalını “ahlaki çürümüşlüğün bir neticesi” olarak nitelendirdi.\n— AK Parti'nin kurucularından Arınç, partinin reformcu kimliğini koruyamadığını söyledi.\n— Arınç, partinin yeniden yüzde 50 oy oranına ulaşması için siyaset anlayışında ve kadrolarında değişim gerektiğini belirtti.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/arinctan-ak-partiye-fon-vurgunu-tepkisi-ahlaki-curumuslugun-neticesi-2090226"
-   ]
-  },
   {
    "id": "d32138e433",
    "post_id": "529346797199852_1501281845444856",
@@ -15060,6 +15066,22 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/corlu-tren-katliami-ailelerinden-yargitay-kararina-tepki-ankara-daki-gorevlilerin-ihmali-var-2565446",
     "Medyascope: https://medyascope.tv/2026/12/16/corlu-tren-faciasinda-yakinlarini-kaybeden-aileler-yargitay-12-ceza-dairesi-aym-kararini-da-hice-saymistir/"
+   ]
+  },
+  {
+   "id": "6837831114",
+   "post_id": "529346797199852_1503158465257194",
+   "title": "Şanlıurfa’da göçmen kaçakçılığı operasyonu: 37 şüpheli yakalandı",
+   "at": "2026-12-16T13:21:12.330409+00:00",
+   "yazim": "claude",
+   "metin": "Şanlıurfa'da göçmen kaçakçılığı operasyonunda 37 şüpheli yakalandı.\n\nJandarma, göçmen kaçakçılığı ve insan ticareti suçlarına yönelik operasyonu insansız hava aracı desteğiyle yürüttü.\n\n— İçişleri Bakanlığına göre şüpheliler, bir suç örgütü içinde kaynak ülkelerden hedef ülkelere göçmen geçişlerini organize ediyordu.\n— Şüphelilerin banka hesaplarında 2 milyar 640 milyon liralık para hareketliliği tespit edildi.\n— Kaçakçılıkta arazi motosikletleri ile termal ve gece görüş cihazlarının kullanıldığı belirlendi.\n— Jandarma ekipleri operasyonda çok sayıda dijital materyal ve doküman ele geçirdi.",
+   "sources": [
+    "Milliyet: https://www.milliyet.com.tr/gundem/son-dakika-icisleri-duyurdu-gocmen-kacakcilarina-operasyon-37-supheli-yakalandi-7723057",
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/igdir/igdirda-10-duzensiz-gocmen-yakalandi-3-insan-kacakcisi-tutuklandi-3507996",
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/ankara/sanliurfada-gocmen-kacakciligi-operasyonu-37-gozalti-3507994",
+    "CNN Türk: https://www.cnnturk.com/yerel-haberler/ankara/ankara-sanliurfada-gocmen-kacakciligi-ve-insan-ticareti-suclarina-yonelik-operasyon-37-supheli-yakalandi-3507990",
+    "Yeni Şafak: https://www.yenisafak.com/video/gundem/amasyada-durdurulan-takside-4-duzensiz-gocmen-yakalandi-4883419",
+    "Karar: https://www.karar.com/guncel-haberler/sanliurfada-gocmen-kacakciligi-operasyonu-37-supheli-yakalandi-2090708"
    ]
   }
  ],
