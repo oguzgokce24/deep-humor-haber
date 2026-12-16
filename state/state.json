@@ -14889,20 +14889,12 @@
   "5ff025ec49": 1,
   "033f787911": 1,
   "1926d9bd73": 1,
-  "55aa4eaa8e": 1,
-  "2e69d010c6": 1,
-  "161d58c908": 1
+  "55aa4eaa8e": 2,
+  "2e69d010c6": 2,
+  "161d58c908": 1,
+  "a5270b93bd": 1
  },
  "fail_log": [
-  "2026-12-16T09:44 Emekliler yeni yıldan umutsuz: \"Verdikleri maaşı zamla geri  -> ValueError: yanıt okunamadı",
-  "2026-12-16T09:44 Emekliler yeni yıldan umutsuz: \"Verdikleri maaşı zamla geri  -> ValueError: yanıt okunamadı",
-  "2026-12-16T09:44 Erdoğan'ın ABD ziyareti sona erdi: İstanbul'a döndü -> ValueError: yanıt okunamadı",
-  "2026-12-16T09:44 Erdoğan'ın ABD ziyareti sona erdi: İstanbul'a döndü -> ValueError: yanıt okunamadı",
-  "2026-12-16T09:44 Erdoğan'ın ABD ziyareti sona erdi: İstanbul'a döndü -> ValueError: yanıt okunamadı",
-  "2026-12-16T09:44 Kars'ta minibüs ile otomobil kafa kafaya çarpıştı: 1 ölü, 9  -> ValueError: cümle yarım kalmış: '**Birinci haber**'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-16T10:48 TCMB verileri: Konut fiyatlarındaki artış oranı belli oldu,  -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-16T11:26 Altın fiyatları FED'in baskısı altında! 16 Aralık 2026 gram, -> ValueError: yanıt okunamadı",
-  "2026-12-16T11:26 Altın fiyatları FED'in baskısı altında! 16 Aralık 2026 gram, -> ValueError: yanıt okunamadı",
   "2026-12-16T11:26 Altın fiyatları FED'in baskısı altında! 16 Aralık 2026 gram, -> ValueError: yanıt okunamadı",
   "2026-12-16T11:39 İstanbul'da operasyon... Yolcu minibüsünde 'uyuşturucu' ele  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-16T11:52 Fenerbahçe Futbol Direktörü Oğuz Çetin: \"Akademiyi geliştire -> ValueError: yanıt okunamadı",
@@ -14933,7 +14925,16 @@
   "2026-12-16T22:05 İl il dolaşıyor, tüm seramikleri tek tek topluyor: Ayda 55 b -> ValueError: yanıt okunamadı",
   "2026-12-16T22:05 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
   "2026-12-16T22:05 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:05 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı"
+  "2026-12-16T22:05 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 Alışveriş alışkanlıklarında şaşırtan kırılma: Kalite ve perf -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 İl il dolaşıyor, tüm seramikleri tek tek topluyor: Ayda 55 b -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 İl il dolaşıyor, tüm seramikleri tek tek topluyor: Ayda 55 b -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 İl il dolaşıyor, tüm seramikleri tek tek topluyor: Ayda 55 b -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı",
+  "2026-12-16T22:08 Ankara'da büyük lezzet kapışması: Başkentin en iyi dönercisi -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
