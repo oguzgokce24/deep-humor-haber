@@ -2,87 +2,6 @@
  "seen": [
   {
    "fp": [
-    "anlar",
-    "antal",
-    "benzi",
-    "döktü",
-    "döküp",
-    "film",
-    "giriş",
-    "kuyum",
-    "silah",
-    "soygu",
-    "soyma",
-    "yüzün",
-    "çalış"
-   ],
-   "tok": [
-    "altın",
-    "anlar",
-    "anlat",
-    "antal",
-    "arbed",
-    "başım",
-    "başın",
-    "belir",
-    "benzi",
-    "bulun",
-    "bölge",
-    "büyük",
-    "döker",
-    "döktü",
-    "döküp",
-    "ekipl",
-    "elind",
-    "esnaf",
-    "film",
-    "geler",
-    "giren",
-    "giriş",
-    "görün",
-    "iddia",
-    "ihtim",
-    "ilçes",
-    "kalkt",
-    "kalkı",
-    "kamer",
-    "kar",
-    "kaçtı",
-    "kelep",
-    "koval",
-    "kumlu",
-    "kuru",
-    "kuyum",
-    "maske",
-    "nın",
-    "olayı",
-    "olunc",
-    "sahib",
-    "silah",
-    "sivil",
-    "soygu",
-    "soyma",
-    "sıkı",
-    "sırad",
-    "sıras",
-    "taban",
-    "takıp",
-    "tesli",
-    "vurdu",
-    "vurup",
-    "yeri",
-    "yüzün",
-    "çalın",
-    "çalış",
-    "çekti",
-    "çevre",
-    "şekil",
-    "şöyle"
-   ],
-   "at": "2026-12-14T14:16:52.319144+00:00"
-  },
-  {
-   "fp": [
     "300",
     "6",
     "akden",
@@ -12661,24 +12580,52 @@
     "zaman"
    ],
    "at": "2026-12-16T02:12:09.535172+00:00"
+  },
+  {
+   "fp": [
+    "11",
+    "196",
+    "ayda",
+    "bağlı",
+    "kurum",
+    "milya",
+    "para",
+    "saray",
+    "yuttu"
+   ],
+   "tok": [
+    "ayda",
+    "ayınd",
+    "aştı",
+    "bağlı",
+    "bütçe",
+    "büyük",
+    "derin",
+    "dikka",
+    "diyan",
+    "dönem",
+    "gider",
+    "harca",
+    "ileti",
+    "işler",
+    "kurum",
+    "milya",
+    "nın",
+    "para",
+    "rağme",
+    "saray",
+    "topla",
+    "ulaşı",
+    "yoksu",
+    "yuttu",
+    "yılın",
+    "çekiy",
+    "çıkan"
+   ],
+   "at": "2026-12-16T02:24:50.032737+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7937e48ce8",
-   "post_id": "529346797199852_1500676778838696",
-   "title": "Diyarbakır'da yoğun sis: Bazı uçak seferleri iptal edildi",
-   "at": "2026-12-14T07:06:30.433642+00:00",
-   "yazim": "claude",
-   "metin": "Diyarbakır'da yoğun sis nedeniyle görüş mesafesi yer yer 20 metreye düştü, bazı uçak seferleri iptal edildi.\n\nSabah saatlerinden itibaren etkili olan sis, Kayapınar, Bağlar, Yenişehir ve Sur ilçelerinde yoğunlaştı.\n\n— Sürücüler, kaza riskini azaltmak için dörtlü ikaz lambalarını yakarak düşük hızda ilerledi.\n— Görüş mesafesinin düşmesi nedeniyle Diyarbakır Havalimanı'ndaki bazı uçuşlar iptal edildi.",
-   "sources": [
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/diyarbakirda-yogun-sis-gorus-mesafesi-20-metreye-kadar-dustu-bazi-ucak-seferleri-iptal-edildi-43413418",
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/diyarbakir/diyarbakirda-yogun-sis-nedeniyle-bazi-ucak-seferleri-iptal-edildi-3506634",
-    "Habertürk: https://www.haberturk.com/gundem/diyarbakir-da-bazi-ucak-seferleri-iptal-edildi-3934747",
-    "Sözcü: https://www.sozcu.com.tr/diyarbakir-i-sis-yuttu-ucuslar-iptal-oldu-p389423",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/diyarbakir-da-yogun-sis-bazi-ucak-seferleri-iptal-edildi-2564713"
-   ]
-  },
   {
    "id": "26f7f61552",
    "post_id": "529346797199852_1500686438837730",
@@ -15241,6 +15188,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/chp-de-kurultay-tarihi-yok-ama-adayi-ve-tartismasi-var-kurultay-ne-zaman-olacak-2565281"
    ]
+  },
+  {
+   "id": "ab1a1348a3",
+   "post_id": "529346797199852_1502674758638898",
+   "title": "Saray ve bağlı kurumlar para yuttu: 11 ayda 196 milyar TL",
+   "at": "2026-12-16T02:24:50.032737+00:00",
+   "yazim": "claude",
+   "metin": "Cumhurbaşkanlığı, Diyanet ve İletişim Başkanlığı bu yılın ilk 11 ayında toplam 196 milyar TL harcadı.\n\n— Diyanet İşleri Başkanlığı 170,7 milyar TL harcadı.\n— Cumhurbaşkanlığı'nın harcaması 19 milyar TL oldu.\n— İletişim Başkanlığı 6,2 milyar TL harcadı.\n\nYoksulluğun derinleştiği bir dönemde üç kurumun bütçesinden çıkan bu büyüklük dikkat çekiyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/saray-ve-bagli-kurumlar-para-yuttu-11-ayda-196-milyar-tl-752274"
+   ]
   }
  ],
  "fails": {
@@ -15546,8 +15504,6 @@
   "6b226cf9dd": 1
  },
  "fail_log": [
-  "2026-12-15T22:47 Bölgesel kalkınma hedefi kağıt üzerinde kaldı: 7 şehir, 74 i -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-15T22:47 Bölgesel kalkınma hedefi kağıt üzerinde kaldı: 7 şehir, 74 i -> ValueError: yanıt okunamadı",
   "2026-12-15T23:00 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
   "2026-12-15T23:00 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
   "2026-12-15T23:00 88 yaşındaki Lale Belkıs’tan güzellik ve gençlik itirafı! \"T -> ValueError: yanıt okunamadı",
@@ -15585,7 +15541,9 @@
   "2026-12-16T02:12 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
   "2026-12-16T02:12 Uçan Ev efsanesi gerçeğe dönüştü: 609 balona bağlanan ev gök -> ValueError: yanıt okunamadı",
   "2026-12-16T02:12 CHP’de kurultay tarihi yok ama adayı ve tartışması var: Kuru -> ValueError: yanıt okunamadı",
-  "2026-12-16T02:12 CHP’de kurultay tarihi yok ama adayı ve tartışması var: Kuru -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-16T02:12 CHP’de kurultay tarihi yok ama adayı ve tartışması var: Kuru -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-16T02:24 Saray ve bağlı kurumlar para yuttu: 11 ayda 196 milyar TL -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-16T02:24 Saray ve bağlı kurumlar para yuttu: 11 ayda 196 milyar TL -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
