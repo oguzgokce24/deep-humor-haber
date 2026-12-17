@@ -2,53 +2,6 @@
  "seen": [
   {
    "fp": [
-    "arası",
-    "birli",
-    "harit",
-    "imzal",
-    "mısır",
-    "savun",
-    "türki",
-    "yol"
-   ],
-   "tok": [
-    "alpas",
-    "arası",
-    "ashra",
-    "asker",
-    "atıld",
-    "belge",
-    "birli",
-    "den",
-    "görüş",
-    "güler",
-    "harit",
-    "imza",
-    "imzal",
-    "kahir",
-    "karşı",
-    "katıl",
-    "kavak",
-    "korge",
-    "milli",
-    "msb",
-    "mısır",
-    "salem",
-    "savun",
-    "tören",
-    "yaptı",
-    "yardı",
-    "yaşar",
-    "yol",
-    "zaher",
-    "ziyar",
-    "öneml",
-    "üreti"
-   ],
-   "at": "2026-12-15T17:14:46.858291+00:00"
-  },
-  {
-   "fp": [
     "2",
     "beled",
     "davas",
@@ -15545,18 +15498,12 @@
   "d19741b46a": 1,
   "7e7d4181a3": 2,
   "59f377b019": 1,
-  "579fbd67ef": 1
+  "579fbd67ef": 1,
+  "5610870571": 1,
+  "c53e4da4dd": 1,
+  "77d0e03a99": 1
  },
  "fail_log": [
-  "2026-12-17T02:13 AKP'li Çekmeköy Belediyesi'nden dikkat çeken karar: Belediye -> ValueError: cümle yarım kalmış: 'i? Projelerimiz bir bir ele geçiriliyor”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T02:26 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
-  "2026-12-17T02:26 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
-  "2026-12-17T02:26 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
-  "2026-12-17T02:39 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
-  "2026-12-17T02:39 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
-  "2026-12-17T02:39 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
-  "2026-12-17T02:39 90 günde örtbas çabası: Fon vurgununda ne liste açıklandı ne -> ValueError: yanıt okunamadı",
-  "2026-12-17T02:39 90 günde örtbas çabası: Fon vurgununda ne liste açıklandı ne -> ValueError: yanıt okunamadı",
   "2026-12-17T02:39 90 günde örtbas çabası: Fon vurgununda ne liste açıklandı ne -> ValueError: yanıt okunamadı",
   "2026-12-17T02:39 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
   "2026-12-17T02:39 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
@@ -15587,7 +15534,16 @@
   "2026-12-17T04:27 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
   "2026-12-17T04:27 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
   "2026-12-17T04:27 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
-  "2026-12-17T04:40 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı"
+  "2026-12-17T04:40 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:18 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
