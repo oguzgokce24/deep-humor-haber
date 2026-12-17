@@ -2,52 +2,6 @@
  "seen": [
   {
    "fp": [
-    "ele",
-    "geçir",
-    "gram",
-    "kilo"
-   ],
-   "tok": [
-    "adres",
-    "ait",
-    "alınd",
-    "antal",
-    "arama",
-    "ayrıc",
-    "belir",
-    "borno",
-    "bulun",
-    "depo",
-    "düzen",
-    "ekipl",
-    "ekipm",
-    "emniy",
-    "esrar",
-    "gram",
-    "hint",
-    "ilçes",
-    "istih",
-    "izmir",
-    "kenev",
-    "kilo",
-    "kilog",
-    "kök",
-    "malze",
-    "narko",
-    "nin",
-    "skunk",
-    "uyuşt",
-    "yakla",
-    "yapıl",
-    "yürüt",
-    "zaman",
-    "ürete",
-    "üreti"
-   ],
-   "at": "2026-12-16T07:48:07.121945+00:00"
-  },
-  {
-   "fp": [
     "başlı",
     "dizi",
     "film",
@@ -12692,20 +12646,68 @@
     "şartı"
    ],
    "at": "2026-12-17T19:45:09.767536+00:00"
+  },
+  {
+   "fp": [
+    "aktür",
+    "den",
+    "fener",
+    "kerem"
+   ],
+   "tok": [
+    "aktür",
+    "algı",
+    "amaçl",
+    "arası",
+    "asıls",
+    "atıla",
+    "den",
+    "etmem",
+    "etraf",
+    "fener",
+    "fizik",
+    "frans",
+    "futbo",
+    "getir",
+    "giriş",
+    "guend",
+    "günde",
+    "hakkı",
+    "haluk",
+    "iddia",
+    "isten",
+    "itiba",
+    "kanal",
+    "kavga",
+    "kenet",
+    "kerem",
+    "kulüb",
+    "kulüp",
+    "matte",
+    "milli",
+    "müdah",
+    "nifak",
+    "odası",
+    "ortay",
+    "savun",
+    "soyun",
+    "takım",
+    "tamam",
+    "taraf",
+    "tür",
+    "yalan",
+    "yanıt",
+    "yayım",
+    "yaşan",
+    "youtu",
+    "yönün",
+    "yürek",
+    "çıkar"
+   ],
+   "at": "2026-12-17T19:58:11.845286+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "bc7bca87ad",
-   "post_id": "529346797199852_1502602381979469",
-   "title": "Sinop'ta kaçak sigara operasyonu: 3 gözaltı",
-   "at": "2026-12-16T00:29:01.321328+00:00",
-   "yazim": "claude",
-   "metin": "Sinop'un Gerze ilçesinde kaçakçılığa karşı yapılan operasyonda 3 kişi gözaltına alındı.\n\n— Emniyet ekipleri, kentte kaçakçılığı önlemek için bir aracı durdurup arama yaptı.\n— Araçtaki 3 şüpheli gözaltına alınarak emniyete götürüldü.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/sinopta-kacak-sigara-operasyonu-3-gozalti-p389965"
-   ]
-  },
   {
    "id": "700be91255",
    "post_id": "529346797199852_1502609908645383",
@@ -15299,6 +15301,18 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sahte-dava-mesajlariyla-dolandiricilik-8-supheli-gozaltina-alindi-2565864",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/8-kacak-gocmen-yakalandi-surucu-gozaltina-alindi-2565835"
    ]
+  },
+  {
+   "id": "27622bff2d",
+   "post_id": "529346797199852_1504532401786467",
+   "title": "Matteo Guendouzi ile Kerem Aktürkoğlu... Fenerbahçe'den 'kavga' iddiasına yanıt!",
+   "at": "2026-12-17T19:58:11.845286+00:00",
+   "yazim": "claude",
+   "metin": "Fenerbahçe, Guendouzi ile Aktürkoğlu arasında fiziksel müdahale yaşandığı iddiasını yalanladı.\n\nFenerbahçe Kulübü:\n\n“Fiziksel bir müdahale yaşandığı yönünde ortaya atılan iddia tamamen asılsızdır.”\n\n— İddiayı Haluk Yürekli, bir YouTube kanalında gündeme getirmişti.\n— Kulüp, iddiaların soyunma odasında nifak çıkarmayı amaçladığını savundu.\n— Taraftardan bu tür \"algı girişimlerine\" itibar etmemesi ve takımın etrafında kenetlenmesi istendi.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/spor/futbol/son-dakika-fenerbahceden-kerem-akturkoglu-aciklamasi-3508631",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/spor/matteo-guendouzi-ile-kerem-akturkoglu-fenerbahce-den-kavga-iddiasina-yanit-2565863"
+   ]
   }
  ],
  "fails": {
@@ -15476,12 +15490,10 @@
   "281bab7046": 1,
   "6a0c106bad": 2,
   "75c0293875": 2,
-  "45f988c8d6": 1
+  "45f988c8d6": 1,
+  "5edf26f911": 1
  },
  "fail_log": [
-  "2026-12-17T05:50 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:50 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:50 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
   "2026-12-17T05:50 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
   "2026-12-17T05:50 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
   "2026-12-17T05:50 Mehmet Özyazanlar: Okan Buruk, Emre Belözoğlu ve Arda Turan' -> ValueError: yanıt okunamadı",
@@ -15518,7 +15530,10 @@
   "2026-12-17T18:41 Sağlık Bakanı Memişoğlu'ndan obezite uyarısı: Toplumun yüzde -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-17T18:54 15 yıllık öğretmenliği bırakıp eşinden habersiz 4 dana aldı: -> ValueError: yanıt okunamadı",
   "2026-12-17T18:54 15 yıllık öğretmenliği bırakıp eşinden habersiz 4 dana aldı: -> ValueError: yanıt okunamadı",
-  "2026-12-17T18:54 15 yıllık öğretmenliği bırakıp eşinden habersiz 4 dana aldı: -> ValueError: yanıt okunamadı"
+  "2026-12-17T18:54 15 yıllık öğretmenliği bırakıp eşinden habersiz 4 dana aldı: -> ValueError: yanıt okunamadı",
+  "2026-12-17T19:58 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
+  "2026-12-17T19:58 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
+  "2026-12-17T19:58 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
  ],
  "x": {
   "bpthaber": {
