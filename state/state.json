@@ -12763,6 +12763,76 @@
     "şerid"
    ],
    "at": "2026-12-17T05:05:34.022891+00:00"
+  },
+  {
+   "fp": [
+    "abdul",
+    "elind",
+    "gül",
+    "idam",
+    "ipi",
+    "medya",
+    "muhal",
+    "selvi",
+    "var"
+   ],
+   "tok": [
+    "abdul",
+    "arası",
+    "diken",
+    "döküy",
+    "elind",
+    "geriy",
+    "gül",
+    "idam",
+    "ipi",
+    "medya",
+    "muhal",
+    "post",
+    "selvi",
+    "the",
+    "var",
+    "yoktu",
+    "yolla",
+    "çarmı"
+   ],
+   "at": "2026-12-17T05:22:44.780936+00:00"
+  },
+  {
+   "fp": [
+    "europ",
+    "gelen",
+    "karaa",
+    "made",
+    "musta",
+    "nered",
+    "nokta",
+    "tartı"
+   ],
+   "tok": [
+    "alımı",
+    "alınm",
+    "diken",
+    "europ",
+    "filo",
+    "gelen",
+    "ihale",
+    "kapsa",
+    "karaa",
+    "made",
+    "musta",
+    "nered",
+    "nokta",
+    "otomo",
+    "post",
+    "sanay",
+    "tartı",
+    "teşvi",
+    "the",
+    "üreti",
+    "ürünl"
+   ],
+   "at": "2026-12-17T05:22:52.998665+00:00"
   }
  ],
  "posted": [
@@ -15499,20 +15569,10 @@
   "7e7d4181a3": 2,
   "59f377b019": 1,
   "579fbd67ef": 1,
-  "5610870571": 2,
-  "c53e4da4dd": 2,
-  "77d0e03a99": 2
+  "77d0e03a99": 2,
+  "9a45c4ce6b": 1
  },
  "fail_log": [
-  "2026-12-17T02:43 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 90 günde örtbas çabası: Fon vurgununda ne liste açıklandı ne -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 90 günde örtbas çabası: Fon vurgununda ne liste açıklandı ne -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 90 günde örtbas çabası: Fon vurgununda ne liste açıklandı ne -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
   "2026-12-17T03:46 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
   "2026-12-17T03:49 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı",
   "2026-12-17T03:49 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı",
@@ -15543,7 +15603,16 @@
   "2026-12-17T05:19 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
   "2026-12-17T05:19 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
   "2026-12-17T05:19 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:19 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı"
+  "2026-12-17T05:19 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Murat Muratoğlu: Bu sefer F-35'leri almadan parayı göndermey -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Murat Muratoğlu: Bu sefer F-35'leri almadan parayı göndermey -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Murat Muratoğlu: Bu sefer F-35'leri almadan parayı göndermey -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:22 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
