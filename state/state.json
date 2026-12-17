@@ -2,74 +2,6 @@
  "seen": [
   {
    "fp": [
-    "açıkl",
-    "başka",
-    "fon",
-    "genel",
-    "kılıç",
-    "lider",
-    "parti",
-    "refah",
-    "soruş",
-    "suçun",
-    "tan",
-    "yardı",
-    "yenid",
-    "çağrı",
-    "örgüt"
-   ],
-   "tok": [
-    "adale",
-    "birka",
-    "devle",
-    "değil",
-    "diğer",
-    "dolan",
-    "dolay",
-    "eylem",
-    "fon",
-    "fonun",
-    "genel",
-    "göre",
-    "gözle",
-    "ilişk",
-    "isiml",
-    "isted",
-    "karta",
-    "kurum",
-    "kılıç",
-    "lazım",
-    "lider",
-    "liste",
-    "mağdu",
-    "paran",
-    "parti",
-    "refah",
-    "sorum",
-    "suat",
-    "suç",
-    "suçun",
-    "tahsi",
-    "tan",
-    "var",
-    "yapıl",
-    "yardı",
-    "yenid",
-    "yetki",
-    "yok",
-    "yüzde",
-    "çalan",
-    "çağrı",
-    "ödeme",
-    "önünd",
-    "örgüt",
-    "üyele",
-    "üyesi"
-   ],
-   "at": "2026-12-15T14:03:41.577793+00:00"
-  },
-  {
-   "fp": [
     "adalı",
     "açıkl",
     "dan",
@@ -12653,25 +12585,65 @@
     "şimdi"
    ],
    "at": "2026-12-17T02:01:09.514751+00:00"
+  },
+  {
+   "fp": [
+    "akp",
+    "beled",
+    "dikka",
+    "karar",
+    "kreşl",
+    "meb",
+    "nden",
+    "tahsi",
+    "çeken",
+    "çekme"
+   ],
+   "tok": [
+    "akp",
+    "akıbe",
+    "alına",
+    "ardın",
+    "aylık",
+    "bedel",
+    "beled",
+    "belir",
+    "beyko",
+    "chp",
+    "den",
+    "dikka",
+    "edere",
+    "geldi",
+    "gerek",
+    "geçen",
+    "göre",
+    "göste",
+    "ifade",
+    "ilçes",
+    "kreş",
+    "kreşi",
+    "kreşl",
+    "maliy",
+    "meb",
+    "mecli",
+    "nden",
+    "nin",
+    "parti",
+    "perso",
+    "proje",
+    "tahsi",
+    "yıllı",
+    "çeken",
+    "çekme",
+    "çocuk",
+    "ödeye",
+    "ücret",
+    "üyele"
+   ],
+   "at": "2026-12-17T02:13:53.034593+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "301d35dbfa",
-   "post_id": "529346797199852_1501797775393263",
-   "title": "Konya'da öğrenci servisi ile otomobil çarpıştı: 13'ü öğrenci 15 yaralı",
-   "at": "2026-12-15T07:16:21.984202+00:00",
-   "yazim": "claude",
-   "metin": "Konya'nın Karapınar ilçesinde öğrenci servisi ile bir otomobil çarpıştı, 15 kişi yaralandı.\n\nKaza sabah saatlerinde Karapınar-Emirgazi kara yolunda oldu. Yaralıların 13'ü servisteki öğrenciler, 2'si ise sürücüler.\n\n— Servis, Yeşilyurt Mahallesi'nden Karapınar'a taşımalı eğitimle okula giden öğrencileri taşıyordu.\n— Olay yerine sağlık ekipleri ve jandarma sevk edildi. Yaralılar ilk müdahalenin ardından ambulanslarla hastanelere kaldırıldı.\n— Jandarma kazayla ilgili inceleme başlattı.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/konyada-ogrenci-servisi-ile-otomobil-carpisti-13u-ogrenci-15-yarali-966593.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/konyada-okul-servisi-ile-otomobil-carpisti-15-yarali-43414543",
-    "Milliyet: https://www.milliyet.com.tr/gundem/konyada-ogrenci-servisi-ile-arac-carpisti-cok-sayida-yarali-var-7721934",
-    "Sözcü: https://www.sozcu.com.tr/ogrenci-dolu-servis-otomobille-carpisti-15-yarali-p389719",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/sabah-saatlerinde-feci-kaza-ogrenci-servisi-ve-arac-carpisti-15-yarali-var-2565030",
-    "BirGün: https://www.birgun.net/haber/konya-da-ogrenci-servisi-ile-otomobil-carpisti-15-yarali-752095"
-   ]
-  },
   {
    "id": "a24f881595",
    "post_id": "529346797199852_1501805128725861",
@@ -15260,6 +15232,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kuba-da-709-mahkuma-af-tahliyeler-basladi-752491"
    ]
+  },
+  {
+   "id": "6a8669b336",
+   "post_id": "529346797199852_1503731108533263",
+   "title": "AKP'li Çekmeköy Belediyesi'nden dikkat çeken karar: Belediyenin kreşleri MEB'e tahsis edildi",
+   "at": "2026-12-17T02:13:53.034593+00:00",
+   "yazim": "claude",
+   "metin": "YENİ Partili meclis üyeleri, Çekmeköy Belediyesi'nin kreş kararı için:\n\n“Belediye 15 personelin ücretini mi ödeyemedi? Projelerimiz bir bir ele geçiriliyor.”\n\nİstanbul'un Çekmeköy ilçesinde belediye 10 kreşini 10 yıllığına bedelsiz MEB'e tahsis etti. Karar, 0-36 aylık çocukların akıbetini belirsizleştirdi.\n\n— Meclis üyelerine göre belediye gerekçe olarak maliyetleri gösterdi.\n— Karar, CHP'den AKP'ye geçen Beykoz Belediyesi'nin ardından geldi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/akp-li-cekmekoy-belediyesi-nden-dikkat-ceken-karar-belediyenin-kresleri-meb-e-tahsis-edildi-752468"
+   ]
   }
  ],
  "fails": {
@@ -15426,13 +15409,10 @@
   "426a8ee5da": 1,
   "d19741b46a": 1,
   "7e7d4181a3": 2,
-  "59f377b019": 1
+  "59f377b019": 1,
+  "5b839647b6": 1
  },
  "fail_log": [
-  "2026-12-16T23:38 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
-  "2026-12-16T23:38 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
-  "2026-12-16T23:38 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
-  "2026-12-16T23:38 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı",
   "2026-12-16T23:38 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı",
   "2026-12-16T23:38 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı",
   "2026-12-17T00:03 Ne Foça ne Urla: Sokak ve sahil yürüyüşü ücretsiz, gecesi es -> ValueError: yanıt okunamadı",
@@ -15468,7 +15448,11 @@
   "2026-12-17T01:48 Küba'da 709 mahkûma af: Tahliyeler başladı -> ValueError: yanıt okunamadı",
   "2026-12-17T01:48 Küba'da 709 mahkûma af: Tahliyeler başladı -> ValueError: yanıt okunamadı",
   "2026-12-17T01:48 Küba'da 709 mahkûma af: Tahliyeler başladı -> ValueError: yanıt okunamadı",
-  "2026-12-17T01:48 Eşinin ayağı kırılınca bir anda hayatı değişti: Evdeki meyve -> ValueError: yanıt okunamadı"
+  "2026-12-17T01:48 Eşinin ayağı kırılınca bir anda hayatı değişti: Evdeki meyve -> ValueError: yanıt okunamadı",
+  "2026-12-17T02:13 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
+  "2026-12-17T02:13 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
+  "2026-12-17T02:13 Perakende cezalarına %27,83 zam: Üreticiyi değil bütçeyi kor -> ValueError: yanıt okunamadı",
+  "2026-12-17T02:13 AKP'li Çekmeköy Belediyesi'nden dikkat çeken karar: Belediye -> ValueError: cümle yarım kalmış: 'i? Projelerimiz bir bir ele geçiriliyor”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
