@@ -12603,22 +12603,62 @@
     "ürünl"
    ],
    "at": "2026-12-17T03:46:19.934088+00:00"
+  },
+  {
+   "fp": [
+    "abd",
+    "den",
+    "dev",
+    "fabri",
+    "kurul",
+    "tsmc",
+    "yatır",
+    "çip"
+   ],
+   "tok": [
+    "abd",
+    "alım",
+    "alımı",
+    "arazi",
+    "başla",
+    "bekle",
+    "binde",
+    "den",
+    "dev",
+    "doğru",
+    "dünya",
+    "eyale",
+    "fabri",
+    "fazla",
+    "gelen",
+    "ileri",
+    "iletk",
+    "istih",
+    "işlem",
+    "kurac",
+    "kurul",
+    "mal",
+    "milya",
+    "nin",
+    "olmas",
+    "sağla",
+    "tekno",
+    "tesis",
+    "texas",
+    "tsmc",
+    "yakla",
+    "yarı",
+    "yatır",
+    "çip",
+    "önde",
+    "öngör",
+    "üreti",
+    "şirke"
+   ],
+   "at": "2026-12-17T03:49:46.245213+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "17f89b8244",
-   "post_id": "529346797199852_1501857942053913",
-   "title": "Aralık ayı Evde Bakım Yardımı hesaplara yatırıldı: İşte ödeme tutarı",
-   "at": "2026-12-15T08:45:27.549379+00:00",
-   "yazim": "claude",
-   "metin": "Evde Bakım Yardımı'nın aralık ayı ödemeleri hak sahiplerinin hesaplarına yatırılmaya başladı.\n\n— Bakan Mahinur Özdemir Göktaş, bu ay toplam 7,8 milyar lira ödeme yapılacağını açıkladı.\n— Hak sahibi başına aylık 15 bin 755 lira ödeniyor.\n— Ödemeler, tam bağımlı engelli bireylerin bakımını üstlenen ailelere yapılıyor.\n— Destekten Türkiye genelinde 496 bin kişi yararlanıyor. Yardım 2006'dan beri uygulanıyor.\n\nGöktaş:\n\n“Engelli vatandaşlarımızın aile bütünlüklerini koruyarak evde bakım hizmeti almalarını öncelikli görüyoruz.”",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/ekonomi/evde-bakim-yardimi-hesaplara-yatirildi-966585.html",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/aralik-ayi-evde-bakim-yardimi-hesaplara-yatirildi-iste-odeme-tutari-2565060",
-    "Karar: https://www.karar.com/ekonomi-haberleri/evde-bakim-yardimi-hesaplara-yatirildi-2090334"
-   ]
-  },
   {
    "id": "a0ae62da5f",
    "post_id": "529346797199852_1501866192053088",
@@ -15189,6 +15229,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/kamu-ihalelerinin-degismeyen-adresi-ayder-yolu-yine-cengiz-e-cikti-752464"
    ]
+  },
+  {
+   "id": "37f51c4c32",
+   "post_id": "529346797199852_1503798231859884",
+   "title": "TSMC'den dev yatırım: ABD'de yeni çip fabrikası kurulacak",
+   "at": "2026-12-17T03:49:46.245213+00:00",
+   "yazim": "claude",
+   "metin": "Dünyanın önde gelen çip üreticilerinden TSMC, ABD'nin Texas eyaletinde yeni bir yarı iletken fabrikası kuracak.\n\n— Yaklaşık 22,6 milyar dolara mal olması beklenen yatırımın 2 binden fazla kişiye doğrudan iş sağlaması öngörülüyor.\n— Şirket tesis için arazi alımına başladı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/tsmc-den-dev-yatirim-abd-de-yeni-cip-fabrikasi-kurulacak-752490"
+   ]
   }
  ],
  "fails": {
@@ -15356,12 +15407,9 @@
   "d19741b46a": 1,
   "7e7d4181a3": 2,
   "59f377b019": 1,
-  "fffc91963e": 1
+  "fffc91963e": 2
  },
  "fail_log": [
-  "2026-12-17T01:22 Murat Ağırel’in tutukluluğuna ‘devam’ kararı: 'Ceza yargılam -> ValueError: metin çok kısa, bağlam yok",
-  "2026-12-17T01:22 Murat Ağırel’in tutukluluğuna ‘devam’ kararı: 'Ceza yargılam -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T01:35 Eşinin ayağı kırılınca bir anda hayatı değişti: Evdeki meyve -> ValueError: yanıt okunamadı",
   "2026-12-17T01:35 Eşinin ayağı kırılınca bir anda hayatı değişti: Evdeki meyve -> ValueError: yanıt okunamadı",
   "2026-12-17T01:35 Eşinin ayağı kırılınca bir anda hayatı değişti: Evdeki meyve -> ValueError: yanıt okunamadı",
   "2026-12-17T01:48 Küba'da 709 mahkûma af: Tahliyeler başladı -> ValueError: yanıt okunamadı",
@@ -15398,7 +15446,10 @@
   "2026-12-17T03:46 90 günde örtbas çabası: Fon vurgununda ne liste açıklandı ne -> ValueError: yanıt okunamadı",
   "2026-12-17T03:46 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
   "2026-12-17T03:46 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
-  "2026-12-17T03:46 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı"
+  "2026-12-17T03:46 Tarımda iktidarın tercihi ithalat oldu: Neoliberal tarım pol -> ValueError: yanıt okunamadı",
+  "2026-12-17T03:49 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı",
+  "2026-12-17T03:49 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı",
+  "2026-12-17T03:49 Gözlerinizi dört açın: Görseldeki saklı geyiği 9 saniyede ya -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
