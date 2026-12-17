@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "edile",
-    "iptal",
-    "kişin",
-    "vatan"
-   ],
-   "tok": [
-    "alınd",
-    "aykır",
-    "bazı",
-    "başla",
-    "başsa",
-    "başvu",
-    "belge",
-    "belir",
-    "bin",
-    "bulgu",
-    "devam",
-    "değer",
-    "dolan",
-    "düzen",
-    "edild",
-    "edile",
-    "edilm",
-    "elde",
-    "gayri",
-    "gerçe",
-    "göste",
-    "göçme",
-    "idari",
-    "iddia",
-    "incel",
-    "iptal",
-    "işlem",
-    "kazan",
-    "kaçak",
-    "kurma",
-    "nın",
-    "olduğ",
-    "sahte",
-    "satış",
-    "suç",
-    "suçla",
-    "süreç",
-    "sürül",
-    "tespi",
-    "topla",
-    "ulaşı",
-    "usuls",
-    "uyruk",
-    "vatan",
-    "yaban",
-    "yapıl",
-    "yatır",
-    "yoluy",
-    "yönel",
-    "yönün",
-    "yükse",
-    "yürüt",
-    "öne",
-    "örgüt",
-    "üzeri"
-   ],
-   "at": "2026-12-15T12:34:27.405379+00:00"
-  },
-  {
-   "fp": [
     "adliy",
     "davas",
     "geldi",
@@ -12622,20 +12556,58 @@
     "ürünl"
    ],
    "at": "2026-12-17T00:30:02.583478+00:00"
+  },
+  {
+   "fp": [
+    "ağır",
+    "ceza",
+    "gökçe",
+    "hsk",
+    "mahke",
+    "yargı",
+    "çevre"
+   ],
+   "tok": [
+    "adanı",
+    "aldı",
+    "aralı",
+    "ağır",
+    "bağla",
+    "belir",
+    "ceza",
+    "coğra",
+    "durum",
+    "gazet",
+    "gerek",
+    "gökçe",
+    "göste",
+    "günün",
+    "hakim",
+    "hsk",
+    "ilişk",
+    "ilçes",
+    "imkân",
+    "itiba",
+    "keşan",
+    "kurul",
+    "nin",
+    "nun",
+    "resmi",
+    "savcı",
+    "ulaşı",
+    "uygul",
+    "yargı",
+    "yayım",
+    "yenid",
+    "çanak",
+    "çarşa",
+    "çevre",
+    "çıkar"
+   ],
+   "at": "2026-12-17T00:43:03.420101+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "040e88a3e5",
-   "post_id": "529346797199852_1501739348732439",
-   "title": "Romanya basını duyurdu: Türkiye'nin en büyük otomotiv fabrikası Avrupa'ya mı taşınıyor?",
-   "at": "2026-12-15T05:47:51.604431+00:00",
-   "yazim": "claude",
-   "metin": "Ford Otosan, Türkiye'nin AB'nin \"Made in Europe\" düzenlemesi dışında kalma ihtimaline karşı Romanya'daki Craiova fabrikasına üretim kaydırmayı değerlendiriyor.\n\n— Düzenleme AB sınırları içindeki üretimi destekliyor. Türkiye teşviklerden mahrum kalabilir.\n\n— Genel Müdür Güven Özyurt şirketin olumsuz senaryolara hazırlandığını söyledi: “Bize göre maç bitmiş değil. (...) kötüsüne göre de hazırlıklarımızı yapmak mecburiyetindeyiz.”\n\n— Üretimi taşımak tedarikçilerin, kalıpların ve altyapının da değişmesi anlamına geliyor. Bu da hem üreticilere hem tüketicilere ek maliyet getirecek.\n\n— Avrupa Parlamentosu komiteleri 14 Aralık'ta kabul ettiği metinde Türkiye'yi açıkça saymadı. Gümrük Birliği ya da ticaret anlaşması olan ülkelerin belirli koşullarla kapsama alınma ihtimali ise tamamen kapatılmadı.\n\n— Craiova fabrikası yılda 300 bin araç üretme kapasitesine sahip.",
-   "sources": [
-    "Karar: https://www.karar.com/ekonomi-haberleri/romanya-basini-duyurdu-turkiyenin-en-buyuk-otomotiv-fabrikasi-2090285"
-   ]
-  },
   {
    "id": "c2b012c6ea",
    "post_id": "529346797199852_1501748298731544",
@@ -15245,6 +15217,19 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/sazin-bir-numarali-adresiydi-dunyaya-satilan-urunler-unutuldu-2090792"
    ]
+  },
+  {
+   "id": "c98aed6b53",
+   "post_id": "529346797199852_1503669918539382",
+   "title": "HSK, Gökçeada ilçesinin yargı çevresini yeniden belirledi",
+   "at": "2026-12-17T00:43:03.420101+00:00",
+   "yazim": "claude",
+   "metin": "Çanakkale'nin Gökçeada ilçesi, Çanakkale Ağır Ceza Mahkemesi'nin yargı çevresinden çıkarılıp Keşan Ağır Ceza Mahkemesi'ne bağlandı.\n\n— Kararı Hakimler ve Savcılar Kurulu (HSK) aldı ve Resmi Gazete'de yayımlandı.\n— Gerekçe olarak adanın coğrafi durumu ile Keşan'a ulaşım imkânı gösterildi.\n— Karar 16 Aralık Çarşamba gününden itibaren uygulanacak.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/hsk-gokceadayi-kesan-agir-ceza-mahkemesi-yargi-cevresine-bagladi-43416873",
+    "CNN Türk: https://www.cnnturk.com/resmi-ilanlar/ankara-8-agir-ceza-mahkemesi-3507828",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/hsk-gokceada-ilcesinin-yargi-cevresini-yeniden-belirledi-2565621"
+   ]
   }
  ],
  "fails": {
@@ -15410,12 +15395,9 @@
   "1f45115372": 1,
   "426a8ee5da": 1,
   "d19741b46a": 1,
-  "2624f6fce1": 1
+  "2624f6fce1": 2
  },
  "fail_log": [
-  "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
-  "2026-12-16T22:42 'Yumurta kapıya dayandı' diyerek duyurdu: Türk otomotiv devl -> ValueError: yanıt okunamadı",
-  "2026-12-16T23:08 Bu daha başlangıç deyip uyardı: Yapay zekalı korsanlar yakın -> ValueError: yanıt okunamadı",
   "2026-12-16T23:08 Bu daha başlangıç deyip uyardı: Yapay zekalı korsanlar yakın -> ValueError: yanıt okunamadı",
   "2026-12-16T23:08 Bu daha başlangıç deyip uyardı: Yapay zekalı korsanlar yakın -> ValueError: yanıt okunamadı",
   "2026-12-16T23:08 Hem fabrikada çalıştı hem sürüsüne baktı: 6 taneyle işe başl -> ValueError: yanıt okunamadı",
@@ -15452,7 +15434,10 @@
   "2026-12-17T00:17 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değiş -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-17T00:17 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değiş -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-17T00:17 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değiş -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
-  "2026-12-17T00:30 Sazın bir numaralı adresiydi: Dünyaya satılan ürünler unutul -> ValueError: yanıt okunamadı"
+  "2026-12-17T00:30 Sazın bir numaralı adresiydi: Dünyaya satılan ürünler unutul -> ValueError: yanıt okunamadı",
+  "2026-12-17T00:43 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değiş -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-17T00:43 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değiş -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
+  "2026-12-17T00:43 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değiş -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
