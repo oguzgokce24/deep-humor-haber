@@ -12699,20 +12699,53 @@
     "satış"
    ],
    "at": "2026-12-17T22:56:09.327670+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "bıçak",
+    "kavga",
+    "kişi",
+    "kırık",
+    "yaral"
+   ],
+   "tok": [
+    "altın",
+    "alınd",
+    "ambul",
+    "arası",
+    "atatü",
+    "bulva",
+    "bıçak",
+    "dönüş",
+    "ekipl",
+    "hasta",
+    "henüz",
+    "ilgil",
+    "kadın",
+    "kaldı",
+    "kavga",
+    "kırık",
+    "mahal",
+    "nda",
+    "nde",
+    "neden",
+    "nin",
+    "olay",
+    "olayl",
+    "olayı",
+    "olmay",
+    "taraf",
+    "tartı",
+    "tedav",
+    "yayla",
+    "yaşan",
+    "çıkan"
+   ],
+   "at": "2026-12-17T22:59:51.899741+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "9db9ce0efd",
-   "post_id": "529346797199852_1502711258635248",
-   "title": "Hatay'da 128 dönümlük imar oyunu: Tarım arazileri tartışmada",
-   "at": "2026-12-16T03:02:59.969401+00:00",
-   "yazim": "claude",
-   "metin": "Hatay'ın Antakya ilçesindeki Zülüflühan Mahallesi'nde 128 dönümlük alanın imar planı, Büyükşehir Belediye Meclisi'nde oy çokluğuyla değiştirildi.\n\n— Alanın bir kısmının sulu mutlak tarım arazisi olduğu ve konut yapılmak üzere planlandığı iddia edildi.\n— YENİ Parti'li meclis üyeleri, kararın dayanaklarının açıklanmasını istedi.\n— Hukuka aykırılık tespit edilirse yargıya başvuracaklarını duyurdu.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/hatay-da-128-donumluk-imar-oyunu-tarim-arazileri-tartismada-752268"
-   ]
-  },
   {
    "id": "1c1135163a",
    "post_id": "529346797199852_1502720295301011",
@@ -15319,6 +15352,17 @@
    "sources": [
     "ANKA: https://ankahaber.net/haber/yeni-parti-izmir-il-baskani-guc-insanlarin-umutlarini-olduruyorlar-dac757d2"
    ]
+  },
+  {
+   "id": "08b0f5d257",
+   "post_id": "529346797199852_1504644028441971",
+   "title": "Kırıkkale’de bıçaklı kavga: 2 kişi yaralandı",
+   "at": "2026-12-17T22:59:51.899741+00:00",
+   "yazim": "claude",
+   "metin": "Kırıkkale'nin Yaylacık Mahallesi'nde çıkan bıçaklı kavgada 1'i kadın 2 kişi yaralandı, bir kişi gözaltına alındı.\n\nOlay Atatürk Bulvarı'nda yaşandı. Taraflar arasında henüz nedeni belli olmayan bir tartışma kavgaya dönüştü.\n\n— Yaralılar ambulanslarla hastanelere kaldırıldı ve tedavi altına alındı.\n— Olayın şüphelisi polis ekiplerince gözaltına alındı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/kirikkale-de-bicakli-kavga-2-kisi-yaralandi-2565912"
+   ]
   }
  ],
  "fails": {
@@ -15500,16 +15544,10 @@
   "a544e8b946": 1,
   "bcb202cff3": 1,
   "ac4d00d0ab": 1,
-  "dce64a55c0": 1,
-  "d07e35d13d": 1
+  "dce64a55c0": 2,
+  "d07e35d13d": 2
  },
  "fail_log": [
-  "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:56 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:56 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:56 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
   "2026-12-17T22:35 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
   "2026-12-17T22:35 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
   "2026-12-17T22:35 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
@@ -15543,7 +15581,13 @@
   "2026-12-17T22:56 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
   "2026-12-17T22:56 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:56 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:56 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı"
+  "2026-12-17T22:56 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:59 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:59 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:59 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:59 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:59 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:59 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
