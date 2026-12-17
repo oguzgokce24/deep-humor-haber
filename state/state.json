@@ -12631,20 +12631,118 @@
     "urla"
    ],
    "at": "2026-12-17T22:35:19.867095+00:00"
+  },
+  {
+   "fp": [
+    "biçer",
+    "dışın",
+    "hasat",
+    "kano",
+    "klasi",
+    "serbe",
+    "yasak",
+    "çubuk",
+    "çıkıy"
+   ],
+   "tok": [
+    "abd",
+    "biçer",
+    "dışın",
+    "eyale",
+    "gelen",
+    "hasad",
+    "hasat",
+    "kano",
+    "klasi",
+    "minne",
+    "nin",
+    "pirin",
+    "serbe",
+    "sürdü",
+    "yaban",
+    "yasak",
+    "yönte",
+    "çubuk",
+    "çıkıy"
+   ],
+   "at": "2026-12-17T22:42:45.879235+00:00"
+  },
+  {
+   "fp": [
+    "başka",
+    "güç",
+    "insan",
+    "izmir",
+    "parti",
+    "umutl",
+    "öldür"
+   ],
+   "tok": [
+    "bayra",
+    "birli",
+    "bulun",
+    "bunla",
+    "bunun",
+    "büyük",
+    "canım",
+    "daki",
+    "derne",
+    "diyer",
+    "dışar",
+    "edild",
+    "eleşt",
+    "esnaf",
+    "etmiy",
+    "günü",
+    "güç",
+    "hak",
+    "harca",
+    "herke",
+    "hızlı",
+    "iktid",
+    "insan",
+    "isted",
+    "ithal",
+    "izmir",
+    "içeri",
+    "kapat",
+    "kaçır",
+    "ler",
+    "manda",
+    "milya",
+    "miz",
+    "nin",
+    "parti",
+    "proje",
+    "satam",
+    "savun",
+    "sesle",
+    "sözle",
+    "sürdü",
+    "tamam",
+    "tren",
+    "umutl",
+    "verdi",
+    "yönel",
+    "yönet",
+    "yükse",
+    "yılla",
+    "zarar",
+    "ziyar",
+    "çağat",
+    "öldür",
+    "öne",
+    "ülke",
+    "ülkem",
+    "ülkey",
+    "üreti",
+    "ürünü",
+    "şirke"
+   ],
+   "at": "2026-12-17T22:43:09.900502+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "e2ce9cac07",
-   "post_id": "529346797199852_1502697038636670",
-   "title": "Asgari ücrette patron-devlet ortaklığı: İşçiye açlık dayatması",
-   "at": "2026-12-16T02:50:20.361287+00:00",
-   "yazim": "claude",
-   "metin": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yaptı; olası yüzde 30'luk zamla bile asgari ücret 36 bin 498 lira olacak, açlık sınırı ise 52 bin 613 lira.\n\n— DİSK-AR'ın verilerine göre asgari ücret, son üç yılda 32 ay boyunca açlık sınırının altında kaldı.\n\n— Toplantıya hükümet ve işveren temsilcileri katıldı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/asgari-ucrette-patron-devlet-ortakligi-isciye-aclik-dayatmasi-752272"
-   ]
-  },
   {
    "id": "9db9ce0efd",
    "post_id": "529346797199852_1502711258635248",
@@ -15251,6 +15349,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/palamut-hamsiyi-giderler-balikciyi-bitirdi-kilosu-300-tlden-el-2091007"
    ]
+  },
+  {
+   "id": "c1b15091e5",
+   "post_id": "529346797199852_1504633978442976",
+   "title": "YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldürüyorlar",
+   "at": "2026-12-17T22:43:09.900502+00:00",
+   "yazim": "claude",
+   "metin": "YENİ Parti İzmir İl Başkanı Çağatay Güç, Bayraklı'da iktidara seslendi:\n\n“Türkiyemiz bunları hak etmiyor. Günü birlik şirketleri kapatıyorum, canım istedi herkesi tutukluyorum diyerek ülke yönetilemez. İçeride insanların umutlarını öldürüyorlar, dışarıdaki insanları da ülkemizden kaçırıyorlar.”\n\n— Güç, Bayraklı'daki esnaf ve dernek ziyaretlerinde bu sözleri söyledi.\n— Güç, iktidarın S-400'ler için milyarlarca dolar harcadığını ve bunun ülkeye büyük zarar verdiğini savundu.\n— Güç, Ankara-İzmir Yüksek Hızlı Tren Projesi'nin yıllardır tamamlanamadığını söyledi.\n— Güç, mandalina üreticisinin ürününü satamadığını ve ülkeye dışarıdan mandalina ithal edildiğini öne sürdü.",
+   "sources": [
+    "ANKA: https://ankahaber.net/haber/yeni-parti-izmir-il-baskani-guc-insanlarin-umutlarini-olduruyorlar-dac757d2"
+   ]
   }
  ],
  "fails": {
@@ -15431,18 +15540,10 @@
   "45f988c8d6": 1,
   "a544e8b946": 1,
   "bcb202cff3": 1,
-  "983f9c96ef": 2,
-  "20fbc68eb7": 1,
+  "20fbc68eb7": 2,
   "ac4d00d0ab": 1
  },
  "fail_log": [
-  "2026-12-17T21:10 Şüpheli cisim paniği: Roma-Tel Aviv uçağı geri döndü -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:10 Şüpheli cisim paniği: Roma-Tel Aviv uçağı geri döndü -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:10 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:10 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:10 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
   "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
   "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
   "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
@@ -15475,7 +15576,14 @@
   "2026-12-17T22:39 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:39 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı",
   "2026-12-17T22:39 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:39 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı"
+  "2026-12-17T22:39 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:43 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:43 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:43 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:43 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:43 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:43 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:43 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
