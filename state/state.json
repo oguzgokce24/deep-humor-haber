@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "genel",
-    "opera",
-    "tutuk",
-    "uyuşt"
-   ],
-   "tok": [
-    "adliy",
-    "aralı",
-    "arama",
-    "arnav",
-    "ayrıc",
-    "bahçe",
-    "basma",
-    "bayra",
-    "bin",
-    "biri",
-    "boş",
-    "bugün",
-    "bulun",
-    "burdu",
-    "cezae",
-    "düzen",
-    "fazla",
-    "genel",
-    "gram",
-    "gönde",
-    "hafta",
-    "hap",
-    "hava",
-    "ise",
-    "kapsü",
-    "kilo",
-    "kilog",
-    "kompr",
-    "kutus",
-    "makin",
-    "minib",
-    "olmak",
-    "otomo",
-    "prega",
-    "sevk",
-    "skunk",
-    "tacir",
-    "tonda",
-    "uyuşt",
-    "yapıl",
-    "yeri",
-    "yolcu",
-    "yurt",
-    "yönel",
-    "zanlı",
-    "zehir",
-    "ülke",
-    "üzere"
-   ],
-   "at": "2026-12-16T11:39:09.108859+00:00"
-  },
-  {
-   "fp": [
     "akade",
     "direk",
     "fener",
@@ -12786,20 +12727,59 @@
     "çalış"
    ],
    "at": "2026-12-17T23:38:08.341132+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "devri",
+    "genç",
+    "hayat",
+    "kaybe",
+    "motos"
+   ],
+   "tok": [
+    "adana",
+    "adli",
+    "akçak",
+    "ali",
+    "altun",
+    "başla",
+    "belir",
+    "cesed",
+    "devri",
+    "değil",
+    "ekipl",
+    "fetta",
+    "genci",
+    "genç",
+    "gönde",
+    "henüz",
+    "ihbar",
+    "ilgil",
+    "ilçes",
+    "kaldı",
+    "kazay",
+    "kimin",
+    "kontr",
+    "kulla",
+    "kurum",
+    "morgu",
+    "motos",
+    "nın",
+    "olay",
+    "sağlı",
+    "tıp",
+    "yaşın",
+    "yerin",
+    "yüreğ",
+    "çevre",
+    "çıkar",
+    "öldüğ"
+   ],
+   "at": "2026-12-17T23:50:56.066960+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a68748a6ca",
-   "post_id": "529346797199852_1502747028631671",
-   "title": "Zeynep Bastık rahatsızlığını açıkladı: Otele giderken tek bir şart arıyor",
-   "at": "2026-12-16T03:54:13.954546+00:00",
-   "yazim": "claude",
-   "metin": "Zeynep Bastık, sağlık durumu için:\n\n“Son iki aydır çok yoğun bir anksiyete yaşıyorum. Düzenli terapi alıyorum.”\n\n— Şarkıcı, yaklaşık iki aydır şiddetli anksiyete atakları yaşadığını ve terapiye devam ettiğini anlattı.\n— Klostrofobisi nedeniyle kapalı ve havasız odalarda kalmak istemediğini, organizasyon ekibinden rezervasyonlarda bunu dikkate almasını istediğini söyledi.\n— Bastık, “Kaldığım her otelin muhakkak camının açılıyor olması gerekiyor.” dedi.",
-   "sources": [
-    "Karar: https://www.karar.com/hayat-haberleri/zeynep-bastik-rahatsizligini-acikladi-otele-giderken-tek-bir-sart-ariyor-2090544"
-   ]
-  },
   {
    "id": "15e892bb43",
    "post_id": "529346797199852_1502762135296827",
@@ -15414,6 +15394,19 @@
     "Karar: https://www.karar.com/spor-haberleri/reis-kaybettik-ama-hedefimize-ulastik-2091012",
     "Karar: https://www.karar.com/spor-haberleri/trabzonspor-sirbistanda-kaybetti-ama-hedefine-ulasti-firtina-dogrudan-2091008"
    ]
+  },
+  {
+   "id": "396bbc648d",
+   "post_id": "529346797199852_1504673661772341",
+   "title": "Motosiklet devrildi: 19 yaşındaki iki genç hayatını kaybetti",
+   "at": "2026-12-17T23:50:56.066960+00:00",
+   "yazim": "claude",
+   "metin": "Adana'da motosiklet devrildi, 19 yaşındaki iki genç hayatını kaybetti.\n\n— Çevredekilerin ihbarı üzerine olay yerine jandarma ve sağlık ekipleri gönderildi. Ekipler iki gencin de öldüğünü belirledi.\n\n— Cansız bedenler Adana Adli Tıp Kurumu morguna kaldırıldı.\n\n— Motosikleti kimin kullandığı henüz belli değil. Jandarma kazayla ilgili soruşturma başlattı.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/gundem/adana-da-devrilen-motosikletteki-2-genc-oldu-3935860",
+    "Sözcü: https://www.sozcu.com.tr/motosiklet-devrildi-19-yasindaki-iki-genc-hayatini-kaybetti-p390579",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/motosiklet-devrildi-iki-kisi-hayatini-kaybetti-4883801"
+   ]
   }
  ],
  "fails": {
@@ -15599,8 +15592,6 @@
  },
  "fail_log": [
   "2026-12-17T22:35 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:35 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:35 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
   "2026-12-17T22:35 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:35 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:35 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
@@ -15637,7 +15628,9 @@
   "2026-12-17T22:59 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
   "2026-12-17T23:12 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
   "2026-12-17T23:12 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
-  "2026-12-17T23:12 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı"
+  "2026-12-17T23:12 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
+  "2026-12-17T23:51 Motosiklet devrildi: 19 yaşındaki iki genç hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
+  "2026-12-17T23:51 Motosiklet devrildi: 19 yaşındaki iki genç hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
