@@ -2,77 +2,6 @@
  "seen": [
   {
    "fp": [
-    "7",
-    "aldı",
-    "eisen",
-    "ekim",
-    "görev",
-    "kalem",
-    "kayıt",
-    "müdür",
-    "netan",
-    "soruş",
-    "özel"
-   ],
-   "tok": [
-    "aldı",
-    "alıyo",
-    "ancak",
-    "açıld",
-    "başba",
-    "belge",
-    "belir",
-    "beri",
-    "bild",
-    "binya",
-    "brave",
-    "büyük",
-    "darbe",
-    "devle",
-    "değiş",
-    "dönem",
-    "eisen",
-    "ekim",
-    "eski",
-    "gadi",
-    "gazet",
-    "gizli",
-    "görev",
-    "görüş",
-    "gün",
-    "idari",
-    "ilişk",
-    "israi",
-    "izinl",
-    "kadro",
-    "kalem",
-    "kayıt",
-    "komis",
-    "korum",
-    "kurul",
-    "müdür",
-    "neden",
-    "netan",
-    "nun",
-    "ofis",
-    "ofisi",
-    "resmi",
-    "rolü",
-    "sızdı",
-    "tan",
-    "telef",
-    "tzach",
-    "verdi",
-    "yer",
-    "yürüt",
-    "zaman",
-    "çalış",
-    "özel"
-   ],
-   "at": "2026-12-15T17:40:30.134880+00:00"
-  },
-  {
-   "fp": [
     "400",
     "açıkl",
     "dan",
@@ -12825,6 +12754,35 @@
     "çıkar"
    ],
    "at": "2026-12-17T05:29:58.070920+00:00"
+  },
+  {
+   "fp": [
+    "35",
+    "almad",
+    "gönde",
+    "leri",
+    "murat",
+    "paray",
+    "sefer"
+   ],
+   "tok": [
+    "almad",
+    "appea",
+    "bari",
+    "diken",
+    "dikka",
+    "first",
+    "gönde",
+    "leri",
+    "linka",
+    "murat",
+    "paray",
+    "post",
+    "sefer",
+    "site",
+    "the"
+   ],
+   "at": "2026-12-17T05:42:49.613363+00:00"
   }
  ],
  "posted": [
@@ -15558,19 +15516,10 @@
   "7e7d4181a3": 2,
   "59f377b019": 1,
   "579fbd67ef": 1,
-  "9a45c4ce6b": 2,
-  "f5c50abc4a": 1
+  "f5c50abc4a": 2,
+  "cbd0838230": 1
  },
  "fail_log": [
-  "2026-12-17T04:27 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
-  "2026-12-17T04:27 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
-  "2026-12-17T04:27 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
-  "2026-12-17T04:40 Hasan Can Kaya doğum gününde geçmişi hatırladı: ‘Sırtımdaki  -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:18 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:18 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:18 Abdulkadir Selvi: Muhalif medyanın bir elinde gül var, bir e -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:18 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:18 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
   "2026-12-17T05:18 Mustafa Karaalioğlu: Bu noktaya gelene kadar 'Made in Europe -> ValueError: yanıt okunamadı",
   "2026-12-17T05:18 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
   "2026-12-17T05:18 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
@@ -15601,7 +15550,16 @@
   "2026-12-17T05:26 Murat Muratoğlu: Bu sefer F-35'leri almadan parayı göndermey -> ValueError: yanıt okunamadı",
   "2026-12-17T05:26 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
   "2026-12-17T05:26 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:26 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı"
+  "2026-12-17T05:26 Servet Yıldırım: Küreselleşme sona ermedi, şekil değiştirdi -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Uz. Dr. Melek Didem Aslan’dan ağrılara karşı \"osteopati\" uya -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Uz. Dr. Melek Didem Aslan’dan ağrılara karşı \"osteopati\" uya -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Uz. Dr. Melek Didem Aslan’dan ağrılara karşı \"osteopati\" uya -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Murat Muratoğlu: Bu sefer F-35'leri almadan parayı göndermey -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Murat Muratoğlu: Bu sefer F-35'leri almadan parayı göndermey -> ValueError: yanıt okunamadı",
+  "2026-12-17T05:42 Murat Muratoğlu: Bu sefer F-35'leri almadan parayı göndermey -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
