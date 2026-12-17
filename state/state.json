@@ -2,69 +2,6 @@
  "seen": [
   {
    "fp": [
-    "185",
-    "2",
-    "54",
-    "dolan",
-    "gözal",
-    "ilde",
-    "milya",
-    "opera",
-    "yakal",
-    "şüphe"
-   ],
-   "tok": [
-    "adına",
-    "alım",
-    "antal",
-    "arama",
-    "banka",
-    "bilgi",
-    "bursa",
-    "büros",
-    "cep",
-    "danış",
-    "devre",
-    "dolan",
-    "döviz",
-    "düzen",
-    "görev",
-    "hasta",
-    "hukuk",
-    "ildek",
-    "içişl",
-    "kamu",
-    "kendi",
-    "kulla",
-    "liral",
-    "liras",
-    "mily",
-    "milya",
-    "mülk",
-    "nitel",
-    "otomo",
-    "sahte",
-    "satım",
-    "silah",
-    "sma",
-    "suçla",
-    "sözde",
-    "tanıt",
-    "telef",
-    "topla",
-    "uyuşt",
-    "vatan",
-    "yardı",
-    "yatır",
-    "yönel",
-    "yönte",
-    "çalış",
-    "çocuk"
-   ],
-   "at": "2026-12-16T09:05:29.579368+00:00"
-  },
-  {
-   "fp": [
     "18",
     "cezas",
     "eski",
@@ -12603,6 +12540,35 @@
     "şubat"
    ],
    "at": "2026-12-17T20:49:27.344877+00:00"
+  },
+  {
+   "fp": [
+    "kavga",
+    "mazlu",
+    "roman",
+    "sabih",
+    "serte",
+    "vesek",
+    "yazdı"
+   ],
+   "tok": [
+    "belge",
+    "gazet",
+    "kadın",
+    "kavga",
+    "mazlu",
+    "medya",
+    "mücad",
+    "roman",
+    "sabih",
+    "serte",
+    "sürgü",
+    "tartı",
+    "vesek",
+    "yazdı",
+    "özgür"
+   ],
+   "at": "2026-12-17T21:06:02.860117+00:00"
   }
  ],
  "posted": [
@@ -15398,20 +15364,10 @@
   "6a0c106bad": 2,
   "75c0293875": 2,
   "45f988c8d6": 1,
-  "44918f4d49": 2,
-  "282e84772e": 1,
-  "6c6f6646bc": 1
+  "282e84772e": 2,
+  "6c6f6646bc": 2
  },
  "fail_log": [
-  "2026-12-17T08:30 Bakan Gürlek: İstanbul'u dünyanın önde gelen tahkim merkezle -> ValueError: yanıt okunamadı",
-  "2026-12-17T08:42 Resmi Gazete'de yayımlandı: Hisseli tapularda yeni dönem baş -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-17T10:50 Hakan Çalhanoğlu’ndan iki yıldıza büyük övgü: O bizim elması -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T11:53 İmamoğlu'nun Belçika'dan aldığı diploma soruşturmasında yeni -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T14:13 Mavi Marmara aktivisti Fevziye Şenoğlu, “cumhurbaşkanına hak -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T15:17 AKP'den seçim açıklaması: Tarih verildi -> ValueError: cümle yarım kalmış: 'tık seçim atmosferine girmiş durumdayız”'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T15:43 Avrupa'nın hazır giyim pazarında Türkiye kan kaybediyor: Çin -> ValueError: yanıt okunamadı",
-  "2026-12-17T15:43 Avrupa'nın hazır giyim pazarında Türkiye kan kaybediyor: Çin -> ValueError: yanıt okunamadı",
-  "2026-12-17T15:56 Başaran Aksu’nun sözlerine atıf yapmıştı: Feyza Kayaaltı tah -> ValueError: yanıt okunamadı",
   "2026-12-17T15:56 İsviçre’den Türkiye’ye dönen yazar Suzan Samancı’ya yurtdışı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-17T15:56 'Made in EU' için müzakere onayı: Türkiye için neden önemli? -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-17T16:09 Babacan fon vurgununda yeni zararı açıkladı: Borsadaki serve -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15442,7 +15398,16 @@
   "2026-12-17T21:02 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
   "2026-12-17T21:02 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
   "2026-12-17T21:02 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:02 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı"
+  "2026-12-17T21:02 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 Şüpheli cisim paniği: Roma-Tel Aviv uçağı geri döndü -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 Şüpheli cisim paniği: Roma-Tel Aviv uçağı geri döndü -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 Şüpheli cisim paniği: Roma-Tel Aviv uçağı geri döndü -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:06 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
