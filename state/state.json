@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "fiyat",
-    "kasım",
-    "konut"
-   ],
-   "tok": [
-    "altın",
-    "artan",
-    "artar",
-    "arttı",
-    "artış",
-    "arınd",
-    "aya",
-    "ayı",
-    "ayınd",
-    "banka",
-    "bazda",
-    "burad",
-    "bölge",
-    "değiş",
-    "düşük",
-    "düşüş",
-    "edirn",
-    "endek",
-    "enfla",
-    "fiyat",
-    "genel",
-    "geril",
-    "göre",
-    "görül",
-    "hem",
-    "iller",
-    "ise",
-    "izmir",
-    "kasım",
-    "kayde",
-    "kira",
-    "kirac",
-    "kiral",
-    "konut",
-    "kırkl",
-    "nin",
-    "nomin",
-    "oranı",
-    "reel",
-    "sürüy",
-    "tcmb",
-    "tekir",
-    "veril",
-    "yer",
-    "yükse",
-    "yüzde",
-    "yıllı",
-    "zirve",
-    "öncek"
-   ],
-   "at": "2026-12-16T10:47:59.681719+00:00"
-  },
-  {
-   "fp": [
     "açıkl",
     "dan",
     "durum",
@@ -12740,6 +12681,24 @@
     "şirke"
    ],
    "at": "2026-12-17T22:43:09.900502+00:00"
+  },
+  {
+   "fp": [
+    "daire",
+    "icra",
+    "müdür"
+   ],
+   "tok": [
+    "daire",
+    "gayri",
+    "icra",
+    "isken",
+    "küçük",
+    "müdür",
+    "sakar",
+    "satış"
+   ],
+   "at": "2026-12-17T22:56:09.327670+00:00"
   }
  ],
  "posted": [
@@ -15540,19 +15499,11 @@
   "45f988c8d6": 1,
   "a544e8b946": 1,
   "bcb202cff3": 1,
-  "20fbc68eb7": 2,
-  "ac4d00d0ab": 1
+  "ac4d00d0ab": 1,
+  "dce64a55c0": 1,
+  "d07e35d13d": 1
  },
  "fail_log": [
-  "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:13 Amasya'da tehdit ve şantaj operasyonu: 3 kişi tutuklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T21:13 Amasya'da tehdit ve şantaj operasyonu: 3 kişi tutuklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
   "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
   "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
@@ -15583,7 +15534,16 @@
   "2026-12-17T22:43 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:43 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:43 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:43 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı"
+  "2026-12-17T22:43 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: cümle yarım kalmış: 'Drummond**, ailenin 52 yıldır cevap alam'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-17T22:56 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
+  "2026-12-17T22:56 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
