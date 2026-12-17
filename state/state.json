@@ -12670,20 +12670,61 @@
     "ürünl"
    ],
    "at": "2026-12-17T21:10:02.135863+00:00"
+  },
+  {
+   "fp": [
+    "3",
+    "amasy",
+    "kişi",
+    "opera",
+    "tehdi",
+    "tutuk",
+    "şanta"
+   ],
+   "tok": [
+    "adli",
+    "adliy",
+    "aldığ",
+    "amasy",
+    "aykır",
+    "bulun",
+    "bürok",
+    "bırak",
+    "emniy",
+    "gerçe",
+    "güven",
+    "hedef",
+    "huzur",
+    "iddia",
+    "insan",
+    "kentt",
+    "kontr",
+    "medya",
+    "menfa",
+    "mücad",
+    "müdür",
+    "sağla",
+    "serbe",
+    "sevk",
+    "siyas",
+    "sosya",
+    "sürdü",
+    "sürül",
+    "tehdi",
+    "türlü",
+    "unsur",
+    "vatan",
+    "yoluy",
+    "çalış",
+    "öne",
+    "üzeri",
+    "şanta",
+    "şartı"
+   ],
+   "at": "2026-12-17T21:17:31.638387+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8b03802433",
-   "post_id": "529346797199852_1502640901975617",
-   "title": "Turist sayısı 25 yılda 6 kat arttı: Türkiye, en çok ziyaret edilen dördüncü ülke oldu",
-   "at": "2026-12-16T01:33:27.354037+00:00",
-   "yazim": "claude",
-   "metin": "Türkiye, 2025'te dünyanın en çok turist çeken dördüncü ülkesi oldu: 62 milyon uluslararası ziyaretçi ağırladı.\n\n— 2000 yılında yaklaşık 9,6 milyon yabancı turist ağırlayan Türkiye, bu sayıyı 6 katından fazla artırdı.\n\n— Fransa, İspanya ve ABD'nin ardından dördüncü sıraya yerleşti.\n\n— Turizm geliri yaklaşık 60 milyar dolarla dünya yedincisi oldu. ABD 214,1 milyar dolarla gelirde zirvede.\n\n— Sektör temsilcileri, gelirin 100 milyar dolara çıkması için yüksek harcamalı turist modeline geçilmesini öneriyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/dunyada-en-cok-ziyaret-edilen-ulkeler-hangileri-turkiye-dunya-turizm-2090539"
-   ]
-  },
   {
    "id": "5288abba88",
    "post_id": "529346797199852_1502649121974795",
@@ -15287,6 +15328,18 @@
     "TRT Haber: https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-sayisi-4e-cikti-966996.html",
     "Sözcü Son Dakika: https://www.sozcu.com.tr/hurmuz-bogazi-nda-pes-pese-patlama-sayi-4-e-yukseldi-p390554"
    ]
+  },
+  {
+   "id": "4ad55ddf5d",
+   "post_id": "529346797199852_1504582021781505",
+   "title": "Amasya'da tehdit ve şantaj operasyonu: 3 kişi tutuklandı",
+   "at": "2026-12-17T21:17:31.638387+00:00",
+   "yazim": "claude",
+   "metin": "Amasya'da sosyal medya üzerinden tehdit ve şantaj yoluyla menfaat sağlamaya çalıştığı öne sürülen 5 şüpheliden 3'ü tutuklandı.\n\nŞüphelilerin, kentteki siyasetçi, bürokrat ve iş insanlarını gerçeğe aykırı iddialarla hedef aldığı öne sürülüyor.\n\n— Polis operasyonunda 5 şüpheli yakalandı ve adliyeye sevk edildi.\n— Mahkeme 3 şüpheliyi tutukladı, 2 şüpheli adli kontrol şartıyla serbest bırakıldı.\n— Amasya Emniyet Müdürlüğü, vatandaşların huzur ve güvenliğini tehdit eden her türlü unsurla mücadeleyi kararlılıkla sürdüreceğini açıkladı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/amasya-da-tehdit-ve-santaj-operasyonu-3-kisi-tutuklandi-2565890",
+    "Yeni Şafak: https://www.yenisafak.com/gundem/amasyada-tehdit-ve-santaj-operasyonunda-uc-kisi-tutuklandi-4883789"
+   ]
   }
  ],
  "fails": {
@@ -15466,13 +15519,10 @@
   "75c0293875": 2,
   "45f988c8d6": 1,
   "c1e53223e4": 2,
-  "9b76581c38": 1,
+  "9b76581c38": 2,
   "a544e8b946": 1
  },
  "fail_log": [
-  "2026-12-17T20:36 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
-  "2026-12-17T20:36 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
-  "2026-12-17T20:36 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
   "2026-12-17T20:36 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
   "2026-12-17T20:36 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
   "2026-12-17T21:02 Şüpheli cisim paniği: Roma-Tel Aviv uçağı geri döndü -> ValueError: yanıt okunamadı",
@@ -15509,7 +15559,10 @@
   "2026-12-17T21:13 Amasya'da tehdit ve şantaj operasyonu: 3 kişi tutuklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
+  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
+  "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:17 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
