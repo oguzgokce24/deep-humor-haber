@@ -15465,17 +15465,11 @@
   "6a0c106bad": 2,
   "75c0293875": 2,
   "45f988c8d6": 1,
-  "c1e53223e4": 1
+  "c1e53223e4": 2,
+  "9b76581c38": 1,
+  "a544e8b946": 1
  },
  "fail_log": [
-  "2026-12-17T19:58 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
-  "2026-12-17T19:58 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
-  "2026-12-17T20:23 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
-  "2026-12-17T20:23 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
-  "2026-12-17T20:23 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
-  "2026-12-17T20:23 Steam yılın son büyük kampanyasını bir gün erken açtı: Dev o -> ValueError: yanıt okunamadı",
-  "2026-12-17T20:23 Steam yılın son büyük kampanyasını bir gün erken açtı: Dev o -> ValueError: yanıt okunamadı",
-  "2026-12-17T20:36 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
   "2026-12-17T20:36 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
   "2026-12-17T20:36 Mazlum Vesek yazdı: Sabiha Sertel’in “Roman Gibi” kavgası -> ValueError: yanıt okunamadı",
   "2026-12-17T20:36 Mezuniyet beklemeden THY'de yer kapmak için son günler: İsta -> ValueError: yanıt okunamadı",
@@ -15507,7 +15501,15 @@
   "2026-12-17T21:10 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
   "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
   "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
-  "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı"
+  "2026-12-17T21:10 50 derece sıcaklıklar ürünleri vurdu: Üreticilere 100 bin do -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:13 Sorgun pazarında yılbaşı hareketliliği!: Yozgat’ta tanesi 10 -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:13 Amasya'da tehdit ve şantaj operasyonu: 3 kişi tutuklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-17T21:13 Amasya'da tehdit ve şantaj operasyonu: 3 kişi tutuklandı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
+  "2026-12-17T21:13 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz"
  ],
  "x": {
   "bpthaber": {
