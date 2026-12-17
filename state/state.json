@@ -2,68 +2,6 @@
  "seen": [
   {
    "fp": [
-    "26",
-    "doğal",
-    "hasta",
-    "kafed",
-    "kaldı",
-    "kişi",
-    "resto",
-    "zehir",
-    "şüphe"
-   ],
-   "tok": [
-    "ağır",
-    "başla",
-    "belir",
-    "bulun",
-    "değer",
-    "doğal",
-    "durum",
-    "edile",
-    "facia",
-    "gaz",
-    "girdi",
-    "giriş",
-    "hasta",
-    "ihbar",
-    "ilçes",
-    "incel",
-    "inin",
-    "işyer",
-    "kabus",
-    "kafed",
-    "kaldı",
-    "kapat",
-    "karbo",
-    "kayna",
-    "kaçağ",
-    "kesin",
-    "konya",
-    "kulu",
-    "müşte",
-    "neden",
-    "nın",
-    "oluşa",
-    "rahat",
-    "resto",
-    "sahib",
-    "sevk",
-    "siste",
-    "tahli",
-    "tesis",
-    "yaşad",
-    "yemek",
-    "zehir",
-    "çalış",
-    "çıkış",
-    "öğren",
-    "ısıtm"
-   ],
-   "at": "2026-12-15T23:25:51.107312+00:00"
-  },
-  {
-   "fp": [
     "1",
     "6",
     "cezas",
@@ -13005,20 +12943,56 @@
     "şavşa"
    ],
    "at": "2026-12-17T11:15:34.829943+00:00"
+  },
+  {
+   "fp": [
+    "cevde",
+    "mecli",
+    "yılma"
+   ],
+   "tok": [
+    "artır",
+    "aylık",
+    "başta",
+    "bütçe",
+    "cevde",
+    "düzen",
+    "emekl",
+    "fayda",
+    "genel",
+    "geniş",
+    "ifade",
+    "ilgil",
+    "ilişk",
+    "iller",
+    "istiy",
+    "kalıc",
+    "kesim",
+    "konuş",
+    "kurul",
+    "kürt",
+    "mecli",
+    "nda",
+    "olmak",
+    "refah",
+    "sunan",
+    "sunar",
+    "sözle",
+    "tbmm",
+    "tepki",
+    "toplu",
+    "yapıl",
+    "yok",
+    "yılma",
+    "yılı",
+    "ülkey",
+    "üzere",
+    "şekil"
+   ],
+   "at": "2026-12-17T11:28:23.367394+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "439647349c",
-   "post_id": "529346797199852_1502233305349710",
-   "title": "Eisenkot'un ilk 100 saati: 30'u aşkın Filistinli öldürüldü",
-   "at": "2026-12-15T15:57:51.475661+00:00",
-   "yazim": "claude",
-   "metin": "İsrail'de Başbakan Gadi Eisenkot liderliğindeki hükümetin ilk 100 saatinde Gazze'ye yapılan saldırılarda en az 33 Filistinli öldürüldü.\n\n— The Cradle'ın aktardığına göre bu saldırılarda 5'i çocuk, 2'si kadın olmak üzere en az 33 kişi hayatını kaybetti, 100 kişi yaralandı.\n\n— Hükümet 10 Aralık'ta Knesset'te 58'e karşı 50 oyla güvenoyu almıştı. Göreve geldiği gün İsrail ordusu Gazze'de sekiz Filistinliyi öldürdü.\n\n— Gazze'deki hükümetin medya ofisi, İsrail'in saldırılarını sürdürdüğünü ve sivil kayıpların arttığını açıkladı.\n\n— Gazze Sağlık Bakanlığı'na göre İsrail, Ekim 2025'teki ateşkesten bu yana en az 1785 Filistinliyi öldürdü.",
-   "sources": [
-    "Diken: https://www.diken.com.tr/eisenkotun-ilk-100-saati-30u-askin-filistinli-olduruldu/?utm_source=rss&utm_medium=rss&utm_campaign=eisenkotun-ilk-100-saati-30u-askin-filistinli-olduruldu"
-   ]
-  },
   {
    "id": "4342335529",
    "post_id": "529346797199852_1502245735348467",
@@ -15574,6 +15548,18 @@
    "sources": [
     "CNN Türk: https://www.cnnturk.com/yerel-haberler/tokat/tokatta-kar-nedeniyle-3-koye-ulasim-saglanamiyor-3508403",
     "BirGün: https://www.birgun.net/haber/karadeniz-de-4-ilde-kar-nedeniyle-142-koy-yolu-ulasima-kapandi-752531"
+   ]
+  },
+  {
+   "id": "3fc68f7016",
+   "post_id": "529346797199852_1504110838495290",
+   "title": "Cevdet Yılmaz Meclis’te konuştu: Emeklileri ilgilendiren açıklama",
+   "at": "2026-12-17T11:28:23.367394+00:00",
+   "yazim": "claude",
+   "metin": "Cevdet Yılmaz, Meclis'te emekli aylıklarına yapılacak düzenleme için:\n\n“Emeklilerimiz başta olmak üzere geniş toplumsal kesimlerin kalıcı bir şekilde refahını artırmak istiyoruz.”\n\n— Yılmaz, TBMM Genel Kurulu'nda 2027 yılı Cumhurbaşkanlığı bütçesini sunarken bu sözleri söyledi.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/video/turkiye/mecliste-kurt-illeri-ifadesine-tepki-cevdet-yilmaz-bu-sozlerin-ulkeye-faydasi-yok-3508410",
+    "BirGün: https://www.birgun.net/haber/cevdet-yilmaz-mecliste-konustu-emeklileri-ilgilendiren-aciklama-752567"
    ]
   }
  ],
