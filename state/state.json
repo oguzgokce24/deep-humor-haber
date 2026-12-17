@@ -2,76 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "alınd",
-    "gözal",
-    "kaşif",
-    "kozin",
-    "kurtl",
-    "nin",
-    "nun",
-    "oyunc",
-    "pusu",
-    "soruş",
-    "vadis"
-   ],
-   "tok": [
-    "adnan",
-    "alan",
-    "alınd",
-    "aysan",
-    "bahad",
-    "başsa",
-    "belir",
-    "bilgi",
-    "canla",
-    "cüney",
-    "deli",
-    "dizid",
-    "dizin",
-    "dizis",
-    "erdem",
-    "erdoğ",
-    "ergün",
-    "eski",
-    "geliş",
-    "hikme",
-    "hüsnü",
-    "ifade",
-    "ilgil",
-    "ilişk",
-    "ise",
-    "ismi",
-    "kapsa",
-    "karak",
-    "kaşif",
-    "kozin",
-    "kurtl",
-    "mensu",
-    "mit",
-    "nin",
-    "nun",
-    "oyunc",
-    "pusu",
-    "raci",
-    "rol",
-    "sahib",
-    "sahne",
-    "senar",
-    "siliv",
-    "sıfat",
-    "vadis",
-    "veril",
-    "yer",
-    "çağır",
-    "ölümü",
-    "özden",
-    "şaşma"
-   ],
-   "at": "2026-12-16T06:31:38.181139+00:00"
-  },
-  {
-   "fp": [
     "başla",
     "dolar",
     "euro",
@@ -12727,20 +12657,74 @@
     "şirke"
    ],
    "at": "2026-12-17T18:28:39.553738+00:00"
+  },
+  {
+   "fp": [
+    "bakan",
+    "memiş",
+    "sağlı",
+    "toplu"
+   ],
+   "tok": [
+    "aktar",
+    "alabi",
+    "arası",
+    "araya",
+    "arttı",
+    "bağım",
+    "başla",
+    "belir",
+    "bırak",
+    "deste",
+    "dikka",
+    "düştü",
+    "fazla",
+    "geldi",
+    "genel",
+    "gençl",
+    "hacet",
+    "hizme",
+    "ihtiy",
+    "ilaç",
+    "inin",
+    "kadın",
+    "kalma",
+    "kemal",
+    "kilol",
+    "koruy",
+    "kulla",
+    "memiş",
+    "mücad",
+    "ndan",
+    "nde",
+    "nüfus",
+    "obezi",
+    "ortal",
+    "rol",
+    "sağlı",
+    "sigar",
+    "sunul",
+    "toplu",
+    "tütün",
+    "uyarı",
+    "var",
+    "verdi",
+    "yaş",
+    "yaşın",
+    "yüzde",
+    "yılda",
+    "çabas",
+    "çekti",
+    "önemi",
+    "öneml",
+    "öğren",
+    "ünive",
+    "ünün"
+   ],
+   "at": "2026-12-17T18:41:22.833859+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "48e685078c",
-   "post_id": "529346797199852_1502556958650678",
-   "title": "Iğdır’da otomobil köprüden kanala uçtu: 5 yaralı",
-   "at": "2026-12-15T23:13:03.468788+00:00",
-   "yazim": "claude",
-   "metin": "Iğdır'ın Karakuyu köyünde kontrolden çıkan otomobil köprüden sulama kanalına uçtu, içindeki 5 kişi yaralandı.\n\n— Sürücünün aşırı hızla gittiği ve araç kontrolden çıktığı iddia ediliyor. Sürücünün alkollü olduğu da ileri sürülüyor.\n— Su bulunmayan kanala düşen araçtaki yaralılar itfaiye, AFAD ve sağlık ekiplerinin çalışmasıyla çıkarıldı.\n— Yaralılardan 2'si erkek, 3'ü kadın. Hepsi Iğdır Devlet Hastanesi'nde tedavi altına alındı.\n— Kazayla ilgili inceleme ve soruşturma sürüyor.",
-   "sources": [
-    "ANKA: https://ankahaber.net/haber/igdir-da-otomobil-kopruden-kanala-uctu-5-yarali-1b547633"
-   ]
-  },
   {
    "id": "169af739c1",
    "post_id": "529346797199852_1502564395316601",
@@ -15329,6 +15313,18 @@
    "sources": [
     "Diken: https://www.diken.com.tr/meclisten-gecti-abd-cin-araclarini-yasaklayacak/?utm_source=rss&utm_medium=rss&utm_campaign=meclisten-gecti-abd-cin-araclarini-yasaklayacak"
    ]
+  },
+  {
+   "id": "c6f78ba1dc",
+   "post_id": "529346797199852_1504479631791744",
+   "title": "Sağlık Bakanı Memişoğlu'ndan obezite uyarısı: Toplumun yüzde 65’i kilolu",
+   "at": "2026-12-17T18:41:22.833859+00:00",
+   "yazim": "claude",
+   "metin": "Sağlık Bakanı Kemal Memişoğlu, Türkiye'de nüfusun yüzde 65'inin fazla kilolu, yüzde 33'ünün tütün bağımlısı olduğunu söyledi.\n\n— Memişoğlu, Hacettepe Üniversitesi'nde öğrencilerle bir araya geldi ve obezite ile tütünle mücadelede gençlerin önemli rol alabileceğini belirtti.\n— Sigara kullanımının son 10 yılda gençler ve kadınlar arasında arttığını, sigaraya başlama yaş ortalamasının 17'ye düştüğünü aktardı.\n— Türkiye genelinde 366 sağlıklı hayat merkezinin hizmet verdiğini, bu merkezlerde sigara bırakma hizmetleri ve ilaç desteği sunulduğunu söyledi.",
+   "sources": [
+    "Sabah: https://www.sabah.com.tr/gundem/2026/12/17/bakan-memisoglu-butun-toplumun-saglikli-kalma-cabasina-ihtiyacimiz-var",
+    "Karar: https://www.karar.com/guncel-haberler/saglik-bakani-memisoglundan-obezite-uyarisi-toplumun-yuzde-65i-kilolu-2090988"
+   ]
   }
  ],
  "fails": {
@@ -15510,7 +15506,6 @@
  "fail_log": [
   "2026-12-17T05:46 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
   "2026-12-17T05:46 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:46 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
   "2026-12-17T05:50 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
   "2026-12-17T05:50 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
   "2026-12-17T05:50 Tarlası gölde yüzüyor, başka yere taşınıyor: 3-4 yılda sazlı -> ValueError: yanıt okunamadı",
@@ -15547,7 +15542,8 @@
   "2026-12-17T15:56 İsviçre’den Türkiye’ye dönen yazar Suzan Samancı’ya yurtdışı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-17T15:56 'Made in EU' için müzakere onayı: Türkiye için neden önemli? -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-17T16:09 Babacan fon vurgununda yeni zararı açıkladı: Borsadaki serve -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T16:21 TFF'den Abdullah Kiğılı için saygı duruşu kararı -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-17T16:21 TFF'den Abdullah Kiğılı için saygı duruşu kararı -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-17T18:41 Sağlık Bakanı Memişoğlu'ndan obezite uyarısı: Toplumun yüzde -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
