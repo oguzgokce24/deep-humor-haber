@@ -12911,21 +12911,87 @@
     "ülkel"
    ],
    "at": "2026-12-17T15:56:28.949232+00:00"
+  },
+  {
+   "fp": [
+    "185",
+    "babac",
+    "borsa",
+    "dolar",
+    "fon",
+    "kaybı",
+    "milya",
+    "serve",
+    "vurgu",
+    "yükse",
+    "zarar"
+   ],
+   "tok": [
+    "ali",
+    "asıl",
+    "açtığ",
+    "açık",
+    "ağust",
+    "babac",
+    "bazı",
+    "başla",
+    "belir",
+    "borsa",
+    "burad",
+    "büyük",
+    "deva",
+    "değer",
+    "düşüş",
+    "eleşt",
+    "etkil",
+    "fon",
+    "geril",
+    "geçme",
+    "göre",
+    "halka",
+    "iktid",
+    "isiml",
+    "kaybı",
+    "kayıp",
+    "korum",
+    "krizi",
+    "lider",
+    "lık",
+    "milya",
+    "orada",
+    "parti",
+    "payla",
+    "piyas",
+    "rağme",
+    "serma",
+    "serve",
+    "sonun",
+    "spk",
+    "suçla",
+    "süreç",
+    "ulaşt",
+    "var",
+    "veril",
+    "vurgu",
+    "yakla",
+    "yana",
+    "yani",
+    "yapan",
+    "yatır",
+    "yaşan",
+    "yok",
+    "yol",
+    "yükse",
+    "yüzde",
+    "zarar",
+    "çıktı",
+    "şimdi",
+    "şirke"
+   ],
+   "at": "2026-12-17T16:09:13.543310+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7b0bc1b844",
-   "post_id": "529346797199852_1502464065326634",
-   "title": "Maduro esir alınmıştı: Trump, Venezuela'nın petrol rezervlerini de ABD'nin saydı",
-   "at": "2026-12-15T20:40:00.238780+00:00",
-   "yazim": "claude",
-   "metin": "ABD Başkanı Donald Trump, Venezuela'nın petrol rezervlerini de ABD'ninkilere ekleyince dünya rezervlerinin yüzde 52'sinden fazlasının kendilerinde olduğunu öne sürdü.\n\n— Açıklama Miami'deki G20 Liderler Zirvesi'nde yapıldı.\n— ABD, Venezuela Devlet Başkanı Nicolas Maduro'yu esir almıştı.\n— Trump'ın sözleri, Washington'un Venezuela'nın petrol kaynaklarına yönelik politikasını yeniden gündeme getirdi.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/abd-baskani-trump-venezuela-rezervleriyle-dunya-petrolunun-52sinden-fazlasina-sahip-olduklarini-soyledi/4160358",
-    "BirGün: https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255"
-   ]
-  },
   {
    "id": "8f09d5f763",
    "post_id": "529346797199852_1502473318659042",
@@ -15504,6 +15570,17 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/made-in-eu-onayina-turkiye-den-ilk-tepki-yasalassa-bile-baski-yapmayi-surdurecegiz-2565789",
     "Diken: https://www.diken.com.tr/made-in-eu-icin-muzakere-onayi-turkiye-icin-neden-onemli/?utm_source=rss&utm_medium=rss&utm_campaign=made-in-eu-icin-muzakere-onayi-turkiye-icin-neden-onemli"
    ]
+  },
+  {
+   "id": "16d0800046",
+   "post_id": "529346797199852_1504357491803958",
+   "title": "Babacan fon vurgununda yeni zararı açıkladı: Borsadaki servet kaybı 185 milyar dolara yükseldi",
+   "at": "2026-12-17T16:09:13.543310+00:00",
+   "yazim": "claude",
+   "metin": "DEVA Partisi lideri Ali Babacan, fon krizinde borsadaki servet kaybının 185 milyar dolara çıktığını söyledi.\n\n— Babacan daha önce bu kaybı 173 milyar dolar olarak açıklamıştı.\n— SPK verilerine göre halka açık şirketlerin piyasa değeri ağustos sonundaki 479 milyar dolardan 294 milyar dolara geriledi.\n— Babacan, borsaya yatırım yapan yaklaşık 7 milyon kişinin bu süreçten etkilendiğini belirtti.\n\nAli Babacan:\n\n“Yani şimdi oradaki 20 milyar doların 16 milyar doları yok. Ama asıl buradaki büyük kayıp 185 milyar dolarlık bir değer kaybı var. Servet kaybı var.”\n\nBabacan, soruşturma başlayalı üç ay geçmesine rağmen isimlerin açıklanmadığını eleştirdi ve iktidarı bazı isimleri korumakla suçladı.",
+   "sources": [
+    "Karar: https://www.karar.com/guncel-haberler/babacan-fon-vurgununda-yeni-zarari-acikladi-borsadaki-servet-kaybi-185-2090972"
+   ]
   }
  ],
  "fails": {
@@ -15684,7 +15761,6 @@
  },
  "fail_log": [
   "2026-12-17T05:46 Uz. Dr. Melek Didem Aslan’dan ağrılara karşı \"osteopati\" uya -> ValueError: yanıt okunamadı",
-  "2026-12-17T05:46 Uz. Dr. Melek Didem Aslan’dan ağrılara karşı \"osteopati\" uya -> ValueError: yanıt okunamadı",
   "2026-12-17T05:46 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
   "2026-12-17T05:46 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
   "2026-12-17T05:46 Atilla Özsever: Asgari Ücret Tespit Komisyonu toplantıları o -> ValueError: yanıt okunamadı",
@@ -15722,7 +15798,8 @@
   "2026-12-17T15:43 Avrupa'nın hazır giyim pazarında Türkiye kan kaybediyor: Çin -> ValueError: yanıt okunamadı",
   "2026-12-17T15:56 Başaran Aksu’nun sözlerine atıf yapmıştı: Feyza Kayaaltı tah -> ValueError: yanıt okunamadı",
   "2026-12-17T15:56 İsviçre’den Türkiye’ye dönen yazar Suzan Samancı’ya yurtdışı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-17T15:56 'Made in EU' için müzakere onayı: Türkiye için neden önemli? -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-17T15:56 'Made in EU' için müzakere onayı: Türkiye için neden önemli? -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-17T16:09 Babacan fon vurgununda yeni zararı açıkladı: Borsadaki serve -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
