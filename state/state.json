@@ -2,37 +2,6 @@
  "seen": [
   {
    "fp": [
-    "4",
-    "balık",
-    "büyük",
-    "depre"
-   ],
-   "tok": [
-    "acil",
-    "afad",
-    "afet",
-    "balık",
-    "belir",
-    "büyük",
-    "depre",
-    "derin",
-    "durum",
-    "duyur",
-    "geldi",
-    "göre",
-    "ilçes",
-    "kilom",
-    "meyda",
-    "sarsı",
-    "sındı",
-    "yerin",
-    "yönet",
-    "ölçül"
-   ],
-   "at": "2026-12-16T17:36:33.259393+00:00"
-  },
-  {
-   "fp": [
     "20",
     "den",
     "dolar",
@@ -12830,22 +12799,87 @@
     "şirke"
    ],
    "at": "2026-12-18T05:35:03.507539+00:00"
+  },
+  {
+   "fp": [
+    "bddk",
+    "kartı",
+    "kredi",
+    "yapıl"
+   ],
+   "tok": [
+    "alına",
+    "aralı",
+    "ardın",
+    "aya",
+    "aylık",
+    "banka",
+    "başla",
+    "başvu",
+    "bddk",
+    "bilin",
+    "bin",
+    "binde",
+    "birey",
+    "borcu",
+    "borç",
+    "borçl",
+    "dahil",
+    "dan",
+    "değiş",
+    "dilim",
+    "doluy",
+    "duyur",
+    "dönem",
+    "esas",
+    "faiz",
+    "faizi",
+    "faizl",
+    "fazla",
+    "gecik",
+    "gerek",
+    "girec",
+    "günde",
+    "güçlü",
+    "hesap",
+    "ihtiy",
+    "ikinc",
+    "ilgil",
+    "itiba",
+    "içind",
+    "kartı",
+    "kmh",
+    "kredi",
+    "kısme",
+    "liray",
+    "mart",
+    "müşte",
+    "ocak",
+    "olmas",
+    "oranl",
+    "peş",
+    "peşe",
+    "süre",
+    "sınır",
+    "tamam",
+    "uygul",
+    "yapıl",
+    "yaşay",
+    "yenid",
+    "yükse",
+    "yürür",
+    "yüzde",
+    "zaman",
+    "çıkar",
+    "çıktı",
+    "ödeme",
+    "ödenm",
+    "ödeye"
+   ],
+   "at": "2026-12-18T05:47:35.480556+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "8430c3b9e2",
-   "post_id": "529346797199852_1502983588608015",
-   "title": "Kars'ta minibüs ile otomobil kafa kafaya çarpıştı: 1 ölü, 9 yaralı",
-   "at": "2026-12-16T09:44:35.528580+00:00",
-   "yazim": "claude",
-   "metin": "Kars-Kağızman kara yolunda minibüs ile otomobil kafa kafaya çarpıştı, otomobildeki avukat hayatını kaybetti.\n\n— Kazanın nedeni henüz belirlenemedi.\n— Kazayı gören vatandaşların ihbarı üzerine sağlık, polis ve jandarma ekipleri olay yerine sevk edildi.\n— Minibüste bulunan dokuz kişi yaralandı ve Kağızman ile Kars'taki hastanelere sevk edildi.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/kutahyada-otomobil-ile-motosiklet-carpisti-1-olu-966726.html",
-    "Sözcü: https://www.sozcu.com.tr/kutahya-da-olum-kavsagi-otomobil-ile-motosiklet-carpisti-1-olu-1-yarali-p390030",
-    "Karar: https://www.karar.com/sehir-haberleri/karsta-minibus-ile-otomobil-kafa-kafaya-carpisti-1-olu-9-yarali-2090617"
-   ]
-  },
   {
    "id": "1207a09f6e",
    "post_id": "529346797199852_1502992111940496",
@@ -15414,6 +15448,18 @@
     "Sözcü: https://www.sozcu.com.tr/son-dakika-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi-p390601",
     "Karar: https://www.karar.com/spor-haberleri/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-gozaltinda-2091030",
     "Diken: https://www.diken.com.tr/yasadisi-bahis-tff-yoneticisi-tahir-ediz-kiray-gozaltinda/?utm_source=rss&utm_medium=rss&utm_campaign=yasadisi-bahis-tff-yoneticisi-tahir-ediz-kiray-gozaltinda"
+   ]
+  },
+  {
+   "id": "63f8c15aaa",
+   "post_id": "529346797199852_1504903958415978",
+   "title": "Merkez Bankası ve BDDK'dan peş peşe kararlar: Kredi kartı ve ihtiyaç kredisi borçlarına 48 ay yapılandırma",
+   "at": "2026-12-18T05:47:35.480556+00:00",
+   "yazim": "claude",
+   "metin": "Ödeme güçlüğü yaşayanlar, kredi kartı ve ihtiyaç kredisi borçlarını 48 aya kadar yeniden yapılandırabilecek.\n\n— Dönem borcunu kısmen ya da tamamen ödeyemeyen kredi kartı borçları yapılandırmaya dahil edildi.\n— İhtiyaç kredileri ve ek hesap olarak bilinen KMH borçlarında ödemenin 30 günden fazla gecikmiş olması gerekiyor.\n— Başvurular 17 Aralık 2026'dan itibaren üç ay içinde borçlanılan bankaya yapılacak; süre 17 Mart 2027'de doluyor.\n— Merkez Bankası, yapılandırılan kredi kartı borçlarına uygulanacak aylık faizi yüzde 2,94'ün üzerine çıkarmayacak.\n— Kredi kartı faiz dilimlerinin sınırları da yükseltildi: ilk dilim 30 binden 40 bin liraya, ikinci sınır 180 binden 200 bin liraya çıktı. Bu değişiklik 1 Ocak 2027'de yürürlüğe girecek.",
+   "sources": [
+    "CNN Türk: https://www.cnnturk.com/ekonomi/bddk-kredi-karti-yapilandirma-hesaplama-2026-bddk-kredi-yapilandirma-basladi-mi-ne-zaman-kredi-karti-yapilandirma-faiz-oranlari-3508755",
+    "Karar: https://www.karar.com/ekonomi-haberleri/merkez-bankasi-ve-bddkdan-pes-pese-kararlar-kredi-karti-ve-ihtiyac-2091032"
    ]
   }
  ],
