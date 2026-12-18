@@ -12278,6 +12278,40 @@
     "şube"
    ],
    "at": "2026-12-18T19:33:18.786995+00:00"
+  },
+  {
+   "fp": [
+    "diyec",
+    "gidiy",
+    "lan",
+    "tanju",
+    "çolak"
+   ],
+   "tok": [
+    "ben",
+    "beşik",
+    "burad",
+    "diyec",
+    "endiş",
+    "eski",
+    "etmes",
+    "galat",
+    "gidiy",
+    "golcü",
+    "göste",
+    "lan",
+    "oyunc",
+    "spor",
+    "sözle",
+    "tanju",
+    "taraf",
+    "tayım",
+    "tepki",
+    "vlaho",
+    "yorum",
+    "çolak"
+   ],
+   "at": "2026-12-18T19:37:45.359335+00:00"
   }
  ],
  "posted": [
@@ -15055,17 +15089,11 @@
   "aa7ae715d2": 1,
   "6b66d796d1": 1,
   "143f71f244": 1,
-  "0f6a851fb2": 3,
   "cce4f40a30": 1,
-  "878b993890": 2
+  "878b993890": 3,
+  "7c8fc861b2": 1
  },
  "fail_log": [
-  "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
-  "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
-  "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
-  "2026-12-18T12:50 Anthropic'in CEO'su Dario Amodei: Yapay zekaya dair kritik k -> ValueError: yanıt okunamadı",
-  "2026-12-18T12:50 Anthropic'in CEO'su Dario Amodei: Yapay zekaya dair kritik k -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-18T13:03 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
   "2026-12-18T13:41 Japonya'da 7,2 büyüklüğünde deprem -> ValueError: yanıt okunamadı",
   "2026-12-18T13:54 27 ilde operasyon düzenlenmişti: Devre mülk soruşturmasında  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T14:06 YENİ Partili Zeybek'ten asgari ücret tepkisi: \"Ya çığlığı du -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15099,7 +15127,13 @@
   "2026-12-18T19:33 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
   "2026-12-18T19:33 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
   "2026-12-18T19:33 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
-  "2026-12-18T19:33 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: yanıt okunamadı"
+  "2026-12-18T19:33 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:38 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:38 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: cümle yarım kalmış: '— Bu rakam Birleşik'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-18T19:38 Tanju Çolak: Ne diyecek lan? Gidiyorum mu diyecek? -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:38 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:38 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:38 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
