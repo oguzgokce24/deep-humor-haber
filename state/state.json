@@ -12282,20 +12282,105 @@
     "ölümc"
    ],
    "at": "2026-12-18T22:19:02.598350+00:00"
+  },
+  {
+   "fp": [
+    "18",
+    "aralı",
+    "kazan",
+    "kim",
+    "maste",
+    "oyunu",
+    "ödül"
+   ],
+   "tok": [
+    "adayı",
+    "aralı",
+    "edili",
+    "eleme",
+    "giren",
+    "hafta",
+    "kazan",
+    "kim",
+    "maste",
+    "merak",
+    "oyunu",
+    "peki",
+    "potas",
+    "sonuc",
+    "yarış",
+    "ödül"
+   ],
+   "at": "2026-12-18T22:20:20.699796+00:00"
+  },
+  {
+   "fp": [
+    "2027",
+    "borç",
+    "bütçe",
+    "erbak",
+    "faiz",
+    "fatih",
+    "genel",
+    "imtiy",
+    "israf",
+    "kurul",
+    "nda",
+    "tbmm",
+    "var",
+    "vergi",
+    "yılı",
+    "zam"
+   ],
+   "tok": [
+    "borç",
+    "bulun",
+    "bütçe",
+    "dayan",
+    "dediğ",
+    "depre",
+    "değer",
+    "dönüş",
+    "eleşt",
+    "emekl",
+    "emekç",
+    "erbak",
+    "faiz",
+    "faize",
+    "fatih",
+    "gelec",
+    "genel",
+    "görüş",
+    "güven",
+    "iktid",
+    "ilişk",
+    "imtiy",
+    "israf",
+    "kanun",
+    "kurul",
+    "kuruş",
+    "madde",
+    "nda",
+    "nin",
+    "parti",
+    "refah",
+    "tbmm",
+    "tekli",
+    "trily",
+    "var",
+    "vergi",
+    "yenid",
+    "yok",
+    "yılda",
+    "yılı",
+    "zam",
+    "ödend",
+    "üncü"
+   ],
+   "at": "2026-12-18T22:20:47.463627+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a686e2b6c4",
-   "post_id": "529346797199852_1503721085200932",
-   "title": "Küba'da 709 mahkûma af: Tahliyeler başladı",
-   "at": "2026-12-17T02:01:09.514751+00:00",
-   "yazim": "claude",
-   "metin": "Küba hükümeti 709 mahkûma af çıkardı, tahliyeler başladı.\n\nKarar, Vatikan ile yürütülen görüşmelerin ardından Noel öncesinde alındı.\n\n— Tahliye edilenler arasında 2021'deki protestolar nedeniyle hüküm giyenler de var.\n— Küba İnsan Hakları Gözlemevi, şimdiye kadar 23 kişinin serbest bırakıldığını açıkladı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/kuba-da-709-mahkuma-af-tahliyeler-basladi-752491"
-   ]
-  },
   {
    "id": "6a8669b336",
    "post_id": "529346797199852_1503731108533263",
@@ -14869,6 +14954,17 @@
     "ANKA: https://ankahaber.net/haber/kemal-kilicdaroglu-anayasadan-once-siyasi-ahlak-kanunu-na-ihtiyacimiz-var-30c35d4b",
     "BirGün: https://www.birgun.net/haber/chp-nin-basina-mutlak-butlan-karariyla-atanan-kemal-kilicdaroglu-siyasi-ahlak-kanunu-na-ihtiyacimiz-var-752871"
    ]
+  },
+  {
+   "id": "6e907089ca",
+   "post_id": "529346797199852_1505659511673756",
+   "title": "2027 yılı bütçesi TBMM Genel Kurulu'nda Fatih Erbakan: Bütçenizde borç, faiz, zam, vergi, israf ve imtiyazlılar var",
+   "at": "2026-12-18T22:20:47.463627+00:00",
+   "yazim": "claude",
+   "metin": "Fatih Erbakan, 2027 bütçe görüşmelerinde:\n\n“Bütçede faize trilyonlar var, depreme, güvenliğe, geleceğe kuruş yok.\n\nBu bütçede emeklilerimiz yok, bu bütçede emekçilerimiz yok.”\n\n— TBMM Genel Kurulu'nda 2027 Yılı Bütçe Kanunu Teklifi'nin 9 ile 14'üncü maddeleri görüşülüyor.\n— Erbakan, iktidarın \"Dayanıklılık, Refah ve Dönüşüm Bütçesi\" dediği teklifi eleştirdi.\n— Erbakan, 25 yılda bir trilyon dolar faiz ödendiğini söyledi.",
+   "sources": [
+    "ANKA: https://ankahaber.net/haber/2027-yili-butcesi-tbmm-genel-kurulu-nda-fatih-erbakan-butcenizde-borc-faiz-zam-vergi-israf-ve-imtiyazlilar-var-36bad218"
+   ]
   }
  ],
  "fails": {
@@ -15066,16 +15162,9 @@
   "cce4f40a30": 1,
   "7c8fc861b2": 1,
   "36c89e3606": 1,
-  "72d7ca87a5": 2,
-  "13207b9949": 1
+  "13207b9949": 2
  },
  "fail_log": [
-  "2026-12-18T21:29 Çamurun altında su basıncıyla hasat yapıyorlar: Pazarın yarı -> ValueError: yanıt okunamadı",
-  "2026-12-18T21:29 Çamurun altında su basıncıyla hasat yapıyorlar: Pazarın yarı -> ValueError: yanıt okunamadı",
-  "2026-12-18T21:29 Sefa Mehmetoğlu yazdı | Demokrasi krizine alternatif çözüm:  -> ValueError: yanıt okunamadı",
-  "2026-12-18T21:29 Sefa Mehmetoğlu yazdı | Demokrasi krizine alternatif çözüm:  -> ValueError: yanıt okunamadı",
-  "2026-12-18T21:29 Sefa Mehmetoğlu yazdı | Demokrasi krizine alternatif çözüm:  -> ValueError: yanıt okunamadı",
-  "2026-12-18T21:32 Çamurun altında su basıncıyla hasat yapıyorlar: Pazarın yarı -> ValueError: yanıt okunamadı",
   "2026-12-18T21:32 Çamurun altında su basıncıyla hasat yapıyorlar: Pazarın yarı -> ValueError: yanıt okunamadı",
   "2026-12-18T21:32 Çamurun altında su basıncıyla hasat yapıyorlar: Pazarın yarı -> ValueError: yanıt okunamadı",
   "2026-12-18T21:32 Sefa Mehmetoğlu yazdı | Demokrasi krizine alternatif çözüm:  -> ValueError: yanıt okunamadı",
@@ -15109,7 +15198,13 @@
   "2026-12-18T22:19 Bakan Çiftçi: Diyarbakır’da nöbeti iş insanları devralsın -> ValueError: yanıt okunamadı",
   "2026-12-18T22:19 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
   "2026-12-18T22:19 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
-  "2026-12-18T22:19 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı"
+  "2026-12-18T22:19 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
+  "2026-12-18T22:20 MasterChef Türkiye'de haftanın ödül oyununu kim kazandı? 18  -> ValueError: yanıt okunamadı",
+  "2026-12-18T22:20 MasterChef Türkiye'de haftanın ödül oyununu kim kazandı? 18  -> ValueError: yanıt okunamadı",
+  "2026-12-18T22:20 MasterChef Türkiye'de haftanın ödül oyununu kim kazandı? 18  -> ValueError: yanıt okunamadı",
+  "2026-12-18T22:20 Bakan Çiftçi: Diyarbakır’da nöbeti iş insanları devralsın -> ValueError: yanıt okunamadı",
+  "2026-12-18T22:20 Bakan Çiftçi: Diyarbakır’da nöbeti iş insanları devralsın -> ValueError: yanıt okunamadı",
+  "2026-12-18T22:20 Bakan Çiftçi: Diyarbakır’da nöbeti iş insanları devralsın -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
