@@ -2,73 +2,6 @@
  "seen": [
   {
    "fp": [
-    "abluk",
-    "dan",
-    "hesap",
-    "iran",
-    "uyarı",
-    "verec"
-   ],
-   "tok": [
-    "abd",
-    "abluk",
-    "alına",
-    "asker",
-    "açıda",
-    "bekay",
-    "belir",
-    "bunda",
-    "dan",
-    "deniz",
-    "deste",
-    "değer",
-    "dışiş",
-    "gerek",
-    "herha",
-    "hesap",
-    "hukuk",
-    "ilerl",
-    "iran",
-    "ismai",
-    "işbir",
-    "katıl",
-    "konse",
-    "konus",
-    "krizi",
-    "körfe",
-    "kırma",
-    "liman",
-    "mali",
-    "nin",
-    "nitel",
-    "planı",
-    "sert",
-    "sorum",
-    "suç",
-    "suçla",
-    "söz",
-    "sözcü",
-    "tutac",
-    "tutul",
-    "türlü",
-    "uyarı",
-    "uygul",
-    "verec",
-    "veren",
-    "verme",
-    "yardı",
-    "yönel",
-    "ülke",
-    "ülkel",
-    "ülkey",
-    "ürdün",
-    "üyesi",
-    "şekil"
-   ],
-   "at": "2026-12-16T19:43:35.600604+00:00"
-  },
-  {
-   "fp": [
     "ara",
     "engel",
     "eğiti",
@@ -12893,23 +12826,50 @@
     "üzeri"
    ],
    "at": "2026-12-18T07:43:20.435926+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "arama",
+    "batma",
+    "petro",
+    "ruhsa",
+    "tpao",
+    "yıllı"
+   ],
+   "tok": [
+    "aland",
+    "arama",
+    "araya",
+    "açıyo",
+    "batma",
+    "bin",
+    "boyun",
+    "gazet",
+    "genel",
+    "hekta",
+    "işler",
+    "maden",
+    "mapeg",
+    "müdür",
+    "nun",
+    "petro",
+    "resmi",
+    "ruhsa",
+    "tpao",
+    "verdi",
+    "veril",
+    "yapma",
+    "yayım",
+    "yıl",
+    "yıllı",
+    "çalış",
+    "önünü"
+   ],
+   "at": "2026-12-18T07:56:04.278837+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "4645606ba8",
-   "post_id": "529346797199852_1503080128598361",
-   "title": "Fenerbahçe Futbol Direktörü Oğuz Çetin: \"Akademiyi geliştireceğiz\"",
-   "at": "2026-12-16T11:51:56.869627+00:00",
-   "yazim": "claude",
-   "metin": "Fenerbahçe Futbol Direktörü Oğuz Çetin, Maltepe Futbol Akademisi için:\n\n“Akademide yarışmak değil, gelişmek önemli.\n\nAkademinin toplam yapısı U6’dan U19’a kadar olacak ve her yaş grubunun kendi müfredatı olacak.”\n\n— Beş yıl içinde A takım kadrosunun yüzde 30’unun akademiden yetişen futbolculardan oluşması hedefleniyor.\n— Her yaş grubunun yıllık müfredatının 2-3 ay içinde hazır olması planlanıyor.\n— Antrenör seçimi ve yeterlilik kriterleri de öncelikli konular arasında.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/spor/fenerbahce-futbol-direktoru-oguz-cetinin-hedefi-akademiye-oyun-kimligi-kazandirmak/4161161",
-    "CNN Türk: https://www.cnnturk.com/spor/futbol/fenerbahce-futbol-direktoru-oguz-cetin-akademideki-yeni-hedeflerini-duyurdu-3507929",
-    "BirGün: https://www.birgun.net/haber/fenerbahce-futbol-direktoru-oguz-cetin-akademiyi-gelistirecegiz-752396",
-    "Sözcü Spor: https://www.sozcu.com.tr/oguz-cetin-akademi-projesinin-detaylarini-acikladi-p390126"
-   ]
-  },
   {
    "id": "bc7444660f",
    "post_id": "529346797199852_1503091118597262",
@@ -15461,6 +15421,19 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/doviz-kurlarinda-son-durum-dolar-ve-euro-gune-nasil-basladi-752717",
     "Karar: https://www.karar.com/ekonomi-haberleri/dovizde-yeni-gun-rakamlari-dolar-ve-euro-yukselisle-acildi-2091064"
+   ]
+  },
+  {
+   "id": "405eac4516",
+   "post_id": "529346797199852_1504985718407802",
+   "title": "Resmi Gazete yayımladı: TPAO'ya Batman'da petrol araması için 5 yıllık ruhsat",
+   "at": "2026-12-18T07:56:04.278837+00:00",
+   "yazim": "claude",
+   "metin": "Batman'da 11 bin 702 hektarlık alanda petrol araması için TPAO'ya 5 yıllık ruhsat verildi.\n\n— Kararı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG) verdi ve Resmi Gazete'de yayımlandı.\n\n— Ruhsat, TPAO'nun bu alanda 5 yıl boyunca petrol arama çalışması yapmasının önünü açıyor.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi/4163327",
+    "TRT Haber: https://www.trthaber.com/haber/ekonomi/tpao-batmanda-5-yil-petrol-arayacak-967048.html",
+    "BirGün: https://www.birgun.net/haber/resmi-gazete-yayimladi-tpao-ya-batman-da-petrol-aramasi-icin-5-yillik-ruhsat-752721"
    ]
   }
  ],
