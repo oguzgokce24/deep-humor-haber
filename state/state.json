@@ -12230,6 +12230,54 @@
     "çıkma"
    ],
    "at": "2026-12-18T19:12:43.027982+00:00"
+  },
+  {
+   "fp": [
+    "beyaz",
+    "binas",
+    "etmiş",
+    "ferdi",
+    "fil",
+    "konu",
+    "makal",
+    "mücad",
+    "ulusl",
+    "yıkıl",
+    "zeyre"
+   ],
+   "tok": [
+    "akade",
+    "akbul",
+    "bayar",
+    "beled",
+    "beyaz",
+    "binas",
+    "büyük",
+    "celal",
+    "etmiş",
+    "ettiğ",
+    "fatma",
+    "ferdi",
+    "fil",
+    "hazır",
+    "konu",
+    "makal",
+    "manis",
+    "mimar",
+    "mücad",
+    "odası",
+    "sinem",
+    "ulusl",
+    "yaşam",
+    "yitir",
+    "yıkıl",
+    "zeyre",
+    "çakal",
+    "ünive",
+    "şebne",
+    "şube"
+   ],
+   "at": "2026-12-18T19:33:18.786995+00:00"
   }
  ],
  "posted": [
@@ -15007,16 +15055,11 @@
   "aa7ae715d2": 1,
   "6b66d796d1": 1,
   "143f71f244": 1,
-  "71ed39c9a8": 2,
-  "0f6a851fb2": 2,
+  "0f6a851fb2": 3,
   "cce4f40a30": 1,
-  "878b993890": 1
+  "878b993890": 2
  },
  "fail_log": [
-  "2026-12-18T10:03 “Komşunun çocuklarını okula bırakıyorum” dedi, servisçiler ş -> ValueError: cümle yarım kalmış: 'ılıyor. Edip Üzen, sürücünün ticari amaç'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-18T10:29 Özlem Posbaşoğlu'nun güzellik merkezlerine 4 ilde 'kara para -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-18T10:55 Yılın son e-YDS sınavı yarın yapılacak: 5 bin 320 aday katıl -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-18T12:24 İBB'yi etkileyebilir: İmamoğlu’nun \"Ahmak davası\"nda dikkat  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
   "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
   "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
@@ -15052,7 +15095,11 @@
   "2026-12-18T19:29 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
   "2026-12-18T19:29 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
   "2026-12-18T19:29 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
-  "2026-12-18T19:29 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: yanıt okunamadı"
+  "2026-12-18T19:29 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:33 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:33 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:33 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
+  "2026-12-18T19:33 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
