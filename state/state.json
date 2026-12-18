@@ -12307,20 +12307,61 @@
     "şifac"
    ],
    "at": "2026-12-18T21:36:24.697829+00:00"
+  },
+  {
+   "fp": [
+    "doğan",
+    "halkt",
+    "havuz",
+    "patla",
+    "tagar",
+    "talan",
+    "tepki",
+    "yükle",
+    "çayı",
+    "üzeri"
+   ],
+   "tok": [
+    "alanl",
+    "açık",
+    "bizle",
+    "bırak",
+    "derel",
+    "değil",
+    "doğan",
+    "gerek",
+    "göste",
+    "halkt",
+    "havuz",
+    "hesab",
+    "indir",
+    "kayna",
+    "korum",
+    "kurul",
+    "kâr",
+    "munzu",
+    "müdah",
+    "ndaki",
+    "patla",
+    "sahas",
+    "satıl",
+    "suyun",
+    "sınır",
+    "tagar",
+    "talan",
+    "tepki",
+    "vadil",
+    "vurgu",
+    "yaşam",
+    "yükle",
+    "çayı",
+    "üzeri",
+    "şirke"
+   ],
+   "at": "2026-12-18T21:40:05.832660+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "3884530aee",
-   "post_id": "529346797199852_1503695791870128",
-   "title": "Murat Ağırel’in tutukluluğuna ‘devam’ kararı: 'Ceza yargılaması susturma aracı olamaz'",
-   "at": "2026-12-17T01:22:43.548938+00:00",
-   "yazim": "claude",
-   "metin": "Gazeteci Murat Ağırel'in tahliye talebi reddedildi; avukatı Başar Yaltı:\n\n“Ceza yargılaması gazetecilerin susturulmasının aracı olarak kullanılamaz.”\n\n— Ağırel, 14 Aralık'taki aylık tutukluluk incelemesinde tahliye edilmedi.\n— 19 Ekim'den bu yana tutuklu bulunuyor.\n— Avukat Oğuzhan Aslan, incelemenin SEGBİS üzerinden ve müdafilere haber verilmeden yapıldığını belirtti ve karara itiraz edeceklerini açıkladı.\n— Yaltı, suçtan ceza çıksa bile denetimli serbestlik koşulları nedeniyle Ağırel'in cezaevinde kalmasının gerekmeyeceğini savunuyor.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/murat-agirel-in-tutukluluguna-devam-karari-ceza-yargilamasi-susturma-araci-olamaz-2565600"
-   ]
-  },
   {
    "id": "80b0150a83",
    "post_id": "529346797199852_1503704768535897",
@@ -14892,6 +14933,17 @@
     "Habertürk: https://www.haberturk.com/dunya/romanya-kiyilarinda-2-gemi-iha-saldirisina-ugradi-3936155",
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/karadeniz-de-petrol-tankerine-iha-saldirisi-turk-kaptan-kayip-2566213"
    ]
+  },
+  {
+   "id": "230b5c877c",
+   "post_id": "529346797199852_1505633925009648",
+   "title": "Tagar Çayı üzerindeki yükleme havuzu patladı: Halktan doğanın talanına tepki",
+   "at": "2026-12-18T21:40:05.832660+00:00",
+   "yazim": "claude",
+   "metin": "Tagar Çayı'ndaki yükleme havuzu patladı, Munzur Koruma Kurulu tepki gösterdi:\n\n“Bizler için su, şirketlerin kâr hesabına indirgenebilecek bir kaynak değildir. Derelerimiz satılık, vadilerimiz talana açık, yaşam alanlarımız sınırsız müdahale sahası değildir.”\n\n— Kurul, suyun şirketlerin kâr hesabına bırakılmaması gerektiğini vurguladı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/tagar-cayi-uzerindeki-yukleme-havuzu-patladi-halktan-doganin-talanina-tepki-752870"
+   ]
   }
  ],
  "fails": {
@@ -15089,12 +15141,9 @@
   "cce4f40a30": 1,
   "7c8fc861b2": 1,
   "36c89e3606": 1,
-  "2a3c4ec43a": 1
+  "2a3c4ec43a": 2
  },
  "fail_log": [
-  "2026-12-18T19:42 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı",
-  "2026-12-18T19:42 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı",
-  "2026-12-18T20:46 BM'den açıklama: \"Genel Sekreter belirleme süreci devam ediy -> ValueError: yanıt okunamadı",
   "2026-12-18T20:59 Microsoft kararını verdi: Kuantum sonrası kriptografiye geçi -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-12-18T20:59 Tagar Çayı üzerindeki yükleme havuzu patladı: Halktan doğanı -> ValueError: yanıt okunamadı",
   "2026-12-18T20:59 Tagar Çayı üzerindeki yükleme havuzu patladı: Halktan doğanı -> ValueError: yanıt okunamadı",
@@ -15131,7 +15180,10 @@
   "2026-12-18T21:36 Sefa Mehmetoğlu yazdı | Demokrasi krizine alternatif çözüm:  -> ValueError: yanıt okunamadı",
   "2026-12-18T21:36 Berrin Sönmez yazdı | Tuzluca vakası: MEB, ASHB, DİB sorumlu -> ValueError: yanıt okunamadı",
   "2026-12-18T21:36 Berrin Sönmez yazdı | Tuzluca vakası: MEB, ASHB, DİB sorumlu -> ValueError: yanıt okunamadı",
-  "2026-12-18T21:36 Berrin Sönmez yazdı | Tuzluca vakası: MEB, ASHB, DİB sorumlu -> ValueError: yanıt okunamadı"
+  "2026-12-18T21:36 Berrin Sönmez yazdı | Tuzluca vakası: MEB, ASHB, DİB sorumlu -> ValueError: yanıt okunamadı",
+  "2026-12-18T21:40 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
+  "2026-12-18T21:40 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
+  "2026-12-18T21:40 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
