@@ -12238,20 +12238,72 @@
     "yoğun"
    ],
    "at": "2026-12-18T20:59:13.376255+00:00"
+  },
+  {
+   "fp": [
+    "iha",
+    "kapta",
+    "roman",
+    "saldı",
+    "tanke",
+    "türk"
+   ],
+   "tok": [
+    "ardın",
+    "bayra",
+    "bazı",
+    "bildi",
+    "bölge",
+    "doğru",
+    "düzen",
+    "edinc",
+    "geldi",
+    "gemi",
+    "gemid",
+    "giden",
+    "güney",
+    "haval",
+    "iha",
+    "ilerl",
+    "izmai",
+    "kanal",
+    "kapta",
+    "karad",
+    "kaybo",
+    "kayıp",
+    "kişil",
+    "kurta",
+    "kıyıl",
+    "ları",
+    "liman",
+    "meyda",
+    "müret",
+    "nın",
+    "olay",
+    "panam",
+    "petro",
+    "roman",
+    "savaş",
+    "sonra",
+    "sulin",
+    "sıras",
+    "tanke",
+    "taşım",
+    "tespi",
+    "ukray",
+    "uçağı",
+    "uğrad",
+    "uğray",
+    "vatan",
+    "yakla",
+    "yangı",
+    "yük",
+    "çıkan"
+   ],
+   "at": "2026-12-18T21:15:43.811891+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "acf71bb1bb",
-   "post_id": "529346797199852_1503687351870972",
-   "title": "Ocakta 40.207 TL alan işçi aralıkta 35.511 TL'ye düştü: Yıl içinde buharlaşan ücretler sendikaları ayağa kaldırdı",
-   "at": "2026-12-17T01:09:28.031275+00:00",
-   "yazim": "claude",
-   "metin": "Brüt 50.000 TL maaşlı bir işçinin Türkiye'deki net ücreti, yıl içinde ocakta 40.207 TL iken aralıkta 35.511 TL'ye düştü. Üç işçi konfederasyonu vergide adalet için ortak çıkış yaptı.\n\nTÜRK-İŞ, asgari ücret görüşmelerinin hemen öncesinde \"Vergide adalet istiyoruz\" çağrısıyla imza kampanyası başlattı. Konfederasyon, gelir vergisi dilimlerinin yeniden değerleme oranında artırılmasını ve ilk dilimin üst sınırının yükseltilmesini istiyor.\n\nHAK-İŞ Genel Başkanı Mahmut Arslan ise vergi yükünün çalışanların üzerinde toplandığını söyledi:\n\n\"Ülkemizdeki gelir vergisinin bütün yükünü, ağırlığını çalışanların üzerine inşa eden bu vergi sistemine itirazımız var.\"",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/yil-sonunda-net-ucret-neden-duser-sendikali-isciler-neden-brut-ucretle-2090796"
-   ]
-  },
   {
    "id": "3884530aee",
    "post_id": "529346797199852_1503695791870128",
@@ -14821,6 +14873,19 @@
     "NTV: https://www.ntv.com.tr/turkiye/bakan-fidandan-yogun-diplomasi-trafigi-1756185",
     "Habertürk: https://www.haberturk.com/dunya/son-dakika-bakan-fidan-iki-kritik-gorusme-3936154"
    ]
+  },
+  {
+   "id": "cc85bfc3c0",
+   "post_id": "529346797199852_1505619858344388",
+   "title": "Karadeniz’de petrol tankerine İHA saldırısı: Türk kaptan kayıp",
+   "at": "2026-12-18T21:15:43.811891+00:00",
+   "yazim": "claude",
+   "metin": "Romanya açıklarında, Ukrayna'nın İzmail Limanı'na giden Panama bayraklı petrol tankerine İHA ile saldırı düzenlendi.\n\n— Saldırının ardından çıkan yangında gemideki 14 mürettebattan 13'ü kurtarıldı.\n\n— Türk kaptanın kayıp olduğu bildirildi. Mürettebatın 8'i Türk vatandaşı.\n\n— Olay, Sulina Kanalı'nın güneyinde meydana geldi. Tanker olay sırasında yük taşımıyordu.\n\n— Romanya, bölgeye yaklaşan bazı İHA'ları tespit edince 6 savaş uçağını havalandırdı.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/romanya-aciklarinda-iha-saldirisina-ugrayan-tankerin-turk-kaptani-kayboldu-43419362",
+    "Habertürk: https://www.haberturk.com/dunya/romanya-kiyilarinda-2-gemi-iha-saldirisina-ugradi-3936155",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/karadeniz-de-petrol-tankerine-iha-saldirisi-turk-kaptan-kayip-2566213"
+   ]
   }
  ],
  "fails": {
@@ -15024,7 +15089,6 @@
  },
  "fail_log": [
   "2026-12-18T18:46 Dynobil: İkinci el araç alırken ekspertiz raporunun kapsamın -> ValueError: yanıt okunamadı",
-  "2026-12-18T18:46 Dynobil: İkinci el araç alırken ekspertiz raporunun kapsamın -> ValueError: yanıt okunamadı",
   "2026-12-18T19:12 Gol sesi çıkmadı: Fenerbahçe'ye Kasımpaşa çelmesi -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T19:12 Gol sesi çıkmadı: Fenerbahçe'ye Kasımpaşa çelmesi -> ValueError: yanıt okunamadı",
   "2026-12-18T19:25 Ferdi Zeyrek yıkılmaması için mücadele etmişti: Beyaz Fil bi -> ValueError: yanıt okunamadı",
@@ -15062,7 +15126,8 @@
   "2026-12-18T21:12 Berrin Sönmez yazdı | Tuzluca vakası: MEB, ASHB, DİB sorumlu -> ValueError: yanıt okunamadı",
   "2026-12-18T21:12 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
   "2026-12-18T21:12 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
-  "2026-12-18T21:12 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı"
+  "2026-12-18T21:12 Canını hiçe sayıyor, halatsız 25 metre tırmanıyor: Kaya balı -> ValueError: yanıt okunamadı",
+  "2026-12-18T21:15 Karadeniz’de petrol tankerine İHA saldırısı: Türk kaptan kay -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle"
  ],
  "x": {
   "bpthaber": {
