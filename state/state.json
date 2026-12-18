@@ -2,100 +2,6 @@
  "seen": [
   {
    "fp": [
-    "gazet",
-    "ihrac",
-    "resmi",
-    "soğan",
-    "yasak",
-    "yayım",
-    "çiçek"
-   ],
-   "tok": [
-    "anaya",
-    "arala",
-    "arazi",
-    "arsa",
-    "ayrıl",
-    "açık",
-    "açısı",
-    "bazı",
-    "başla",
-    "belir",
-    "deki",
-    "dikka",
-    "doğal",
-    "doğru",
-    "döndü",
-    "dönem",
-    "düzen",
-    "edile",
-    "edilm",
-    "ertel",
-    "esası",
-    "etkil",
-    "eylül",
-    "fiile",
-    "fiili",
-    "fiilî",
-    "gazet",
-    "geliş",
-    "getir",
-    "geçiş",
-    "girec",
-    "girme",
-    "göre",
-    "hakla",
-    "hisse",
-    "ibare",
-    "ihrac",
-    "ilgil",
-    "imar",
-    "iptal",
-    "izin",
-    "kanun",
-    "kapsı",
-    "kapıs",
-    "kayıt",
-    "kolay",
-    "konus",
-    "kota",
-    "kotal",
-    "kulla",
-    "kural",
-    "madde",
-    "merak",
-    "mevcu",
-    "miras",
-    "müsta",
-    "nasıl",
-    "nden",
-    "nun",
-    "olmad",
-    "parse",
-    "payla",
-    "resmi",
-    "sahib",
-    "sayıl",
-    "sonra",
-    "soğan",
-    "tanım",
-    "tapu",
-    "tapul",
-    "tapuy",
-    "taşın",
-    "tespi",
-    "veren",
-    "yasak",
-    "yasal",
-    "yayım",
-    "yeter",
-    "yoluy",
-    "yurtt"
-   ],
-   "at": "2026-12-17T08:42:50.279458+00:00"
-  },
-  {
-   "fp": [
     "damda",
     "itfai",
     "kadın",
@@ -12324,22 +12230,49 @@
     "test"
    ],
    "at": "2026-12-18T20:33:01.611909+00:00"
+  },
+  {
+   "fp": [
+    "belir",
+    "den",
+    "devam",
+    "ediyo",
+    "genel",
+    "sekre",
+    "sürec"
+   ],
+   "tok": [
+    "arası",
+    "ardın",
+    "belir",
+    "den",
+    "devam",
+    "dujar",
+    "ediyo",
+    "gelec",
+    "genel",
+    "guter",
+    "görev",
+    "görüş",
+    "güven",
+    "henüz",
+    "konse",
+    "konuy",
+    "sekre",
+    "sonuç",
+    "steph",
+    "sözcü",
+    "sürdü",
+    "sürec",
+    "süreç",
+    "sürüy",
+    "yerin",
+    "üyele"
+   ],
+   "at": "2026-12-18T20:46:07.937049+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "c98aed6b53",
-   "post_id": "529346797199852_1503669918539382",
-   "title": "HSK, Gökçeada ilçesinin yargı çevresini yeniden belirledi",
-   "at": "2026-12-17T00:43:03.420101+00:00",
-   "yazim": "claude",
-   "metin": "Çanakkale'nin Gökçeada ilçesi, Çanakkale Ağır Ceza Mahkemesi'nin yargı çevresinden çıkarılıp Keşan Ağır Ceza Mahkemesi'ne bağlandı.\n\n— Kararı Hakimler ve Savcılar Kurulu (HSK) aldı ve Resmi Gazete'de yayımlandı.\n— Gerekçe olarak adanın coğrafi durumu ile Keşan'a ulaşım imkânı gösterildi.\n— Karar 16 Aralık Çarşamba gününden itibaren uygulanacak.",
-   "sources": [
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/hsk-gokceadayi-kesan-agir-ceza-mahkemesi-yargi-cevresine-bagladi-43416873",
-    "CNN Türk: https://www.cnnturk.com/resmi-ilanlar/ankara-8-agir-ceza-mahkemesi-3507828",
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/hsk-gokceada-ilcesinin-yargi-cevresini-yeniden-belirledi-2565621"
-   ]
-  },
   {
    "id": "d4e69063bb",
    "post_id": "529346797199852_1503678485205192",
@@ -14904,6 +14837,17 @@
    "sources": [
     "Karar: https://www.karar.com/teknoloji-haberleri/googlein-onde-gelen-yapay-zeka-uzmani-istifa-etti-dunya-felakete-2091203"
    ]
+  },
+  {
+   "id": "d99133e750",
+   "post_id": "529346797199852_1505601465012894",
+   "title": "BM'den açıklama: \"Genel Sekreter belirleme süreci devam ediyor\"",
+   "at": "2026-12-18T20:46:07.937049+00:00",
+   "yazim": "claude",
+   "metin": "BM'de Guterres'in yerine gelecek Genel Sekreter için Güvenlik Konseyi üyeleri arasında görüşmeler sürüyor.\n\n— Konuyu BM Genel Sekreter Sözcüsü Stephane Dujarric açıkladı.\n— Görüşmeler sürdüğü için süreç henüz sonuçlanmadı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/bm-den-aciklama-genel-sekreter-belirleme-sureci-devam-ediyor-752850"
+   ]
   }
  ],
  "fails": {
@@ -15102,7 +15046,6 @@
   "7c8fc861b2": 1
  },
  "fail_log": [
-  "2026-12-18T14:06 YENİ Partili Zeybek'ten asgari ücret tepkisi: \"Ya çığlığı du -> ValueError: cümle yarım kalmış: ' ücretinin işçi temsilcileri olmadan gör'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T15:10 Şık’tan, “Bakan Danışmanı”nın babasıyla ilgili fon iddiası:  -> ValueError: yanıt okunamadı",
   "2026-12-18T15:10 Şık’tan, “Bakan Danışmanı”nın babasıyla ilgili fon iddiası:  -> ValueError: cümle yarım kalmış: ' olduğu iddiasını reddetti ve Birevim'in'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T16:01 Fon soruşturmasında çarpıcı iddia: Milyarlık SMS hizmetinin  -> ValueError: yanıt okunamadı",
@@ -15141,7 +15084,8 @@
   "2026-12-18T19:38 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı",
   "2026-12-18T19:42 1 milyon veri noktası incelendi: İnsanı gerçekten mutlu eden -> ValueError: cümle yarım kalmış: 'a Tamberg, amacı şöyle anlattı: Hedefimi'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T19:42 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı",
-  "2026-12-18T19:42 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı"
+  "2026-12-18T19:42 Bodrum Kadın Platformu'ndan Yasemin Engin açıklaması: Kadınl -> ValueError: yanıt okunamadı",
+  "2026-12-18T20:46 BM'den açıklama: \"Genel Sekreter belirleme süreci devam ediy -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
