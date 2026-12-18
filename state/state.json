@@ -2,90 +2,6 @@
  "seen": [
   {
    "fp": [
-    "bakan",
-    "dan",
-    "geçir",
-    "golan",
-    "gözde",
-    "güven",
-    "hapis",
-    "israi",
-    "polit",
-    "sözü"
-   ],
-   "tok": [
-    "aralı",
-    "ağırl",
-    "aşırı",
-    "belir",
-    "ben",
-    "dan",
-    "demok",
-    "değer",
-    "değiş",
-    "diyem",
-    "dönem",
-    "dışı",
-    "eleşt",
-    "esirl",
-    "filis",
-    "golan",
-    "guard",
-    "gvir",
-    "gözde",
-    "güven",
-    "hak",
-    "hakla",
-    "hal",
-    "hapis",
-    "hukuk",
-    "hüküm",
-    "iddia",
-    "ihlal",
-    "insan",
-    "ise",
-    "israi",
-    "izin",
-    "kalab",
-    "kaldı",
-    "kendi",
-    "korum",
-    "koşul",
-    "kötü",
-    "muame",
-    "olağa",
-    "parla",
-    "polit",
-    "refor",
-    "röpor",
-    "savun",
-    "sert",
-    "stand",
-    "sözü",
-    "sürül",
-    "takvi",
-    "the",
-    "tutul",
-    "ulusa",
-    "uygul",
-    "uzatt",
-    "verdi",
-    "veren",
-    "verme",
-    "yair",
-    "yenid",
-    "yetki",
-    "öncek",
-    "öne",
-    "örgüt",
-    "ülke",
-    "ıtama",
-    "şöyle"
-   ],
-   "at": "2026-12-16T14:26:01.403413+00:00"
-  },
-  {
-   "fp": [
     "9",
     "devri",
     "kaza",
@@ -12747,21 +12663,60 @@
     "ziyar"
    ],
    "at": "2026-12-18T02:25:11.341767+00:00"
+  },
+  {
+   "fp": [
+    "kıska",
+    "lübna",
+    "ortad",
+    "tansi",
+    "tasfi",
+    "yükse",
+    "ırak"
+   ],
+   "tok": [
+    "abd",
+    "ali",
+    "alıyo",
+    "başba",
+    "bırak",
+    "daki",
+    "denge",
+    "geldi",
+    "gelir",
+    "gerid",
+    "giriş",
+    "grupl",
+    "günün",
+    "hizbu",
+    "karşı",
+    "katai",
+    "kıska",
+    "lübna",
+    "ncı",
+    "nin",
+    "ordu",
+    "ortad",
+    "prote",
+    "saatl",
+    "sarsı",
+    "silah",
+    "strat",
+    "sürec",
+    "sürüy",
+    "tansi",
+    "tasfi",
+    "yer",
+    "yönel",
+    "yükse",
+    "zeydi",
+    "ültim",
+    "ırak"
+   ],
+   "at": "2026-12-18T02:38:04.966249+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "a1fc1cccef",
-   "post_id": "529346797199852_1502862925286748",
-   "title": "Döviz kurlarında son durum: Dolar ve euro güne yükselişle başladı",
-   "at": "2026-12-16T06:44:10.154203+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul serbest piyasasında dolar 51,2840 liradan, euro 55,1290 liradan güne başladı.\n\n— Dolar, önceki günün satış fiyatına göre 2,8 kuruş yükseldi.\n— Euro ise 6,1 kuruş değer kazandı.\n— Doların alış fiyatı 51,2820 lira, euronun alış fiyatı 55,1270 lira olarak belirlendi.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/doviz-kurlarinda-son-durum-dolar-ve-euro-gune-yukselisle-basladi-752291",
-    "Karar: https://www.karar.com/ekonomi-haberleri/piyasalarda-dolar-ve-euro-gune-yukselisle-basladi-2090571"
-   ]
-  },
   {
    "id": "96ed15a1ea",
    "post_id": "529346797199852_1502869758619398",
@@ -15368,6 +15323,17 @@
    "sources": [
     "BirGün: https://www.birgun.net/haber/arpagus-nerede-butce-dev-baskan-kayip-752692"
    ]
+  },
+  {
+   "id": "8fa8e1a6cf",
+   "post_id": "529346797199852_1504774528428921",
+   "title": "Ortadoğu'da tasfiye kıskacı: Irak ve Lübnan'da tansiyon yüksek",
+   "at": "2026-12-18T02:38:04.966249+00:00",
+   "yazim": "claude",
+   "metin": "Irak'ta ordu ile Kataib Hizbullah karşı karşıya geldi, Lübnan'da tasfiye girişimlerine karşı protestolar 16. gününü geride bıraktı.\n\n— ABD'nin silahlı grupları tasfiye stratejisi Ortadoğu'da dengeleri sarsıyor.\n\n— Irak'ta Başbakan Ali Zeydi'nin 72 saatlik ültimatomu sürecin merkezinde yer alıyor.\n\n— Lübnan'daki protestolar, silahlı grupların tasfiyesine yönelik girişimlere karşı sürüyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/ortadogu-da-tasfiye-kiskaci-irak-ve-lubnan-da-tansiyon-yuksek-752695"
+   ]
   }
  ],
  "fails": {
@@ -15551,13 +15517,10 @@
   "ac4d00d0ab": 1,
   "d07e35d13d": 2,
   "dc11d680b0": 1,
-  "3790498de8": 2
+  "3790498de8": 2,
+  "3e6f4dc0c7": 1
  },
  "fail_log": [
-  "2026-12-17T22:59 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:59 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:59 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:59 52 yıl önce bulunan cesedin kimliği DNA teknolojisiyle belir -> ValueError: yanıt okunamadı",
   "2026-12-17T23:12 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
   "2026-12-17T23:12 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
   "2026-12-17T23:12 İran Dışişleri Bakanı Arakçi: \"Düşman (ABD) yaptırımları art -> ValueError: yanıt okunamadı",
@@ -15593,7 +15556,11 @@
   "2026-12-18T01:21 YENİ Parti lideri Özel, Cumhuriyet’in sorularını yanıtladı:  -> ValueError: yanıt okunamadı",
   "2026-12-18T01:21 YENİ Parti lideri Özel, Cumhuriyet’in sorularını yanıtladı:  -> ValueError: yanıt okunamadı",
   "2026-12-18T01:34 YENİ Parti lideri Özel, Cumhuriyet’in sorularını yanıtladı:  -> ValueError: yanıt okunamadı",
-  "2026-12-18T01:34 YENİ Parti lideri Özel, Cumhuriyet’in sorularını yanıtladı:  -> ValueError: yanıt okunamadı"
+  "2026-12-18T01:34 YENİ Parti lideri Özel, Cumhuriyet’in sorularını yanıtladı:  -> ValueError: yanıt okunamadı",
+  "2026-12-18T02:38 Fon skandalı anketlere yansıdı: AKP'de erime sürüyor -> ValueError: yanıt okunamadı",
+  "2026-12-18T02:38 Fon skandalı anketlere yansıdı: AKP'de erime sürüyor -> ValueError: yanıt okunamadı",
+  "2026-12-18T02:38 Fon skandalı anketlere yansıdı: AKP'de erime sürüyor -> ValueError: yanıt okunamadı",
+  "2026-12-18T02:38 Ortadoğu'da tasfiye kıskacı: Irak ve Lübnan'da tansiyon yüks -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
