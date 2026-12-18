@@ -12706,23 +12706,80 @@
     "üzere"
    ],
    "at": "2026-12-18T04:28:28.212267+00:00"
+  },
+  {
+   "fp": [
+    "artıy",
+    "hava",
+    "sıcak",
+    "yağış",
+    "yok"
+   ],
+   "tok": [
+    "akden",
+    "artac",
+    "artma",
+    "artıy",
+    "batı",
+    "bekle",
+    "belir",
+    "bulut",
+    "buzla",
+    "bölge",
+    "den",
+    "derec",
+    "değiş",
+    "don",
+    "doğu",
+    "esece",
+    "gece",
+    "genel",
+    "göre",
+    "görül",
+    "hafif",
+    "hakim",
+    "hava",
+    "hızla",
+    "ila",
+    "ise",
+    "kar",
+    "karla",
+    "karış",
+    "kesim",
+    "kilom",
+    "kuvve",
+    "kuzey",
+    "mardi",
+    "meteo",
+    "müdür",
+    "nün",
+    "olaca",
+    "olmay",
+    "parça",
+    "pus",
+    "rüzga",
+    "saatl",
+    "saatt",
+    "sabah",
+    "sis",
+    "sivas",
+    "sıcak",
+    "tahmi",
+    "uyarı",
+    "yağab",
+    "yağmu",
+    "yağış",
+    "yer",
+    "yok",
+    "yönle",
+    "çevre",
+    "öngör",
+    "ülke"
+   ],
+   "at": "2026-12-18T04:44:44.607295+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "064fc1dd22",
-   "post_id": "529346797199852_1502938825279158",
-   "title": "İstanbul'da hava kirliliği kasımda yüzde 38 geriledi",
-   "at": "2026-12-16T08:39:40.317672+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da kasım ayında partikül madde kaynaklı hava kirliliği geçen yılın aynı dönemine göre yüzde 38 azaldı.\n\nİTÜ'nün araştırmasına göre düşüşte yağışlı ve rüzgarlı hava koşulları etkili oldu.\n\n— Kent genelindeki 26 istasyonda ortalama PM10 yoğunluğu 48,09 mikrogramdan 30,02 mikrograma indi.\n— 24 istasyonda düşüş görüldü. En büyük düşüş yüzde 61,91 ile Bağcılar'da yaşandı.\n— İki istasyonda artış kaydedildi. Selimiye'de kirlilik yüzde 77,85 yükseldi.\n— Prof. Dr. Hüseyin Toros, araç sayısı ile ısınma ve sanayi kaynaklı emisyonlarda önemli bir değişiklik olmadığını belirtti.",
-   "sources": [
-    "Anadolu Ajansı: https://www.aa.com.tr/tr/gundem/istanbulda-hava-kirliligi-kasimda-yuzde-38-azaldi/4160922",
-    "CNN Türk: https://www.cnnturk.com/yerel-haberler/istanbul/istanbulda-hava-kirliligi-kasimda-yuzde-38-azaldi-3507787",
-    "Habertürk: https://www.haberturk.com/gundem/istanbul-da-hava-kirliligi-kasimda-yuzde-38-azaldi-3935358",
-    "Karar: https://www.karar.com/sehir-haberleri/istanbulda-hava-kirliligi-kasimda-yuzde-38-geriledi-2090605"
-   ]
-  },
   {
    "id": "349135c951",
    "post_id": "529346797199852_1502947605278280",
@@ -15306,6 +15363,18 @@
    "sources": [
     "Karar: https://www.karar.com/ekonomi-haberleri/eft-fast-ve-havale-ucretlerine-yuzde-21-zam-2091019"
    ]
+  },
+  {
+   "id": "1f512670a4",
+   "post_id": "529346797199852_1504860988420275",
+   "title": "Meteoroloji 'den kuvvetli rüzgar uyarısı: Hava sıcaklıkları 6 derece artıyor, yağış yok",
+   "at": "2026-12-18T04:44:44.607295+00:00",
+   "yazim": "claude",
+   "metin": "Doğu Akdeniz'in iç kesimlerinde kuzeyli rüzgar saatte 40 ila 60 kilometre hızla kuvvetli esecek.\n\nMeteoroloji Genel Müdürlüğü'nün tahminine göre batı kesimlerde hava sıcaklıkları 3 ila 6 derece artacak, iç ve doğu bölgelerde ise belirgin bir değişiklik olmayacak.\n\n— Mardin çevrelerinde yağmur ve karla karışık yağmur bekleniyor.\n— Sivas çevrelerinde sabah saatlerinde hafif kar yağabilir.\n— İç ve doğu bölgelerde sabah ve gece saatlerinde pus, yer yer sis, buzlanma ve don görülecek.",
+   "sources": [
+    "Habertürk: https://www.haberturk.com/gundem/meteoroloji-den-aciklama-hava-sicakliklari-artiyor-yagis-yok-3935884",
+    "Karar: https://www.karar.com/guncel-haberler/meteoroloji-den-kuvvetli-ruzgar-uyarisi-hava-sicakliklari-6-derece-2091022"
+   ]
   }
  ],
  "fails": {
@@ -15499,7 +15568,6 @@
  "fail_log": [
   "2026-12-18T03:29 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
   "2026-12-18T03:29 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
-  "2026-12-18T03:29 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
   "2026-12-18T03:29 Fon, buğday, tapu, kimlik: Hırsız içeriden olunca kapı kilit -> ValueError: yanıt okunamadı",
   "2026-12-18T03:29 Fon, buğday, tapu, kimlik: Hırsız içeriden olunca kapı kilit -> ValueError: yanıt okunamadı",
   "2026-12-18T03:29 Fon, buğday, tapu, kimlik: Hırsız içeriden olunca kapı kilit -> ValueError: yanıt okunamadı",
@@ -15536,7 +15604,8 @@
   "2026-12-18T04:41 Hasadı aylarca sürüyor, tek tek elle toplanıyor: Doğu Karade -> ValueError: yanıt okunamadı",
   "2026-12-18T04:41 Nuri Kayış: 352 günün önemli olaylarını birkaç cümleyle hatı -> ValueError: yanıt okunamadı",
   "2026-12-18T04:41 Nuri Kayış: 352 günün önemli olaylarını birkaç cümleyle hatı -> ValueError: yanıt okunamadı",
-  "2026-12-18T04:41 Nuri Kayış: 352 günün önemli olaylarını birkaç cümleyle hatı -> ValueError: yanıt okunamadı"
+  "2026-12-18T04:41 Nuri Kayış: 352 günün önemli olaylarını birkaç cümleyle hatı -> ValueError: yanıt okunamadı",
+  "2026-12-18T04:44 Meteoroloji 'den kuvvetli rüzgar uyarısı: Hava sıcaklıkları  -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
