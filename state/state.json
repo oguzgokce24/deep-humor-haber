@@ -2,55 +2,6 @@
  "seen": [
   {
    "fp": [
-    "ağır",
-    "ceza",
-    "gökçe",
-    "hsk",
-    "mahke",
-    "yargı",
-    "çevre"
-   ],
-   "tok": [
-    "adanı",
-    "aldı",
-    "aralı",
-    "ağır",
-    "bağla",
-    "belir",
-    "ceza",
-    "coğra",
-    "durum",
-    "gazet",
-    "gerek",
-    "gökçe",
-    "göste",
-    "günün",
-    "hakim",
-    "hsk",
-    "ilişk",
-    "ilçes",
-    "imkân",
-    "itiba",
-    "keşan",
-    "kurul",
-    "nin",
-    "nun",
-    "resmi",
-    "savcı",
-    "ulaşı",
-    "uygul",
-    "yargı",
-    "yayım",
-    "yenid",
-    "çanak",
-    "çarşa",
-    "çevre",
-    "çıkar"
-   ],
-   "at": "2026-12-17T00:43:03.420101+00:00"
-  },
-  {
-   "fp": [
     "bitme",
     "değiş",
     "lehin",
@@ -12657,21 +12608,42 @@
     "özer"
    ],
    "at": "2026-12-18T12:37:22.168724+00:00"
+  },
+  {
+   "fp": [
+    "anthr",
+    "belir",
+    "bırak",
+    "ceo",
+    "gerek",
+    "ilişk",
+    "karar",
+    "yapay",
+    "zekay",
+    "özel",
+    "şirke"
+   ],
+   "tok": [
+    "amode",
+    "anthr",
+    "belir",
+    "bırak",
+    "ceo",
+    "dair",
+    "dario",
+    "gerek",
+    "ilişk",
+    "kriti",
+    "yalnı",
+    "yapay",
+    "zekay",
+    "özel",
+    "şirke"
+   ],
+   "at": "2026-12-18T12:50:18.963385+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7fec5f9772",
-   "post_id": "529346797199852_1503339535239087",
-   "title": "'Reis' filminin başrol oyuncusu Reha Beyoğlu'na 12 yıl 6 aya kadar hapis istemi",
-   "at": "2026-12-16T16:46:20.515017+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'un Beylikdüzü ilçesinde bir sitedeki kavgada 14 yaşındaki bir çocuğu darbettiği iddia edilen oyuncu Reha Beyoğlu için 10 yıl 3 aya kadar hapis istendi.\n\n— Savcılık, Beyoğlu'nun \"tehdit\" ve \"canavarca hisle kemik kırığı oluşturacak şekilde kasten yaralama\" suçlarından 2 yıl 11 aydan 10 yıl 3 aya kadar hapse çarptırılmasını istedi.\n\n— Oğlu için ise 2 yıl 3 aydan 4 yıl 6 aya kadar hapis talep edildi.\n\n— Olay 7 Aralık'ta, çocukların oynadığı kartopunun Beyoğlu'nun evinin camına çarpmasıyla başladı. Tartışma kısa sürede kavgaya dönüştü.\n\n— Çocuk, baba ve oğlunun tekme ve yumruklarla saldırdığını söyledi. Raporda çocukta kemik kırığı olduğu belirtildi.\n\n— Beyoğlu ise kavganın karşılıklı yaşandığını savundu ve suçlamaları reddetti. Soruşturmayı yürüten Büyükçekmece Cumhuriyet Başsavcılığı iddianameyi hazırladı.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/reis-filminin-basrol-oyuncusu-reha-beyoglu-na-12-yil-6-aya-kadar-hapis-istemi-752440",
-    "Karar: https://www.karar.com/hayat-haberleri/oyuncu-reha-beyoglu-icin-10-yil-3-aya-kadar-hapis-istendi-2090756"
-   ]
-  },
   {
    "id": "8f3e84330f",
    "post_id": "529346797199852_1503349325238108",
@@ -15221,6 +15193,19 @@
     "Sözcü: https://www.sozcu.com.tr/bakan-ciftci-den-suriyeliler-icin-carpici-cikis-is-insanlari-artik-gondermeyin-diyor-p390770",
     "Karar: https://www.karar.com/guncel-haberler/icisleri-bakani-suc-istatistiklerini-acikladi-bir-tek-dolandiriciligin-2091132"
    ]
+  },
+  {
+   "id": "38bd2693a1",
+   "post_id": "529346797199852_1505208208385553",
+   "title": "Anthropic'in CEO'su Dario Amodei: Yapay zekaya dair kritik kararlar özel şirketlere bırakılmamalı",
+   "at": "2026-12-18T12:50:18.963385+00:00",
+   "yazim": "claude",
+   "metin": "Anthropic CEO'su Dario Amodei, yapay zekaya ilişkin kritik kararların yalnızca özel şirketlere bırakılmaması gerektiğini söyledi.",
+   "sources": [
+    "Anadolu Ajansı: https://www.aa.com.tr/tr/dunya/anthropic-ceosu-yapay-zekaya-iliskin-kararlarin-ozel-sirketlere-birakilmamasi-gerektigini-belirtti/4163763",
+    "TRT Haber: https://www.trthaber.com/haber/dunya/anthropic-ceosu-yapay-zekaya-iliskin-kararlarin-ozel-sirketlere-birakilmamasi-gerektigini-belirtti-967084.html",
+    "BirGün: https://www.birgun.net/haber/anthropic-in-ceo-su-dario-amodei-yapay-zekaya-dair-kritik-kararlar-ozel-sirketlere-birakilmamali-752814"
+   ]
   }
  ],
  "fails": {
@@ -15412,14 +15397,10 @@
   "6f51cf678c": 1,
   "514530e05a": 1,
   "5ea92a4b0f": 1,
-  "aa7ae715d2": 1
+  "aa7ae715d2": 1,
+  "6b66d796d1": 1
  },
  "fail_log": [
-  "2026-12-18T03:46 Maraş-18 25 ülkede yetişiyor, 15 ülkeye gönderiliyor: İnceci -> ValueError: yanıt okunamadı",
-  "2026-12-18T03:46 Maraş-18 25 ülkede yetişiyor, 15 ülkeye gönderiliyor: İnceci -> ValueError: yanıt okunamadı",
-  "2026-12-18T04:02 Film yapımcısı takipçileriyle paylaştı, herkes şaşırdı: 1987 -> ValueError: yanıt okunamadı",
-  "2026-12-18T04:02 Film yapımcısı takipçileriyle paylaştı, herkes şaşırdı: 1987 -> ValueError: yanıt okunamadı",
-  "2026-12-18T04:02 Film yapımcısı takipçileriyle paylaştı, herkes şaşırdı: 1987 -> ValueError: yanıt okunamadı",
   "2026-12-18T04:15 Mark Zuckerberg yeniden baba oma heyecanı yaşadı: Dördüncü ç -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T04:28 Film yapımcısı takipçileriyle paylaştı, herkes şaşırdı: 1987 -> ValueError: yanıt okunamadı",
   "2026-12-18T04:28 Film yapımcısı takipçileriyle paylaştı, herkes şaşırdı: 1987 -> ValueError: yanıt okunamadı",
@@ -15454,7 +15435,12 @@
   "2026-12-18T10:03 “Komşunun çocuklarını okula bırakıyorum” dedi, servisçiler ş -> ValueError: cümle yarım kalmış: 'ılıyor. Edip Üzen, sürücünün ticari amaç'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T10:29 Özlem Posbaşoğlu'nun güzellik merkezlerine 4 ilde 'kara para -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-18T10:55 Yılın son e-YDS sınavı yarın yapılacak: 5 bin 320 aday katıl -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-18T12:24 İBB'yi etkileyebilir: İmamoğlu’nun \"Ahmak davası\"nda dikkat  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-18T12:24 İBB'yi etkileyebilir: İmamoğlu’nun \"Ahmak davası\"nda dikkat  -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
+  "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
+  "2026-12-18T12:50 Türkiye'nin yol haritası netleşti: Atina'da panik büyüyor! Y -> ValueError: yanıt okunamadı",
+  "2026-12-18T12:50 Anthropic'in CEO'su Dario Amodei: Yapay zekaya dair kritik k -> ValueError: yanıt okunamadı",
+  "2026-12-18T12:50 Anthropic'in CEO'su Dario Amodei: Yapay zekaya dair kritik k -> ValueError: cümle yarım kalmış: 'KATEGORİ: DÜNYA'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
  ],
  "x": {
   "bpthaber": {
