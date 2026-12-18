@@ -2,53 +2,6 @@
  "seen": [
   {
    "fp": [
-    "4",
-    "bahis",
-    "düzce",
-    "dışı",
-    "kişi",
-    "opera",
-    "tutuk",
-    "yasa"
-   ],
-   "tok": [
-    "adli",
-    "adliy",
-    "adres",
-    "aldı",
-    "alına",
-    "bahis",
-    "bırak",
-    "diğer",
-    "düzce",
-    "düzen",
-    "dışı",
-    "edile",
-    "edili",
-    "elde",
-    "eskiş",
-    "ettik",
-    "gelir",
-    "iddia",
-    "ise",
-    "izini",
-    "kontr",
-    "otomo",
-    "paral",
-    "serbe",
-    "sevk",
-    "sitel",
-    "sürdü",
-    "trans",
-    "yasa",
-    "yasad",
-    "zaman",
-    "şartı"
-   ],
-   "at": "2026-12-16T15:16:45.310216+00:00"
-  },
-  {
-   "fp": [
     "dağı",
     "hermo",
     "israi",
@@ -12738,21 +12691,65 @@
     "ürün"
    ],
    "at": "2026-12-18T03:16:14.056918+00:00"
+  },
+  {
+   "fp": [
+    "59",
+    "8",
+    "alımı",
+    "bütçe",
+    "deliğ",
+    "elekt",
+    "lik",
+    "milya",
+    "piyas",
+    "serbe"
+   ],
+   "tok": [
+    "almak",
+    "alımı",
+    "alına",
+    "ayda",
+    "belir",
+    "bütçe",
+    "bırak",
+    "dağıt",
+    "deliğ",
+    "değer",
+    "dönem",
+    "edile",
+    "elekt",
+    "getir",
+    "göre",
+    "haber",
+    "harca",
+    "kamu",
+    "kamuy",
+    "kasım",
+    "kurum",
+    "lik",
+    "liray",
+    "maliy",
+    "milya",
+    "mâl",
+    "ocak",
+    "piyas",
+    "sektö",
+    "serbe",
+    "serma",
+    "terk",
+    "yalnı",
+    "yapıl",
+    "yükse",
+    "ödedi",
+    "ödeme",
+    "özel",
+    "üreti"
+   ],
+   "at": "2026-12-18T03:29:02.743344+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "11364bb341",
-   "post_id": "529346797199852_1502893635283677",
-   "title": "Rusya'nın son Kiev saldırısı: Otobüs durağı vuruldu, yirmiye kadar kişi yaralı",
-   "at": "2026-12-16T07:35:26.718745+00:00",
-   "yazim": "claude",
-   "metin": "Rusya'nın Kiev'e düzenlediği füze saldırısında 7 kişi hayatını kaybetti, 12 kişi yaralandı.\n\n— Yaralılar arasında 3 çocuk var.\n\n— Saldırıda ısıtma boru hattı zarar gördü, bir binada yangın çıktı.\n\n— Saldırı, ABD'li müzakereciler Steve Witkoff ve Jared Kushner'in esir takası için Ukrayna sınırına doğru yola çıktığı sırada düzenlendi.\n\nZelenski saldırıyı kınadı ve şunları söyledi:\n\n“Böyle anlarda bile Rusların barışın yaklaşmasını engellemek için her şeyi yapmaya çalıştıkları hemen anlaşılıyor.”",
-   "sources": [
-    "Euronews: https://tr.euronews.com/video/2026/12/16/rusyanin-son-kiev-saldirisi-otobus-duragi-vuruldu-yirmiye-kadar-kisi-yarali",
-    "Karar: https://www.karar.com/dunya-haberleri/rusyadan-kieve-fuze-saldirisi-7-olu-12-yarali-2090584"
-   ]
-  },
   {
    "id": "685b089df0",
    "post_id": "529346797199852_1502902335282807",
@@ -15353,6 +15350,17 @@
    "sources": [
     "Karar: https://www.karar.com/guncel-haberler/24-saat-calisiyorlar-10-gun-bekliyorlar-zeytinin-rekoltesi-artti-2091015"
    ]
+  },
+  {
+   "id": "34de54620e",
+   "post_id": "529346797199852_1504810525091988",
+   "title": "Bütçede ‘serbest piyasa’ deliği: 59,8 milyar TL’lik elektrik alımı",
+   "at": "2026-12-18T03:29:02.743344+00:00",
+   "yazim": "claude",
+   "metin": "Kamu kurumları, Ocak-Kasım 2026 döneminde serbest piyasadan elektrik almak için 59,8 milyar TL ödedi.\n\n— Habere göre bu harcama, bütçede “serbest piyasa deliği” olarak değerlendiriliyor.\n— Elektrik üretim ve dağıtımının özel sektöre bırakılmasının kamuya yüksek bir maliyet getirdiği belirtiliyor.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/butcede-serbest-piyasa-deligi-59-8-milyar-tllik-elektrik-alimi-752679"
+   ]
   }
  ],
  "fails": {
@@ -15538,15 +15546,10 @@
   "dc11d680b0": 1,
   "3790498de8": 2,
   "3e6f4dc0c7": 1,
-  "209f8927d3": 1
+  "209f8927d3": 2,
+  "7ff63f3b02": 1
  },
  "fail_log": [
-  "2026-12-17T23:51 Motosiklet devrildi: 19 yaşındaki iki genç hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-17T23:51 Motosiklet devrildi: 19 yaşındaki iki genç hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-18T00:03 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
-  "2026-12-18T00:03 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
-  "2026-12-18T00:03 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
-  "2026-12-18T00:17 Soğuklarla birlikte satışları da artıyor: Dünyanın en iyiler -> ValueError: yanıt okunamadı",
   "2026-12-18T00:17 Soğuklarla birlikte satışları da artıyor: Dünyanın en iyiler -> ValueError: yanıt okunamadı",
   "2026-12-18T00:17 Soğuklarla birlikte satışları da artıyor: Dünyanın en iyiler -> ValueError: yanıt okunamadı",
   "2026-12-18T00:17 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
@@ -15580,7 +15583,13 @@
   "2026-12-18T02:38 Ortadoğu'da tasfiye kıskacı: Irak ve Lübnan'da tansiyon yüks -> ValueError: yanıt okunamadı",
   "2026-12-18T03:03 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
   "2026-12-18T03:03 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
-  "2026-12-18T03:03 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı"
+  "2026-12-18T03:03 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
+  "2026-12-18T03:29 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
+  "2026-12-18T03:29 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
+  "2026-12-18T03:29 Görsel zekanızı konuşturun: Kütüphanedeki 3 farkı 14 saniyed -> ValueError: yanıt okunamadı",
+  "2026-12-18T03:29 Fon, buğday, tapu, kimlik: Hırsız içeriden olunca kapı kilit -> ValueError: yanıt okunamadı",
+  "2026-12-18T03:29 Fon, buğday, tapu, kimlik: Hırsız içeriden olunca kapı kilit -> ValueError: yanıt okunamadı",
+  "2026-12-18T03:29 Fon, buğday, tapu, kimlik: Hırsız içeriden olunca kapı kilit -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
