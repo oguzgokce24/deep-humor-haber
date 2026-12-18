@@ -2,76 +2,6 @@
  "seen": [
   {
    "fp": [
-    "2",
-    "36",
-    "gün",
-    "keşfe",
-    "saat",
-    "sürüy",
-    "yıl",
-    "ötege"
-   ],
-   "tok": [
-    "appea",
-    "barın",
-    "biri",
-    "birin",
-    "büyük",
-    "dan",
-    "diken",
-    "diğer",
-    "dolan",
-    "doğru",
-    "döndü",
-    "dünya",
-    "ekip",
-    "etraf",
-    "first",
-    "gezeg",
-    "görün",
-    "gün",
-    "günde",
-    "ikisi",
-    "katıl",
-    "keşfe",
-    "kılan",
-    "linka",
-    "milya",
-    "nin",
-    "olası",
-    "pek",
-    "post",
-    "saat",
-    "saatt",
-    "site",
-    "süper",
-    "süren",
-    "sürüy",
-    "sıcak",
-    "sınıf",
-    "the",
-    "ulusl",
-    "uzakl",
-    "varlı",
-    "yakla",
-    "yaşam",
-    "yaşın",
-    "yükse",
-    "yıl",
-    "yıldı",
-    "yılı",
-    "çalış",
-    "çevre",
-    "öneml",
-    "ötege",
-    "ünive",
-    "ışık",
-    "şeyle"
-   ],
-   "at": "2026-12-16T12:04:38.655097+00:00"
-  },
-  {
-   "fp": [
     "abd",
     "boyun",
     "cumhu",
@@ -12760,21 +12690,54 @@
     "çıktı"
    ],
    "at": "2026-12-18T00:03:47.227547+00:00"
+  },
+  {
+   "fp": [
+    "2",
+    "20",
+    "düzen",
+    "göçme",
+    "kuşad",
+    "nda",
+    "tutuk",
+    "yakal",
+    "zanlı"
+   ],
+   "tok": [
+    "adliy",
+    "alına",
+    "ardın",
+    "aydın",
+    "düzen",
+    "dışı",
+    "dışın",
+    "edile",
+    "emniy",
+    "geçiş",
+    "gönde",
+    "göç",
+    "göçme",
+    "hazır",
+    "idare",
+    "iddia",
+    "ilçes",
+    "işlem",
+    "kaç",
+    "kaçak",
+    "kuşad",
+    "müdür",
+    "nda",
+    "sevk",
+    "yaptı",
+    "yasa",
+    "yolla",
+    "yurt",
+    "zanlı"
+   ],
+   "at": "2026-12-18T00:16:54.157533+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "2afcf6ad54",
-   "post_id": "529346797199852_1502770251962682",
-   "title": "Pensilvanyalı 116 yaşındaki kadın dünyanın yaşayan en yaşlı insanı oldu",
-   "at": "2026-12-16T04:24:24.716765+00:00",
-   "yazim": "claude",
-   "metin": "Pensilvanya'da yaşayan 116 yaşındaki Naomi Whitehead, dünyanın yaşayan en yaşlı insanı oldu.\n\nUnvan, 117 yaşındaki Ethel Caterham'ın 10 Aralık'ta hayatını kaybetmesinin ardından Whitehead'e geçti.\n\n— Whitehead, 26 Eylül 1910'da doğdu ve 116 yıl 76 günlük.\n— 2016'da ölen Susannah Mushatt Jones'tan sonra bu unvanı alan ilk ABD vatandaşı oldu.\n— Guinness, uzun ömrünü iyi genetiğe ve alkol, sigara kullanmayan sağlıklı yaşam tarzına bağlıyor.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/pensilvanyali-116-yasindaki-kadin-dunyanin-yasayan-en-yasli-insani-oldu-966718.html",
-    "Karar: https://www.karar.com/dunya-haberleri/pensilvanyali-116-yasindaki-kadin-dunyanin-yasayan-en-yasli-insani-oldu-2090547"
-   ]
-  },
   {
    "id": "0dd8f6aa27",
    "post_id": "529346797199852_1502779271961780",
@@ -15390,6 +15353,17 @@
    "sources": [
     "Sözcü: https://www.sozcu.com.tr/ordu-da-mobilya-imalathanesi-yandi-buyuk-capli-hasar-olustu-p390578"
    ]
+  },
+  {
+   "id": "5fcb4151e0",
+   "post_id": "529346797199852_1504688715104169",
+   "title": "Kuşadası'nda 20 düzensiz göçmen yakalandı: 2 zanlı tutuklandı",
+   "at": "2026-12-18T00:16:54.157533+00:00",
+   "yazim": "claude",
+   "metin": "Kuşadası'nda 20 düzensiz göçmen yakalandı, göçmen kaçakçılığı iddiasıyla gözaltına alınan 2 kişi tutuklandı.\n\n— Yakalanan göçmenler işlemlerinin ardından İl Göç İdaresi Müdürlüğü'ne gönderildi.\n\n— Göçmen kaçakçılığı yaptıkları iddia edilen M.K. ve S.A., emniyetteki işlemlerin ardından adliyeye sevk edildi ve tutuklandı.",
+   "sources": [
+    "Sözcü: https://www.sozcu.com.tr/kusadasinda-20-duzensiz-gocmen-yakalandi-iki-zanli-tutuklandi-p390569"
+   ]
   }
  ],
  "fails": {
@@ -15572,15 +15546,10 @@
   "bcb202cff3": 1,
   "ac4d00d0ab": 1,
   "d07e35d13d": 2,
-  "df4d7fd0d1": 1
+  "df4d7fd0d1": 2,
+  "06b7783cc7": 1
  },
  "fail_log": [
-  "2026-12-17T22:35 T. C. REYHANLI 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:39 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:39 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:39 Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano  -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:39 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
-  "2026-12-17T22:39 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:39 T.C. İSKENDERUN İCRA DAİRESİ MÜDÜRLÜĞÜ -> ValueError: yanıt okunamadı",
   "2026-12-17T22:39 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı",
   "2026-12-17T22:39 YENİ Parti İzmir İl Başkanı Güç: İnsanların umutlarını öldür -> ValueError: yanıt okunamadı",
@@ -15614,7 +15583,13 @@
   "2026-12-17T23:51 Motosiklet devrildi: 19 yaşındaki iki genç hayatını kaybetti -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
   "2026-12-18T00:03 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
   "2026-12-18T00:03 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
-  "2026-12-18T00:03 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı"
+  "2026-12-18T00:03 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
+  "2026-12-18T00:17 Soğuklarla birlikte satışları da artıyor: Dünyanın en iyiler -> ValueError: yanıt okunamadı",
+  "2026-12-18T00:17 Soğuklarla birlikte satışları da artıyor: Dünyanın en iyiler -> ValueError: yanıt okunamadı",
+  "2026-12-18T00:17 Soğuklarla birlikte satışları da artıyor: Dünyanın en iyiler -> ValueError: yanıt okunamadı",
+  "2026-12-18T00:17 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
+  "2026-12-18T00:17 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı",
+  "2026-12-18T00:17 Pekmez, pancar, peynir suyu yollarla buluşuyor: Nedeni duyan -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
