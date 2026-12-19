@@ -2,46 +2,6 @@
  "seen": [
   {
    "fp": [
-    "3",
-    "4",
-    "9",
-    "büyük",
-    "depre",
-    "erzin",
-    "iliç",
-    "ilçes",
-    "kahra"
-   ],
-   "tok": [
-    "afad",
-    "aktar",
-    "aralı",
-    "büyük",
-    "daire",
-    "depre",
-    "derin",
-    "duyur",
-    "erzin",
-    "geldi",
-    "iliç",
-    "ilçes",
-    "kahra",
-    "kayde",
-    "kilom",
-    "maraş",
-    "meyda",
-    "nurha",
-    "saat",
-    "sarsı",
-    "sıral",
-    "yaşan",
-    "yerin",
-    "üssü"
-   ],
-   "at": "2026-12-18T08:33:42.609396+00:00"
-  },
-  {
-   "fp": [
     "babas",
     "bitti",
     "bıçak",
@@ -12854,20 +12814,55 @@
     "ünive"
    ],
    "at": "2026-12-19T20:28:36.018579+00:00"
+  },
+  {
+   "fp": [
+    "bak",
+    "devri",
+    "frans",
+    "halk",
+    "ine",
+    "rolex",
+    "sokak",
+    "tekra",
+    "zaman"
+   ],
+   "tok": [
+    "bak",
+    "bin",
+    "biri",
+    "birli",
+    "devri",
+    "düzen",
+    "frans",
+    "genel",
+    "göste",
+    "halk",
+    "ine",
+    "ise",
+    "karşı",
+    "katıl",
+    "pahal",
+    "rolex",
+    "sarı",
+    "sayıs",
+    "sendi",
+    "sokak",
+    "sokağ",
+    "tekra",
+    "temsi",
+    "yelek",
+    "zaman",
+    "çağrı",
+    "çıktı",
+    "öğren",
+    "ülke",
+    "ünive"
+   ],
+   "at": "2026-12-19T20:41:42.994305+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "87904bfe36",
-   "post_id": "529346797199852_1504680575104983",
-   "title": "Ordu'da mobilya imalathanesi yandı: Büyük çaplı hasar oluştu",
-   "at": "2026-12-18T00:03:47.227547+00:00",
-   "yazim": "claude",
-   "metin": "Ordu'da bir mobilya imalathanesinde çıkan yangın büyük maddi hasara yol açtı.\n\nYangın, Karapınar Mahallesi'ndeki 2. Sanayi Sitesi'nde çıktı. Nedeni henüz belirlenemedi.\n\n— Kısa sürede büyüyen alev, bitişikteki bir iş yerinin çatısına sıçradı.\n— İhbar üzerine olay yerine polis, itfaiye ve 112 Acil Sağlık ekipleri sevk edildi.\n— İtfaiye ekiplerinin müdahalesiyle yangın söndürüldü.",
-   "sources": [
-    "Sözcü: https://www.sozcu.com.tr/ordu-da-mobilya-imalathanesi-yandi-buyuk-capli-hasar-olustu-p390578"
-   ]
-  },
   {
    "id": "5fcb4151e0",
    "post_id": "529346797199852_1504688715104169",
@@ -15349,6 +15344,17 @@
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/samsun-da-3-cocuk-babasi-aracinin-yaninda-olu-bulundu-2566460",
     "Karar: https://www.karar.com/guncel-haberler/annesinin-evine-gidecegini-soylemisti-3-cocuk-babasi-aracinin-yaninda-2091378"
    ]
+  },
+  {
+   "id": "d8e50399a9",
+   "post_id": "529346797199852_1506610041578703",
+   "title": "Fransa'da halk tekrar sokakta: \"Rolex'ine bak, devrim zamanı\"",
+   "at": "2026-12-19T20:41:42.994305+00:00",
+   "yazim": "claude",
+   "metin": "Fransa'da sendikaların ve Sarı Yelekliler'in çağrısıyla halk, hayat pahalılığına karşı ülke genelinde sokağa çıktı.\n\n— Üniversite öğrencilerini temsil eden Öğrenci Birliği, gösterilere katılanların sayısının 100 bin olduğunu açıkladı.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/fransa-da-halk-tekrar-sokakta-rolex-ine-bak-devrim-zamani-753022"
+   ]
   }
  ],
  "fails": {
@@ -15563,13 +15569,10 @@
   "8ff1e46972": 2,
   "28a34e1883": 1,
   "166702115a": 2,
-  "6861e4b432": 1
+  "6861e4b432": 1,
+  "a26d236af7": 1
  },
  "fail_log": [
-  "2026-12-19T15:03 Otomobil ile taksi çarpıştı: 1 yaralı -> ValueError: yanıt okunamadı",
-  "2026-12-19T15:03 Otomobil ile taksi çarpıştı: 1 yaralı -> ValueError: ilk cümlede olayın gerçekleştiği il/ilçe yok; kaynaktaki yeri (ör. 'Elazığ'da', 'Çankaya'da') ilk cümleye ekle",
-  "2026-12-19T15:16 AKP'li Türkeş'ten açıklama: \"Cumhurbaşkanlığında süre sınırı -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-19T15:29 9 ayda yetişiyor, sofraya gelmesi 4 saati buluyor: Karabük’t -> ValueError: yanıt okunamadı",
   "2026-12-19T15:29 9 ayda yetişiyor, sofraya gelmesi 4 saati buluyor: Karabük’t -> ValueError: yanıt okunamadı",
   "2026-12-19T15:29 9 ayda yetişiyor, sofraya gelmesi 4 saati buluyor: Karabük’t -> ValueError: yanıt okunamadı",
   "2026-12-19T15:54 Alanyaspor'dan Galatasaray maçı öncesi sakatlık açıklaması:  -> ValueError: cümle yarım kalmış: 'KATEGORİ: SPOR'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15605,7 +15608,11 @@
   "2026-12-19T17:57 Cevat Düşün yazdı – Hoş geldiniz ama çıkış yok: Özgürleşmek  -> ValueError: yanıt okunamadı",
   "2026-12-19T17:57 Cevat Düşün yazdı – Hoş geldiniz ama çıkış yok: Özgürleşmek  -> ValueError: yanıt okunamadı",
   "2026-12-19T17:57 Cevat Düşün yazdı – Hoş geldiniz ama çıkış yok: Özgürleşmek  -> ValueError: yanıt okunamadı",
-  "2026-12-19T19:38 Şiddet gören kadınların yüzde 87'si hiçbir kuruma gitmiyor:  -> ValueError: yanıt okunamadı"
+  "2026-12-19T19:38 Şiddet gören kadınların yüzde 87'si hiçbir kuruma gitmiyor:  -> ValueError: yanıt okunamadı",
+  "2026-12-19T20:41 Yapay zekayla ilahi yapan şarkıcı: 'Bu görevi bana Tanrı ver -> ValueError: yanıt okunamadı",
+  "2026-12-19T20:41 Yapay zekayla ilahi yapan şarkıcı: 'Bu görevi bana Tanrı ver -> ValueError: yanıt okunamadı",
+  "2026-12-19T20:41 Yapay zekayla ilahi yapan şarkıcı: 'Bu görevi bana Tanrı ver -> ValueError: yanıt okunamadı",
+  "2026-12-19T20:41 Fransa'da halk tekrar sokakta: \"Rolex'ine bak, devrim zamanı -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say"
  ],
  "x": {
   "bpthaber": {
