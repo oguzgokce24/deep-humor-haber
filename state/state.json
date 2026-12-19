@@ -12707,6 +12707,43 @@
     "öne"
    ],
    "at": "2026-12-19T16:20:41.366231+00:00"
+  },
+  {
+   "fp": [
+    "değiş",
+    "veril",
+    "yapma",
+    "yetmi",
+    "çalın",
+    "şifre"
+   ],
+   "tok": [
+    "appea",
+    "bilgi",
+    "değiş",
+    "diken",
+    "dolan",
+    "dolaş",
+    "elind",
+    "farkl",
+    "first",
+    "kişis",
+    "kulla",
+    "olmak",
+    "post",
+    "site",
+    "suçlu",
+    "tetik",
+    "the",
+    "veril",
+    "yapma",
+    "yetmi",
+    "yılla",
+    "çalın",
+    "şart",
+    "şifre"
+   ],
+   "at": "2026-12-19T16:37:22.907421+00:00"
   }
  ],
  "posted": [
@@ -15416,20 +15453,10 @@
   "8ff1e46972": 2,
   "28a34e1883": 1,
   "166702115a": 2,
-  "df2c05cc55": 2,
-  "8a78e440c6": 1,
-  "f3ee4d46bf": 1
+  "8a78e440c6": 2,
+  "f3ee4d46bf": 2
  },
  "fail_log": [
-  "2026-12-19T13:59 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı",
-  "2026-12-19T13:59 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı",
-  "2026-12-19T13:59 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: cümle yarım kalmış: 'ümü İl Özel İdaresine, 20 bin metrekarel'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-19T13:59 Çin'de 11 yıl sonra ilk kez MERS vakaları tespit edildi: Bir -> ValueError: yanıt okunamadı",
-  "2026-12-19T13:59 Çin'de 11 yıl sonra ilk kez MERS vakaları tespit edildi: Bir -> ValueError: yanıt okunamadı",
-  "2026-12-19T13:59 Çin'de 11 yıl sonra ilk kez MERS vakaları tespit edildi: Bir -> ValueError: yanıt okunamadı",
-  "2026-12-19T14:38 Çin'de 11 yıl sonra yeniden MERS vakaları görüldü: Bir kişi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T14:38 Çin'de 11 yıl sonra yeniden MERS vakaları görüldü: Bir kişi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T14:38 Çin'de 11 yıl sonra yeniden MERS vakaları görüldü: Bir kişi  -> ValueError: yanıt okunamadı",
   "2026-12-19T14:38 Otomobil ile taksi çarpıştı: 1 yaralı -> ValueError: yanıt okunamadı",
   "2026-12-19T14:38 Otomobil ile taksi çarpıştı: 1 yaralı -> ValueError: yanıt okunamadı",
   "2026-12-19T14:38 Otomobil ile taksi çarpıştı: 1 yaralı -> ValueError: yanıt okunamadı",
@@ -15460,7 +15487,16 @@
   "2026-12-19T16:33 Yener Orkunoğlu yazdı: Kadim Çin felsefesi bugünün dünyasını -> ValueError: yanıt okunamadı",
   "2026-12-19T16:33 Şifre değiştirmek yetmiyor: Verileriniz çalındıysa ne yapmal -> ValueError: yanıt okunamadı",
   "2026-12-19T16:33 Şifre değiştirmek yetmiyor: Verileriniz çalındıysa ne yapmal -> ValueError: yanıt okunamadı",
-  "2026-12-19T16:33 Şifre değiştirmek yetmiyor: Verileriniz çalındıysa ne yapmal -> ValueError: yanıt okunamadı"
+  "2026-12-19T16:33 Şifre değiştirmek yetmiyor: Verileriniz çalındıysa ne yapmal -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Gramı yaklaşık 700 TL: 61 yaşında bakanlık desteği ile 100 m -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Gramı yaklaşık 700 TL: 61 yaşında bakanlık desteği ile 100 m -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Gramı yaklaşık 700 TL: 61 yaşında bakanlık desteği ile 100 m -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Yener Orkunoğlu yazdı: Kadim Çin felsefesi bugünün dünyasını -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Yener Orkunoğlu yazdı: Kadim Çin felsefesi bugünün dünyasını -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Yener Orkunoğlu yazdı: Kadim Çin felsefesi bugünün dünyasını -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Şifre değiştirmek yetmiyor: Verileriniz çalındıysa ne yapmal -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Şifre değiştirmek yetmiyor: Verileriniz çalındıysa ne yapmal -> ValueError: yanıt okunamadı",
+  "2026-12-19T16:37 Şifre değiştirmek yetmiyor: Verileriniz çalındıysa ne yapmal -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
