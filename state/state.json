@@ -12666,6 +12666,71 @@
     "şeyi"
    ],
    "at": "2026-12-19T05:07:03.065604+00:00"
+  },
+  {
+   "fp": [
+    "30",
+    "aydoğ",
+    "birli",
+    "mahmu",
+    "neyin",
+    "yıldı"
+   ],
+   "tok": [
+    "appea",
+    "avrup",
+    "aydoğ",
+    "belir",
+    "birli",
+    "değil",
+    "diken",
+    "first",
+    "linka",
+    "mahmu",
+    "neyin",
+    "nin",
+    "polit",
+    "post",
+    "sahib",
+    "site",
+    "söz",
+    "the",
+    "ticar",
+    "yıldı"
+   ],
+   "at": "2026-12-19T05:10:38.908709+00:00"
+  },
+  {
+   "fp": [
+    "ayrıl",
+    "cümle",
+    "derle",
+    "new",
+    "times",
+    "york"
+   ],
+   "tok": [
+    "appea",
+    "araya",
+    "ayrıl",
+    "başla",
+    "cümle",
+    "derle",
+    "diken",
+    "first",
+    "iyi",
+    "linka",
+    "new",
+    "nyt",
+    "nın",
+    "post",
+    "site",
+    "the",
+    "times",
+    "york",
+    "yılda"
+   ],
+   "at": "2026-12-19T05:10:46.876970+00:00"
   }
  ],
  "posted": [
@@ -15421,19 +15486,9 @@
   "0496102691": 1,
   "e2ce36386f": 1,
   "9e050d219f": 1,
-  "2e82ae07fd": 2,
-  "f894dbe27e": 2
+  "2429c800e9": 1
  },
  "fail_log": [
-  "2026-12-19T04:52 Bilimi şaşkına çeviren vejeteryan kuş: Hoatzin -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:55 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:55 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:55 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:55 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:55 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
   "2026-12-19T04:55 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
   "2026-12-19T04:55 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
   "2026-12-19T04:55 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
@@ -15464,7 +15519,16 @@
   "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
   "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
   "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı"
+  "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 Uğur Meleke: Süper Lig'in en hızlı futbolcusu Dia Saba! -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 Uğur Meleke: Süper Lig'in en hızlı futbolcusu Dia Saba! -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 Uğur Meleke: Süper Lig'in en hızlı futbolcusu Dia Saba! -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:10 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
