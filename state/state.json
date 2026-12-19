@@ -2,72 +2,6 @@
  "seen": [
   {
    "fp": [
-    "akars",
-    "arana",
-    "bülte",
-    "dan",
-    "getir",
-    "italy",
-    "kerem",
-    "kırmı",
-    "suç",
-    "türki",
-    "örgüt",
-    "üyesi"
-   ],
-   "tok": [
-    "akars",
-    "arana",
-    "aranı",
-    "ateşl",
-    "ayrı",
-    "birli",
-    "bulun",
-    "bülte",
-    "daire",
-    "dan",
-    "devam",
-    "dünya",
-    "edece",
-    "edili",
-    "eleba",
-    "emniy",
-    "emri",
-    "europ",
-    "firar",
-    "getir",
-    "gönde",
-    "görev",
-    "iade",
-    "italy",
-    "içind",
-    "içişl",
-    "kaste",
-    "kerem",
-    "kırmı",
-    "neres",
-    "nesil",
-    "olsun",
-    "olurs",
-    "organ",
-    "ruhsa",
-    "silah",
-    "suç",
-    "suçla",
-    "yürüt",
-    "yılın",
-    "öldür",
-    "örgüt",
-    "ülke",
-    "üyele",
-    "üyesi",
-    "ıncı",
-    "ınter"
-   ],
-   "at": "2026-12-17T14:38:50.746416+00:00"
-  },
-  {
-   "fp": [
     "1",
     "2026",
     "2027",
@@ -12580,20 +12514,57 @@
     "öğren"
    ],
    "at": "2026-12-19T02:37:15.730193+00:00"
+  },
+  {
+   "fp": [
+    "ettil",
+    "eğiti",
+    "gasp",
+    "hakkı",
+    "maaşl",
+    "yatır",
+    "ödene",
+    "öğret"
+   ],
+   "tok": [
+    "amaçl",
+    "anlat",
+    "aylık",
+    "bağcı",
+    "belir",
+    "birli",
+    "daki",
+    "durum",
+    "ertel",
+    "ettil",
+    "eğiti",
+    "gasp",
+    "hakkı",
+    "istiy",
+    "kolej",
+    "maaşl",
+    "maaşı",
+    "nde",
+    "olanı",
+    "parça",
+    "sürec",
+    "sürek",
+    "tarih",
+    "uzatm",
+    "vatan",
+    "yakla",
+    "yapıl",
+    "yatır",
+    "ödeme",
+    "ödene",
+    "ödenm",
+    "öğret",
+    "şöyle"
+   ],
+   "at": "2026-12-19T02:50:12.621080+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "b89ad25b62",
-   "post_id": "529346797199852_1503914268514947",
-   "title": "\"Emekli maaşları biraz artsın ama fiyatlar artmasın\" Kış zamları akşam pazarlarını da etkiledi",
-   "at": "2026-12-17T06:48:07.583199+00:00",
-   "yazim": "claude",
-   "metin": "Kadıköy'de akşam pazarında bir vatandaş, zamlar için:\n\n“Emekli maaşları biraz artsın ama fiyatlar artmasın.”\n\nSon haftalarda gelen kış zamları, ucuz alışveriş için akşam pazarlarına giden vatandaşların da cebini zorluyor.\n\n— Bir pazarcı fiyat artışını doğruluyor ve bunu hava şartlarına ile asgari ücret zammı beklentilerine bağlıyor.\n\n— Bir emekli ise \"İstediğin şeyi yiyemiyorsun, istediğini alamıyorsun.\" diyerek geçimin iyice zorlaştığını anlatıyor.\n\n— Pazarcılar, marketlerin indirimleriyle kendilerinin zarar ettiğinden şikayetçi.",
-   "sources": [
-    "ANKA: https://ankahaber.net/haber/kis-zamlari-aksam-pazarlarini-da-etkiledi-istedigi-urunu-gonlunce-alamayan-vatandaslar-surunuyoruz-diyoruz-ya-surunmek-de-guc-ister-3c0978ae"
-   ]
-  },
   {
    "id": "05970f8786",
    "post_id": "529346797199852_1503922268514147",
@@ -15154,6 +15125,17 @@
    "metin": "Türkiye'de ALO 144 Sosyal Yardım hattına iki yılda 10 milyon 575 bin çağrı yapıldı.\n\n— Yurttaşlar en çok “Yardım başvurum ne durumda?” diye soruyor.\n\n— Yeni resmi veri, milyonlarca haneyi saran yoksulluğun boyutunu bir kez daha ortaya koyuyor.",
    "sources": [
     "BirGün: https://www.birgun.net/haber/derin-yoksullugun-cagrisi-yardim-hattina-10-5-milyon-arama-752858"
+   ]
+  },
+  {
+   "id": "e226c8513b",
+   "post_id": "529346797199852_1505837861655921",
+   "title": "Öğretmenlerin hakkını gasp ettiler: Maaşlar ve eğitim-öğretim ödenekleri yatırılmadı",
+   "at": "2026-12-19T02:50:12.621080+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul Bağcılar'daki Vatan Koleji'nde en az 10 öğretmenin yaklaşık 2-3 aylık maaşı ödenmedi.\n\n— Maaşlarla birlikte eğitim-öğretim ödenekleri de yatırılmadı.\n\n— Ödemeler parça parça yapılıyor ve tarihler sürekli erteleniyor.\n\n— Bir öğretmen durumu şöyle anlattı: “Hakkımız olanı istiyoruz. Amaçları süreci uzatmak.”",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/ogretmenlerin-hakkini-gasp-ettiler-maaslar-ve-egitim-ogretim-odenekleri-yatirilmadi-752854"
    ]
   }
  ],
