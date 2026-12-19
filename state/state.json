@@ -2,65 +2,6 @@
  "seen": [
   {
    "fp": [
-    "izmir",
-    "işçil",
-    "kaldı",
-    "konte",
-    "okul",
-    "tahli",
-    "yangı"
-   ],
-   "tok": [
-    "alanı",
-    "alsan",
-    "altın",
-    "alınd",
-    "amacı",
-    "anado",
-    "başla",
-    "belir",
-    "bulun",
-    "bölge",
-    "ekipl",
-    "gördü",
-    "güven",
-    "henüz",
-    "ilçes",
-    "inşaa",
-    "izmir",
-    "işgör",
-    "işçi",
-    "işçil",
-    "kaldı",
-    "kimse",
-    "konak",
-    "konte",
-    "kontr",
-    "lise",
-    "lises",
-    "mesle",
-    "müdah",
-    "neden",
-    "nevva",
-    "nin",
-    "okul",
-    "salih",
-    "sağla",
-    "tahli",
-    "tedbi",
-    "tekni",
-    "yakın",
-    "yangı",
-    "zarar",
-    "çevre",
-    "çıktı",
-    "öğren",
-    "şanti"
-   ],
-   "at": "2026-12-17T14:00:32.502164+00:00"
-  },
-  {
-   "fp": [
     "aslan",
     "bakım",
     "muhta",
@@ -12679,20 +12620,63 @@
     "ülkel"
    ],
    "at": "2026-12-19T01:59:37.808489+00:00"
+  },
+  {
+   "fp": [
+    "ceza",
+    "dava",
+    "gazet",
+    "peş",
+    "peşe",
+    "soruş",
+    "taşya",
+    "yazan",
+    "zırh",
+    "şirke"
+   ],
+   "tok": [
+    "alıyo",
+    "açtığ",
+    "beled",
+    "ceza",
+    "dahi",
+    "daval",
+    "deste",
+    "emrah",
+    "emrul",
+    "gazet",
+    "gelen",
+    "geliy",
+    "günde",
+    "hedef",
+    "hem",
+    "ibb",
+    "isiml",
+    "karşı",
+    "konu",
+    "müşte",
+    "nın",
+    "peş",
+    "peşe",
+    "resul",
+    "sahib",
+    "tanık",
+    "taşya",
+    "turan",
+    "verdi",
+    "yakla",
+    "yanın",
+    "yazan",
+    "yer",
+    "zırh",
+    "şahan",
+    "şirke",
+    "şişli"
+   ],
+   "at": "2026-12-19T02:12:14.477363+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "01a3e36b5b",
-   "post_id": "529346797199852_1503890481850659",
-   "title": "340 milyon liralık kayıp buğday soruşturmasında yeni iddia: Un yapılıp satıldı",
-   "at": "2026-12-17T06:10:04.625823+00:00",
-   "yazim": "claude",
-   "metin": "Muş ve Van'da TMO'nun kiraladığı lisanslı depolarda 18 bin 365 ton buğday eksik çıktı, soruşturmaya yeni iddialar eklendi.\n\n— Şevginler Holding'in borçlarını kapatmak için emanet buğdayları un ve yem haline getirip sattığı öne sürüldü.\n— Olay 340 milyon liralık bir kayıp olarak anılıyor.\n— Bakanlık kamu zararı oluşmadığını savunuyor.\n— Gökhan Günaydın ise zararın kamu kaynaklarıyla karşılandığını belirtti.",
-   "sources": [
-    "BirGün: https://www.birgun.net/haber/340-milyon-liralik-kayip-bugday-sorusturmasinda-yeni-iddia-un-yapilip-satildi-752497"
-   ]
-  },
   {
    "id": "01bf3192c3",
    "post_id": "529346797199852_1503898248516549",
@@ -15256,6 +15240,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/saglikcilar-atama-sayilarini-yetersiz-buldu-1-hemsire-345-hastaya-bakiyor-2566150"
    ]
+  },
+  {
+   "id": "0abe04f007",
+   "post_id": "529346797199852_1505813028325071",
+   "title": "Taşyapı'ya zırh: Şirketi yazan gazetecilere peş peşe ceza, dava ve soruşturma",
+   "at": "2026-12-19T02:12:14.477363+00:00",
+   "yazim": "claude",
+   "metin": "Taşyapı'yı yazan gazetecilere peş peşe ceza, dava ve soruşturma geliyor.\n\n— Şirketin sahibi Emrullah Turanlı, gazetecilere açtığı davalarla gündemde.\n\n— Turanlı, İBB soruşturmasında hem müşteki hem tanık olarak yer alıyor.\n\n— Tutuklu Şişli Belediye Başkanı Resul Emrah Şahan, Turanlı'nın davalarına konu olan gazetecilere destek verdi.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/tasyapi-ya-zirh-sirketi-yazan-gazetecilere-pes-pese-ceza-dava-ve-sorusturma-752851"
+   ]
   }
  ],
  "fails": {
@@ -15457,7 +15452,6 @@
   "efd11d0041": 2
  },
  "fail_log": [
-  "2026-12-19T00:34 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-19T00:38 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-19T00:38 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-19T00:38 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -15496,7 +15490,8 @@
   "2026-12-19T01:46 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
   "2026-12-19T01:46 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
   "2026-12-19T01:46 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
-  "2026-12-19T01:59 Sağlıkçılar atama sayılarını yetersiz buldu: 1 hemşire 345 h -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt"
+  "2026-12-19T01:59 Sağlıkçılar atama sayılarını yetersiz buldu: 1 hemşire 345 h -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-19T02:12 Taşyapı'ya zırh: Şirketi yazan gazetecilere peş peşe ceza, d -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
