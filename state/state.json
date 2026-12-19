@@ -12524,6 +12524,93 @@
     "ödeye"
    ],
    "at": "2026-12-19T03:58:51.327129+00:00"
+  },
+  {
+   "fp": [
+    "alanı",
+    "bırak",
+    "hayat",
+    "kapan",
+    "kriz",
+    "mecbu",
+    "var",
+    "yardı",
+    "yurtt",
+    "şirke"
+   ],
+   "tok": [
+    "alanı",
+    "ayakt",
+    "aşark",
+    "bin",
+    "biri",
+    "borçl",
+    "bütçe",
+    "bırak",
+    "dışın",
+    "geril",
+    "güçle",
+    "harca",
+    "işini",
+    "işçil",
+    "kadın",
+    "kalma",
+    "kapan",
+    "kişid",
+    "korum",
+    "kriz",
+    "liran",
+    "liras",
+    "liray",
+    "makin",
+    "mecbu",
+    "satıl",
+    "sosya",
+    "trily",
+    "var",
+    "yalnı",
+    "yardı",
+    "yerle",
+    "yurt",
+    "yurtt",
+    "çalış",
+    "üreti",
+    "şirke"
+   ],
+   "at": "2026-12-19T04:02:25.862084+00:00"
+  },
+  {
+   "fp": [
+    "15",
+    "40",
+    "göre",
+    "hızlı",
+    "yürüy",
+    "yüzde",
+    "yıl",
+    "önces"
+   ],
+   "tok": [
+    "appea",
+    "araşt",
+    "diken",
+    "first",
+    "göre",
+    "hızlı",
+    "insan",
+    "linka",
+    "neden",
+    "peki",
+    "post",
+    "site",
+    "the",
+    "yakla",
+    "yürüy",
+    "yüzde",
+    "yıl",
+    "önces"
+   ],
+   "at": "2026-12-19T04:02:36.767534+00:00"
   }
  ],
  "posted": [
@@ -15284,19 +15371,9 @@
   "36c89e3606": 1,
   "88356136dd": 1,
   "5e148f5d12": 1,
-  "dd43119333": 2,
-  "56245ad46c": 2
+  "ded8b65d02": 1
  },
  "fail_log": [
-  "2026-12-19T01:46 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
-  "2026-12-19T01:59 Sağlıkçılar atama sayılarını yetersiz buldu: 1 hemşire 345 h -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
-  "2026-12-19T02:12 Taşyapı'ya zırh: Şirketi yazan gazetecilere peş peşe ceza, d -> ValueError: yanıt okunamadı",
-  "2026-12-19T03:03 Hamaset gümrük ve tasarıya takıldı: Türkiye ticarette, enerj -> ValueError: yanıt okunamadı",
-  "2026-12-19T03:03 Hamaset gümrük ve tasarıya takıldı: Türkiye ticarette, enerj -> ValueError: yanıt okunamadı",
-  "2026-12-19T03:03 Hamaset gümrük ve tasarıya takıldı: Türkiye ticarette, enerj -> ValueError: yanıt okunamadı",
-  "2026-12-19T03:03 Maraş kanamaya devam ediyor: Katliamın üzerinden 48 yıl geçt -> ValueError: yanıt okunamadı",
-  "2026-12-19T03:03 Maraş kanamaya devam ediyor: Katliamın üzerinden 48 yıl geçt -> ValueError: yanıt okunamadı",
-  "2026-12-19T03:03 Maraş kanamaya devam ediyor: Katliamın üzerinden 48 yıl geçt -> ValueError: yanıt okunamadı",
   "2026-12-19T03:03 YENİ Parti’nin ‘fon dosyası’ hazır: \"Yakından tanınan yeni i -> ValueError: yanıt okunamadı",
   "2026-12-19T03:03 YENİ Parti’nin ‘fon dosyası’ hazır: \"Yakından tanınan yeni i -> ValueError: yanıt okunamadı",
   "2026-12-19T03:03 YENİ Parti’nin ‘fon dosyası’ hazır: \"Yakından tanınan yeni i -> ValueError: yanıt okunamadı",
@@ -15327,7 +15404,16 @@
   "2026-12-19T03:58 40 yıl öncesine göre yüzde 15 daha hızlı yürüyoruz -> ValueError: yanıt okunamadı",
   "2026-12-19T03:58 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
   "2026-12-19T03:58 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
-  "2026-12-19T03:58 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı"
+  "2026-12-19T03:58 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 Tavuğun göğsü gibisi yok: Niye, nasıl yemeli? -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 Tavuğun göğsü gibisi yok: Niye, nasıl yemeli? -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 Tavuğun göğsü gibisi yok: Niye, nasıl yemeli? -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 Hayatın her alanında kriz var: Şirketler kapanıyor, yurttaş  -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 Hayatın her alanında kriz var: Şirketler kapanıyor, yurttaş  -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 Hayatın her alanında kriz var: Şirketler kapanıyor, yurttaş  -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 40 yıl öncesine göre yüzde 15 daha hızlı yürüyoruz -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 40 yıl öncesine göre yüzde 15 daha hızlı yürüyoruz -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:02 40 yıl öncesine göre yüzde 15 daha hızlı yürüyoruz -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
