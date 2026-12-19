@@ -2,79 +2,6 @@
  "seen": [
   {
    "fp": [
-    "atlad",
-    "atlay",
-    "ağır",
-    "genç",
-    "kaçır",
-    "kendi",
-    "kişin",
-    "kız",
-    "otomo",
-    "yaral"
-   ],
-   "tok": [
-    "ailen",
-    "alına",
-    "ardın",
-    "atlad",
-    "atlay",
-    "avuka",
-    "ağır",
-    "bakım",
-    "baskı",
-    "bindi",
-    "erkek",
-    "ettiğ",
-    "evlil",
-    "farkl",
-    "genç",
-    "görüy",
-    "güven",
-    "hasta",
-    "ilçes",
-    "kadın",
-    "kaldı",
-    "kasım",
-    "kazan",
-    "kaçır",
-    "kendi",
-    "kent",
-    "korku",
-    "kulla",
-    "kız",
-    "kızıl",
-    "kızın",
-    "mahal",
-    "mardi",
-    "nde",
-    "nin",
-    "olay",
-    "olayı",
-    "olduğ",
-    "otomo",
-    "redde",
-    "sürdü",
-    "sürer",
-    "sürüy",
-    "tanıt",
-    "tedav",
-    "tehdi",
-    "tehli",
-    "tekli",
-    "yaşan",
-    "yaşın",
-    "yoğun",
-    "zorla",
-    "çalış",
-    "ölüm",
-    "ölüml",
-    "öne"
-   ],
-   "at": "2026-12-17T13:22:26.617341+00:00"
-  },
-  {
-   "fp": [
     "24",
     "adıya",
     "gıda",
@@ -12655,22 +12582,76 @@
     "çeşit"
    ],
    "at": "2026-12-19T01:21:05.073917+00:00"
+  },
+  {
+   "fp": [
+    "atama",
+    "kiral",
+    "mille",
+    "otomo",
+    "ptt",
+    "sorul",
+    "sınav",
+    "verdi",
+    "yanıt",
+    "yazıl"
+   ],
+   "tok": [
+    "anado",
+    "atama",
+    "atand",
+    "aylık",
+    "ağırl",
+    "basın",
+    "bin",
+    "denet",
+    "düzey",
+    "edili",
+    "firma",
+    "gazet",
+    "geçen",
+    "gider",
+    "hangi",
+    "harca",
+    "ilan",
+    "ise",
+    "kabul",
+    "kadar",
+    "karşı",
+    "kdv",
+    "kiral",
+    "komis",
+    "kurum",
+    "lojis",
+    "mal",
+    "mille",
+    "müdür",
+    "nin",
+    "olmad",
+    "ortal",
+    "ortay",
+    "otomo",
+    "pozis",
+    "ptt",
+    "sorul",
+    "sınav",
+    "temsi",
+    "verdi",
+    "veril",
+    "yanıt",
+    "yapıl",
+    "yazıl",
+    "yönet",
+    "yıl",
+    "çıktı",
+    "ödend",
+    "üst",
+    "üzeri"
+   ],
+   "at": "2026-12-19T01:33:49.644231+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0f42cf0c7c",
-   "post_id": "529346797199852_1503847795188261",
-   "title": "İstanbul Basın Ekspres Yolu'nda kamyonet devrildi: Ulaşım tek şeride düştü",
-   "at": "2026-12-17T05:05:34.022891+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul Basın Ekspres Yolu'nda devrilen bir kamyonet yüzünden ulaşım tek şeride düştü.\n\nOlayda kimse yaralanmadı.\n\n— İhbar üzerine polis ekipleri olay yerine geldi.\n— Ekipler, devrilen kamyoneti kaldırmak için çalışıyor.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/istanbulda-devrilen-kamyonet-uzun-kuyruklara-sebep-oldu-966878.html",
-    "Habertürk: https://www.haberturk.com/gundem/bahcelievler-basin-ekspres-yolu-nda-kamyonet-devrildi-trafik-yogunlugu-olustu-3935582",
-    "Sözcü: https://www.sozcu.com.tr/istanbul-basin-ekspres-yolunda-kamyonet-devrildi-ulasim-tek-seride-dustu-p390293"
-   ]
-  },
   {
    "id": "0842cc5551",
    "post_id": "529346797199852_1503863955186645",
@@ -15238,6 +15219,17 @@
     "TRT Haber: https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
     "Sözcü: https://www.sozcu.com.tr/istanbulda-huzur-denetimi-1160-kisi-gozaltina-alindi-p391888"
    ]
+  },
+  {
+   "id": "0ab07389a1",
+   "post_id": "529346797199852_1505786728327701",
+   "title": "PTT, milletvekillerinin sorularına yazılı yanıt verdi: Sınavsız atamalar, kiralanan araçlar",
+   "at": "2026-12-19T01:33:49.644231+00:00",
+   "yazim": "claude",
+   "metin": "PTT, milletvekillerinin sorularına yazılı yanıt verdi; yanıtta üst düzey yöneticilerin sınav olmadan atandığı ortaya çıktı.\n\n— PTT'nin temsil ve ağırlama giderleri 2026'da aylık ortalama 1 milyon 823 bin 500 lira oldu.\n\n— 2025'te Basın İlan Kurumu aracılığıyla bir gazeteye ilan verildi, karşılığında 1 milyon lira + KDV ve komisyon ödendi. Hangi gazete olduğu açıklanmadı.\n\n— Bir denetim firmasına 17,7 milyon lira ödendiği de ortaya çıktı.\n\n— PTT Anadolum Lojistik için kiralanan 2 bin 551 aracın ne kadara mal olduğu ise açıklanmadı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ptt-milletvekillerinin-sorularina-yazili-yanit-verdi-sinavsiz-atamalar-kiralanan-araclar-2566147"
+   ]
   }
  ],
  "fails": {
@@ -15435,12 +15427,10 @@
   "cce4f40a30": 1,
   "7c8fc861b2": 1,
   "36c89e3606": 1,
-  "88356136dd": 1
+  "88356136dd": 1,
+  "efd11d0041": 1
  },
  "fail_log": [
-  "2026-12-19T00:34 Osmaniye Demokrasi Platformu Başkanı Güloğlu: Devletin bir ş -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:34 Osmaniye Demokrasi Platformu Başkanı Güloğlu: Devletin bir ş -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:34 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
   "2026-12-19T00:34 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
   "2026-12-19T00:34 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
   "2026-12-19T00:34 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
@@ -15477,7 +15467,10 @@
   "2026-12-19T00:55 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı",
   "2026-12-19T00:55 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı",
   "2026-12-19T01:08 Araştırıldı: Taklacı güvercin neden takla atar? -> ValueError: yanıt okunamadı",
-  "2026-12-19T01:08 Araştırıldı: Taklacı güvercin neden takla atar? -> ValueError: yanıt okunamadı"
+  "2026-12-19T01:08 Araştırıldı: Taklacı güvercin neden takla atar? -> ValueError: yanıt okunamadı",
+  "2026-12-19T01:33 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
+  "2026-12-19T01:33 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
+  "2026-12-19T01:33 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
