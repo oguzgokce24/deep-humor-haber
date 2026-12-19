@@ -12473,6 +12473,39 @@
     "şebek"
    ],
    "at": "2026-12-19T00:38:22.972305+00:00"
+  },
+  {
+   "fp": [
+    "felse",
+    "harit",
+    "istan",
+    "yayım"
+   ],
+   "tok": [
+    "anlat",
+    "arkad",
+    "bilge",
+    "boyun",
+    "emre",
+    "felse",
+    "harit",
+    "kurul",
+    "ndan",
+    "nin",
+    "pinha",
+    "poyra",
+    "sevgi",
+    "sohbe",
+    "sürdü",
+    "yaka",
+    "yakas",
+    "yaptı",
+    "yayım",
+    "yayın",
+    "yazdı",
+    "yürüy"
+   ],
+   "at": "2026-12-19T00:54:34.259176+00:00"
   }
  ],
  "posted": [
@@ -15254,20 +15287,10 @@
   "7c8fc861b2": 1,
   "36c89e3606": 1,
   "88356136dd": 1,
-  "5bbaaca780": 2,
-  "e66eb0ee84": 1,
-  "fbb80ccce7": 1
+  "e66eb0ee84": 2,
+  "fbb80ccce7": 2
  },
  "fail_log": [
-  "2026-12-19T00:16 Osmaniye Demokrasi Platformu Başkanı Güloğlu: Devletin bir ş -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:16 Osmaniye Demokrasi Platformu Başkanı Güloğlu: Devletin bir ş -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:16 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:16 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:16 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:16 Rıdvan Dilmen’den olay itiraf! ‘Fenerbahçe ile ilgili duygul -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:16 Rıdvan Dilmen’den olay itiraf! ‘Fenerbahçe ile ilgili duygul -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:30 Osmaniye Demokrasi Platformu Başkanı Güloğlu: Devletin bir ş -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:30 Osmaniye Demokrasi Platformu Başkanı Güloğlu: Devletin bir ş -> ValueError: yanıt okunamadı",
   "2026-12-19T00:30 Osmaniye Demokrasi Platformu Başkanı Güloğlu: Devletin bir ş -> ValueError: yanıt okunamadı",
   "2026-12-19T00:30 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
   "2026-12-19T00:30 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
@@ -15298,7 +15321,16 @@
   "2026-12-19T00:51 Kıymetini belirleyen beyit sayısı değil müellifi -> ValueError: yanıt okunamadı",
   "2026-12-19T00:51 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı",
   "2026-12-19T00:51 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:51 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı"
+  "2026-12-19T00:51 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 İstanbul'un felsefe haritası yayımlandı -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 İstanbul'un felsefe haritası yayımlandı -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 İstanbul'un felsefe haritası yayımlandı -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 Kıymetini belirleyen beyit sayısı değil müellifi -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 Kıymetini belirleyen beyit sayısı değil müellifi -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 Kıymetini belirleyen beyit sayısı değil müellifi -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı",
+  "2026-12-19T00:54 ‘Yılın İnsanı’nın danışmanı bir at! -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
