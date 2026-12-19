@@ -12631,6 +12631,41 @@
     "yurt"
    ],
    "at": "2026-12-19T04:59:24.468623+00:00"
+  },
+  {
+   "fp": [
+    "akgün",
+    "biliy",
+    "duyuy",
+    "görüy",
+    "hisse",
+    "ramaz",
+    "toplu",
+    "şeyi"
+   ],
+   "tok": [
+    "akgün",
+    "appea",
+    "biliy",
+    "burad",
+    "diken",
+    "duyuy",
+    "edece",
+    "first",
+    "görüy",
+    "his",
+    "hisse",
+    "kaybı",
+    "linka",
+    "post",
+    "ramaz",
+    "site",
+    "teşhi",
+    "the",
+    "toplu",
+    "şeyi"
+   ],
+   "at": "2026-12-19T05:07:03.065604+00:00"
   }
  ],
  "posted": [
@@ -15385,21 +15420,11 @@
   "9fdcc988e3": 2,
   "0496102691": 1,
   "e2ce36386f": 1,
-  "954b2122ab": 2,
   "9e050d219f": 1,
-  "2e82ae07fd": 1,
-  "f894dbe27e": 1
+  "2e82ae07fd": 2,
+  "f894dbe27e": 2
  },
  "fail_log": [
-  "2026-12-19T04:39 Bilimi şaşkına çeviren vejeteryan kuş: Hoatzin -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:39 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:39 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:39 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Bilimi şaşkına çeviren vejeteryan kuş: Hoatzin -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:52 Bilimi şaşkına çeviren vejeteryan kuş: Hoatzin -> ValueError: yanıt okunamadı",
   "2026-12-19T04:52 Bilimi şaşkına çeviren vejeteryan kuş: Hoatzin -> ValueError: yanıt okunamadı",
   "2026-12-19T04:52 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
   "2026-12-19T04:52 Deniz, yayla ve tarihi İpek Yolu: Türkiye’de huzurun adresi  -> ValueError: yanıt okunamadı",
@@ -15430,7 +15455,16 @@
   "2026-12-19T05:03 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
   "2026-12-19T05:03 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
   "2026-12-19T05:03 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:03 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı"
+  "2026-12-19T05:03 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
