@@ -12771,21 +12771,55 @@
     "yıldı"
    ],
    "at": "2026-12-19T05:20:11.016138+00:00"
+  },
+  {
+   "fp": [
+    "borçl",
+    "den",
+    "devre",
+    "milya",
+    "mobil",
+    "mondi",
+    "satış",
+    "tmsf"
+   ],
+   "tok": [
+    "ait",
+    "alaca",
+    "aşan",
+    "bedel",
+    "borçl",
+    "den",
+    "devra",
+    "devre",
+    "hazin",
+    "hisse",
+    "ihale",
+    "liray",
+    "mali",
+    "milya",
+    "mobil",
+    "mondi",
+    "muham",
+    "mülki",
+    "nın",
+    "satış",
+    "tahmi",
+    "tekli",
+    "ticar",
+    "tmsf",
+    "veril",
+    "yatır",
+    "yüzde",
+    "çıkar",
+    "üstle",
+    "şirke",
+    "şubat"
+   ],
+   "at": "2026-12-19T05:24:07.169817+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "d4b8d99732",
-   "post_id": "529346797199852_1503981048508269",
-   "title": "Davutoğlu'ndan Ufuk Karcı için dua çağrısı: Rabbim onu evlatlarına bağışlasın",
-   "at": "2026-12-17T08:30:08.245510+00:00",
-   "yazim": "claude",
-   "metin": "İstanbul'da trafik kazasında ağır yaralanan Ufuk Karcı ameliyata alındı.\n\nEski Başbakan Ahmet Davutoğlu, danışmanı için dua istedi:\n\n“Ailesine, sevdiklerine, bizlere ve en başta evlatlarına bağışlasın.”\n\n— Kaza 16 Aralık akşamı İstanbul'un Gaziosmanpaşa ilçesinde, TEM Otoyolu Küçükköy Kavşağı'nda meydana geldi. Karcı'nın kullandığı otomobil bariyerlere saplanmıştı.\n— Karcı, ambulansla hastaneye kaldırıldı. Sağlık durumunun ağır olduğu öğrenildi.\n— Davutoğlu, Karcı'nın zorlu bir ameliyata girdiğini duyurdu. Kazanın nedenine ilişkin inceleme başlatıldı.",
-   "sources": [
-    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/davutoglu-danismani-icin-dua-istedi-bizlere-ve-en-basa-evlatlarina-bagislasin-2565686",
-    "Karar: https://www.karar.com/guncel-haberler/davutoglundan-ufuk-karci-icin-dua-cagrisi-rabbim-onu-evlatlarina-2090851"
-   ]
-  },
   {
    "id": "2b1d03ce5b",
    "post_id": "529346797199852_1503989308507443",
@@ -15321,6 +15355,17 @@
     "TRT Haber: https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html",
     "Sözcü: https://www.sozcu.com.tr/milyonlarca-ticari-arac-sahibine-gece-yarisi-surprizi-kamera-zorunlulugu-ertelendi-p391895"
    ]
+  },
+  {
+   "id": "302e132359",
+   "post_id": "529346797199852_1505938194979221",
+   "title": "TMSF'den Mondi Mobilya için milyarlık satış: Borçlar da devredilecek",
+   "at": "2026-12-19T05:24:07.169817+00:00",
+   "yazim": "claude",
+   "metin": "TMSF, Hazine'ye ait Mondi Mobilya'nın yüzde 100 hissesini 2,4 milyar lira tahmini bedelle satışa çıkardı.\n\n— Şirketi alacak yatırımcı, 2 milyar 62 milyon lirayı aşan mali ve ticari borçları da devralacak.\n\n— Teklifler 1 Şubat 2027'ye kadar verilebilecek.",
+   "sources": [
+    "BirGün: https://www.birgun.net/haber/tmsf-den-mondi-mobilya-icin-milyarlik-satis-borclar-da-devredilecek-752888"
+   ]
   }
  ],
  "fails": {
@@ -15524,12 +15569,10 @@
   "b4d5e2bbd9": 2,
   "9fdcc988e3": 2,
   "0496102691": 2,
-  "e2ce36386f": 2
+  "e2ce36386f": 2,
+  "15454d70d5": 1
  },
  "fail_log": [
-  "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
   "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
   "2026-12-19T05:10 Uğur Meleke: Süper Lig'in en hızlı futbolcusu Dia Saba! -> ValueError: yanıt okunamadı",
   "2026-12-19T05:10 Uğur Meleke: Süper Lig'in en hızlı futbolcusu Dia Saba! -> ValueError: yanıt okunamadı",
@@ -15566,7 +15609,10 @@
   "2026-12-19T05:20 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
   "2026-12-19T05:20 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
   "2026-12-19T05:20 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:20 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı"
+  "2026-12-19T05:20 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:24 Sindirim sistemi hastalıklarına yeni yaklaşım: Şikayetler ge -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:24 Sindirim sistemi hastalıklarına yeni yaklaşım: Şikayetler ge -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:24 Sindirim sistemi hastalıklarına yeni yaklaşım: Şikayetler ge -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
