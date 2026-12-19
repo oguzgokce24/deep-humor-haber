@@ -2,47 +2,6 @@
  "seen": [
   {
    "fp": [
-    "1",
-    "kamyo",
-    "otomo",
-    "yaral",
-    "çarpı",
-    "ölü"
-   ],
-   "tok": [
-    "alınd",
-    "ambul",
-    "ağır",
-    "başla",
-    "devle",
-    "dokto",
-    "hasta",
-    "ilgil",
-    "ilçes",
-    "kaldı",
-    "kamyo",
-    "kazay",
-    "mahal",
-    "melek",
-    "muğla",
-    "müdah",
-    "nde",
-    "nın",
-    "otomo",
-    "rağme",
-    "saat",
-    "seydi",
-    "sürüc",
-    "sıral",
-    "yaşın",
-    "yılma",
-    "çarpı",
-    "çoban"
-   ],
-   "at": "2026-12-18T01:46:54.741656+00:00"
-  },
-  {
-   "fp": [
     "açıkl",
     "bürok",
     "facia",
@@ -12744,21 +12703,45 @@
     "öne"
    ],
    "at": "2026-12-19T13:46:25.754409+00:00"
+  },
+  {
+   "fp": [
+    "5",
+    "bağcı",
+    "binan",
+    "katlı",
+    "yangı",
+    "çatıs",
+    "çıktı"
+   ],
+   "tok": [
+    "bağcı",
+    "binan",
+    "bulun",
+    "ediyo",
+    "ekibi",
+    "ekipl",
+    "ilçes",
+    "itfai",
+    "katlı",
+    "mahal",
+    "müdah",
+    "nde",
+    "olay",
+    "sayıd",
+    "sağlı",
+    "sevk",
+    "sürüy",
+    "yangı",
+    "yenim",
+    "yerin",
+    "çatıs",
+    "çıktı"
+   ],
+   "at": "2026-12-19T13:59:37.011276+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "7ea3cdba9a",
-   "post_id": "529346797199852_1504398595133181",
-   "title": "Bakan Tekin: 10 bin öğretmen şubat ayında görevine başlıyor",
-   "at": "2026-12-17T16:59:52.811668+00:00",
-   "yazim": "claude",
-   "metin": "Milli Eğitim Bakanı Yusuf Tekin, Hakkari ve Muş'taki öğretmen açığı için:\n\n“Şubat ayında eğitimini tamamlayacak 10 bin öğretmen adayıyla beraber o açıkları da kapatmış olacağız.”\n\n— Açığın ana nedeni, üç yıllık sözleşmesini tamamlayıp yer değişikliği talep eden öğretmenlerdi.\n— Şubat ayında eğitimini bitirecek 10 bin öğretmen adayı, açığın olduğu illerde görevlendirilecek.\n— Tekin, bu açıklamaları 2027 yılı bütçe görüşmeleri sırasında TBMM Genel Kurulu'nda yaptı.",
-   "sources": [
-    "NTV: https://www.ntv.com.tr/turkiye/bakan-tekin-10-bin-ogretmen-subat-ayinda-gorevine-basliyor-1756029",
-    "ANKA: https://ankahaber.net/haber/2027-yili-butcesi-tbmm-genel-kurulu-nda-bakan-tekin-subat-ayinda-egitimini-tamamlayacak-10-bin-ogretmen-adayiyla-illerdeki-aciklari-kapatacagiz-207ad669"
-   ]
-  },
   {
    "id": "072a6e339a",
    "post_id": "529346797199852_1504409381798769",
@@ -15240,6 +15223,19 @@
     "Karar: https://www.karar.com/guncel-haberler/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-2091290",
     "Milliyet Son Dakika: https://www.milliyet.com.tr/ekonomi/bakan-yumakli-lisansli-depo-tartismalarina-son-noktayi-koydu-sorumlular-bedelini-odeyecek-7724999"
    ]
+  },
+  {
+   "id": "3a261b315e",
+   "post_id": "529346797199852_1506306918275682",
+   "title": "Bağcılar'da 5 katlı binanın çatısında yangın",
+   "at": "2026-12-19T13:59:37.011276+00:00",
+   "yazim": "claude",
+   "metin": "İstanbul'un Bağcılar ilçesi Yenimahalle Mahallesi'nde 5 katlı bir binanın çatısında yangın çıktı.\n\n— Olay yerine çok sayıda itfaiye, polis ve sağlık ekibi sevk edildi.\n— İtfaiye ekipleri yangına müdahale ediyor.",
+   "sources": [
+    "TRT Haber: https://www.trthaber.com/haber/turkiye/bagcilarda-3-katli-binanin-catisinda-yangin-cikti-967176.html",
+    "CNN Türk: https://www.cnnturk.com/turkiye/bagcilarda-5-katli-binanin-catisinda-yangin-cikti-3509310",
+    "BirGün: https://www.birgun.net/haber/bagcilar-da-5-katli-binanin-catisinda-yangin-752987"
+   ]
   }
  ],
  "fails": {
@@ -15451,15 +15447,10 @@
   "24ca94c23f": 1,
   "a4678cf050": 1,
   "d0eebdc164": 1,
-  "8ff1e46972": 1
+  "8ff1e46972": 2,
+  "3af249de84": 1
  },
  "fail_log": [
-  "2026-12-19T06:57 İHH’dan destek çağrısı: Yemen’de 22 milyon kişi insani yardı -> ValueError: yanıt okunamadı",
-  "2026-12-19T06:57 İHH’dan destek çağrısı: Yemen’de 22 milyon kişi insani yardı -> ValueError: yanıt okunamadı",
-  "2026-12-19T07:22 Fenerbahçe'nin İstanbul kabusu: Beş maçta tek galibiyet -> ValueError: yanıt okunamadı",
-  "2026-12-19T07:22 Fenerbahçe'nin İstanbul kabusu: Beş maçta tek galibiyet -> ValueError: yanıt okunamadı",
-  "2026-12-19T07:22 Fenerbahçe'nin İstanbul kabusu: Beş maçta tek galibiyet -> ValueError: yanıt okunamadı",
-  "2026-12-19T07:35 Fenerbahçe'nin İstanbul kabusu: Beş maçta tek galibiyet -> ValueError: yanıt okunamadı",
   "2026-12-19T07:35 Fenerbahçe'nin İstanbul kabusu: Beş maçta tek galibiyet -> ValueError: yanıt okunamadı",
   "2026-12-19T07:35 Fenerbahçe'nin İstanbul kabusu: Beş maçta tek galibiyet -> ATLANDI: model metin yazmayı reddetti / kaynak yetersiz",
   "2026-12-19T07:48 Fenerbahçe'nin İstanbul kabusu: Beş maçta tek galibiyet -> ValueError: yanıt okunamadı",
@@ -15493,7 +15484,13 @@
   "2026-12-19T12:55 TMO'nun 13 bin ton buğdayı kayıp... Bakan Yumaklı: 'Çiftçini -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-19T13:46 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı",
   "2026-12-19T13:46 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı",
-  "2026-12-19T13:46 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı"
+  "2026-12-19T13:46 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı",
+  "2026-12-19T13:59 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı",
+  "2026-12-19T13:59 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: yanıt okunamadı",
+  "2026-12-19T13:59 Muğlaspor, arazisi için dava açtı... Kulüp Başkanı Kıyanç: “ -> ValueError: cümle yarım kalmış: 'ümü İl Özel İdaresine, 20 bin metrekarel'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
+  "2026-12-19T13:59 Çin'de 11 yıl sonra ilk kez MERS vakaları tespit edildi: Bir -> ValueError: yanıt okunamadı",
+  "2026-12-19T13:59 Çin'de 11 yıl sonra ilk kez MERS vakaları tespit edildi: Bir -> ValueError: yanıt okunamadı",
+  "2026-12-19T13:59 Çin'de 11 yıl sonra ilk kez MERS vakaları tespit edildi: Bir -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
