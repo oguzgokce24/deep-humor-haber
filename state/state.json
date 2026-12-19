@@ -2,61 +2,6 @@
  "seen": [
   {
    "fp": [
-    "24",
-    "adıya",
-    "gıda",
-    "hasta",
-    "kaldı",
-    "zehir",
-    "öğren",
-    "şüphe"
-   ],
-   "tok": [
-    "adıya",
-    "araşt",
-    "ardın",
-    "bazı",
-    "bazıl",
-    "başla",
-    "bildi",
-    "bitti",
-    "bulan",
-    "diken",
-    "durum",
-    "ekipl",
-    "etkin",
-    "eğiti",
-    "gelen",
-    "gıda",
-    "hafta",
-    "hasta",
-    "ihbar",
-    "ilgil",
-    "iyi",
-    "kaldı",
-    "kustu",
-    "malla",
-    "malı",
-    "mides",
-    "okula",
-    "okuld",
-    "olayl",
-    "ortao",
-    "post",
-    "rahat",
-    "sağlı",
-    "sevk",
-    "the",
-    "tutum",
-    "yatır",
-    "yerli",
-    "zehir",
-    "öğren"
-   ],
-   "at": "2026-12-17T13:34:58.966465+00:00"
-  },
-  {
-   "fp": [
     "29",
     "803",
     "aştı",
@@ -12649,22 +12594,91 @@
     "üzeri"
    ],
    "at": "2026-12-19T01:33:49.644231+00:00"
+  },
+  {
+   "fp": [
+    "akp",
+    "bakan",
+    "bütçe",
+    "görüş",
+    "ileti",
+    "sorun",
+    "ulaşa",
+    "vekil",
+    "yansı"
+   ],
+   "tok": [
+    "akp",
+    "aktar",
+    "alama",
+    "anlat",
+    "aralı",
+    "arası",
+    "bazı",
+    "başla",
+    "bile",
+    "bitme",
+    "bulam",
+    "bulun",
+    "bütçe",
+    "dinle",
+    "dönme",
+    "eleşt",
+    "etraf",
+    "fırsa",
+    "genel",
+    "gördü",
+    "görün",
+    "görüş",
+    "göste",
+    "gözle",
+    "iktid",
+    "ileti",
+    "ise",
+    "içind",
+    "karşı",
+    "kayna",
+    "kurul",
+    "kürsü",
+    "mille",
+    "muhal",
+    "ndaki",
+    "neden",
+    "not",
+    "ortay",
+    "oturd",
+    "oturu",
+    "parti",
+    "saatl",
+    "saran",
+    "sardı",
+    "serdi",
+    "sorun",
+    "söyle",
+    "sıral",
+    "talep",
+    "tbmm",
+    "telef",
+    "tepki",
+    "ulaşa",
+    "ulaşm",
+    "uyard",
+    "uyarı",
+    "vekil",
+    "verme",
+    "yansı",
+    "yanıt",
+    "yerle",
+    "yılı",
+    "zorla",
+    "çıktı",
+    "öngör",
+    "önüne"
+   ],
+   "at": "2026-12-19T01:46:39.336199+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "0842cc5551",
-   "post_id": "529346797199852_1503863955186645",
-   "title": "Düzce'de otomobil mobilya mağazasına daldı: Sürücü ağır yaralı",
-   "at": "2026-12-17T05:29:58.070920+00:00",
-   "yazim": "claude",
-   "metin": "Düzce'de bir otomobil mobilya mağazasına daldı, sürücü ağır yaralandı.\n\nÇevredekilerin ihbarı üzerine polis ve sağlık ekipleri bölgeye gitti. Yaralı sürücü ilk müdahalenin ardından Düzce Atatürk Devlet Hastanesi'ne kaldırıldı ve durumunun ağır olduğu bildirildi.\n\n— Mağazanın güvenlik kamerasına yansıyan görüntülerde, aracın mağazaya çarptığı ve sürücünün çevredekiler ile polislerin yardımıyla araçtan çıkarıldığı görüldü.",
-   "sources": [
-    "TRT Haber: https://www.trthaber.com/haber/turkiye/kontrolden-cikan-otomobilin-is-yerine-daldigi-anlar-kamerada-966869.html",
-    "Hürriyet: https://www.hurriyet.com.tr/gundem/kontrolden-cikan-otomobil-mobilya-magazasina-daldi-kaza-kamerada-43416907",
-    "Sözcü: https://www.sozcu.com.tr/duzcede-otomobil-mobilya-magazasina-carpti-surucu-agir-yarali-p390275"
-   ]
-  },
   {
    "id": "d39676cf5d",
    "post_id": "529346797199852_1503882241851483",
@@ -15230,6 +15244,17 @@
    "sources": [
     "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/ptt-milletvekillerinin-sorularina-yazili-yanit-verdi-sinavsiz-atamalar-kiralanan-araclar-2566147"
    ]
+  },
+  {
+   "id": "40ab5afec1",
+   "post_id": "529346797199852_1505795274993513",
+   "title": "AKP’li vekiller bakanlara ulaşamıyor: İletişim sorunu bütçe görüşmelerine yansıdı",
+   "at": "2026-12-19T01:46:39.336199+00:00",
+   "yazim": "claude",
+   "metin": "TBMM Genel Kurulu'ndaki 2027 bütçe görüşmelerinde AKP'li milletvekilleri bakanların oturduğu sıraların etrafını sardı; iktidar partisi içindeki iletişim sorunu da bu görüntülerle ortaya çıktı.\n\n— Oturum başkanları milletvekillerini yerlerine dönmeleri için uyardı. Muhalefet ise bakanların kürsüdeki eleştirileri dinleyemediğini ve not alamadığını söyleyerek tepki gösterdi.\n\n— AKP'li kaynaklar, milletvekillerinin bakanlara ulaşmakta zorlandığını, taleplerine karşılık bulamadığını ve bazı bakanların telefonlarına bile yanıt vermediğini anlattı.\n\n— Görüşmeler 7 Aralık'ta başladı, 20 Aralık'ta bitmesi öngörülüyor. Milletvekillerinin bakanların saatlerce Genel Kurul'da bulunmasını bu nedenle bir fırsat olarak gördüğü aktarıldı.",
+   "sources": [
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/akp-li-vekiller-bakanlara-ulasamiyor-iletisim-sorunu-butce-gorusmelerine-yansidi-2566149"
+   ]
   }
  ],
  "fails": {
@@ -15428,12 +15453,9 @@
   "7c8fc861b2": 1,
   "36c89e3606": 1,
   "88356136dd": 1,
-  "efd11d0041": 1
+  "efd11d0041": 2
  },
  "fail_log": [
-  "2026-12-19T00:34 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:34 'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altınd -> ValueError: yanıt okunamadı",
-  "2026-12-19T00:34 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-19T00:34 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: metin başlıktaki olayı anlatmıyor; yalnızca ### başlığındaki olayı yaz, kaynağın sonundaki diğer haberleri yok say",
   "2026-12-19T00:34 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-19T00:38 İş işten geçince… Made In EU taslağına aylardır sessiz kalan -> ValueError: cümle yarım kalmış: 'KATEGORİ: EKONOMİ'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
@@ -15470,7 +15492,10 @@
   "2026-12-19T01:08 Araştırıldı: Taklacı güvercin neden takla atar? -> ValueError: yanıt okunamadı",
   "2026-12-19T01:33 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
   "2026-12-19T01:33 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
-  "2026-12-19T01:33 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı"
+  "2026-12-19T01:33 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
+  "2026-12-19T01:46 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
+  "2026-12-19T01:46 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı",
+  "2026-12-19T01:46 Yeni Parti İl Başkanı Güç’ten Cumhuriyet’e ziyaret: 'Bedel ö -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
