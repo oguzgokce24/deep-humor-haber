@@ -12629,6 +12629,61 @@
     "şehri"
    ],
    "at": "2026-12-19T04:52:09.491208+00:00"
+  },
+  {
+   "fp": [
+    "19",
+    "aralı",
+    "bugün",
+    "durum",
+    "hava",
+    "meteo",
+    "nasıl",
+    "olaca"
+   ],
+   "tok": [
+    "aralı",
+    "artac",
+    "batıs",
+    "bekle",
+    "bugün",
+    "bulun",
+    "buzla",
+    "den",
+    "derec",
+    "don",
+    "doğu",
+    "durum",
+    "ege",
+    "genel",
+    "hava",
+    "haval",
+    "hızın",
+    "ila",
+    "kesim",
+    "kilom",
+    "kuvve",
+    "kuzey",
+    "kıyıl",
+    "marma",
+    "meteo",
+    "müdür",
+    "nasıl",
+    "nın",
+    "olaca",
+    "rapor",
+    "rüzga",
+    "saatt",
+    "sağan",
+    "sıcak",
+    "ulaşm",
+    "uyarı",
+    "var",
+    "yağmu",
+    "yağış",
+    "yurt"
+   ],
+   "at": "2026-12-19T04:59:24.468623+00:00"
   }
  ],
  "posted": [
@@ -15381,20 +15436,12 @@
   "f90d11ddd1": 2,
   "b4d5e2bbd9": 2,
   "9fdcc988e3": 2,
-  "bee6a62de2": 2,
   "0496102691": 1,
-  "e2ce36386f": 1
+  "e2ce36386f": 1,
+  "954b2122ab": 1,
+  "9e050d219f": 1
  },
  "fail_log": [
-  "2026-12-19T04:06 Çözümün önündeki engel tek bir isim değil -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:06 Şef Özge Şahin: 'Sürdürülebilirlik dediğimiz, hayatta kalma  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:06 Şef Özge Şahin: 'Sürdürülebilirlik dediğimiz, hayatta kalma  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:06 Şef Özge Şahin: 'Sürdürülebilirlik dediğimiz, hayatta kalma  -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:09 Tavuğun göğsü gibisi yok: Niye, nasıl yemeli? -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:09 Tavuğun göğsü gibisi yok: Niye, nasıl yemeli? -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:09 Tavuğun göğsü gibisi yok: Niye, nasıl yemeli? -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:09 Çözümün önündeki engel tek bir isim değil -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:09 Çözümün önündeki engel tek bir isim değil -> ValueError: yanıt okunamadı",
   "2026-12-19T04:09 Çözümün önündeki engel tek bir isim değil -> ValueError: yanıt okunamadı",
   "2026-12-19T04:09 Şef Özge Şahin: 'Sürdürülebilirlik dediğimiz, hayatta kalma  -> ValueError: yanıt okunamadı",
   "2026-12-19T04:09 Şef Özge Şahin: 'Sürdürülebilirlik dediğimiz, hayatta kalma  -> ValueError: yanıt okunamadı",
@@ -15425,7 +15472,16 @@
   "2026-12-19T04:55 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
   "2026-12-19T04:55 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
   "2026-12-19T04:55 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
-  "2026-12-19T04:55 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı"
+  "2026-12-19T04:55 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Meteoroloji açıkladı: 19 Aralık 2026 hava durumu raporu... B -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Kilosu 600 bin liraya kadar çıkıyor: İstiridye mantarı Artvi -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Kilosu 600 bin liraya kadar çıkıyor: İstiridye mantarı Artvi -> ValueError: yanıt okunamadı",
+  "2026-12-19T04:59 Kilosu 600 bin liraya kadar çıkıyor: İstiridye mantarı Artvi -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
