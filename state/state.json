@@ -12733,6 +12733,44 @@
     "üyele"
    ],
    "at": "2026-12-19T05:15:37.768094+00:00"
+  },
+  {
+   "fp": [
+    "20",
+    "akif",
+    "beki",
+    "cumhu",
+    "dikka",
+    "kadın",
+    "kaçan",
+    "meksi",
+    "nin",
+    "nın",
+    "yıldı"
+   ],
+   "tok": [
+    "akif",
+    "appea",
+    "başla",
+    "beki",
+    "diken",
+    "dikka",
+    "first",
+    "harek",
+    "kadın",
+    "kaçan",
+    "klas",
+    "linka",
+    "meksi",
+    "nin",
+    "nın",
+    "orada",
+    "post",
+    "site",
+    "the",
+    "yıldı"
+   ],
+   "at": "2026-12-19T05:20:11.016138+00:00"
   }
  ],
  "posted": [
@@ -15485,20 +15523,10 @@
   "f90d11ddd1": 2,
   "b4d5e2bbd9": 2,
   "9fdcc988e3": 2,
-  "0496102691": 1,
-  "e2ce36386f": 1,
-  "450f32d147": 2
+  "0496102691": 2,
+  "e2ce36386f": 2
  },
  "fail_log": [
-  "2026-12-19T05:03 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:03 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:03 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:03 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 Mahmut Aydoğmuş: 30 yıldır neyin birliğindeyiz? -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
   "2026-12-19T05:07 New York Times derledi: Ayrılık cümleleri -> ValueError: yanıt okunamadı",
   "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
   "2026-12-19T05:07 Ramazan Akgün: Toplum her şeyi görüyor, duyuyor, biliyor ama -> ValueError: yanıt okunamadı",
@@ -15529,7 +15557,16 @@
   "2026-12-19T05:15 Kilosu 600 bin liraya kadar çıkıyor: İstiridye mantarı Artvi -> ValueError: cümle yarım kalmış: 'KATEGORİ: TÜRKİYE'. Her madde tam cümle olmalı ve noktayla bitmeli; sığmıyorsa madde sayısını azalt",
   "2026-12-19T05:15 Akif Beki: G-20'nin dikkatimizden kaçan yıldızı Meksika'nın  -> ValueError: yanıt okunamadı",
   "2026-12-19T05:15 Akif Beki: G-20'nin dikkatimizden kaçan yıldızı Meksika'nın  -> ValueError: yanıt okunamadı",
-  "2026-12-19T05:15 Akif Beki: G-20'nin dikkatimizden kaçan yıldızı Meksika'nın  -> ValueError: yanıt okunamadı"
+  "2026-12-19T05:15 Akif Beki: G-20'nin dikkatimizden kaçan yıldızı Meksika'nın  -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Akif Beki: G-20'nin dikkatimizden kaçan yıldızı Meksika'nın  -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Akif Beki: G-20'nin dikkatimizden kaçan yıldızı Meksika'nın  -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Akif Beki: G-20'nin dikkatimizden kaçan yıldızı Meksika'nın  -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Salih Cenap Baydar: 'İcraatı' fetişleştiren faşist için 'eyl -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı",
+  "2026-12-19T05:20 Gökhan Aktürk: Çocuklar ağlamıyor; çünkü Fenerbahçe'nin maçı -> ValueError: yanıt okunamadı"
  ],
  "x": {
   "bpthaber": {
