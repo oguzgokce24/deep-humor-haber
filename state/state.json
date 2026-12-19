@@ -2,73 +2,6 @@
  "seen": [
   {
    "fp": [
-    "başka",
-    "bırak",
-    "kamu",
-    "müdür",
-    "okula",
-    "parti",
-    "soruş",
-    "vekil",
-    "çağrı",
-    "çocuğ",
-    "şoför"
-   ],
-   "tok": [
-    "adli",
-    "ait",
-    "ancak",
-    "başsa",
-    "belir",
-    "bildi",
-    "bitli",
-    "bugün",
-    "bulun",
-    "bırak",
-    "cuma",
-    "devle",
-    "duyur",
-    "emre",
-    "evrim",
-    "gerek",
-    "göre",
-    "görev",
-    "hasta",
-    "herha",
-    "idari",
-    "iddia",
-    "ilett",
-    "ilgil",
-    "ilçes",
-    "işler",
-    "kamu",
-    "kamuy",
-    "kayma",
-    "konuy",
-    "kulla",
-    "mutki",
-    "müdür",
-    "okula",
-    "otomo",
-    "parti",
-    "sağlı",
-    "suç",
-    "söyle",
-    "uyard",
-    "vekil",
-    "yapıl",
-    "yinel",
-    "yol",
-    "çağrı",
-    "çocuğ",
-    "özel",
-    "şahsi",
-    "şoför"
-   ],
-   "at": "2026-12-18T07:04:50.161128+00:00"
-  },
-  {
-   "fp": [
     "kaçtı",
     "marke",
     "oyunc",
@@ -12856,20 +12789,64 @@
     "şartı"
    ],
    "at": "2026-12-19T19:00:28.376790+00:00"
+  },
+  {
+   "fp": [
+    "18",
+    "başın",
+    "bulun",
+    "genç",
+    "halde",
+    "tarsu",
+    "vurul",
+    "yaşın",
+    "ölü"
+   ],
+   "tok": [
+    "akşam",
+    "alına",
+    "alınd",
+    "bağla",
+    "bağlı",
+    "başın",
+    "beri",
+    "bulun",
+    "cenaz",
+    "cesed",
+    "dadal",
+    "ekipl",
+    "eşme",
+    "genç",
+    "halde",
+    "ilgil",
+    "ilçes",
+    "ilçey",
+    "incel",
+    "kaldı",
+    "kendi",
+    "mahal",
+    "mersi",
+    "morga",
+    "nde",
+    "olay",
+    "olayl",
+    "otops",
+    "serha",
+    "silah",
+    "sürdü",
+    "tarsu",
+    "vurul",
+    "yatar",
+    "yaşın",
+    "yerin",
+    "yolda",
+    "ölüm",
+    "öncek"
+   ],
+   "at": "2026-12-19T19:12:55.797358+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "38f49c4f1f",
-   "post_id": "529346797199852_1504621551777552",
-   "title": "Palamut hamsiyi, giderler balıkçıyı bitirdi: Kilosu 300 TL’den el sürülmüyor!",
-   "at": "2026-12-17T22:22:03.324312+00:00",
-   "yazim": "claude",
-   "metin": "Sinop'ta hamsi kilosu 300 TL'ye çıktı, palamut bolluğu hamsiyi azaltırken balıkçılar zarar ettiklerini söylüyor.\n\n— Balıkçılar, artan giderlerin sektörü çıkmaza soktuğunu anlatıyor.\n— Balıkçı Olcay Karabulut, kayıkların 100-150 kasa hamsi tuttuğunu ve bu miktarın zararı karşılamadığını söylüyor.\n— Mazot, kutu, nakliye ve poşet giderleri artarken bir çalışanın aylık maliyeti 150 bin TL'ye ulaştı.\n— Günde 40-50 kasa satılan hamsi şimdi 10-15 kasaya düştü, vatandaş da fiyat yüzünden hamsi alamıyor.",
-   "sources": [
-    "Karar: https://www.karar.com/guncel-haberler/palamut-hamsiyi-giderler-balikciyi-bitirdi-kilosu-300-tlden-el-2091007"
-   ]
-  },
   {
    "id": "c1b15091e5",
    "post_id": "529346797199852_1504633978442976",
@@ -15347,6 +15324,20 @@
     "CNN Türk: https://www.cnnturk.com/turkiye/antalya-merkezli-9-ilde-yasa-disi-ureme-hucresi-operasyonu-3-supheli-tutuklandi-3509341",
     "Sözcü: https://www.sozcu.com.tr/yasa-disi-ureme-hucresi-ticareti-operasyonu-44-supheliden-3-u-tutuklandi-p392035",
     "BirGün: https://www.birgun.net/haber/9-ilde-yasadisi-ureme-hucresi-ticareti-operasyonu-duzenlendi-3-kisi-tutuklandi-753004"
+   ]
+  },
+  {
+   "id": "828669ad40",
+   "post_id": "529346797199852_1506555261584181",
+   "title": "Mersin’de şüpheli ölüm: 18 yaşındaki genç başından vurulmuş halde ölü bulundu",
+   "at": "2026-12-19T19:12:55.797358+00:00",
+   "yazim": "claude",
+   "metin": "Mersin'in Tarsus ilçesinde 18 yaşındaki bir genç, başından silahla vurulmuş halde ölü bulundu.\n\nÖnceki akşamdan beri kendisinden haber alınamayan genç, ilçeye bağlı Dadallı Mahallesi'nde cansız yatarken bulundu. Jandarma ekipleri olay yerinde inceleme yaptı ve cenaze otopsi için morga kaldırıldı.\n\n— Olayla bağlantılı olarak 1 kişi gözaltına alındı.\n— Jandarma soruşturmayı sürdürüyor.",
+   "sources": [
+    "Hürriyet: https://www.hurriyet.com.tr/gundem/tarsusta-bir-genc-yolda-basindan-vurulmus-halde-olu-bulundu-43420187",
+    "Habertürk: https://www.haberturk.com/gundem/mersin-in-tarsus-ilcesinde-18-yasindaki-genc-yerde-hareketsiz-halde-bulundu-3936323",
+    "Cumhuriyet: https://www.cumhuriyet.com.tr/turkiye/mersin-de-supheli-olum-18-yasindaki-genc-basindan-vurulmus-halde-olu-bulundu-2566388",
+    "BirGün: https://www.birgun.net/haber/18-yasindaki-genc-basindan-vurulmus-halde-olu-bulundu-753009"
    ]
   }
  ],
